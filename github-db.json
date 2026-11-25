@@ -243,7 +243,7 @@
       "stars": 211483
     },
     {
-      "category": "AI项目",
+      "category": "星星最多",
       "description": "让 AI Agent 更聪明的知识基础设施，一个 API 搞定搜索、抓取与 550+ 数据源访问，支持本地自托管。",
       "growth": "今日 +990",
       "language": "TypeScript",
@@ -444,7 +444,7 @@
       "category": "AI项目",
       "description": "拒绝 AI 味的设计技能，让编程 Agent 做出不像 AI 生成的页面设计，含 50 套主题与真实浏览器检查。",
       "growth": "",
-      "language": "JavaScript",
+      "language": "",
       "link": "https://github.com/Nutlope/hallmark",
       "repo": "Nutlope/hallmark",
       "stars": 59628
