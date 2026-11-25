@@ -693,6 +693,15 @@
       "stars": 20884
     },
     {
+      "category": "新项目",
+      "description": "Claude Code 影片风格工具箱：99 种现成风格，一句话让 AI 用代码生成短片，无需视频模型，也可自定义自己的风格。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/lemomo-ai/lemo-opuscar",
+      "repo": "lemomo-ai/lemo-opuscar",
+      "stars": 20761
+    },
+    {
       "category": "最热门",
       "description": "Cursor 官方插件规范与插件合集，覆盖开发工具、生产力与 Gmail、Slack 等数十个 SaaS 集成。",
       "growth": "今日 +359",
@@ -1006,6 +1015,15 @@
       "link": "https://github.com/havenicec/google-qr-sms-helper",
       "repo": "havenicec/google-qr-sms-helper",
       "stars": 4299
+    },
+    {
+      "category": "AI项目",
+      "description": "n8n 团队开源的个人 AI 助手，自带电脑和浏览器，能代办催发票、准备会议、取消订阅等日常杂事，运行在本地，行动前先征求确认。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/n8n-io/nod",
+      "repo": "n8n-io/nod",
+      "stars": 3429
     },
     {
       "category": "新项目",
