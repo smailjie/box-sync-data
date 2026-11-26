@@ -141,11 +141,11 @@
     {
       "category": "AI项目",
       "description": "给编程 Agent 的开发方法论与技能框架，从头脑风暴、设计、TDD 到子代理开发，规范 Agent 的完整开发流程。",
-      "growth": "今日 +1006",
+      "growth": "今日 +853",
       "language": "Shell",
       "link": "https://github.com/obra/superpowers",
       "repo": "obra/superpowers",
-      "stars": 326641,
+      "stars": 327112,
       "createdAt": "2026-11-21T14:27:48.935Z"
     },
     {
@@ -271,11 +271,11 @@
     {
       "category": "AI项目",
       "description": "让 AI Agent 更聪明的知识基础设施，一个 API 搞定搜索、抓取与 550+ 数据源访问，支持本地自托管。",
-      "growth": "今日 +990",
+      "growth": "今日 +1042",
       "language": "TypeScript",
       "link": "https://github.com/firecrawl/firecrawl",
       "repo": "firecrawl/firecrawl",
-      "stars": 210080,
+      "stars": 210582,
       "createdAt": "2026-11-21T14:27:48.911Z"
     },
     {
@@ -375,7 +375,7 @@
       "language": "JavaScript",
       "link": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "repo": "Ebony-Vinyl/dsh-our-free-model",
-      "stars": 84988,
+      "stars": 87832,
       "createdAt": "2026-11-22T13:51:26.427Z"
     },
     {
@@ -385,8 +385,18 @@
       "language": "Rust",
       "link": "https://github.com/storytold/photocraft",
       "repo": "storytold/photocraft",
-      "stars": 80975,
+      "stars": 81623,
       "createdAt": "2026-11-22T13:51:26.389Z"
+    },
+    {
+      "category": "最热门",
+      "description": "开源下一代知识库，把 Notion 式文档与 Miro 式白板融为一体，隐私优先、本地优先，支持自托管与 AI 助手。",
+      "growth": "今日 +521",
+      "language": "TypeScript",
+      "link": "https://github.com/toeverything/AFFiNE",
+      "repo": "toeverything/AFFiNE",
+      "stars": 78765,
+      "createdAt": "2026-11-21T22:48:55.285Z"
     },
     {
       "category": "AI项目",
@@ -399,34 +409,34 @@
       "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
-      "category": "最热门",
-      "description": "开源下一代知识库，把 Notion 式文档与 Miro 式白板融为一体，隐私优先、本地优先，支持自托管与 AI 助手。",
-      "growth": "今日 +589",
-      "language": "TypeScript",
-      "link": "https://github.com/toeverything/AFFiNE",
-      "repo": "toeverything/AFFiNE",
-      "stars": 77716,
-      "createdAt": "2026-11-21T22:48:55.285Z"
-    },
-    {
       "category": "新项目",
       "description": "高性价比人生指南：长寿防病、急救、省钱理财、法律红线、医保社保等，每条写明成本、收益、证据等级和原始出处。",
       "growth": "",
       "language": "HTML",
       "link": "https://github.com/eternity4719/HowToLiveBetter",
       "repo": "eternity4719/HowToLiveBetter",
-      "stars": 77041,
+      "stars": 77681,
       "createdAt": "2026-11-22T13:51:26.444Z"
     },
     {
       "category": "AI项目",
       "description": "AI 调研技能，并行搜索 Reddit、X、YouTube、HN、Polymarket 等平台，按真实互动热度打分，综合成一份有依据的近 30 天简报。",
-      "growth": "本周 +5448",
+      "growth": "今日 +755",
       "language": "Python",
       "link": "https://github.com/mvanhorn/last30days-skill",
       "repo": "mvanhorn/last30days-skill",
-      "stars": 73859,
+      "stars": 75485,
       "createdAt": "2026-11-21T16:50:37.284Z"
+    },
+    {
+      "category": "最热门",
+      "description": "Agent 画图技能，用一句话让 AI 生成品牌风格的编辑级图表，输出单个自包含 HTML+SVG 文件，支持 51 种图表类型，可导入 Mermaid 等格式。",
+      "growth": "今日 +951",
+      "language": "HTML",
+      "link": "https://github.com/cathrynlavery/diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "stars": 73544,
+      "createdAt": "2026-11-21T16:50:37.298Z"
     },
     {
       "category": "AI项目",
@@ -439,33 +449,23 @@
       "createdAt": "2026-11-23T07:49:26.229Z"
     },
     {
-      "category": "最热门",
-      "description": "Agent 画图技能，用一句话让 AI 生成品牌风格的编辑级图表，输出单个自包含 HTML+SVG 文件，支持 51 种图表类型，可导入 Mermaid 等格式。",
-      "growth": "今日 +794",
-      "language": "HTML",
-      "link": "https://github.com/cathrynlavery/diagram-design",
-      "repo": "cathrynlavery/diagram-design",
-      "stars": 71542,
-      "createdAt": "2026-11-21T16:50:37.298Z"
-    },
-    {
       "category": "AI项目",
       "description": "从零训练 64M 小语言模型的开源教程，2 小时、3 块钱跑通预训练、微调与强化学习全链路。",
-      "growth": "今日 +727",
+      "growth": "今日 +701",
       "language": "Python",
       "link": "https://github.com/jingyaogong/minimind",
       "repo": "jingyaogong/minimind",
-      "stars": 70988,
+      "stars": 71450,
       "createdAt": "2026-11-21T14:27:48.971Z"
     },
     {
       "category": "最热门",
       "description": "让 AI Agent 通过自动生成的 CLI 操作任意软件（Blender、FreeCAD、Obsidian 等），附 CLI-Hub 一键安装社区 CLI，把各类软件变成 Agent 原生工具。",
-      "growth": "今日 +1075",
+      "growth": "今日 +744",
       "language": "Python",
       "link": "https://github.com/HKUDS/CLI-Anything",
       "repo": "HKUDS/CLI-Anything",
-      "stars": 65703,
+      "stars": 66095,
       "createdAt": "2026-11-21T16:50:37.325Z"
     },
     {
@@ -485,7 +485,7 @@
       "language": "Python",
       "link": "https://github.com/Gathin23/cleanyourtv",
       "repo": "Gathin23/cleanyourtv",
-      "stars": 60330,
+      "stars": 61134,
       "createdAt": "2026-11-22T13:51:26.324Z"
     },
     {
@@ -535,7 +535,7 @@
       "language": "C++",
       "link": "https://github.com/Niko1221/Strata",
       "repo": "Niko1221/Strata",
-      "stars": 46749,
+      "stars": 48328,
       "createdAt": "2026-11-22T13:51:26.409Z"
     },
     {
@@ -545,7 +545,7 @@
       "language": "Rust",
       "link": "https://github.com/storytold/craft-anything",
       "repo": "storytold/craft-anything",
-      "stars": 42017,
+      "stars": 43906,
       "createdAt": "2026-11-22T16:52:21.475Z"
     },
     {
@@ -555,7 +555,7 @@
       "language": "Go",
       "link": "https://github.com/yetone/magpie",
       "repo": "yetone/magpie",
-      "stars": 39968,
+      "stars": 41904,
       "createdAt": "2026-11-22T16:52:21.389Z"
     },
     {
@@ -565,8 +565,18 @@
       "language": "Python",
       "link": "https://github.com/NandhaKishorM/laya",
       "repo": "NandhaKishorM/laya",
-      "stars": 35827,
+      "stars": 35985,
       "createdAt": "2026-11-22T16:52:21.525Z"
+    },
+    {
+      "category": "最热门",
+      "description": "NGINX 官方开源仓库，高性能 Web 服务器、负载均衡、反向代理与 API 网关。",
+      "growth": "今日 +150",
+      "language": "C",
+      "link": "https://github.com/nginx/nginx",
+      "repo": "nginx/nginx",
+      "stars": 33461,
+      "createdAt": "2026-11-21T19:48:26.871Z"
     },
     {
       "category": "新项目",
@@ -579,16 +589,6 @@
       "createdAt": "2026-11-23T22:50:51.537Z"
     },
     {
-      "category": "最热门",
-      "description": "NGINX 官方开源仓库，高性能 Web 服务器、负载均衡、反向代理与 API 网关。",
-      "growth": "今日 +174",
-      "language": "C",
-      "link": "https://github.com/nginx/nginx",
-      "repo": "nginx/nginx",
-      "stars": 33009,
-      "createdAt": "2026-11-21T19:48:26.871Z"
-    },
-    {
       "category": "涨星最快",
       "description": "Meta 开源设计系统：150+ 无障碍组件、品牌级主题定制，面向人与 AI Agent 共同构建界面。",
       "growth": "本周 +3165",
@@ -597,6 +597,16 @@
       "repo": "meta/astryx",
       "stars": 32478,
       "createdAt": "2026-11-22T01:48:44.434Z"
+    },
+    {
+      "category": "新项目",
+      "description": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑。",
+      "growth": "",
+      "language": "Dart",
+      "link": "https://github.com/ccch1mneyyy/dsh-Go",
+      "repo": "ccch1mneyyy/dsh-Go",
+      "stars": 32460,
+      "createdAt": "2026-11-22T16:52:21.507Z"
     },
     {
       "category": "AI项目",
@@ -609,6 +619,16 @@
       "createdAt": "2026-11-24T04:49:17.626Z"
     },
     {
+      "category": "新项目",
+      "description": "免费开源文件转换器：拖放即可离线转换 263 种格式，涵盖图片、PDF、文档、视频、音频、电子书和压缩包，无需上传、无需安装 Office。",
+      "growth": "",
+      "language": "C#",
+      "link": "https://github.com/KnifeLemon/Filee",
+      "repo": "KnifeLemon/Filee",
+      "stars": 31476,
+      "createdAt": "2026-11-22T16:52:21.459Z"
+    },
+    {
       "category": "涨星最快",
       "description": "开源 AI 办公 SDK：把表格、文档、演示等可编辑 Office 能力嵌进自己的产品，供人与 Agent 使用。",
       "growth": "本周 +4324",
@@ -619,33 +639,13 @@
       "createdAt": "2026-11-22T01:48:44.449Z"
     },
     {
-      "category": "新项目",
-      "description": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑。",
-      "growth": "",
-      "language": "Dart",
-      "link": "https://github.com/ccch1mneyyy/dsh-Go",
-      "repo": "ccch1mneyyy/dsh-Go",
-      "stars": 30109,
-      "createdAt": "2026-11-22T16:52:21.507Z"
-    },
-    {
-      "category": "新项目",
-      "description": "免费开源文件转换器：拖放即可离线转换 263 种格式，涵盖图片、PDF、文档、视频、音频、电子书和压缩包，无需上传、无需安装 Office。",
-      "growth": "",
-      "language": "C#",
-      "link": "https://github.com/KnifeLemon/Filee",
-      "repo": "KnifeLemon/Filee",
-      "stars": 29900,
-      "createdAt": "2026-11-22T16:52:21.459Z"
-    },
-    {
       "category": "AI项目",
       "description": "Agent 技能：让 AI 把技术概念画成可交互的等距插画（SVG/WebGL/3D），用于讲解、文档与落地页。",
       "growth": "",
       "language": "JavaScript",
       "link": "https://github.com/wheresryan22/anatomy",
       "repo": "wheresryan22/anatomy",
-      "stars": 28726,
+      "stars": 29319,
       "createdAt": "2026-11-23T01:48:59.340Z"
     },
     {
@@ -665,7 +665,7 @@
       "language": "Python",
       "link": "https://github.com/deepseek-ai/DeepInfer",
       "repo": "deepseek-ai/DeepInfer",
-      "stars": 26343,
+      "stars": 26392,
       "createdAt": "2026-11-24T01:50:01.867Z"
     },
     {
@@ -675,7 +675,7 @@
       "language": "Python",
       "link": "https://github.com/google-research/harness2",
       "repo": "google-research/harness2",
-      "stars": 24954,
+      "stars": 25299,
       "createdAt": "2026-11-24T01:50:01.887Z"
     },
     {
@@ -685,7 +685,7 @@
       "language": "Python",
       "link": "https://github.com/browser-use/jev-ultrafast",
       "repo": "browser-use/jev-ultrafast",
-      "stars": 24710,
+      "stars": 24756,
       "createdAt": "2026-11-23T01:48:59.255Z"
     },
     {
@@ -695,17 +695,17 @@
       "language": "TypeScript",
       "link": "https://github.com/deepseek-ai/dsh-superagent-prototype",
       "repo": "deepseek-ai/dsh-superagent-prototype",
-      "stars": 24239,
+      "stars": 24650,
       "createdAt": "2026-11-23T01:48:59.318Z"
     },
     {
       "category": "最热门",
       "description": "Claude Code 漏洞挖掘与外部红队技能包，含 83 个技能和 15 条命令，基于 681 份公开漏洞报告整理，覆盖 24 类漏洞。",
-      "growth": "今日 +1826",
+      "growth": "今日 +1600",
       "language": "Python",
       "link": "https://github.com/elementalsouls/Claude-BugHunter",
       "repo": "elementalsouls/Claude-BugHunter",
-      "stars": 23078,
+      "stars": 23912,
       "createdAt": "2026-11-21T14:27:48.889Z"
     },
     {
@@ -715,7 +715,7 @@
       "language": "Python",
       "link": "https://github.com/google/elephant-goldfish-model",
       "repo": "google/elephant-goldfish-model",
-      "stars": 22175,
+      "stars": 23137,
       "createdAt": "2026-11-23T01:48:59.377Z"
     },
     {
@@ -725,8 +725,18 @@
       "language": "Kotlin",
       "link": "https://github.com/Droid-Deck/DroidDeck",
       "repo": "Droid-Deck/DroidDeck",
-      "stars": 21607,
+      "stars": 22076,
       "createdAt": "2026-11-24T01:50:01.758Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "Claude Code 技能，把 AI 生成的“AI 味”界面改造成有设计感的界面，像设计师逐屏做红线评审。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/heydamir/unslop",
+      "repo": "heydamir/unslop",
+      "stars": 22010,
+      "createdAt": "2026-11-24T07:50:47.539Z"
     },
     {
       "category": "新项目",
@@ -735,8 +745,28 @@
       "language": "Rust",
       "link": "https://github.com/storytold/pdfcraft",
       "repo": "storytold/pdfcraft",
-      "stars": 21593,
+      "stars": 21835,
       "createdAt": "2026-11-24T01:50:01.785Z"
+    },
+    {
+      "category": "新项目",
+      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "repo": "BaaRai/ARTEX",
+      "stars": 21669,
+      "createdAt": "2026-11-23T22:50:59.850Z"
+    },
+    {
+      "category": "新项目",
+      "description": "Claude Code 影片风格工具箱：99 种现成风格，一句话让 AI 用代码生成短片，无需视频模型，也可自定义自己的风格。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/lemomo-ai/lemo-opuscar",
+      "repo": "lemomo-ai/lemo-opuscar",
+      "stars": 21424,
+      "createdAt": "2026-11-25T04:51:55.254Z"
     },
     {
       "category": "涨星最快",
@@ -749,43 +779,23 @@
       "createdAt": "2026-11-21T22:48:55.318Z"
     },
     {
-      "category": "AI项目",
-      "description": "Claude Code 技能，把 AI 生成的“AI 味”界面改造成有设计感的界面，像设计师逐屏做红线评审。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/heydamir/unslop",
-      "repo": "heydamir/unslop",
-      "stars": 20977,
-      "createdAt": "2026-11-24T07:50:47.539Z"
-    },
-    {
       "category": "其他",
       "description": "Linux 内核模块，解锁 GeForce 20/30/40 系显卡被限制的张量核心算力，AI 推理与训练最高提速约 2 倍。",
       "growth": "",
       "language": "C",
       "link": "https://github.com/Zagitta/gpu-unlock",
       "repo": "Zagitta/gpu-unlock",
-      "stars": 20884,
+      "stars": 21132,
       "createdAt": "2026-11-24T01:50:01.851Z"
-    },
-    {
-      "category": "新项目",
-      "description": "Claude Code 影片风格工具箱：99 种现成风格，一句话让 AI 用代码生成短片，无需视频模型，也可自定义自己的风格。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/lemomo-ai/lemo-opuscar",
-      "repo": "lemomo-ai/lemo-opuscar",
-      "stars": 20761,
-      "createdAt": "2026-11-25T04:51:55.254Z"
     },
     {
       "category": "最热门",
       "description": "Cursor 官方插件规范与插件合集，覆盖开发工具、生产力与 Gmail、Slack 等数十个 SaaS 集成。",
-      "growth": "今日 +359",
+      "growth": "今日 +268",
       "language": "TypeScript",
       "link": "https://github.com/cursor/plugins",
       "repo": "cursor/plugins",
-      "stars": 19039,
+      "stars": 19680,
       "createdAt": "2026-11-21T19:48:26.833Z"
     },
     {
@@ -795,7 +805,7 @@
       "language": "Rust",
       "link": "https://github.com/storytold/filmcraft",
       "repo": "storytold/filmcraft",
-      "stars": 18938,
+      "stars": 19064,
       "createdAt": "2026-11-24T07:50:47.440Z"
     },
     {
@@ -805,8 +815,18 @@
       "language": "",
       "link": "https://github.com/robbietilton/Compositor",
       "repo": "robbietilton/Compositor",
-      "stars": 18805,
+      "stars": 18860,
       "createdAt": "2026-11-24T07:50:47.517Z"
+    },
+    {
+      "category": "最热门",
+      "description": "全能下载器：HTTP、磁力/BT、FTP、M3U8、YouTube/B 站等一站式下载，支持 Windows/macOS/Linux/Android 四平台。",
+      "growth": "今日 +887",
+      "language": "Python",
+      "link": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "stars": 18811,
+      "createdAt": "2026-11-22T01:48:44.371Z"
     },
     {
       "category": "新项目",
@@ -815,8 +835,18 @@
       "language": "Rust",
       "link": "https://github.com/storytold/wordcraft",
       "repo": "storytold/wordcraft",
-      "stars": 18493,
+      "stars": 18607,
       "createdAt": "2026-11-24T07:50:53.869Z"
+    },
+    {
+      "category": "新项目",
+      "description": "OpenAI 内部模型攻克开放数学难题的手稿与证明产物合集，730 篇手稿分属 375 个家族，约 42% 已有 Lean 形式化证明。",
+      "growth": "",
+      "language": "Lean",
+      "link": "https://github.com/openai/math",
+      "repo": "openai/math",
+      "stars": 18453,
+      "createdAt": "2026-11-25T04:52:05.036Z"
     },
     {
       "category": "新项目",
@@ -825,7 +855,7 @@
       "language": "Rust",
       "link": "https://github.com/tangency-labs/solidcraft",
       "repo": "tangency-labs/solidcraft",
-      "stars": 18129,
+      "stars": 18429,
       "createdAt": "2026-11-25T04:51:57.930Z"
     },
     {
@@ -835,28 +865,8 @@
       "language": "Rust",
       "link": "https://github.com/anefzaoui/misterdownloadmanager",
       "repo": "anefzaoui/misterdownloadmanager",
-      "stars": 17883,
+      "stars": 18394,
       "createdAt": "2026-11-25T04:52:02.137Z"
-    },
-    {
-      "category": "新项目",
-      "description": "OpenAI 内部模型攻克开放数学难题的手稿与证明产物合集，730 篇手稿分属 375 个家族，约 42% 已有 Lean 形式化证明。",
-      "growth": "",
-      "language": "Lean",
-      "link": "https://github.com/openai/math",
-      "repo": "openai/math",
-      "stars": 17870,
-      "createdAt": "2026-11-25T04:52:05.036Z"
-    },
-    {
-      "category": "新项目",
-      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
-      "growth": "",
-      "language": "Go",
-      "link": "https://github.com/BaaRai/ARTEX",
-      "repo": "BaaRai/ARTEX",
-      "stars": 17653,
-      "createdAt": "2026-11-23T22:50:59.850Z"
     },
     {
       "category": "涨星最快",
@@ -869,24 +879,34 @@
       "createdAt": "2026-11-22T04:48:52.229Z"
     },
     {
-      "category": "最热门",
-      "description": "全能下载器：HTTP、磁力/BT、FTP、M3U8、YouTube/B 站等一站式下载，支持 Windows/macOS/Linux/Android 四平台。",
-      "growth": "今日 +1102",
-      "language": "Python",
-      "link": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "stars": 17010,
-      "createdAt": "2026-11-22T01:48:44.371Z"
-    },
-    {
       "category": "新项目",
       "description": "让 Switch 游戏在 iPhone、iPad 和 Mac 上原生运行的工具，把 NSP 打包成未签名 IPA 或 Mac 应用，非模拟器。",
       "growth": "",
       "language": "Objective-C",
       "link": "https://github.com/seedds/nxnative",
       "repo": "seedds/nxnative",
-      "stars": 16672,
+      "stars": 16769,
       "createdAt": "2026-11-25T04:52:08.200Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "开源 AI 视频剪辑桌面工具，贴一个链接就能把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok 等平台。",
+      "growth": "今日 +770",
+      "language": "Python",
+      "link": "https://github.com/zhouxiaoka/autoclip",
+      "repo": "zhouxiaoka/autoclip",
+      "stars": 16684,
+      "createdAt": "2026-11-21T22:48:55.366Z"
+    },
+    {
+      "category": "新项目",
+      "description": "用 Claude Opus 5.5 制作的病毒视频合集，附每个视频背后的提示词，可对照原片与复刻版观看。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+      "repo": "yihui-dev/awesome-opus5-5-videos",
+      "stars": 16561,
+      "createdAt": "2026-11-26T13:57:13.285Z"
     },
     {
       "category": "新项目",
@@ -899,23 +919,13 @@
       "createdAt": "2026-11-24T07:50:53.890Z"
     },
     {
-      "category": "AI项目",
-      "description": "开源 AI 视频剪辑桌面工具，贴一个链接就能把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok 等平台。",
-      "growth": "今日 +981",
-      "language": "Python",
-      "link": "https://github.com/zhouxiaoka/autoclip",
-      "repo": "zhouxiaoka/autoclip",
-      "stars": 15093,
-      "createdAt": "2026-11-21T22:48:55.366Z"
-    },
-    {
       "category": "最热门",
       "description": "开源 CI/CD 可靠性 Agent：CI 失败时自动读日志、定位原因并推送修复方案供人工审核，支持自托管与自有模型。",
-      "growth": "今日 +408",
+      "growth": "今日 +325",
       "language": "Python",
       "link": "https://github.com/Tracer-Cloud/opensre",
       "repo": "Tracer-Cloud/opensre",
-      "stars": 15043,
+      "stars": 15680,
       "createdAt": "2026-11-22T01:48:44.418Z"
     },
     {
@@ -929,6 +939,16 @@
       "createdAt": "2026-11-21T14:27:48.956Z"
     },
     {
+      "category": "涨星最快",
+      "description": "Google Stitch 的 Agent Skills 与插件库，含设计、构建、工具三类技能，让 Claude Code、Cursor 等编程 Agent 直接做 UI 设计和前端代码生成。",
+      "growth": "今日 +308",
+      "language": "TypeScript",
+      "link": "https://github.com/google-labs-code/stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "stars": 13160,
+      "createdAt": "2026-11-21T19:48:26.933Z"
+    },
+    {
       "category": "新项目",
       "description": "轻量快速的容器运行时，Docker Desktop 的开源替代品，兼容 docker CLI 与 Compose，自带免费内网穿透分享。",
       "growth": "",
@@ -939,23 +959,13 @@
       "createdAt": "2026-11-25T01:49:49.553Z"
     },
     {
-      "category": "涨星最快",
-      "description": "Google Stitch 的 Agent Skills 与插件库，含设计、构建、工具三类技能，让 Claude Code、Cursor 等编程 Agent 直接做 UI 设计和前端代码生成。",
-      "growth": "今日 +401",
-      "language": "TypeScript",
-      "link": "https://github.com/google-labs-code/stitch-skills",
-      "repo": "google-labs-code/stitch-skills",
-      "stars": 12519,
-      "createdAt": "2026-11-21T19:48:26.933Z"
-    },
-    {
       "category": "AI项目",
       "description": "英特尔开源 AI 推理优化与部署工具包，支持在 CPU、GPU、NPU 上高效运行深度学习与大模型推理。",
-      "growth": "今日 +184",
+      "growth": "今日 +176",
       "language": "C++",
       "link": "https://github.com/openvinotoolkit/openvino",
       "repo": "openvinotoolkit/openvino",
-      "stars": 12236,
+      "stars": 12750,
       "createdAt": "2026-11-21T19:48:26.907Z"
     },
     {
@@ -1069,6 +1079,16 @@
       "createdAt": "2026-11-21T22:48:55.339Z"
     },
     {
+      "category": "最热门",
+      "description": "避免 App Store 与 Google Play 应用被拒的开源手册与提交前检查工具，整理 117 种被拒模式与修复方法，附 AI 编程助手技能。",
+      "growth": "今日 +561",
+      "language": "Shell",
+      "link": "https://github.com/mjmirza/app-store-compliance",
+      "repo": "mjmirza/app-store-compliance",
+      "stars": 6813,
+      "createdAt": "2026-11-21T22:48:55.353Z"
+    },
+    {
       "category": "新项目",
       "description": "轻量自动化中台，让命令行 Agent 在后台自己接活、跟进到底，拿不准时发卡片请人拍板。",
       "growth": "",
@@ -1087,16 +1107,6 @@
       "repo": "ersinkoc/phonebox",
       "stars": 6143,
       "createdAt": "2026-11-25T07:49:49.589Z"
-    },
-    {
-      "category": "最热门",
-      "description": "避免 App Store 与 Google Play 应用被拒的开源手册与提交前检查工具，整理 117 种被拒模式与修复方法，附 AI 编程助手技能。",
-      "growth": "今日 +928",
-      "language": "Shell",
-      "link": "https://github.com/mjmirza/app-store-compliance",
-      "repo": "mjmirza/app-store-compliance",
-      "stars": 5811,
-      "createdAt": "2026-11-21T22:48:55.353Z"
     },
     {
       "category": "新项目",
