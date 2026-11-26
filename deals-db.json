@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-152",
+      "title": "智谱 AutoClaw 第四周福利：登录领 100M Tokens（1 万积分），至 11 月 29 日",
+      "platform": "智谱 AutoClaw",
+      "category": "AI订阅",
+      "content": "活动时间：2026年11月23日00:00至2026年11月29日23:59（北京时间）。登录智谱 AutoClaw 客户端即可领取 100M Tokens（相当于 10,000 积分），每个账号限领一次。领取方式：打开 AutoClaw 客户端登录账号，在客户端内领取本周福利。注意：奖励在 11 月 29 日 23:59 统一失效，不结转，领了抓紧用；越早领可用时间越长。来源：智谱 AutoClaw 官方博客 2026-11-20 发布，2026-11-27 核验。",
+      "priceNote": "",
+      "link": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
+      "expiresAt": "2026-11-29T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-26T20:47:13.884Z"
+    },
+    {
       "id": "deal-132",
       "title": "Coolmuster PDF Creator Pro 免费领 1 年授权：原价 $39.95 的文档转 PDF 工具，至 11 月 29 日",
       "platform": "Coolmuster",
@@ -631,6 +645,20 @@
       "createdAt": "2026-11-23T14:46:15.202Z"
     },
     {
+      "id": "deal-154",
+      "title": "Epic 本周免费游戏：Bread and Fred 原价 47 元限时 0 元领，永久保留，至 12 月 3 日",
+      "platform": "Epic Games",
+      "category": "免费领取",
+      "content": "活动时段：北京时间 2026年11月27日00:00至2026年12月4日00:00（美东时间 11月26日11:00至12月3日11:00）。Epic Games Store 本周免费游戏：双人合作爬山平台游戏 Bread and Fred（原价 47 元 / $14.99），限时 0 元领取，领到后永久保留在账号游戏库。领取方式：登录 Epic Games Store 账号，进游戏页面确认价格为 0 元后点「获取」完成订单。注意：领取前核对价格为 0 元再下单；截止后无法再领。来源：赛博鸡蛋 2026-11-26 同步（数据来源 Epic Games 官方免费游戏接口 zh-CN/CN），多家媒体 2026-11-26 证实，2026-11-27 核验。",
+      "priceNote": "",
+      "link": "https://cybereggs.net/games/epic/bread-and-fred/",
+      "expiresAt": "2026-12-03T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-26T20:47:28.454Z"
+    },
+    {
       "id": "deal-85",
       "title": "邮储借记卡支付宝还信用卡：单笔满 1500 元减 5 元，每月 1 次，至 12 月 25 日",
       "platform": "中国邮政储蓄银行 / 支付宝",
@@ -909,6 +937,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-153",
+      "title": "千问办公首次激活桌面端：免费送 30 天个人基础版会员（原价 28 元/月）",
+      "platform": "千问办公",
+      "category": "会员订阅",
+      "content": "活动内容：以前没在桌面端发起过任务的个人账号，下载千问办公桌面端、完成新手任务，免费得 30 天个人基础版会员（原价 28 元/月，每月含 500 基础积分，标准模式任务不限量，产物云盘 5GB）。正在付费会员期内的账号：在桌面端发起任意一个任务，得 500 积分（30 天内有效）。领取方式：下载安装千问办公桌面端并登录个人账号，按账号状态完成对应任务，福利一般当天到账，在桌面端左下角「设置 - 订阅和用量」里查看。注意：不用绑卡、不用下单；赠送的积分先于付费积分扣减，到期没用完不结转、不折现；超过 7 天没到账可带账号 UID 和会员订阅状态截图联系客服。截止时间未注明，先到先得。来源：赛博鸡蛋 2026-11-24 整理（引阿里云帮助中心 2026-11-20 限时特惠），2026-11-27 核验。",
+      "priceNote": "",
+      "link": "https://jidan.si/free/409-qwenwork-desktop-first-activation-30d-basic",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-26T20:47:20.861Z"
     },
     {
       "id": "deal-148",

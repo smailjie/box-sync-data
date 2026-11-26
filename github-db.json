@@ -15,7 +15,7 @@
       "language": "Markdown",
       "link": "https://github.com/codecrafters-io/build-your-own-x",
       "repo": "codecrafters-io/build-your-own-x",
-      "stars": 564895,
+      "stars": 565747,
       "createdAt": "2026-11-22T04:48:52.143Z"
     },
     {
@@ -25,7 +25,7 @@
       "language": "",
       "link": "https://github.com/sindresorhus/awesome",
       "repo": "sindresorhus/awesome",
-      "stars": 540686,
+      "stars": 543329,
       "createdAt": "2026-11-22T07:48:43.280Z"
     },
     {
@@ -35,7 +35,7 @@
       "language": "Python",
       "link": "https://github.com/public-apis/public-apis",
       "repo": "public-apis/public-apis",
-      "stars": 500697,
+      "stars": 501650,
       "createdAt": "2026-11-22T07:48:43.201Z"
     },
     {
@@ -45,7 +45,7 @@
       "language": "TypeScript",
       "link": "https://github.com/morluto/rea",
       "repo": "morluto/rea",
-      "stars": 475026,
+      "stars": 479590,
       "createdAt": "2026-11-22T04:48:52.186Z"
     },
     {
@@ -527,6 +527,16 @@
       "repo": "vercel-labs/agent-browser",
       "stars": 53458,
       "createdAt": "2026-11-23T04:49:30.647Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "Obsidian 官方 Agent Skills：教 AI Agent 使用 Obsidian 及 Markdown、Bases、JSON Canvas 等开放格式，支持 Claude Code、ChatGPT、Cursor 等多款编程助手。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/obsidianmd/obsidian-skills",
+      "repo": "obsidianmd/obsidian-skills",
+      "stars": 53938,
+      "createdAt": "2026-11-26T19:49:11.006Z"
     },
     {
       "category": "新项目",
