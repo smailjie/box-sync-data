@@ -1,20 +1,6 @@
 {
   "deals": [
     {
-      "id": "deal-84",
-      "title": "Coolmuster PDF Splitter 免费领 1 年授权：原价 $15.95 的 PDF 拆分工具，至 11 月 26 日",
-      "platform": "Coolmuster",
-      "category": "软件工具",
-      "content": "活动至2026年11月26日24时。Coolmuster PDF Splitter（PDF 页面拆分工具，支持批量拆分、3 种拆分模式）原价 15.95 美元，限时免费领 Windows 版 1 年正版授权。领取方式：进 Coolmuster 官方限免页 https://www.coolmuster.com/giveaway/pdf-splitter.html 按页面指引领取激活。注意：授权期 1 年，仅支持 Windows；须在 11 月 26 日 24 时前完成领取激活。来源：反斗限免 2026-11-21 整理（引 Coolmuster 官方限免页），2026-11-23 核验。",
-      "priceNote": "",
-      "link": "https://www.coolmuster.com/giveaway/pdf-splitter.html",
-      "expiresAt": "2026-11-26T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-11-23T02:45:15.556Z"
-    },
-    {
       "id": "deal-132",
       "title": "Coolmuster PDF Creator Pro 免费领 1 年授权：原价 $39.95 的文档转 PDF 工具，至 11 月 29 日",
       "platform": "Coolmuster",
@@ -27,6 +13,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-25T14:46:12.817Z"
+    },
+    {
+      "id": "deal-138",
+      "title": "火山方舟生图免费额度：Seedream 4.5/4.0 各200张，至11月30日",
+      "platform": "火山方舟",
+      "category": "AI订阅",
+      "content": "活动至2026年11月30日23:59。火山方舟给实名注册开发者发放图像生成免费额度：Seedream 4.5、Seedream 4.0 各200张，Seedream 5.0-lite 50张，额度按模型分开发放，主子账号共用。领取方式：进火山方舟控制台「开通管理」逐个模型开通，开通时勾上「安心体验模式」，只扣免费额度、用完自动暂停。注意：额度与站内已有的火山2500万Tokens额度是两回事（一个生图、一个调模型），别一股脑只选最新款，4.5/4.0额度更多。来源：什么值得买 2026-11-22 整理（引火山方舟官方产品页免费额度表），2026-11-26 核验。",
+      "priceNote": "",
+      "link": "https://post.smzdm.com/p/aqrz9prk/",
+      "expiresAt": "2026-11-30T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-26T02:46:07.966Z"
     },
     {
       "id": "deal-136",
@@ -797,6 +797,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-141",
+      "title": "豆包 SeedRealtime 1.0：实时音视频 API 免费试用60分钟，半年有效",
+      "platform": "火山引擎 / 豆包",
+      "category": "AI订阅",
+      "content": "截止时间未注明，先到先得；试用额度自领取起半年内有效。火山引擎11月19日把豆包实时音视频通话模型 SeedRealtime 1.0 API 全量放开，官方在价格页给60分钟免费试用额度。领取方式：在火山方舟控制台开通豆包 SeedRealtime 1.0 模型，试用额度到账后直接调用。注意：该模型是端到端边看边听边说，客户端推流上限2帧/秒；按量价为纯音频0.2元/分钟、带画面0.4元/分钟，试用额度用完后按量计费，先跑通试用再谈钱。来源：什么值得买 2026-11-22 整理（引火山引擎豆包实时音视频模型价格页），2026-11-26 核验。",
+      "priceNote": "",
+      "link": "https://post.smzdm.com/p/aqrz9prk/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-26T02:46:08.159Z"
+    },
+    {
+      "id": "deal-140",
+      "title": "无问AI 11月第二次免费Token：兑换码 WUWEN_DEC_2_TOKEN_TICKET",
+      "platform": "无问AI",
+      "category": "AI订阅",
+      "content": "截止时间未注明，先到先得。无问AI 11月第二次免费Token发放（11月17日）：兑换码 WUWEN_DEC_2_TOKEN_TICKET，本轮平台共发放3600亿Token，兑换后额度适用于所有模型调用（不同模型按消耗倍率计费）。领取方式：登录无问社区，进兑换页 https://www.wwlib.cn/index.php/gift 输入兑换码兑换。注意：本轮单人到账额度与清零时间以兑换页实际显示为准（上一轮兑换码 WUWEN_DEC_TOKEN_TICKET 兑4500万限期包、12月9日清零）；同时11月17日起 N1/MINI/WUWEN/G1 模型计费倍率下调30%。来源：宙飒天下网 2026-11-19 整理（引无问AI官方公告），2026-11-26 核验。",
+      "priceNote": "",
+      "link": "https://www.wwlib.cn/index.php/gift",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-26T02:46:08.116Z"
+    },
+    {
+      "id": "deal-139",
+      "title": "海螺AI：下载 MiniMax Design 送3000积分，可做 AI 视频生图",
+      "platform": "海螺AI / MiniMax",
+      "category": "AI订阅",
+      "content": "截止时间未注明，先到先得。MiniMax 海螺AI活动：下载 MiniMax Design 客户端即送3000积分，可用于 AI 视频和图像生成，不用兑换码。领取方式：下载安装 MiniMax Design 客户端，登录后领取积分。注意：官方页没写截止日期，也没注明新用户限定，属于长期挂着的活动，领之前在官方页再确认一眼。来源：什么值得买 2026-11-22 整理（TaskPanel 11-21 核对官方页），2026-11-26 核验。",
+      "priceNote": "",
+      "link": "https://post.smzdm.com/p/aqrz9prk/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-26T02:46:08.067Z"
     },
     {
       "id": "deal-137",
@@ -1665,6 +1707,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-84",
+      "title": "Coolmuster PDF Splitter 免费领 1 年授权：原价 $15.95 的 PDF 拆分工具，至 11 月 26 日",
+      "platform": "Coolmuster",
+      "category": "软件工具",
+      "content": "活动至2026年11月26日24时。Coolmuster PDF Splitter（PDF 页面拆分工具，支持批量拆分、3 种拆分模式）原价 15.95 美元，限时免费领 Windows 版 1 年正版授权。领取方式：进 Coolmuster 官方限免页 https://www.coolmuster.com/giveaway/pdf-splitter.html 按页面指引领取激活。注意：授权期 1 年，仅支持 Windows；须在 11 月 26 日 24 时前完成领取激活。来源：反斗限免 2026-11-21 整理（引 Coolmuster 官方限免页），2026-11-23 核验。",
+      "priceNote": "",
+      "link": "https://www.coolmuster.com/giveaway/pdf-splitter.html",
+      "expiresAt": "2026-11-26T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-23T02:45:15.556Z"
     },
     {
       "id": "deal-101",

@@ -132,7 +132,7 @@
       "language": "Shell",
       "link": "https://github.com/obra/superpowers",
       "repo": "obra/superpowers",
-      "stars": 325607
+      "stars": 326641
     },
     {
       "category": "星星最多",
@@ -243,13 +243,13 @@
       "stars": 211483
     },
     {
-      "category": "星星最多",
+      "category": "AI项目",
       "description": "让 AI Agent 更聪明的知识基础设施，一个 API 搞定搜索、抓取与 550+ 数据源访问，支持本地自托管。",
       "growth": "今日 +990",
       "language": "TypeScript",
       "link": "https://github.com/firecrawl/firecrawl",
       "repo": "firecrawl/firecrawl",
-      "stars": 208478
+      "stars": 210080
     },
     {
       "category": "AI项目",
@@ -411,7 +411,7 @@
       "language": "Python",
       "link": "https://github.com/jingyaogong/minimind",
       "repo": "jingyaogong/minimind",
-      "stars": 69951
+      "stars": 70988
     },
     {
       "category": "最热门",
@@ -420,7 +420,7 @@
       "language": "Python",
       "link": "https://github.com/HKUDS/CLI-Anything",
       "repo": "HKUDS/CLI-Anything",
-      "stars": 64324
+      "stars": 65703
     },
     {
       "category": "AI项目",
@@ -630,6 +630,15 @@
       "stars": 24239
     },
     {
+      "category": "最热门",
+      "description": "Claude Code 漏洞挖掘与外部红队技能包，含 83 个技能和 15 条命令，基于 681 份公开漏洞报告整理，覆盖 24 类漏洞。",
+      "growth": "今日 +1826",
+      "language": "Python",
+      "link": "https://github.com/elementalsouls/Claude-BugHunter",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "stars": 23078
+    },
+    {
       "category": "AI项目",
       "description": "Google 开源的软件设计与评审插件：大象起草规格、金鱼以全新视角评审，暴露未言明的假设与盲点。",
       "growth": "",
@@ -655,15 +664,6 @@
       "link": "https://github.com/storytold/pdfcraft",
       "repo": "storytold/pdfcraft",
       "stars": 21593
-    },
-    {
-      "category": "最热门",
-      "description": "Claude Code 漏洞挖掘与外部红队技能包，含 83 个技能和 15 条命令，基于 681 份公开漏洞报告整理，覆盖 24 类漏洞。",
-      "growth": "今日 +1826",
-      "language": "Python",
-      "link": "https://github.com/elementalsouls/Claude-BugHunter",
-      "repo": "elementalsouls/Claude-BugHunter",
-      "stars": 21366
     },
     {
       "category": "涨星最快",
@@ -1023,7 +1023,7 @@
       "language": "TypeScript",
       "link": "https://github.com/n8n-io/nod",
       "repo": "n8n-io/nod",
-      "stars": 3429
+      "stars": 3588
     },
     {
       "category": "新项目",
