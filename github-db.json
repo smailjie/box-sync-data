@@ -401,11 +401,11 @@
     {
       "category": "AI项目",
       "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
-      "growth": "本月 +35068",
+      "growth": "本月 +31165",
       "language": "JavaScript",
       "link": "https://github.com/cloudflare/security-audit-skill",
       "repo": "cloudflare/security-audit-skill",
-      "stars": 78089,
+      "stars": 78964,
       "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
@@ -949,6 +949,36 @@
       "createdAt": "2026-11-21T14:27:48.956Z"
     },
     {
+      "category": "新项目",
+      "description": "为兼容的安卓车机提供独立的 CarPlay 接收器，支持有线和无线连接，无需越狱或外接设备。",
+      "growth": "",
+      "language": "Kotlin",
+      "link": "https://github.com/shihabal3amri/DiPlay",
+      "repo": "shihabal3amri/DiPlay",
+      "stars": 14257,
+      "createdAt": "2026-11-27T07:50:36.368Z"
+    },
+    {
+      "category": "新项目",
+      "description": "逐镜头逆向分析视频是实拍、AI 生成还是代码制作，并给出复刻方案，拆解结果按开放的 VIDEO.md 格式输出。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/JuneYaooo/rea-video",
+      "repo": "JuneYaooo/rea-video",
+      "stars": 13784,
+      "createdAt": "2026-11-27T07:50:36.258Z"
+    },
+    {
+      "category": "新项目",
+      "description": "给国产电视的干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。",
+      "growth": "",
+      "language": "Kotlin",
+      "link": "https://github.com/pengchujin/aerial-tv",
+      "repo": "pengchujin/aerial-tv",
+      "stars": 13423,
+      "createdAt": "2026-11-27T07:50:36.331Z"
+    },
+    {
       "category": "涨星最快",
       "description": "Google Stitch 的 Agent Skills 与插件库，含设计、构建、工具三类技能，让 Claude Code、Cursor 等编程 Agent 直接做 UI 设计和前端代码生成。",
       "growth": "今日 +308",
@@ -957,6 +987,16 @@
       "repo": "google-labs-code/stitch-skills",
       "stars": 13160,
       "createdAt": "2026-11-21T19:48:26.933Z"
+    },
+    {
+      "category": "新项目",
+      "description": "DeepSeek Harness 的社区维护版插件，提供宿主兼容、状态诊断、提示词管理与本机备份回滚。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "repo": "kingcharleslzy-ai/dsh-purge",
+      "stars": 13022,
+      "createdAt": "2026-11-27T07:50:36.391Z"
     },
     {
       "category": "新项目",
@@ -977,6 +1017,16 @@
       "repo": "openvinotoolkit/openvino",
       "stars": 12750,
       "createdAt": "2026-11-21T19:48:26.907Z"
+    },
+    {
+      "category": "新项目",
+      "description": "用纯 Rust 从零编写的开源矢量绘图工具，支持桌面与网页运行，可让 AI Agent 通过 MCP 直接绘图。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/storytold/vectorcraft",
+      "repo": "storytold/vectorcraft",
+      "stars": 12137,
+      "createdAt": "2026-11-27T07:50:36.312Z"
     },
     {
       "category": "新项目",
@@ -1039,6 +1089,16 @@
       "createdAt": "2026-11-21T16:50:37.312Z"
     },
     {
+      "category": "AI项目",
+      "description": "13 个 Claude 技能，自动运营 Instagram 账号：按 26 种爆款钩子公式做 Reels、做病毒式调研、校对文案。",
+      "growth": "本月 +6511",
+      "language": "Python",
+      "link": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "stars": 9681,
+      "createdAt": "2026-11-23T04:49:30.601Z"
+    },
+    {
       "category": "新项目",
       "description": "把应用逐步移植到 Rust 的工具：先录制原程序行为，再逐块重写并对照验证，确认一致才替换。",
       "growth": "",
@@ -1047,16 +1107,6 @@
       "repo": "erkamyaman/rust-anything",
       "stars": 9231,
       "createdAt": "2026-11-25T01:49:49.577Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "13 个 Claude 技能，自动运营 Instagram 账号：按 26 种爆款钩子公式做 Reels、做病毒式调研、校对文案。",
-      "growth": "本月 +6218",
-      "language": "Python",
-      "link": "https://github.com/Jakeschincariol/instagram-agent-skill",
-      "repo": "Jakeschincariol/instagram-agent-skill",
-      "stars": 9084,
-      "createdAt": "2026-11-23T04:49:30.601Z"
     },
     {
       "category": "新项目",
