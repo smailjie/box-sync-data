@@ -617,6 +617,20 @@
       "createdAt": "2026-11-21T01:50:50.286Z"
     },
     {
+      "id": "deal-158",
+      "title": "千问办公 MiniMax M3.1 Flash 限免 7 天：不耗积分用到 12 月 2 日",
+      "platform": "千问办公",
+      "category": "AI订阅",
+      "content": "活动时间：2026年11月26日11:00至12月2日23:59（北京时间）。登录千问办公账号，在模型列表中选择带「限免」标识的 MiniMax M3.1 Flash，进行对话、创作或办公任务，活动期内不消耗积分。注意：仅个人版与企业标准版用户可参与，千问办公国际版不在本次活动范围内；限免只覆盖 MiniMax M3.1 Flash 模型，使用其他模型仍按正常规则消耗积分；模型设有每分钟请求量上限，高峰时段可能排队；无需报名、无需额外开通、无需绑卡。来源：AI技术网 2026-11-26 核实（引千问办公官方活动），2026-11-27 复核。",
+      "priceNote": "",
+      "link": "https://ai.jishu5.com/promos/%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC-minimax-m3-1-flash-%E9%99%90%E6%97%B6%E5%85%8D%E8%B4%B9-7-%E5%A4%A9-%E8%87%B3-12-%E6%9C%88-2-%E6%97%A5-23-59-8636",
+      "expiresAt": "2026-12-02T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-27T02:47:34.806Z"
+    },
+    {
       "id": "deal-98",
       "title": "Swarms 黑五：输入优惠码免费领 $15 Credits，至12月2日",
       "platform": "Swarms",
@@ -671,6 +685,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-23T02:45:22.345Z"
+    },
+    {
+      "id": "deal-156",
+      "title": "中信「月月刷月月享」升级：新户每月最高领 200 元立减金，至 12 月 31 日",
+      "platform": "中信银行 / 动卡空间",
+      "category": "银行活动",
+      "content": "活动时间：2026年10月1日至12月31日。面向中信信用卡新户及激活未满12个月的持卡人。每自然月消费满3天且累计满199元得1次权益，累计消费满3999元再得1次，每月最多获得2次权益；奖品为1000减100、2000减100立减金，库存每日10点刷新。领取方式：动卡空间App搜索「月月刷月月享」，按达标情况领取。注意：立减金有使用门槛（满1000/满2000可用）；部分卡片及人群不可参与，以动卡空间活动页官方规则为准；活动按季开展，当前活动期只写到12月31日，后续是否续期未定。来源：冷月清谈 2026-11-23 整理（引「帅帅说卡」原文），2026-11-27 核验。",
+      "priceNote": "",
+      "link": "https://www.xinfinite.net/t/topic/23957",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-27T02:47:34.769Z"
     },
     {
       "id": "deal-147",
@@ -937,6 +965,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-159",
+      "title": "LG K-EXAONE 2.5 API 免费开放：750B 旗舰模型免费用，申请 Key 即用",
+      "platform": "LG AI Research / EXAONE",
+      "category": "AI订阅",
+      "content": "LG AI Research 于 2026年11月9日开放 K-EXAONE 2.5（750B 参数、激活 31B）托管 API 免费调用，官方文档口径为「This service is currently available free of charge」。领取方式：在 EXAONE API Platform（docs.exaone.ai）注册并申请 API Key，用 OpenAI 兼容接口调用，模型名 k-exaone_v2.5，上下文 512K。注意：纯文本模型，仅韩语和英语；限定服务开发与研究用途，不开放模型权重；按每日速率限制，超限返回 429；截止时间未注明，先到先得；官方未说明免费期结束后如何收费。来源：赛博鸡蛋 2026-11-27 整理及多家媒体引官方文档，2026-11-27 核验官方平台 K-EXAONE 2.5 端口在列。",
+      "priceNote": "",
+      "link": "https://docs.exaone.ai",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-27T02:47:34.839Z"
+    },
+    {
+      "id": "deal-155",
+      "title": "UpdateStar 16 Premium 免费领 1 年授权：原价 $34.95 的软件更新工具",
+      "platform": "UpdateStar",
+      "category": "软件工具",
+      "content": "反斗限免 2026-11-24 发布，官方限免页仍可领取（2026-11-27 核验）。UpdateStar 可检测已安装软件的新版本并提示安装，Premium 版更新覆盖为免费版的 20 倍。领取方式：进官方限免页 https://www.updatestar.com/license/register/giveaway-2026 填邮箱，收邮件拿激活码激活。注意：授权期 1 年，仅支持 Windows；截止时间未注明，先到先得。来源：反斗限免 2026-11-24（引 UpdateStar 官方限免页），2026-11-27 核验。",
+      "priceNote": "",
+      "link": "https://www.updatestar.com/license/register/giveaway-2026",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-27T02:47:34.722Z"
     },
     {
       "id": "deal-153",
@@ -1889,6 +1945,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-157",
+      "title": "Spatial Pro 限免：AI 视频转 3D 空间视频 App，今天最后一天",
+      "platform": "App Store / Tinkerworks Apps",
+      "category": "软件工具",
+      "content": "活动时间：2026年11月24日至2026年11月27日（只读 2026-11-24 更新）。将普通 2D 照片/视频转成 3D 空间视频，支持 Apple Spatial、SBS 3D 等格式，全程本机处理、不收集用户数据。App Store 评分 4.9。领取方式：进 App Store 下载页确认价格显示 0 元后点「获取」，领过即永久留在账号，以后恢复原价也能免费重装。注意：需 iOS 18.0 或以上；限免今天截止，以 App Store 实际显示价格为准，显示价格即活动已结束。来源：只读 2026-11-24（引 App Store 官方页），2026-11-27 核验 App Store 显示 Price 0 USD 且标注 FREE FOR A LIMITED TIME。",
+      "priceNote": "",
+      "link": "https://apps.apple.com/app/id6761425441",
+      "expiresAt": "2026-11-27T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-27T02:47:34.787Z"
     },
     {
       "id": "deal-84",
