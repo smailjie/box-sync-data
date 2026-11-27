@@ -995,6 +995,48 @@
       "createdAt": "2026-11-24T02:46:26.907Z"
     },
     {
+      "id": "deal-169",
+      "title": "Ashampoo Home Design 11免费领完整版：原价$50的3D家居设计软件",
+      "platform": "Ashampoo",
+      "category": "软件工具",
+      "content": "免费权益：原价50美元的Ashampoo Home Design 11完整版0元领，Windows平台3D家居设计软件，可画户型图、布置房间、3D漫游预览，含380多个电气/燃气/水暖/安防符号与太阳能屋顶规划。领取方式（二选一）：①进Ashampoo官方活动页下载安装包直接领key；②到Ashampoo兑换页输入兑换码 HOMEDESIGN-FREE，再下载安装包用Ashampoo账号激活。注意：须注册免费Ashampoo账号；活动起止区间原文未注明，截止时间未注明，先到先得。来源：ihaveapc 2026-11-27整理（引Ashampoo官方活动页），2026-11-28核验。",
+      "priceNote": "",
+      "link": "https://ihaveapc.com/2026/11/free-giveaway-ashampoo-home-design-11/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-27T20:47:04.532Z"
+    },
+    {
+      "id": "deal-168",
+      "title": "UCloud星图AstraFlow：新客注册实名领50元算力金，200+大模型免费体验",
+      "platform": "UCloud 星图",
+      "category": "AI订阅",
+      "content": "免费额度：注册并完成实名认证可领50元算力金，每人限领一次，用于星图AstraFlow大模型平台上200多款主流模型调用（Qwen、DeepSeek、GLM、Kimi、MiniMax、豆包、混元等），一个API Key调用。领取方式：进UCloud双11 AI算力嘉年华活动页的AI应用专区，注册并完成实名认证后领取。注意：多家中文整理称50元，另有英文站称25元，具体金额以活动页实际展示为准；活动起止区间原文未注明，截止时间未注明，先到先得。来源：IT部落2026-11-19整理（引UCloud双11 AI算力嘉年华活动页），2026-11-28核验。",
+      "priceNote": "",
+      "link": "https://www.itbulu.com/double11-ucloud.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-27T20:46:56.738Z"
+    },
+    {
+      "id": "deal-167",
+      "title": "阿里云ECS免费试用：新用户0元领2核2G云服务器最长3个月，学生最高7个月",
+      "platform": "阿里云",
+      "category": "免费云",
+      "content": "免费额度：个人新用户最长免费试用3个月云服务器ECS（推荐配置2核2G经济型e、40G ESSD Entry系统盘）；在校大学生完成学生认证后先领1个月，1个月内完成《ECS云服务器新手上路》实验+《弹性计算Clouder认证》证书可0元续领6个月，累计最长7个月（学生配置2核2G/1M带宽/40G云盘，地域限河源、乌兰察布）。领取方式：进阿里云免费试用中心 https://free.aliyun.com 选“计算-云服务器ECS”，提交0元订单，1-3分钟自动创建实例后重置密码登录。门槛：须完成实名认证、ECS产品新用户（同一身份证/手机号/支付账号算同一用户）、主账号操作、账号无欠费；个人版与企业版试用互斥。注意：到期前主动释放或续费，到期后不释放会按原价继续计费；公网IP选“按使用流量”而非固定带宽；免费试用不支持备案。活动起止区间原文未注明，截止时间未注明，先到先得。来源：阿里云开发者社区2026-11-13整理（引阿里云免费试用中心），2026-11-28核验。",
+      "priceNote": "",
+      "link": "https://free.aliyun.com",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-27T20:46:50.350Z"
+    },
+    {
       "id": "deal-166",
       "title": "Qoder 开发者通行证：开源贡献者免费领 1 个月 Ultra（含 2 万 Credits，价值 $200）",
       "platform": "Qoder",
