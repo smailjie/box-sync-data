@@ -617,6 +617,20 @@
       "createdAt": "2026-11-20T14:35:24.866Z"
     },
     {
+      "id": "deal-174",
+      "title": "OVHcloud 黑五：首个公有云项目送 $200 额度，叠加托管数据库再得 $100，至 12 月 1 日",
+      "platform": "OVHcloud",
+      "category": "云服务",
+      "content": "活动时间：2026年11月17日11:00至2026年12月1日15:00（美东时间）。首次创建 OVHcloud 公有云基础设施项目送 200 美元 Public Cloud 额度；黑五期间再购首个托管数据库服务可另得 100 美元，合计最高 300 美元。领取方式：注册 OVHcloud 账号，在控制台创建首个 Public Cloud 项目即可，无需优惠码；额度在收到 0.99 美元订单款后 30 天内到账，自到账起 90 天内有效。注意：仅限美国数据中心的公有云服务、且此前未购买过 OVHcloud 公有云服务；创建首个项目时订单页会显示一笔 0.99 美元的反欺诈验证款，该款项会抵扣到首张账单；额度用完后将按默认支付方式自动计费，记得及时清理资源。来源：OVHcloud 官方免费试用页与黑五活动页，2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://www.ovhcloud.com/en/public-cloud/free-trial/",
+      "expiresAt": "2026-12-01T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T02:46:35.429Z"
+    },
+    {
       "id": "deal-30",
       "title": "商汤小浣熊 SenseNova 6.8 Flash 限免至12月1日：免费版每天300积分，新人另送6000积分",
       "platform": "商汤小浣熊",
@@ -993,6 +1007,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-173",
+      "title": "Tavily 搜索 API 免费档：每月 1000 Credits 免绑卡，约 1000 次基础搜索",
+      "platform": "Tavily",
+      "category": "AI订阅",
+      "content": "Tavily 面向 AI Agent 的联网搜索 API：Researcher 免费档每月送 1000 API Credits，免绑卡；基础搜索每次扣 1 点（每月约 1000 次），高级搜索每次扣 2 点（约 500 次）。领取方式：注册 Tavily 账号，在控制台领取 API Key 即可调用搜索、提取、抓取等接口。注意：免费额度每月 1 日重置，与账单日无关；额度用完后请求会直接停止，不会自动扣费；学生可免费使用，初创公司可申请 10 万免费额度。截止时间未注明，先到先得。来源：Tavily 官方定价页，2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://www.tavily.com/pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T02:46:35.414Z"
+    },
+    {
+      "id": "deal-172",
+      "title": "Rime 语音 API 免费档：每月 $50 用量额度免绑卡，覆盖 TTS/STT 全模型",
+      "platform": "Rime",
+      "category": "AI订阅",
+      "content": "Rime 语音 API 免费档：每月送 50 美元用量额度，免绑卡，覆盖 Prism（语音对话）、Mist v3（低延迟语音合成）、Coda v2（旗舰语音合成）、Rime STT（语音识别）全部模型；按音频分钟计费，Mist v3 约 0.03 美元/分钟，Coda v2 约 0.05 美元/分钟，约合每月 1666 分钟 Mist v3 合成。领取方式：注册 Rime 账号即可用免费档调用。注意：免费额度每月续发、不结转，用完后需转 Flex 按量付费才会继续扣费；免费档数据可能用于模型训练，正式业务慎用。截止时间未注明，先到先得。来源：Rime 官方定价页，2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://www.rime.ai/pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T02:46:35.398Z"
+    },
+    {
+      "id": "deal-171",
+      "title": "魔搭社区：每天登录领 200 魔粒调模型 API，绑定阿里云再加 50",
+      "platform": "魔搭社区 ModelScope",
+      "category": "AI订阅",
+      "content": "魔搭社区（ModelScope）API-Inference 免费额度：每天登录送 200 魔粒，绑定阿里云账号每天再加 50 魔粒，合计每天最高 250 魔粒；完善邮箱、个人资料、主页各一次性送 50 魔粒（90 天有效）。领取方式：注册登录 modelscope.cn，在个人中心生成访问令牌（API Key），用 OpenAI SDK 兼容方式调用（base_url 为 api-inference.modelscope.cn/v1）。注意：每日魔粒仅 24 小时有效，当天不用完即清零，不可累积；调用接口需实名认证并验证邮箱；旗舰模型每次调用约 2 魔粒，主流模型约 1 魔粒，轻量模型约 0.5 魔粒，每天 250 魔粒约可调用 125 次旗舰模型。截止时间未注明，先到先得。来源：魔搭社区官方开发者激励计划 2.0 说明与官方教程，2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://modelscope.cn",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T02:46:35.383Z"
+    },
+    {
+      "id": "deal-170",
+      "title": "TRAE 国内版：新用户注册送 2000 积分，每月登录 500 + 每日签到 100 积分",
+      "platform": "TRAE",
+      "category": "AI订阅",
+      "content": "TRAE 国内版免费账号积分权益：新用户注册一次性送积分（官方活动页写 2000 积分，2026-11-16 更新的官方套餐与计费文档写 1500 积分，两处口径不一致，以实际到账为准）；每月首次登录自动送 500 积分（当月有效）；免费用户每日签到送 100 积分（有效期 31 个自然日）。领取方式：进 TRAE 国内官网注册登录，点头像菜单里的「签到」领取每日积分，每月至少登录一次领 500 积分。注意：签到、登录赠送的积分到期会清零，消耗顺序为先到期先消耗；邀请好友双方各得 500 积分（邀请人累计上限 3500 积分）；学生认证另送 2000 积分，截至 2026-12-31。截止时间未注明，先到先得。来源：TRAE 官方中文社区与官方活动页，2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://www.trae.cn/sem/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T02:46:35.321Z"
     },
     {
       "id": "deal-169",
