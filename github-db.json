@@ -960,6 +960,16 @@
     },
     {
       "category": "新项目",
+      "description": "让 Xbox 版《GTA 6》在 Windows 上原生运行的兼容层，需自备游戏副本，目前可进菜单、加载世界但尚不能正常游玩。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/Marvisak/VIctory",
+      "repo": "Marvisak/VIctory",
+      "stars": 13895,
+      "createdAt": "2026-11-24T16:49:49.821Z"
+    },
+    {
+      "category": "新项目",
       "description": "逐镜头逆向分析视频是实拍、AI 生成还是代码制作，并给出复刻方案，拆解结果按开放的 VIDEO.md 格式输出。",
       "growth": "",
       "language": "Python",
@@ -1059,16 +1069,6 @@
       "createdAt": "2026-11-25T01:49:49.532Z"
     },
     {
-      "category": "新项目",
-      "description": "让 Xbox 版《GTA 6》在 Windows 上原生运行的兼容层，需自备游戏副本，目前可进菜单、加载世界但尚不能正常游玩。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/Marvisak/VIctory",
-      "repo": "Marvisak/VIctory",
-      "stars": 11426,
-      "createdAt": "2026-11-24T16:49:49.821Z"
-    },
-    {
       "category": "涨星最快",
       "description": "把 262 项最新 Web 平台最佳实践和浏览器兼容数据做成 Agent 技能，让编程助手按现代标准写代码，少用过时写法。",
       "growth": "本周 +2008",
@@ -1087,6 +1087,16 @@
       "repo": "amosblomqvist/learnharness",
       "stars": 11171,
       "createdAt": "2026-11-23T01:48:59.358Z"
+    },
+    {
+      "category": "新项目",
+      "description": "把应用逐步移植到 Rust 的工具：先录制原程序行为，再逐块重写并对照验证，确认一致才替换。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/erkamyaman/rust-anything",
+      "repo": "erkamyaman/rust-anything",
+      "stars": 10904,
+      "createdAt": "2026-11-25T01:49:49.577Z"
     },
     {
       "category": "AI项目",
@@ -1120,16 +1130,6 @@
     },
     {
       "category": "新项目",
-      "description": "把应用逐步移植到 Rust 的工具：先录制原程序行为，再逐块重写并对照验证，确认一致才替换。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/erkamyaman/rust-anything",
-      "repo": "erkamyaman/rust-anything",
-      "stars": 9231,
-      "createdAt": "2026-11-25T01:49:49.577Z"
-    },
-    {
-      "category": "新项目",
       "description": "iOS 27.x 的 MobileGestalt 编辑器，可改地区码、设备能力预设，支持备份与还原。",
       "growth": "",
       "language": "Swift",
@@ -1137,6 +1137,16 @@
       "repo": "huami1314/GestaltX",
       "stars": 8913,
       "createdAt": "2026-11-25T01:49:49.614Z"
+    },
+    {
+      "category": "新项目",
+      "description": "Xbox Series 游戏在 Windows 上的兼容层，原生运行主机游戏代码并重写系统库、把 RDNA2 着色器重编译为 DXIL，已可玩《我的世界》等游戏。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/xcl-dev/xcl",
+      "repo": "xcl-dev/xcl",
+      "stars": 8767,
+      "createdAt": "2026-11-24T16:49:49.792Z"
     },
     {
       "category": "涨星最快",
@@ -1149,16 +1159,6 @@
       "createdAt": "2026-11-21T22:48:55.339Z"
     },
     {
-      "category": "新项目",
-      "description": "Xbox Series 游戏在 Windows 上的兼容层，原生运行主机游戏代码并重写系统库、把 RDNA2 着色器重编译为 DXIL，已可玩《我的世界》等游戏。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/xcl-dev/xcl",
-      "repo": "xcl-dev/xcl",
-      "stars": 8024,
-      "createdAt": "2026-11-24T16:49:49.792Z"
-    },
-    {
       "category": "最热门",
       "description": "避免 App Store 与 Google Play 应用被拒的开源手册与提交前检查工具，整理 117 种被拒模式与修复方法，附 AI 编程助手技能。",
       "growth": "今日 +530",
@@ -1167,6 +1167,16 @@
       "repo": "mjmirza/app-store-compliance",
       "stars": 7752,
       "createdAt": "2026-11-21T22:48:55.353Z"
+    },
+    {
+      "category": "新项目",
+      "description": "追踪 GTA VI 能否在 PC 上运行的实时看板，每日更新社区重编译与模拟移植进展并打分排名。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/4lwayz/portwatch-vi",
+      "repo": "4lwayz/portwatch-vi",
+      "stars": 6899,
+      "createdAt": "2026-11-28T07:49:42.420Z"
     },
     {
       "category": "新项目",
@@ -1210,6 +1220,36 @@
     },
     {
       "category": "新项目",
+      "description": "只把应用中最慢的 5% 函数交给编程 Agent 移植到 Rust，并用真实调用记录验证移植一致性，一键可逆。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/EL4CTEO/fast-anything",
+      "repo": "EL4CTEO/fast-anything",
+      "stars": 4541,
+      "createdAt": "2026-11-23T22:50:53.888Z"
+    },
+    {
+      "category": "新项目",
+      "description": "VIctory 兼容层针对 NVIDIA RTX 显卡优化版，RTX 5070 上 2560x1440 + DLSS 约 26-30 帧，支持 DLSS 帧生成。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "stars": 4405,
+      "createdAt": "2026-11-28T07:49:42.357Z"
+    },
+    {
+      "category": "新项目",
+      "description": "把 macOS 内核 XNU 编译成 Linux 内核模块加载运行，让 macOS 用户空间与 Linux 进程在同一台 arm64 机器上并行。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/AFK-surf/xnulinux",
+      "repo": "AFK-surf/xnulinux",
+      "stars": 4391,
+      "createdAt": "2026-11-24T16:49:49.853Z"
+    },
+    {
+      "category": "新项目",
       "description": "Chrome 扩展，把 Google 桌面端强制扫码验证一键降级回传统的 6 位短信验证码流程。",
       "growth": "",
       "language": "JavaScript",
@@ -1230,23 +1270,33 @@
     },
     {
       "category": "新项目",
-      "description": "把 macOS 内核 XNU 编译成 Linux 内核模块加载运行，让 macOS 用户空间与 Linux 进程在同一台 arm64 机器上并行。",
+      "description": "VIctory 的开发中分支，让 Xbox Series 游戏在 Windows 上原生运行，现基于 VIctory-NVIDIA 并默认开启光线追踪。",
       "growth": "",
-      "language": "",
-      "link": "https://github.com/AFK-surf/xnulinux",
-      "repo": "AFK-surf/xnulinux",
-      "stars": 3111,
-      "createdAt": "2026-11-24T16:49:49.853Z"
+      "language": "Rust",
+      "link": "https://github.com/fxceless/victory-fork",
+      "repo": "fxceless/victory-fork",
+      "stars": 3366,
+      "createdAt": "2026-11-28T07:49:42.405Z"
     },
     {
       "category": "新项目",
-      "description": "只把应用中最慢的 5% 函数交给编程 Agent 移植到 Rust，并用真实调用记录验证移植一致性，一键可逆。",
+      "description": "为 Google Antigravity 打造的光学界面套件：四套配色、512K 上下文试管、推理滑块与像素伙伴。",
       "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/EL4CTEO/fast-anything",
-      "repo": "EL4CTEO/fast-anything",
-      "stars": 3084,
-      "createdAt": "2026-11-23T22:50:53.888Z"
+      "language": "JavaScript",
+      "link": "https://github.com/RMvdesi/obsidian-prism",
+      "repo": "RMvdesi/obsidian-prism",
+      "stars": 3028,
+      "createdAt": "2026-11-28T07:49:42.434Z"
+    },
+    {
+      "category": "新项目",
+      "description": "Leonida 的续作：Xbox 版 GTA VI 在 Windows 原生运行的静态重编译项目，需自备游戏副本。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/ProjectLeonida/mandy",
+      "repo": "ProjectLeonida/mandy",
+      "stars": 3019,
+      "createdAt": "2026-11-28T07:49:42.457Z"
     },
     {
       "category": "涨星最快",

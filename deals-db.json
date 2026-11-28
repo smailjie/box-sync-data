@@ -29,6 +29,20 @@
       "createdAt": "2026-11-25T14:46:12.817Z"
     },
     {
+      "id": "deal-177",
+      "title": "国家超算互联网新人礼：注册领 1 亿 Tokens，至 11 月 30 日",
+      "platform": "国家超算互联网 SCNet",
+      "category": "AI订阅",
+      "content": "活动时间：2026年11月9日起至2026年11月30日（按 11 月 30 日规划最稳；活动会场档期写到 12 月 31 日的是推荐官活动档期，不是这批额度的期限）。新用户下载并登录最新版超算互联网客户端，在「新用户专享 三重礼」里领取旗舰模型 1 亿 Tokens 科学计算智能体应用额度（默认 GLM-5.3-Flash，可做文献梳理、参数试算、结果解释）；活动期间客户端内旗舰模型词元不限量、AI 调用不受限。领取方式：scnet.cn 注册并实名，下载最新版客户端（Windows 10+ / macOS 13+ / Android）登录后进新用户专享领取。注意：额度只在自家客户端内作数，网页端和 API 不享受；与站内已有的「SCNet-Max 词元不限量」是同一活动里的另一项新人礼（一个是 1 亿额度、一个是活动期内不限量）；不要走他人邀请链接注册（邀请人拿代金券），直接官网注册再进客户端领取。来源：什么值得买 2026-11-12 整理（引超算互联网官方微信活动公告与科学网报道），2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://post.smzdm.com/p/a9540qr7/",
+      "expiresAt": "2026-11-30T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T08:47:23.010Z"
+    },
+    {
       "id": "deal-165",
       "title": "阿里云无影云电脑个人版：新客免费试用 1 个月黄金款Plus，至 11 月 30 日",
       "platform": "阿里云无影",
@@ -251,20 +265,6 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.924Z"
-    },
-    {
-      "id": "deal-100",
-      "title": "Devin SWE-2 Flash 限时免费：桌面端与 CLI 内免费用到11月30日",
-      "platform": "Cognition / Devin",
-      "category": "AI订阅",
-      "content": "活动至2026年11月30日。Cognition 官方宣布：SWE-2 Flash 在 Devin 桌面端与 CLI 内免费使用至 11 月 30 日（官方原文「Free through 11/30」）。该模型基于 Thinking Machines Inkling-Small，定位自动化脚本、代码评审、小功能开发、文档更新等日常工程任务，速度约为 SWE-2 的 3 倍。领取方式：打开 devin.ai/desktop 或 devin.ai/cli 安装客户端并登录，在模型选择里切到 SWE-2 Flash 直接使用。注意：仅限 Devin Desktop 与 Devin CLI 两个入口，不能通过 API 接入，也没有公开权重；官方未公布每日次数或 Token 上限；11 月 30 日后按 Devin 规则收费。来源：Cognition 官方博客（2026-11-04 发布），2026-11-24 核实。",
-      "priceNote": "",
-      "link": "https://cognition.ai/blog/swe-2-flash",
-      "expiresAt": "2026-11-30T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-11-23T20:46:11.385Z"
     },
     {
       "id": "deal-96",
@@ -687,6 +687,20 @@
       "createdAt": "2026-11-23T14:46:15.202Z"
     },
     {
+      "id": "deal-178",
+      "title": "Epic 免费游戏 Firestone：0 元领永久保留，至 12 月 3 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026年11月26日至2026年12月3日。Epic 本周免费游戏 Firestone（放置类卡牌游戏）限时 0 元领取，领取后永久保留在游戏库。领取方式：登录 Epic Games Store 免费账号，在本周免费游戏区领取 Firestone 即可。注意：与站内已有的本周另一款免费游戏 Bread & Fred（同样至 12 月 3 日）是两款不同的游戏，别只领一款。来源：SteamDB 免费游戏汇总（Epic 每周四更新），2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://steamdb.com/en/promo-codes/free-games",
+      "expiresAt": "2026-12-03T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T08:47:23.025Z"
+    },
+    {
       "id": "deal-154",
       "title": "Epic 本周免费游戏：Bread and Fred 原价 47 元限时 0 元领，永久保留，至 12 月 3 日",
       "platform": "Epic Games",
@@ -699,6 +713,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-26T20:47:28.454Z"
+    },
+    {
+      "id": "deal-100",
+      "title": "Devin SWE-2 Flash 限时免费：桌面端与 CLI 内免费用到12月4日",
+      "platform": "Devin",
+      "category": "AI订阅",
+      "content": "活动至2026年12月4日 18:00 UTC。Cognition 官方文档：SWE-2 Flash 在 Devin 桌面端与 CLI 内免费使用至 12 月 4 日 18:00 UTC（此前官方博客写 11 月 30 日，文档价格表已更新为 12 月 4 日，以文档为准）。该模型基于 Thinking Machines Inkling-Small，定位自动化脚本、代码评审、小功能开发、文档更新等日常工程任务，速度约为 SWE-2 的 3 倍。领取方式：打开 devin.ai/desktop 或 devin.ai/cli 安装客户端并登录，在模型选择里切到 SWE-2 Flash 直接使用。注意：仅限 Devin Desktop 与 Devin CLI 两个入口，不能通过 API 接入，也没有公开权重；官方未公布每日次数或 Token 上限；免费版可用 Medium 档，High/Max 需付费计划；12 月 4 日后按每百万输入 $0.10、输出 $0.50 收费。来源：Devin 官方文档模型价格表（2026-11-26 复核）与 Cognition 官方博客，2026-11-28 核实。",
+      "priceNote": "",
+      "link": "https://cognition.ai/blog/swe-2-flash",
+      "expiresAt": "2026-12-04T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-23T20:46:11.385Z"
     },
     {
       "id": "deal-161",
@@ -1007,6 +1035,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-179",
+      "title": "MiniMax Code 每日签到领 400 积分：连签第 4/7 天各加送 1000 积分",
+      "platform": "MiniMax Code",
+      "category": "AI订阅",
+      "content": "活动时间：长期每日可领（截止时间未注明，先到先得）。打开 MiniMax Code 完成每日签到即可领取 400 积分，仅限 MiniMax Code 内使用（不包括 H3、H3 Image 模型）；连续签到第 4 天、第 7 天单日奖励加码至 1000 积分；完成一周签到累计可领 4000 积分；签到积分自到账之日起 30 天内有效。领取方式：打开 MiniMax Code 客户端，在账号菜单完成每日签到。来源：MiniMax Code 官方文档「M Plan 与积分」，2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://code.minimax.cn/docs/code/account/usage",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T08:47:23.042Z"
+    },
+    {
+      "id": "deal-176",
+      "title": "Nero Video 2026 SE 免费领永久授权：官方促销，支持 8K 导出",
+      "platform": "Nero",
+      "category": "软件工具",
+      "content": "Nero 官方促销（联合 CHIP 捷克站）：免费领 Nero Video SE 视频编辑器，实测授权显示为永久。支持时间线剪辑、最高 8K 导出，附赠 Nero Start 内免费配套应用。领取方式：进 Nero 官方促销页用邮箱注册，收邮件后安装 Nero Start 并登录，SE 编辑器即在账号内解锁。注意：仅限 1 台电脑、仅 Windows 10/11，需免费 Nero 账号；部分高级功能（如 Motion Tracker 分段追踪、部分 AI 点数）仍需付费升级；促销页未注明截止时间，先到先得，领完以账号内显示为准。来源：Techno360 2026-11-27 更新（引 Nero 官方促销页），2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://techno360.in/nero-video-2026-se-free-license/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T08:47:22.958Z"
+    },
+    {
+      "id": "deal-175",
+      "title": "Zed 学生计划：在读大学生免 1 年 Pro，每月 $10 AI 额度",
+      "platform": "Zed",
+      "category": "AI订阅",
+      "content": "在读大学生免费领 1 年 Zed Pro（价值 $120）：含 Pro 全部功能、每月 $10 模型用量（付费 Pro 每月仅 $5，学生版翻倍）、无限编辑预测、实时多人协作。领取条件：年满 18 岁、在读正规认证大学、GitHub 账号注册满 30 天、提交当前有效的学校邮箱验证（国内高校 .edu.cn 邮箱一般可用）。领取方式：进 zed.dev/education 用 GitHub 登录并填学校邮箱验证。注意：学生版不含 Claude Fable、Claude Opus、GPT-6 Astra 等顶级模型；额度只能在 Zed 编辑器内使用；12 个月到期后自动降级为免费版，不自动扣费；申请当天在读即可保持一整年。截止时间未注明，先到先得。来源：Zed 官方博客 Introducing Zed for Education 及 2026-11-16 国内学生邮箱实测指南，2026-11-28 核验。",
+      "priceNote": "",
+      "link": "https://zed.dev/blog/student-plan",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T08:47:22.911Z"
     },
     {
       "id": "deal-173",
