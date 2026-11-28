@@ -259,7 +259,7 @@
       "createdAt": "2026-11-24T10:49:13.615Z"
     },
     {
-      "category": "星星最多",
+      "category": "AI项目",
       "description": "让 AI Agent 更聪明的知识基础设施，一个 API 搞定搜索、抓取与 550+ 数据源访问，支持本地自托管。",
       "growth": "今日 +822",
       "language": "TypeScript",
@@ -1089,7 +1089,7 @@
       "createdAt": "2026-11-23T01:48:59.358Z"
     },
     {
-      "category": "新项目",
+      "category": "AI项目",
       "description": "把应用逐步移植到 Rust 的工具：先录制原程序行为，再逐块重写并对照验证，确认一致才替换。",
       "growth": "",
       "language": "Rust",
