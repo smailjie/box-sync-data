@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-186",
+      "title": "联通积分狂欢好运开转：10积分抽1次，每日3次，至11月29日",
+      "platform": "中国联通",
+      "category": "话费流量",
+      "content": "活动时间：即日起至2026年11月29日（今天最后一天）。中国联通APP → 积分商城 → 横幅「积分狂欢 好运开转」，10积分抽1次、每日上限3次。可抽随机积分、QQ音乐/汽水音乐/喜马拉雅会员等，抽到的积分可兑换话费或缴费券。领取方式：打开中国联通APP进积分商城参与抽奖。注意：需有联通积分才可参与；奖品随机，先到先得；活动今天到期，过期不补。来源：红包活动网 2026-11-19 整理（引联通官方APP活动），2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://www.94ha.com/44024.html",
+      "expiresAt": "2026-11-29T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T20:46:26.948Z"
+    },
+    {
       "id": "deal-152",
       "title": "智谱 AutoClaw 第四周福利：登录领 100M Tokens（1 万积分），至 11 月 29 日",
       "platform": "智谱 AutoClaw",
@@ -743,6 +757,20 @@
       "createdAt": "2026-11-27T08:47:56.868Z"
     },
     {
+      "id": "deal-185",
+      "title": "packet.ai Token Factory：全站推理 API 免费至 12 月 16 日，免绑卡",
+      "platform": "packet.ai",
+      "category": "AI订阅",
+      "content": "活动时间：即日起至2026年12月16日。packet.ai 的 Token Factory 推理 API 全站 Token（输入+输出）0 元免费，新老账号都可。可用模型：DeepSeek-V4.1-Flash-NVFP4（131K 上下文）、MiniMax-M3.1-Flash（131K）、Qwen2.5-1.5B-Instruct（33K），OpenAI 兼容接口，base_url 换成 https://api.packet.ai/v1 即可。领取方式：packet.ai 注册账号（邮箱或 Google 登录），手机号收一条短信验证码验证，创建 API Key 后接入。注意：不用绑卡、不充值不会扣费；12 月 16 日后按量计费（DeepSeek-V4.1-Flash 输入 $0.23/百万、输出 $0.85/百万），到期前如不再用请停用 Key。来源：packet.ai 官方活动页，2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://packet.ai/token-factory-free",
+      "expiresAt": "2026-12-16T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T20:46:21.778Z"
+    },
+    {
       "id": "deal-85",
       "title": "邮储借记卡支付宝还信用卡：单笔满 1500 元减 5 元，每月 1 次，至 12 月 25 日",
       "platform": "中国邮政储蓄银行 / 支付宝",
@@ -755,6 +783,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-23T02:45:22.345Z"
+    },
+    {
+      "id": "deal-187",
+      "title": "建行缴费小美好：充话费/水电燃气满30抽1-5元微信立减金，至12月31日",
+      "platform": "建设银行",
+      "category": "银行活动",
+      "content": "活动时间：即日起至2026年12月31日。建设银行手机银行充话费/水电燃气，单笔满30元可抽1-5元微信立减金，每月限1次。领取方式：打开建设银行手机银行，进入「缴费小美好」活动，充话费或缴水电燃气满30元后抽奖。注意：需单笔满30元才有抽奖资格；立减金金额随机1-5元；每月限参与1次；具体以手机银行页面实际展示为准。来源：红包活动网 2026-11-19 整理（引建行手机银行活动），2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://www.94ha.com/44024.html",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T20:46:36.709Z"
     },
     {
       "id": "deal-156",
@@ -1035,6 +1077,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-188",
+      "title": "电信金豆幸运大转盘：20金豆抽1次，每日3次，抽0.88/1.88元话费",
+      "platform": "中国电信",
+      "category": "话费流量",
+      "content": "活动时间：截止时间未注明，先到先得。中国电信APP → 我的 → 我的金豆，20金豆抽1次、每日最多3次，奖品含0.88元、1.88元话费、金豆及各类优惠券。领取方式：打开中国电信APP进「我的金豆」参与幸运大转盘抽奖。注意：需有电信金豆才可参与；奖品随机；截止时间未注明，先到先得。来源：红包活动网 2026-11-19 整理（引电信官方APP活动），2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://www.94ha.com/44024.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T20:46:42.695Z"
     },
     {
       "id": "deal-179",

@@ -579,6 +579,16 @@
       "createdAt": "2026-11-22T16:52:21.525Z"
     },
     {
+      "category": "新项目",
+      "description": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑。",
+      "growth": "",
+      "language": "Dart",
+      "link": "https://github.com/ccch1mneyyy/dsh-Go",
+      "repo": "ccch1mneyyy/dsh-Go",
+      "stars": 33899,
+      "createdAt": "2026-11-22T16:52:21.507Z"
+    },
+    {
       "category": "最热门",
       "description": "NGINX 官方开源仓库，高性能 Web 服务器、负载均衡、反向代理与 API 网关。",
       "growth": "今日 +146",
@@ -607,16 +617,6 @@
       "repo": "ProjectLeonida/Leonida",
       "stars": 33290,
       "createdAt": "2026-11-23T22:50:51.537Z"
-    },
-    {
-      "category": "新项目",
-      "description": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑。",
-      "growth": "",
-      "language": "Dart",
-      "link": "https://github.com/ccch1mneyyy/dsh-Go",
-      "repo": "ccch1mneyyy/dsh-Go",
-      "stars": 32460,
-      "createdAt": "2026-11-22T16:52:21.507Z"
     },
     {
       "category": "涨星最快",
@@ -659,6 +659,16 @@
       "createdAt": "2026-11-23T01:48:59.340Z"
     },
     {
+      "category": "最热门",
+      "description": "Claude Code 漏洞挖掘与外部红队技能包，含 83 个技能和 15 条命令，基于 681 份公开漏洞报告整理，覆盖 24 类漏洞。",
+      "growth": "今日 +1367",
+      "language": "Python",
+      "link": "https://github.com/elementalsouls/Claude-BugHunter",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "stars": 27118,
+      "createdAt": "2026-11-21T14:27:48.889Z"
+    },
+    {
       "category": "AI项目",
       "description": "开源 Grok Bot 替代品：像聊天软件一样管理一队 AI 机器人，每个机器人有自己的模型、电脑与应用，本地优先运行。",
       "growth": "",
@@ -677,16 +687,6 @@
       "repo": "deepseek-ai/DeepInfer",
       "stars": 26392,
       "createdAt": "2026-11-24T01:50:01.867Z"
-    },
-    {
-      "category": "最热门",
-      "description": "Claude Code 漏洞挖掘与外部红队技能包，含 83 个技能和 15 条命令，基于 681 份公开漏洞报告整理，覆盖 24 类漏洞。",
-      "growth": "今日 +1608",
-      "language": "Python",
-      "link": "https://github.com/elementalsouls/Claude-BugHunter",
-      "repo": "elementalsouls/Claude-BugHunter",
-      "stars": 25824,
-      "createdAt": "2026-11-21T14:27:48.889Z"
     },
     {
       "category": "AI项目",
@@ -800,6 +800,16 @@
     },
     {
       "category": "最热门",
+      "description": "全能下载器：HTTP、磁力/BT、FTP、M3U8、YouTube/B 站等一站式下载，支持 Windows/macOS/Linux/Android 四平台。",
+      "growth": "今日 +654",
+      "language": "Python",
+      "link": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "stars": 20416,
+      "createdAt": "2026-11-22T01:48:44.371Z"
+    },
+    {
+      "category": "最热门",
       "description": "Cursor 官方插件规范与插件合集，覆盖开发工具、生产力与 Gmail、Slack 等数十个 SaaS 集成。",
       "growth": "今日 +243",
       "language": "TypeScript",
@@ -807,16 +817,6 @@
       "repo": "cursor/plugins",
       "stars": 19973,
       "createdAt": "2026-11-21T19:48:26.833Z"
-    },
-    {
-      "category": "最热门",
-      "description": "全能下载器：HTTP、磁力/BT、FTP、M3U8、YouTube/B 站等一站式下载，支持 Windows/macOS/Linux/Android 四平台。",
-      "growth": "今日 +836",
-      "language": "Python",
-      "link": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "stars": 19761,
-      "createdAt": "2026-11-22T01:48:44.371Z"
     },
     {
       "category": "新项目",
@@ -891,11 +891,11 @@
     {
       "category": "AI项目",
       "description": "开源 AI 视频剪辑桌面工具，贴一个链接就能把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok 等平台。",
-      "growth": "今日 +718",
+      "growth": "今日 +513",
       "language": "Python",
       "link": "https://github.com/zhouxiaoka/autoclip",
       "repo": "zhouxiaoka/autoclip",
-      "stars": 17520,
+      "stars": 18048,
       "createdAt": "2026-11-21T22:48:55.366Z"
     },
     {
@@ -1029,6 +1029,16 @@
       "createdAt": "2026-11-21T19:48:26.907Z"
     },
     {
+      "category": "AI项目",
+      "description": "给编程 Agent 的本地视频编辑技能：42 个 FFmpeg 工具加机器可读契约与 MCP 服务，本地剪辑、加字幕、校验，无需联网与 API 密钥。",
+      "growth": "本周 +3065",
+      "language": "Python",
+      "link": "https://github.com/kajisho5/ffmpeg-skill",
+      "repo": "kajisho5/ffmpeg-skill",
+      "stars": 12245,
+      "createdAt": "2026-11-22T01:48:44.403Z"
+    },
+    {
       "category": "新项目",
       "description": "用纯 Rust 从零编写的开源矢量绘图工具，支持桌面与网页运行，可让 AI Agent 通过 MCP 直接绘图。",
       "growth": "",
@@ -1037,16 +1047,6 @@
       "repo": "storytold/vectorcraft",
       "stars": 12137,
       "createdAt": "2026-11-27T07:50:36.312Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "给编程 Agent 的本地视频编辑技能：42 个 FFmpeg 工具加机器可读契约与 MCP 服务，本地剪辑、加字幕、校验，无需联网与 API 密钥。",
-      "growth": "本周 +3169",
-      "language": "Python",
-      "link": "https://github.com/kajisho5/ffmpeg-skill",
-      "repo": "kajisho5/ffmpeg-skill",
-      "stars": 11845,
-      "createdAt": "2026-11-22T01:48:44.403Z"
     },
     {
       "category": "新项目",
@@ -1161,11 +1161,11 @@
     {
       "category": "最热门",
       "description": "避免 App Store 与 Google Play 应用被拒的开源手册与提交前检查工具，整理 117 种被拒模式与修复方法，附 AI 编程助手技能。",
-      "growth": "今日 +530",
+      "growth": "今日 +908",
       "language": "Shell",
       "link": "https://github.com/mjmirza/app-store-compliance",
       "repo": "mjmirza/app-store-compliance",
-      "stars": 7752,
+      "stars": 8475,
       "createdAt": "2026-11-21T22:48:55.353Z"
     },
     {
@@ -1207,6 +1207,16 @@
       "repo": "deepseek-ai/chat-demo",
       "stars": 5418,
       "createdAt": "2026-11-25T07:49:49.562Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "n8n 团队开源的个人 AI 助手，自带电脑和浏览器，能代办催发票、准备会议、取消订阅等日常杂事，运行在本地，行动前先征求确认。",
+      "growth": "本周 +1695",
+      "language": "TypeScript",
+      "link": "https://github.com/n8n-io/nod",
+      "repo": "n8n-io/nod",
+      "stars": 4778,
+      "createdAt": "2026-11-25T13:48:30.365Z"
     },
     {
       "category": "新项目",
@@ -1257,16 +1267,6 @@
       "repo": "havenicec/google-qr-sms-helper",
       "stars": 4299,
       "createdAt": "2026-11-23T22:50:55.699Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "n8n 团队开源的个人 AI 助手，自带电脑和浏览器，能代办催发票、准备会议、取消订阅等日常杂事，运行在本地，行动前先征求确认。",
-      "growth": "本周 +1424",
-      "language": "TypeScript",
-      "link": "https://github.com/n8n-io/nod",
-      "repo": "n8n-io/nod",
-      "stars": 4247,
-      "createdAt": "2026-11-25T13:48:30.365Z"
     },
     {
       "category": "新项目",
