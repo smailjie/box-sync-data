@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-194",
+      "title": "中行储蓄卡微信转账送立减金，最高300元，至11月30日",
+      "platform": "中国银行",
+      "category": "银行活动",
+      "content": "活动时间：2026年11月1日至2026年11月30日。用中国银行储蓄卡通过微信向好友转账，好友收款到微信零钱即可得立减金：第一笔得10元立减金，第二笔得300元立减金，第三笔起单笔转账满1000元得随机立减金。领取方式：微信转账时选择中国银行储蓄卡支付，好友收款后立减金到账。注意：名额有限，先到先得；具体以活动页实际展示为准。来源：美泡泡卡农社区 2026-11-25 整理，2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://k.meinb.com/item/213136361.html?cateid=33",
+      "expiresAt": "2026-11-30T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-29T08:46:45.966Z"
+    },
+    {
       "id": "deal-189",
       "title": "Queryra 黑五：免费账号每月多领 1000 次 AI 搜索，连领 6 个月，至 11 月 30 日",
       "platform": "Queryra",
@@ -603,6 +617,34 @@
       "createdAt": "2026-11-20T14:35:24.866Z"
     },
     {
+      "id": "deal-196",
+      "title": "Epic 免费游戏 Luftrausers：原价 $9.99，0 元领永久保留，至 12 月 1 日",
+      "platform": "Epic Games",
+      "category": "免费领取",
+      "content": "领取窗口：即日起至2026年12月1日15:00 UTC（北京时间12月1日23:00）。Epic Games Store 免费送 Vlambeer 街机空战射击游戏 Luftrausers，原价 $9.99，领取后永久保留进库。领取方式：登录 Epic Games Store 账号，进游戏页面点 Get，0 元结算即可。注意：只需免费 Epic 账号，无需绑卡；领到后永久保留，不是试用。来源：PriceSpawn 2026-11-27 整理（引 Epic 官方促销信息），2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://pricespawn.com/news/free-games/epic-free-games-this-week",
+      "expiresAt": "2026-12-01T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-29T08:47:00.255Z"
+    },
+    {
+      "id": "deal-195",
+      "title": "Epic 免费游戏 Eternal Threads：原价 $19.99，0 元领永久保留，至 12 月 1 日",
+      "platform": "Epic Games",
+      "category": "免费领取",
+      "content": "领取窗口：即日起至2026年12月1日15:00 UTC（北京时间12月1日23:00）。Epic Games Store 免费送单机第一人称时间操控解谜游戏 Eternal Threads，原价 $19.99，领取后永久保留进库。领取方式：登录 Epic Games Store 账号，进游戏页面点 Get，0 元结算即可。注意：只需免费 Epic 账号，无需绑卡；领到后永久保留，不是试用。来源：PriceSpawn 2026-11-27 整理（引 Epic 官方促销信息），2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://pricespawn.com/news/free-games/epic-free-games-this-week",
+      "expiresAt": "2026-12-01T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-29T08:46:52.819Z"
+    },
+    {
       "id": "deal-174",
       "title": "OVHcloud 黑五：首个公有云项目送 $200 额度，叠加托管数据库再得 $100，至 12 月 1 日",
       "platform": "OVHcloud",
@@ -671,6 +713,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-23T14:46:15.202Z"
+    },
+    {
+      "id": "deal-197",
+      "title": "Epic 移动端免费游戏 A Tiny Sticker Tale：原价 $3.99，0 元领永久保留，至 12 月 3 日",
+      "platform": "Epic Games",
+      "category": "免费领取",
+      "content": "活动时间：2026年11月26日至2026年12月3日。Epic Games Store 移动端本周免费游戏 A Tiny Sticker Tale（ cozy 解谜小游戏，扮演小驴把物品变成贴纸解谜），原价 $3.99，领取后永久保留。领取方式：在手机上打开 Epic Games Store 移动端，进游戏页面点 Get，0 元结算即可。注意：仅移动端（Android / iOS）可领，PC 端不参与；只需免费 Epic 账号，无需绑卡。来源：Kyber's Corner 2026-11-26 整理（引 Epic 官方信息），2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://kyberscorner.com/epic-games-free-games-november-26-december-3-2026/",
+      "expiresAt": "2026-12-03T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-29T08:47:06.012Z"
     },
     {
       "id": "deal-178",
@@ -1077,6 +1133,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-193",
+      "title": "中行信用卡受邀客户领30-45元微信立减金",
+      "platform": "中国银行",
+      "category": "银行活动",
+      "content": "活动时间未注明（2026年11月29日整理时在架）。部分中行信用卡持卡人可在「中国银行」App领取30元或45元微信立减金：30元为6张5元券，满15元可用；45元为3张5元+3张10元券，10元券满30元可用。领取方式：中国银行App→我的→我的权益→立减金。注意：活动为邀请制，但据反馈基本都被邀请到；领取与使用几乎无门槛；截止时间未注明，先到先得。来源：冷月清谈 2026-11-29 整理（引帅帅说卡），2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://www.xinfinite.net/t/topic/24114",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-29T08:46:39.783Z"
     },
     {
       "id": "deal-192",

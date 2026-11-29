@@ -320,6 +320,16 @@
     },
     {
       "category": "AI项目",
+      "description": "微软出品的 Python 工具，把 PDF、Word、PPT、Excel、图片、音频等各种文件转成 Markdown，供大模型与文本分析流程使用。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/microsoft/markitdown",
+      "repo": "microsoft/markitdown",
+      "stars": 198906,
+      "createdAt": "2026-11-29T07:49:02.757Z"
+    },
+    {
+      "category": "AI项目",
       "description": "让 AI Agent 像最“懒”的资深开发一样思考：只写真正必要的代码，少写代码、少花钱，还自带评审与审计命令。",
       "growth": "",
       "language": "JavaScript",
@@ -347,6 +357,16 @@
       "repo": "langgenius/dify",
       "stars": 161714,
       "createdAt": "2026-11-23T07:49:26.160Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "GitHub 官方的规格驱动开发工具包，给 AI 编程助手提供结构化流程、模板与命令，先写规格再生成代码，也可用于修 bug 与评估想法。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/github/spec-kit",
+      "repo": "github/spec-kit",
+      "stars": 152781,
+      "createdAt": "2026-11-29T07:49:02.791Z"
     },
     {
       "category": "AI项目",
@@ -419,6 +439,16 @@
       "createdAt": "2026-11-22T13:51:26.389Z"
     },
     {
+      "category": "AI项目",
+      "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
+      "growth": "本月 +28876",
+      "language": "JavaScript",
+      "link": "https://github.com/cloudflare/security-audit-skill",
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 79750,
+      "createdAt": "2026-11-23T04:49:30.552Z"
+    },
+    {
       "category": "最热门",
       "description": "开源下一代知识库，把 Notion 式文档与 Miro 式白板融为一体，隐私优先、本地优先，支持自托管与 AI 助手。",
       "growth": "今日 +474",
@@ -427,16 +457,6 @@
       "repo": "toeverything/AFFiNE",
       "stars": 79360,
       "createdAt": "2026-11-21T22:48:55.285Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
-      "growth": "本月 +31165",
-      "language": "JavaScript",
-      "link": "https://github.com/cloudflare/security-audit-skill",
-      "repo": "cloudflare/security-audit-skill",
-      "stars": 78964,
-      "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
       "category": "新项目",
@@ -540,6 +560,16 @@
     },
     {
       "category": "AI项目",
+      "description": "Claude Code 学术研究技能套件，覆盖从调研、写作、审稿、修改到投稿的全流程，强调人在回路中把关、核查引用。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/Imbad0202/academic-research-skills",
+      "repo": "Imbad0202/academic-research-skills",
+      "stars": 58969,
+      "createdAt": "2026-11-29T07:49:06.855Z"
+    },
+    {
+      "category": "AI项目",
       "description": "阿里开源的 AI 代码评审工具，确定性流水线与 LLM Agent 混合架构，给出精确到行的评审意见，内置多语言规则集，源自阿里内部大规模实践。",
       "growth": "本周 +2335",
       "language": "Go",
@@ -587,6 +617,16 @@
       "repo": "storytold/craft-anything",
       "stars": 43906,
       "createdAt": "2026-11-22T16:52:21.475Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "93 个插件、199 个 Agent、185 个技能与 103 条命令的合集，一次编写即可适配 Claude Code、Codex、Cursor、OpenCode 等多款编程助手。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/wshobson/agents",
+      "repo": "wshobson/agents",
+      "stars": 43033,
+      "createdAt": "2026-11-29T07:49:02.813Z"
     },
     {
       "category": "新项目",
@@ -1237,6 +1277,16 @@
       "repo": "deepseek-ai/chat-demo",
       "stars": 5418,
       "createdAt": "2026-11-25T07:49:49.562Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "在自己电脑上免费生成视频的工具，8GB 显存即可运行 MiniMax H3 模型，按硬件自适应加速。",
+      "growth": "今日 +96",
+      "language": "Python",
+      "link": "https://github.com/FlashML-org/FreeVideo",
+      "repo": "FlashML-org/FreeVideo",
+      "stars": 5273,
+      "createdAt": "2026-11-29T07:49:06.872Z"
     },
     {
       "category": "AI项目",
