@@ -145,7 +145,7 @@
       "language": "Shell",
       "link": "https://github.com/obra/superpowers",
       "repo": "obra/superpowers",
-      "stars": 329522,
+      "stars": 329757,
       "createdAt": "2026-11-21T14:27:48.935Z"
     },
     {
@@ -735,7 +735,7 @@
       "language": "Python",
       "link": "https://github.com/elementalsouls/Claude-BugHunter",
       "repo": "elementalsouls/Claude-BugHunter",
-      "stars": 27960,
+      "stars": 28350,
       "createdAt": "2026-11-21T14:27:48.889Z"
     },
     {
@@ -1347,6 +1347,26 @@
       "repo": "havenicec/google-qr-sms-helper",
       "stars": 4299,
       "createdAt": "2026-11-23T22:50:55.699Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "纯 x86-64 汇编写的大模型三件套：Qwen3-0.6B 推理引擎、可启动的裸机大模型操作系统、从零训练 Mini-GPT 的训练器，零 C 代码、零依赖。",
+      "growth": "",
+      "language": "Assembly",
+      "link": "https://github.com/alesha-pro/llm.asm",
+      "repo": "alesha-pro/llm.asm",
+      "stars": 3598,
+      "createdAt": "2026-11-29T19:50:51.197Z"
+    },
+    {
+      "category": "新项目",
+      "description": "开源 AI 游戏工作室：把 Claude Code、Codex、DeepSeek 等 20 多个本地编程 Agent 变成游戏开发工作室，自带 25 个可玩游戏模板，一键改编并发布到微信小游戏、抖音、TikTok 等平台。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/nexu-io/opengame",
+      "repo": "nexu-io/opengame",
+      "stars": 3448,
+      "createdAt": "2026-11-29T19:50:51.226Z"
     },
     {
       "category": "新项目",
