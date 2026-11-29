@@ -229,6 +229,16 @@
       "createdAt": "2026-11-24T10:49:13.665Z"
     },
     {
+      "category": "星星最多",
+      "description": "一份源自 Karpathy 关于 LLM 编程陷阱观察的 Claude Code 行为指南，用先思考、极简、精准改动、目标驱动四条原则让 AI 少犯错。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "stars": 236764,
+      "createdAt": "2026-11-29T01:49:24.209Z"
+    },
+    {
       "category": "AI项目",
       "description": "开源 AI 编程助手，终端里的 AI 编程 Agent，内置开发与规划两种 Agent，支持桌面应用与多模型。",
       "growth": "",
@@ -247,6 +257,16 @@
       "repo": "TheAlgorithms/Python",
       "stars": 226421,
       "createdAt": "2026-11-24T10:49:13.640Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "渐进式前端框架 Vue 2 的源码仓库，已于 2023 年底停止维护，新项目请用 Vue 3（vuejs/core）。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/vuejs/vue",
+      "repo": "vuejs/vue",
+      "stars": 212494,
+      "createdAt": "2026-11-29T01:49:24.193Z"
     },
     {
       "category": "星星最多",
@@ -277,6 +297,16 @@
       "repo": "ossu/computer-science",
       "stars": 211483,
       "createdAt": "2026-11-24T10:49:13.652Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "功能丰富的命令行音视频下载器，支持数千个网站，是 youtube-dl 的活跃分支。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/yt-dlp/yt-dlp",
+      "repo": "yt-dlp/yt-dlp",
+      "stars": 211410,
+      "createdAt": "2026-11-29T01:49:24.153Z"
     },
     {
       "category": "AI项目",
