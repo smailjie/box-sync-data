@@ -1149,6 +1149,16 @@
       "createdAt": "2026-11-25T01:49:49.532Z"
     },
     {
+      "category": "新项目",
+      "description": "自己找热点、自己写日报的网站框架，换上自己的信源和精选标准就能做成任意行业的热点站，自动出日报、周报和月报。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/KKKKhazix/AIHOT",
+      "repo": "KKKKhazix/AIHOT",
+      "stars": 11573,
+      "createdAt": "2026-11-30T01:49:18.201Z"
+    },
+    {
       "category": "AI项目",
       "description": "用 AI Agent 规划并教授难学内容的桌面应用：按理解程度自适应教学，知识图谱跨会话积累。",
       "growth": "",
@@ -1157,6 +1167,26 @@
       "repo": "amosblomqvist/learnharness",
       "stars": 11171,
       "createdAt": "2026-11-23T01:48:59.358Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "设备端大模型推理框架：145B 模型跑在笔记本上、35B 跑在手机上，基于潜在 MoE 与 SSD 流式加载，支持 Mac、iPhone、安卓和 Windows。",
+      "growth": "",
+      "language": "C++",
+      "link": "https://github.com/Edge0-AI/Edge0",
+      "repo": "Edge0-AI/Edge0",
+      "stars": 11018,
+      "createdAt": "2026-11-30T01:49:18.343Z"
+    },
+    {
+      "category": "新项目",
+      "description": "浏览器里的开源界面草图板：用真实 Material 3 Expressive 组件画应用界面、串联流程，一键生成给 AI 编程工具的提示词。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/lnkiai/m3e-canvas",
+      "repo": "lnkiai/m3e-canvas",
+      "stars": 10984,
+      "createdAt": "2026-11-30T01:49:18.304Z"
     },
     {
       "category": "AI项目",
@@ -1177,6 +1207,26 @@
       "repo": "Jakeschincariol/replica-skill",
       "stars": 10812,
       "createdAt": "2026-11-27T19:55:25.367Z"
+    },
+    {
+      "category": "新项目",
+      "description": "用 Rust 重写的 IntelliJ 风格 IDE：同样的快捷键、工具窗口与全局搜索，带编辑器、调试器、Git、终端与数据库客户端，启动更快、内存占用更低。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/l0ng-ai/openidea",
+      "repo": "l0ng-ai/openidea",
+      "stars": 10610,
+      "createdAt": "2026-11-30T01:49:18.275Z"
+    },
+    {
+      "category": "新项目",
+      "description": "Windows 上的安卓应用运行器：双击 APK 即安装，每个应用生成独立桌面图标与窗口，像原生软件一样使用，自带 QEMU 运行时。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/RoutineMiku/apkstart",
+      "repo": "RoutineMiku/apkstart",
+      "stars": 10500,
+      "createdAt": "2026-11-30T01:49:18.242Z"
     },
     {
       "category": "AI项目",
