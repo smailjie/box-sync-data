@@ -57,6 +57,20 @@
       "createdAt": "2026-11-21T01:50:50.286Z"
     },
     {
+      "id": "deal-218",
+      "title": "itch.io 免费游戏 Tim-Tim 2：原价 $3.99，0 元领永久保留，至 12 月 2 日",
+      "platform": "itch.io",
+      "category": "免费领取",
+      "content": "活动时间：即日起至2026年12月2日。itch.io 平台类银河战士横版冒险游戏 Tim-Tim 2: The Almighty Gnome 限时 0 元领取，原价 $3.99，领取后永久保留。领取方式：进 itch.io 游戏页面按 0 元下单领取即可（Windows 版）。注意：以 itch.io 页面实时状态为准，截止后恢复原价。来源：GamerPower 免费游戏汇总与 FreeGG 本周免费游戏榜，2026-11-30 核验。",
+      "priceNote": "",
+      "link": "https://www.gamerpower.com/open/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
+      "expiresAt": "2026-12-02T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-30T14:54:57.249Z"
+    },
+    {
       "id": "deal-213",
       "title": "itch.io 免费游戏 OUTBREAK BREAKER：原价 $3.99，0 元领永久保留，至 12 月 2 日",
       "platform": "itch.io",
@@ -629,6 +643,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-222",
+      "title": "平安信用卡新户：任意金额消费领 338 元立减券包，每天减 1.88 元连领 180 天",
+      "platform": "平安信用卡",
+      "category": "银行活动",
+      "content": "活动时间：截止时间未注明，先到先得。平安信用卡新户活动「新户达标享至高 338 元立减券包」：新户完成任意金额消费即可领券包，券包拆成每天 1.88 元、连续 180 天，合计 338 元；微信、支付宝、抖音三选一使用，选定后不可更改。领取方式：核卡成为平安信用卡新户后完成任意金额消费，再到活动页点「立即参与」领取，需按月领取当月份额，不是自动到账。注意：仅限平安信用卡新户，需先办卡；券包按月领取，漏领可能断档；活动参与时间与名额以平安官方活动页实时状态为准，来源文章未注明截止时间。来源：财煜网 2026-11-30 整理（引平安官方活动），2026-11-30 核验。",
+      "priceNote": "",
+      "link": "https://www.scrongyihuan.com/5734.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-30T14:57:59.267Z"
+    },
+    {
+      "id": "deal-221",
+      "title": "硅基流动免费调 Xing4.1-Preview：285B 模型输入输出全免，1M 上下文",
+      "platform": "硅基流动",
+      "category": "AI订阅",
+      "content": "活动时间：即日起，官方未公布免费时长，截止时间未注明，先到先得。中国电信星辰 Xing4.1-Preview 已上架硅基流动，模型页输入、输出与缓存命中价格全部免费：285B MoE 模型（每 token 激活约 17B）、原生 1M 上下文，支持深度思考、工具调用与 JSON 模式，暂时不支持图片输入。领取方式：注册并登录硅基流动账号、完成实名认证，在控制台创建 API Key，Base URL 填 https://api.siliconflow.cn/v1，模型填 XingChenAGI/Xing4.1-Preview，按 OpenAI 兼容格式调用。注意：与站内已有的天翼 AI 开放平台 10 亿 Tokens 资源包（领券至 12 月 15 日）是同一模型的不同领取渠道，本条是硅基流动直接按次免费调用、无需领券；硅基流动免费模型名单会调整，调用前以模型页实时标价为准。来源：AI 优惠雷达与硅基流动模型页，2026-11-30 核验。",
+      "priceNote": "",
+      "link": "https://www.aipromonow.com/promos/siliconflow-xing4-1-preview-free-api",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-30T14:57:17.968Z"
+    },
+    {
+      "id": "deal-220",
+      "title": "商汤 SenseNova Token Plan 公测免费：¥0/月，每周 120 万积分，可接 OpenAI 接口",
+      "platform": "商汤 SenseNova",
+      "category": "AI订阅",
+      "content": "活动时间：公测期，截止时间未注明，先到先得。商汤日日新 SenseNova Token Plan 免费档标价 ¥0/月：覆盖 SenseNova 6.8 Flash Lite 与 U1 Fast 两款模型，提供 OpenAI 兼容接口（base_url 为 https://token.sensenova.cn/v1）与 Anthropic 兼容接口，可接 OpenClaw、Hermes Agent、OpenCode 等工具。额度按滚动积分池算：通用池每 5 小时 12 万积分、每周 120 万；Flash Lite 专属池每 5 小时 6 万、每周 60 万，用完转扣通用池；同一账号最多可建 20 个 API Key。领取方式：中国大陆手机号注册并完成实名认证，在 platform.sensenova.cn 控制台开通免费档并创建 API Key。注意：2026-11-04 起平台暂停公开注册、转邀请码注册，新用户需在注册页走申请通道、评估后发码；公测期额度规则可能调整，付费档位即将上线，窗口可能收窄；免费档只含官方页面列出的模型。来源：商汤官方 Token Plan 页（platform.sensenova.cn/token-plan），经 NodeLoc、CNESA 等多源交叉核实，2026-11-30 核验。",
+      "priceNote": "",
+      "link": "https://platform.sensenova.cn/token-plan",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-30T14:56:30.390Z"
+    },
+    {
+      "id": "deal-219",
+      "title": "IndieGala 免费游戏 My Darkest Witch：原价 $4.99，0 元领永久保留",
+      "platform": "IndieGala",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。IndieGala 免费区游戏 My Darkest Witch（生存竞技场玩法，扮演光明教团法师抵御感染生物浪潮）限时 0 元领取，原价 $4.99，领取后永久保留。领取方式：登录 IndieGala 免费区账号，进游戏页面领取即可。注意：IndieGala 免费游戏需登录账号领取；截止时间未注明，先到先得，以页面实时状态为准。来源：GamerPower 免费游戏汇总与 FreeGG 本周免费游戏榜，2026-11-30 核验。",
+      "priceNote": "",
+      "link": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-30T14:55:48.199Z"
     },
     {
       "id": "deal-214",
