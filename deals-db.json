@@ -645,6 +645,20 @@
       "createdAt": "2026-11-29T02:46:51.965Z"
     },
     {
+      "id": "deal-246",
+      "title": "AOMEI 圣诞嘉年华：21 款付费软件免费领 1 年授权，至 2027 年 1 月 8 日",
+      "platform": "AOMEI",
+      "category": "软件工具",
+      "content": "活动时间：即日起至2027年1月8日。AOMEI 圣诞嘉年华：21 款付费 Windows/iPhone 软件免费领授权，包括 Backupper Home（系统备份，$29.95）、Partition Assistant Pro（分区工具，$19.95）、AnyViewer Solo（远程控制，$47.88）、FastRecovery Pro、FoneTool Manager Pro、Glary Utilities Pro、Ashampoo WinOptimizer 28 等。领取方式：进 AOMEI 官方活动页，点每款软件的 Get it Now 下载压缩包，解压后安装，压缩包内文本文件含授权码，粘贴到软件注册处激活。注意：AOMEI 自家软件为 1 年授权，UltraPic 与 MultCloud 为 6 个月；仅个人使用，无自动续费；须在 2027 年 1 月 8 日前激活；个别软件（如 Wise Care 365、WinOptimizer 28）的压缩包内未确认含授权码，领前以页面实时状态为准。来源：Techno360 与 TrishTech 2026-12-01 核实（引 AOMEI 官方活动页），2026-12-02 复核。",
+      "priceNote": "",
+      "link": "https://www.aomeitech.com/partners/biggest-christmas-carnival-giveaway.html",
+      "expiresAt": "2027-01-08T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T20:45:54.230Z"
+    },
+    {
       "id": "deal-202",
       "title": "最终幻想14回归福利：150天未登录领30天免费游戏时长，至2027年1月14日",
       "platform": "最终幻想14",
@@ -727,6 +741,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-247",
+      "title": "《辐射：新维加斯》免费领 Steam 激活码：联想 Legion 社区今日发放，仅本体",
+      "platform": "联想 Legion 社区",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月2日美国东部时间中午12点（北京时间12月3日凌晨1点）开始发放，截止时间未注明，先到先得。联想 Legion 游戏社区免费发放《辐射：新维加斯》Steam 激活码，仅本体游戏，不含付费 DLC；该作 2010 年推出，玩家好评率 95%，目前 Steam 常规售价 $9.99（当年售价 $59.99）。领取方式：注册免费的联想 Legion 社区账号，绑定一个已验证的 Twitch 账号，访问联想官方赠送页面，在发放时间排队等候，领取免费兑换券后在 Gamesplanet 兑换拿到 Steam 密钥，最后在 Steam 上激活入库。注意：密钥数量未公布，先到先得，领完即止；截止时间未注明。来源：18183 2026-11-04 报道（引 GameRant），2026-12-02 核验。",
+      "priceNote": "",
+      "link": "https://news.18183.com/yxxw/202611/9078299.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T20:47:14.568Z"
+    },
+    {
+      "id": "deal-245",
+      "title": "IndieGala 免费游戏 Leaper：原价 $4.99，0 元领永久保留（DRM-Free）",
+      "platform": "IndieGala",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。IndieGala 平台游戏 Leaper 限时 0 元领取，原价 $4.99，DRM-Free，领取后永久保留。领取方式：通过 GamerPower 免费游戏汇总页进 IndieGala 领取页，按指引 0 元领取。注意：以领取页实时状态为准；截止时间未注明，先到先得。来源：OrdenTotal 免费游戏汇总（数据来自 GamerPower），2026-12-01 更新核验。",
+      "priceNote": "",
+      "link": "https://ordentotal.com/en/games/free-this-week",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T20:45:54.215Z"
+    },
+    {
+      "id": "deal-244",
+      "title": "免费游戏 Battle Ram：原价 $29.99，0 元领永久保留（DRM-Free）",
+      "platform": "GamerPower",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。PC 平台游戏 Battle Ram 限时 0 元领取，原价 $29.99，DRM-Free，领取后永久保留。领取方式：通过 GamerPower 免费游戏汇总页进领取页，按指引 0 元领取。注意：以领取页实时状态为准；截止时间未注明，先到先得。来源：OrdenTotal 免费游戏汇总（数据来自 GamerPower），2026-12-01 更新核验。",
+      "priceNote": "",
+      "link": "https://ordentotal.com/en/games/free-this-week",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T20:45:54.200Z"
+    },
+    {
+      "id": "deal-243",
+      "title": "Steam 免费游戏 Dwarven Realms：原价 $9.99，0 元领 Key 永久保留",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。Steam 平台游戏 Dwarven Realms 限时 0 元领取 Steam Key，原价 $9.99，领取后永久保留。领取方式：通过 GamerPower 免费游戏汇总页进领取页，按指引领取 Steam Key 后在 Steam 激活。注意：以领取页实时状态为准，Key 数量有限，先到先得；截止时间未注明。来源：OrdenTotal 免费游戏汇总（数据来自 GamerPower），2026-12-01 更新核验。",
+      "priceNote": "",
+      "link": "https://ordentotal.com/en/games/free-this-week",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T20:45:54.165Z"
     },
     {
       "id": "deal-240",
