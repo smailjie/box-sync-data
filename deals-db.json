@@ -281,6 +281,20 @@
       "createdAt": "2026-11-30T02:45:55.787Z"
     },
     {
+      "id": "deal-241",
+      "title": "腾讯 QClaw 停服前迁到 WorkBuddy：老用户领 1000 积分，至 12 月 24 日",
+      "platform": "腾讯 QClaw / WorkBuddy",
+      "category": "AI订阅",
+      "content": "活动时间：即日起至 2026 年 12 月 24 日 00:00（QClaw 停止运营）。腾讯 QClaw 将于 12 月 24 日 00:00 停服，老用户在停服前把数据迁移到 WorkBuddy 可领 1000 积分，有效期 1 个月。领取条件：仅个人版账号支持迁移。注意：12 月 24 日之后 QClaw 只保留备份下载至 2027 年 3 月 24 日。来源：All Agent 百科 2026-12-01 核实（引腾讯官方公告）。",
+      "priceNote": "",
+      "link": "https://www.allagent.wiki/blog/ai-freebies-20261201/",
+      "expiresAt": "2026-12-24T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T14:45:31.451Z"
+    },
+    {
       "id": "deal-85",
       "title": "邮储借记卡支付宝还信用卡：单笔满 1500 元减 5 元，每月 1 次，至 12 月 25 日",
       "platform": "中国邮政储蓄银行 / 支付宝",
@@ -293,6 +307,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-23T02:45:22.345Z"
+    },
+    {
+      "id": "deal-242",
+      "title": "Steam 免费 DLC：DAVE THE DIVER 哥斯拉内容包，0 元领永久保留，至 12 月 31 日",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：2025 年 6 月 27 日至 2026 年 12 月 31 日。DAVE THE DIVER 哥斯拉联动内容包限时免费领取，领取后永久保留。领取方式：登录 Steam 账号，进内容包页面 0 元下单即可。注意：需先拥有 DAVE THE DIVER 本体游戏才能游玩；截止后恢复付费。来源：Steam 官方商店页（经 GamerPower 汇总），2026-12-01 核验。",
+      "priceNote": "",
+      "link": "https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T14:45:31.467Z"
+    },
+    {
+      "id": "deal-239",
+      "title": "Dead by Daylight 10 万血点 Key 免费领：Alienware Arena 兑换，至 12 月 31 日",
+      "platform": "Alienware Arena",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日（Key 到期日）。Dead by Daylight 10 万血点兑换码免费领，可用于升级杀手与逃生者。领取方式：注册/登录免费 Alienware Arena 账号，需 10 ARP（站内免费积分）兑换，点击 GET KEY 领码，再在游戏内商店点 Redeem Code 输入兑换。注意：Key 须在 12 月 31 日前兑换使用；需拥有游戏本体。来源：GamerPower 汇总（Alienware Arena 官方活动），2026-12-01 核验。",
+      "priceNote": "",
+      "link": "https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T14:45:31.422Z"
     },
     {
       "id": "deal-235",
@@ -685,6 +727,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-240",
+      "title": "IndieGala 免费游戏 Mysterious House：原价 $0.99，0 元领永久保留",
+      "platform": "IndieGala",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。IndieGala 免费送逻辑平台解谜游戏 Mysterious House（Steam 原价 $0.99），DRM-Free，领取后永久保留。领取方式：登录免费 IndieGala 账号，进游戏页面领取下载即可。注意：以 IndieGala 页面实时状态为准，先到先得。来源：GamerPower 免费游戏汇总，2026-12-01 核验。",
+      "priceNote": "",
+      "link": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T14:45:31.436Z"
+    },
+    {
+      "id": "deal-238",
+      "title": "智谱 AutoClaw 小红书分享换 1000 积分：发体验笔记审核通过得 10M Tokens",
+      "platform": "智谱 AutoClaw",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 11 月 30 日起，截止时间未注明，先到先得。关注 AutoClaw 官方小红书号，发一篇真实使用体验笔记并带指定话题，再填表提交登录手机号、小红书昵称、笔记链接与关注截图、笔记截图，审核通过得 10M Tokens，折 1000 积分。每人限领一次，每天 10:00 审核一批，积分到账后 7 天有效，过期作废，用前先规划。注意：积分仅限 AutoClaw 客户端内使用，不能接 API；不要在第三方页面填账号密码补领。来源：All Agent 百科 2026-12-01 核实（引智谱 AutoClaw 官方博客 11 月 30 日发布）。",
+      "priceNote": "",
+      "link": "https://www.allagent.wiki/blog/ai-freebies-20261201/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T14:45:31.381Z"
     },
     {
       "id": "deal-236",
