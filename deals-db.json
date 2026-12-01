@@ -225,6 +225,20 @@
       "createdAt": "2026-11-29T02:46:44.280Z"
     },
     {
+      "id": "deal-234",
+      "title": "WorkBuddy DeepSeek V4.1 Flash 免费两周：客户端内不耗 credits，至 12 月 14 日",
+      "platform": "WorkBuddy",
+      "category": "AI订阅",
+      "content": "活动时间：2026年12月1日至12月14日（官方帖原文「from Dec 1 to Dec 14」）。WorkBuddy 节日加赠：DeepSeek V4.1 Flash 在客户端内免费使用两周，期间选该模型对话、写作、跑代码都不按 credits 计费。领取方式：登录 WorkBuddy 客户端，在模型选择器中选用 DeepSeek V4.1 Flash 即可，无需单独领取。注意：官方未写每日额度上限与地区限制，以客户端实时状态为准。来源：赛博鸡蛋 2026-12-01 整理（引 WorkBuddy 官方帖），2026-12-01 核验。",
+      "priceNote": "",
+      "link": "https://saibodan.com/episodes/deals-2026-12-01",
+      "expiresAt": "2026-12-14T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T08:45:14.663Z"
+    },
+    {
       "id": "deal-215",
       "title": "天翼 AI 开放平台：Xing4.1-Preview 10 亿 Tokens 免费领，至 12 月 15 日",
       "platform": "天翼 AI 开放平台",
@@ -279,6 +293,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-23T02:45:22.345Z"
+    },
+    {
+      "id": "deal-235",
+      "title": "超算互联网新客礼：注册领 1000 万 Tokens（GLM-5.3-Flash），至 12 月 31 日",
+      "platform": "超算互联网 SCNet",
+      "category": "AI订阅",
+      "content": "活动时间：2026年8月13日 00:00 至 2026年12月31日 23:59。新客注册即领 1000 万 Tokens 量包（GLM-5.3-Flash，1024K 上下文），实时到账，到账后 30 天内有效。领取方式：注册超算互联网平台账号领取，每个账号限领 1 次，先到先得。注意：仅限活动期间新注册用户；赠送 token 用完后将自动扣减现金余额，不想产生扣费请在赠送 token 用完前停止使用。来源：超算互联网 MaaS 特惠专场官方活动页，2026-12-01 核验。",
+      "priceNote": "",
+      "link": "https://www.scnet.cn/home/subject/maas/index.html",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T08:45:14.684Z"
     },
     {
       "id": "deal-231",
@@ -657,6 +685,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-236",
+      "title": "IndieGala 免费游戏 Last Room：原价 $29.99，0 元领永久保留（DRM-Free）",
+      "platform": "IndieGala",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。IndieGala 免费区游戏 Last Room 限时 0 元领取，原价 $29.99，DRM-Free，领取后永久保留。领取方式：登录 IndieGala 账号，进免费区游戏页面领取即可。注意：截止时间未注明，先到先得，以页面实时状态为准。来源：OrdenTotal 免费游戏汇总（数据来自 GamerPower），2026-12-01 核验。",
+      "priceNote": "",
+      "link": "https://ordentotal.com/en/games/free-this-week",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T08:45:14.713Z"
+    },
+    {
+      "id": "deal-233",
+      "title": "IndieGala 免费游戏 ANCIENT EVIL：原价 $4.99，0 元领永久保留（DRM-Free）",
+      "platform": "IndieGala",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。IndieGala 免费区游戏 ANCIENT EVIL 限时 0 元领取，原价 $4.99，DRM-Free，领取后永久保留。领取方式：登录 IndieGala 账号，进免费区游戏页面领取即可。注意：截止时间未注明，先到先得，以页面实时状态为准。来源：OrdenTotal 免费游戏汇总（数据来自 GamerPower），2026-12-01 核验。",
+      "priceNote": "",
+      "link": "https://ordentotal.com/en/games/free-this-week",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T08:45:14.614Z"
     },
     {
       "id": "deal-229",
@@ -2071,6 +2127,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-237",
+      "title": "LiveTerminal 免费 VPS：4 核 8G 不限流量免费用 12 个月，今天下午截止",
+      "platform": "LiveTerminal",
+      "category": "免费云",
+      "content": "活动时间：Cyber Monday 免费试用，截止时间为北京时间 12 月 1 日下午（具体时刻以客服为准，看到请尽快领取）。配置：4 核 CPU / 8 GB 内存 / 10 GB NVMe / 流量不限 / 芬兰机房 / 共享 IPv4（NAT），免费 12 个月，资源池玩法可拆成两台 2 核 4G。领取方式：打开官网 https://liveterminal.ai/ 注册账号，登录 Dashboard 点右下角在线客服，发暗号「LET Cyber Monday」并回复账号邮箱，客服确认后切换免费档，升级码 24 小时内发到邮箱。注意：闲置 14 天会回收，每月需向官方反馈使用体验；超出赠送额度按秒计费，操作前看清计费说明；共享 IPv4 入站与端口映射能力以平台实际支持为准。来源：私人定制 Blog 2026-11-30 整理，2026-12-01 核验。",
+      "priceNote": "",
+      "link": "https://www.jinbel.cn/post/1604.html",
+      "expiresAt": "2026-12-01T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-01T08:45:14.742Z"
     },
     {
       "id": "deal-226",
