@@ -451,11 +451,11 @@
     {
       "category": "AI项目",
       "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
-      "growth": "本月 +28876",
+      "growth": "本月 +26065",
       "language": "JavaScript",
       "link": "https://github.com/cloudflare/security-audit-skill",
       "repo": "cloudflare/security-audit-skill",
-      "stars": 79750,
+      "stars": 80662,
       "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
