@@ -239,6 +239,20 @@
       "createdAt": "2026-12-02T02:48:09.975Z"
     },
     {
+      "id": "deal-256",
+      "title": "华为云码道积分福利：注册 300、学生认证 4000、每日签到领积分，至 12 月 31 日",
+      "platform": "华为云码道",
+      "category": "AI订阅",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日。华为云码道（CodeArts）积分福利：新用户注册送 300 积分，学生认证送 4000 积分，Token 套餐升级送 1 万积分；个人版每日签到领 50 / 100 / 150 积分。领取方式：进华为云码道官方计费/活动页注册与签到，按页面指引领取。注意：签到活动至 2026-12-31 23:59:59；积分按 30 天 / 90 天或当日有效，具体以页面展示为准。来源：赛博鸡蛋 2026-12-01 整理（引华为云官方计费页），2026-12-02 核验。",
+      "priceNote": "",
+      "link": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-02T08:45:06.672Z"
+    },
+    {
       "id": "deal-242",
       "title": "Steam 免费 DLC：DAVE THE DIVER 哥斯拉内容包，0 元领永久保留，至 12 月 31 日",
       "platform": "Steam",
@@ -671,6 +685,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-255",
+      "title": "摩尔线程 AI Coding Plan：限时 30 天免费体验，每日限量 100 名",
+      "platform": "摩尔线程",
+      "category": "AI订阅",
+      "content": "活动时间：即日起，限时 30 天免费体验，截止时间未注明，先到先得。摩尔线程 AI Coding Plan 限时免费体验 30 天，支持 GLM-4.7，可接入 Claude Code / Cursor。领取方式：进摩尔线程 AI Coding 官方页领取 Free Trial，领取成功之日起 30 天内有效。注意：每日限量 100 名，先到先得；官方页只写「限时 30 天免费体验」，未写活动整体截止日。来源：赛博鸡蛋 2026-12-01 整理（引摩尔线程官方页），2026-12-02 核验。",
+      "priceNote": "",
+      "link": "https://code.mthreads.com/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-02T08:45:04.336Z"
+    },
+    {
+      "id": "deal-254",
+      "title": "飞桨 EasyDL：脚本调参 GPU P4 免费 100 小时，Notebook 再送 100 小时",
+      "platform": "百度飞桨 AI Studio",
+      "category": "AI订阅",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。百度飞桨 AI Studio 飞桨 EasyDL 专业版训练算力免费额度：脚本调参 GPU P4 免费 100 小时*节点（长期保留，开通付费后仍保留），Notebook 另送 100 小时（标「限时免费」）。领取方式：进飞桨 EasyDL 官方文档/控制台按页面指引开通使用免费额度。注意：官方文档未写活动截止日；Notebook 的 100 小时为限时赠送，以页面实时状态为准。来源：赛博鸡蛋 2026-12-01 整理（引百度飞桨 AI Studio 官方文档），2026-12-02 核验。",
+      "priceNote": "",
+      "link": "https://ai.baidu.com/ai-doc/EASYDL/il2tvkloe",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-02T08:45:01.630Z"
+    },
+    {
+      "id": "deal-253",
+      "title": "阿里云秒悟 Meoo：注册送 5000 积分起，每日登录再送 500 积分起",
+      "platform": "阿里云秒悟 Meoo",
+      "category": "AI订阅",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。阿里云秒悟（Meoo，网页应用与小程序极速生成工具）：新用户注册送 5,000 积分起，每日登录再送 500 积分起。领取方式：进阿里云权益中心秒悟活动页注册/登录后按页面指引领取积分。注意：官方卡片未写截止日与积分有效期，以活动页实时展示为准；积分起步档位为 5,000 / 500，具体到账以账号实际展示为准。来源：赛博鸡蛋 2026-12-01 整理（引阿里云权益中心官方活动页），2026-12-02 核验。",
+      "priceNote": "",
+      "link": "https://www.aliyun.com/benefit/scene/meoo",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-02T08:44:59.169Z"
     },
     {
       "id": "deal-250",
@@ -2239,6 +2295,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-252",
+      "title": "MAGIX Music Maker 2025 Premium：免费领 1 年授权，仅 5000 名，今晚截止",
+      "platform": "MAGIX / heise",
+      "category": "软件工具",
+      "content": "活动时间：即日起至德国时间 2026 年 12 月 2 日 23:59（北京时间 12 月 3 日 06:59），或 5000 个名额领完为止。MAGIX Music Maker 2025 Premium（循环乐段音乐制作软件，Windows 10 及以上）免费领 1 年授权，附带 SOUND FORGE Audio Studio、Vita 2 等组件。领取方式：在 heise Adventskalender 2026 第 2 扇门对应的 MAGIX 活动页免费注册账号，序列号（Seriennummer）会发到邮箱，再下载安装器（约 1.44 GB）用序列号激活。注意：仅 5000 个名额，先到先得；是上一代 Premium 版本、非最新版；授权只用 1 年，到期后需购买或改用免费版；安装时可取消勾选附加软件；须用注册时的同一邮箱激活。来源：Techno360 2026-12-02 实测整理（引 heise.de 日历活动与 MAGIX 官方活动页），2026-12-02 核验。",
+      "priceNote": "",
+      "link": "https://techno360.in/magix-music-maker-2025-premium-free-license/",
+      "expiresAt": "2026-12-02T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-02T08:44:56.740Z"
     },
     {
       "id": "deal-218",

@@ -261,11 +261,11 @@
     {
       "category": "星星最多",
       "description": "让 AI Agent 更聪明的知识基础设施，一个 API 搞定搜索、抓取与 550+ 数据源访问，支持本地自托管。",
-      "growth": "今日 +794",
+      "growth": "今日 +814",
       "language": "TypeScript",
       "link": "https://github.com/firecrawl/firecrawl",
       "repo": "firecrawl/firecrawl",
-      "stars": 213987,
+      "stars": 214785,
       "createdAt": "2026-11-21T14:27:48.911Z"
     },
     {
@@ -435,7 +435,7 @@
       "language": "Rust",
       "link": "https://github.com/storytold/photocraft",
       "repo": "storytold/photocraft",
-      "stars": 81623,
+      "stars": 82579,
       "createdAt": "2026-11-22T13:51:26.389Z"
     },
     {
@@ -461,11 +461,11 @@
     {
       "category": "AI项目",
       "description": "AI 调研技能，并行搜索 Reddit、X、YouTube、HN、Polymarket 等平台，按真实互动热度打分，综合成一份有依据的近 30 天简报。",
-      "growth": "今日 +763",
+      "growth": "今日 +757",
       "language": "Python",
       "link": "https://github.com/mvanhorn/last30days-skill",
       "repo": "mvanhorn/last30days-skill",
-      "stars": 78460,
+      "stars": 79140,
       "createdAt": "2026-11-21T16:50:37.284Z"
     },
     {
@@ -571,21 +571,21 @@
     {
       "category": "AI项目",
       "description": "阿里开源的 AI 代码评审工具，确定性流水线与 LLM Agent 混合架构，给出精确到行的评审意见，内置多语言规则集，源自阿里内部大规模实践。",
-      "growth": "本周 +2117",
+      "growth": "本周 +1761",
       "language": "Go",
       "link": "https://github.com/alibaba/open-code-review",
       "repo": "alibaba/open-code-review",
-      "stars": 57163,
+      "stars": 57783,
       "createdAt": "2026-11-21T16:50:37.263Z"
     },
     {
       "category": "涨星最快",
       "description": "Obsidian 官方 Agent Skills：教 AI Agent 使用 Obsidian 及 Markdown、Bases、JSON Canvas 等开放格式，支持 Claude Code、ChatGPT、Cursor 等多款编程助手。",
-      "growth": "本周 +1179",
+      "growth": "本周 +1935",
       "language": "Shell",
       "link": "https://github.com/obsidianmd/obsidian-skills",
       "repo": "obsidianmd/obsidian-skills",
-      "stars": 54856,
+      "stars": 55703,
       "createdAt": "2026-11-26T19:49:11.006Z"
     },
     {
@@ -811,11 +811,11 @@
     {
       "category": "最热门",
       "description": "全能下载器：HTTP、磁力/BT、FTP、M3U8、YouTube/B 站等一站式下载，支持 Windows/macOS/Linux/Android 四平台。",
-      "growth": "今日 +823",
+      "growth": "今日 +821",
       "language": "Python",
       "link": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "stars": 22260,
+      "stars": 23004,
       "createdAt": "2026-11-22T01:48:44.371Z"
     },
     {
@@ -891,11 +891,11 @@
     {
       "category": "AI项目",
       "description": "开源 AI 视频剪辑桌面工具，贴一个链接就能把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok 等平台。",
-      "growth": "今日 +741",
+      "growth": "今日 +799",
       "language": "Python",
       "link": "https://github.com/zhouxiaoka/autoclip",
       "repo": "zhouxiaoka/autoclip",
-      "stars": 19741,
+      "stars": 20498,
       "createdAt": "2026-11-21T22:48:55.366Z"
     },
     {
@@ -1059,6 +1059,16 @@
       "createdAt": "2026-11-27T07:50:36.258Z"
     },
     {
+      "category": "AI项目",
+      "description": "给编程 Agent 的本地视频编辑技能：42 个 FFmpeg 工具加机器可读契约与 MCP 服务，本地剪辑、加字幕、校验，无需联网与 API 密钥。",
+      "growth": "本周 +2804",
+      "language": "Python",
+      "link": "https://github.com/kajisho5/ffmpeg-skill",
+      "repo": "kajisho5/ffmpeg-skill",
+      "stars": 13491,
+      "createdAt": "2026-11-22T01:48:44.403Z"
+    },
+    {
       "category": "新项目",
       "description": "给国产电视的干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。",
       "growth": "",
@@ -1099,14 +1109,14 @@
       "createdAt": "2026-11-25T01:49:49.553Z"
     },
     {
-      "category": "AI项目",
-      "description": "给编程 Agent 的本地视频编辑技能：42 个 FFmpeg 工具加机器可读契约与 MCP 服务，本地剪辑、加字幕、校验，无需联网与 API 密钥。",
-      "growth": "本周 +3065",
-      "language": "Python",
-      "link": "https://github.com/kajisho5/ffmpeg-skill",
-      "repo": "kajisho5/ffmpeg-skill",
-      "stars": 12490,
-      "createdAt": "2026-11-22T01:48:44.403Z"
+      "category": "涨星最快",
+      "description": "把 262 项最新 Web 平台最佳实践和浏览器兼容数据做成 Agent 技能，让编程助手按现代标准写代码，少用过时写法。",
+      "growth": "本周 +1487",
+      "language": "TypeScript",
+      "link": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "stars": 12304,
+      "createdAt": "2026-11-21T16:50:37.312Z"
     },
     {
       "category": "新项目",
@@ -1127,16 +1137,6 @@
       "repo": "Minireel/HGhub",
       "stars": 11782,
       "createdAt": "2026-11-25T01:49:49.596Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "把 262 项最新 Web 平台最佳实践和浏览器兼容数据做成 Agent 技能，让编程助手按现代标准写代码，少用过时写法。",
-      "growth": "本周 +1866",
-      "language": "TypeScript",
-      "link": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "repo": "GoogleChrome/modern-web-guidance-src",
-      "stars": 11703,
-      "createdAt": "2026-11-21T16:50:37.312Z"
     },
     {
       "category": "AI项目",
@@ -1319,6 +1319,16 @@
       "createdAt": "2026-11-25T07:49:49.589Z"
     },
     {
+      "category": "AI项目",
+      "description": "n8n 团队开源的个人 AI 助手，自带电脑和浏览器，能代办催发票、准备会议、取消订阅等日常杂事，运行在本地，行动前先征求确认。",
+      "growth": "本周 +2504",
+      "language": "TypeScript",
+      "link": "https://github.com/n8n-io/nod",
+      "repo": "n8n-io/nod",
+      "stars": 6067,
+      "createdAt": "2026-11-25T13:48:30.365Z"
+    },
+    {
       "category": "新项目",
       "description": "DeepSeek 官方静态聊天演示，直连 API 使用无需后端，支持流式回复、深度思考与联网搜索。",
       "growth": "",
@@ -1337,16 +1347,6 @@
       "repo": "FlashML-org/FreeVideo",
       "stars": 5273,
       "createdAt": "2026-11-29T07:49:06.872Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "n8n 团队开源的个人 AI 助手，自带电脑和浏览器，能代办催发票、准备会议、取消订阅等日常杂事，运行在本地，行动前先征求确认。",
-      "growth": "本周 +1695",
-      "language": "TypeScript",
-      "link": "https://github.com/n8n-io/nod",
-      "repo": "n8n-io/nod",
-      "stars": 5089,
-      "createdAt": "2026-11-25T13:48:30.365Z"
     },
     {
       "category": "新项目",
