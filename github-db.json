@@ -259,7 +259,7 @@
       "createdAt": "2026-11-24T10:49:13.640Z"
     },
     {
-      "category": "AI项目",
+      "category": "星星最多",
       "description": "让 AI Agent 更聪明的知识基础设施，一个 API 搞定搜索、抓取与 550+ 数据源访问，支持本地自托管。",
       "growth": "今日 +794",
       "language": "TypeScript",
@@ -409,16 +409,6 @@
       "createdAt": "2026-11-23T13:48:56.609Z"
     },
     {
-      "category": "AI项目",
-      "description": "开源 AI 视频编辑器：写 HTML 就能渲染成 MP4，可编辑自有素材，也能让 Claude Code、Codex 等 Agent 生成、重制视频。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/heygen-com/hyperframes",
-      "repo": "heygen-com/hyperframes",
-      "stars": 89058,
-      "createdAt": "2026-11-24T04:49:17.575Z"
-    },
-    {
       "category": "新项目",
       "description": "在 dsh 里装上这个插件即可免费不限量使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型，无需登录、注册或填 API Key。",
       "growth": "",
@@ -427,6 +417,16 @@
       "repo": "Ebony-Vinyl/dsh-our-free-model",
       "stars": 91996,
       "createdAt": "2026-11-22T13:51:26.427Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "开源 AI 视频编辑器：写 HTML 就能渲染成 MP4，可编辑自有素材，也能让 Claude Code、Codex 等 Agent 生成、重制视频。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/heygen-com/hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "stars": 89058,
+      "createdAt": "2026-11-24T04:49:17.575Z"
     },
     {
       "category": "新项目",
@@ -439,6 +439,16 @@
       "createdAt": "2026-11-22T13:51:26.389Z"
     },
     {
+      "category": "AI项目",
+      "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
+      "growth": "本月 +26065",
+      "language": "JavaScript",
+      "link": "https://github.com/cloudflare/security-audit-skill",
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 81233,
+      "createdAt": "2026-11-23T04:49:30.552Z"
+    },
+    {
       "category": "最热门",
       "description": "开源下一代知识库，把 Notion 式文档与 Miro 式白板融为一体，隐私优先、本地优先，支持自托管与 AI 助手。",
       "growth": "今日 +535",
@@ -447,16 +457,6 @@
       "repo": "toeverything/AFFiNE",
       "stars": 80993,
       "createdAt": "2026-11-21T22:48:55.285Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
-      "growth": "本月 +26065",
-      "language": "JavaScript",
-      "link": "https://github.com/cloudflare/security-audit-skill",
-      "repo": "cloudflare/security-audit-skill",
-      "stars": 80662,
-      "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
       "category": "AI项目",
@@ -519,16 +519,6 @@
       "createdAt": "2026-11-21T16:50:37.325Z"
     },
     {
-      "category": "AI项目",
-      "description": "终身个性化 AI 家教：带知识库、深度研究与多 Agent 协作的学习助手，支持书籍阅读、测验与学习路径规划。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/HKUDS/DeepTutor",
-      "repo": "HKUDS/DeepTutor",
-      "stars": 61726,
-      "createdAt": "2026-11-23T07:49:26.282Z"
-    },
-    {
       "category": "新项目",
       "description": "通过 Wi-Fi 精简安卓电视或 Google TV，获得类似 Apple TV 的清爽主页。",
       "growth": "",
@@ -537,6 +527,16 @@
       "repo": "Gathin23/cleanyourtv",
       "stars": 62339,
       "createdAt": "2026-11-22T13:51:26.324Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "终身个性化 AI 家教：带知识库、深度研究与多 Agent 协作的学习助手，支持书籍阅读、测验与学习路径规划。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/HKUDS/DeepTutor",
+      "repo": "HKUDS/DeepTutor",
+      "stars": 61726,
+      "createdAt": "2026-11-23T07:49:26.282Z"
     },
     {
       "category": "AI项目",
@@ -582,7 +582,7 @@
       "category": "涨星最快",
       "description": "Obsidian 官方 Agent Skills：教 AI Agent 使用 Obsidian 及 Markdown、Bases、JSON Canvas 等开放格式，支持 Claude Code、ChatGPT、Cursor 等多款编程助手。",
       "growth": "本周 +1179",
-      "language": "",
+      "language": "Shell",
       "link": "https://github.com/obsidianmd/obsidian-skills",
       "repo": "obsidianmd/obsidian-skills",
       "stars": 54856,
@@ -649,16 +649,6 @@
       "createdAt": "2026-11-22T16:52:21.525Z"
     },
     {
-      "category": "最热门",
-      "description": "NGINX 官方开源仓库，高性能 Web 服务器、负载均衡、反向代理与 API 网关。",
-      "growth": "今日 +143",
-      "language": "C",
-      "link": "https://github.com/nginx/nginx",
-      "repo": "nginx/nginx",
-      "stars": 34056,
-      "createdAt": "2026-11-21T19:48:26.871Z"
-    },
-    {
       "category": "新项目",
       "description": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑。",
       "growth": "",
@@ -667,6 +657,16 @@
       "repo": "ccch1mneyyy/dsh-Go",
       "stars": 35922,
       "createdAt": "2026-11-22T16:52:21.507Z"
+    },
+    {
+      "category": "最热门",
+      "description": "NGINX 官方开源仓库，高性能 Web 服务器、负载均衡、反向代理与 API 网关。",
+      "growth": "今日 +143",
+      "language": "C",
+      "link": "https://github.com/nginx/nginx",
+      "repo": "nginx/nginx",
+      "stars": 34056,
+      "createdAt": "2026-11-21T19:48:26.871Z"
     },
     {
       "category": "涨星最快",
@@ -689,6 +689,16 @@
       "createdAt": "2026-11-23T22:50:51.537Z"
     },
     {
+      "category": "新项目",
+      "description": "免费开源文件转换器：拖放即可离线转换 263 种格式，涵盖图片、PDF、文档、视频、音频、电子书和压缩包，无需上传、无需安装 Office。",
+      "growth": "",
+      "language": "C#",
+      "link": "https://github.com/KnifeLemon/Filee",
+      "repo": "KnifeLemon/Filee",
+      "stars": 33055,
+      "createdAt": "2026-11-22T16:52:21.459Z"
+    },
+    {
       "category": "涨星最快",
       "description": "开源 AI 办公 SDK：把表格、文档、演示等可编辑 Office 能力嵌进自己的产品，供人与 Agent 使用。",
       "growth": "本周 +1163",
@@ -709,23 +719,13 @@
       "createdAt": "2026-11-24T04:49:17.626Z"
     },
     {
-      "category": "新项目",
-      "description": "免费开源文件转换器：拖放即可离线转换 263 种格式，涵盖图片、PDF、文档、视频、音频、电子书和压缩包，无需上传、无需安装 Office。",
-      "growth": "",
-      "language": "C#",
-      "link": "https://github.com/KnifeLemon/Filee",
-      "repo": "KnifeLemon/Filee",
-      "stars": 33055,
-      "createdAt": "2026-11-22T16:52:21.459Z"
-    },
-    {
       "category": "最热门",
       "description": "Claude Code 漏洞挖掘与外部红队技能包，含 83 个技能和 15 条命令，基于 681 份公开漏洞报告整理，覆盖 24 类漏洞。",
       "growth": "今日 +1516",
       "language": "Python",
       "link": "https://github.com/elementalsouls/Claude-BugHunter",
       "repo": "elementalsouls/Claude-BugHunter",
-      "stars": 31478,
+      "stars": 31808,
       "createdAt": "2026-11-21T14:27:48.889Z"
     },
     {
@@ -737,6 +737,16 @@
       "repo": "wheresryan22/anatomy",
       "stars": 29319,
       "createdAt": "2026-11-23T01:48:59.340Z"
+    },
+    {
+      "category": "新项目",
+      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "repo": "BaaRai/ARTEX",
+      "stars": 27793,
+      "createdAt": "2026-11-23T22:50:59.850Z"
     },
     {
       "category": "AI项目",
@@ -847,16 +857,6 @@
       "repo": "storytold/pdfcraft",
       "stars": 21835,
       "createdAt": "2026-11-24T01:50:01.785Z"
-    },
-    {
-      "category": "新项目",
-      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
-      "growth": "",
-      "language": "Go",
-      "link": "https://github.com/BaaRai/ARTEX",
-      "repo": "BaaRai/ARTEX",
-      "stars": 27793,
-      "createdAt": "2026-11-23T22:50:59.850Z"
     },
     {
       "category": "新项目",
@@ -1189,7 +1189,7 @@
       "createdAt": "2026-11-30T01:49:18.304Z"
     },
     {
-      "category": "AI项目",
+      "category": "新项目",
       "description": "把应用逐步移植到 Rust 的工具：先录制原程序行为，再逐块重写并对照验证，确认一致才替换。",
       "growth": "",
       "language": "Rust",
@@ -1360,6 +1360,16 @@
     },
     {
       "category": "新项目",
+      "description": "开源 AI 游戏工作室：把 Claude Code、Codex、DeepSeek 等 20 多个本地编程 Agent 变成游戏开发工作室，自带 25 个可玩游戏模板，一键改编并发布到微信小游戏、抖音、TikTok 等平台。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/nexu-io/opengame",
+      "repo": "nexu-io/opengame",
+      "stars": 4569,
+      "createdAt": "2026-11-29T19:50:51.226Z"
+    },
+    {
+      "category": "新项目",
       "description": "只把应用中最慢的 5% 函数交给编程 Agent 移植到 Rust，并用真实调用记录验证移植一致性，一键可逆。",
       "growth": "",
       "language": "Rust",
@@ -1367,6 +1377,16 @@
       "repo": "EL4CTEO/fast-anything",
       "stars": 4541,
       "createdAt": "2026-11-23T22:50:53.888Z"
+    },
+    {
+      "category": "新项目",
+      "description": "iPhone/iPad 本机虚拟外设定位模拟工具，通过虚拟 iAP2 外设向系统注入 NMEA 定位，支持轨迹模拟与快捷指令；作者已宣布停更，仅限开发调试使用。",
+      "growth": "",
+      "language": "Swift",
+      "link": "https://github.com/Reukix/Reloc",
+      "repo": "Reukix/Reloc",
+      "stars": 4493,
+      "createdAt": "2026-12-02T01:48:47.746Z"
     },
     {
       "category": "新项目",
@@ -1382,7 +1402,7 @@
       "category": "新项目",
       "description": "把 macOS 内核 XNU 编译成 Linux 内核模块加载运行，让 macOS 用户空间与 Linux 进程在同一台 arm64 机器上并行。",
       "growth": "",
-      "language": "",
+      "language": "C",
       "link": "https://github.com/AFK-surf/xnulinux",
       "repo": "AFK-surf/xnulinux",
       "stars": 4391,
@@ -1407,16 +1427,6 @@
       "repo": "alesha-pro/llm.asm",
       "stars": 3598,
       "createdAt": "2026-11-29T19:50:51.197Z"
-    },
-    {
-      "category": "新项目",
-      "description": "开源 AI 游戏工作室：把 Claude Code、Codex、DeepSeek 等 20 多个本地编程 Agent 变成游戏开发工作室，自带 25 个可玩游戏模板，一键改编并发布到微信小游戏、抖音、TikTok 等平台。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/nexu-io/opengame",
-      "repo": "nexu-io/opengame",
-      "stars": 4412,
-      "createdAt": "2026-11-29T19:50:51.226Z"
     },
     {
       "category": "新项目",
