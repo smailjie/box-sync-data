@@ -769,6 +769,16 @@
       "createdAt": "2026-12-02T19:48:32.168Z"
     },
     {
+      "category": "新项目",
+      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "repo": "BaaRai/ARTEX",
+      "stars": 30589,
+      "createdAt": "2026-11-23T22:50:59.850Z"
+    },
+    {
       "category": "AI项目",
       "description": "Agent 技能：让 AI 把技术概念画成可交互的等距插画（SVG/WebGL/3D），用于讲解、文档与落地页。",
       "growth": "",
@@ -777,16 +787,6 @@
       "repo": "wheresryan22/anatomy",
       "stars": 29319,
       "createdAt": "2026-11-23T01:48:59.340Z"
-    },
-    {
-      "category": "新项目",
-      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
-      "growth": "",
-      "language": "Go",
-      "link": "https://github.com/BaaRai/ARTEX",
-      "repo": "BaaRai/ARTEX",
-      "stars": 27793,
-      "createdAt": "2026-11-23T22:50:59.850Z"
     },
     {
       "category": "AI项目",
@@ -810,6 +810,16 @@
     },
     {
       "category": "AI项目",
+      "description": "Claude Code 技能，把 AI 生成的“AI 味”界面改造成有设计感的界面，像设计师逐屏做红线评审。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/heydamir/unslop",
+      "repo": "heydamir/unslop",
+      "stars": 25564,
+      "createdAt": "2026-11-24T07:50:47.539Z"
+    },
+    {
+      "category": "AI项目",
       "description": "Google 的递归 Agent 编排框架，通过双层递归自动优化 Agent 的提示词、工具与流程，适配 OpenCode 与 Codex。",
       "growth": "",
       "language": "Python",
@@ -830,6 +840,16 @@
     },
     {
       "category": "AI项目",
+      "description": "Google 开源的软件设计与评审插件：大象起草规格、金鱼以全新视角评审，暴露未言明的假设与盲点。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/google/elephant-goldfish-model",
+      "repo": "google/elephant-goldfish-model",
+      "stars": 24674,
+      "createdAt": "2026-11-23T01:48:59.377Z"
+    },
+    {
+      "category": "AI项目",
       "description": "DeepSeek 官方更自主的 Agent 系统研究原型：监听 GitHub/飞书后自主接活、开 PR，尽量少打扰人。",
       "growth": "",
       "language": "TypeScript",
@@ -837,6 +857,16 @@
       "repo": "deepseek-ai/dsh-superagent-prototype",
       "stars": 24650,
       "createdAt": "2026-11-23T01:48:59.318Z"
+    },
+    {
+      "category": "新项目",
+      "description": "Claude Code 影片风格工具箱：99 种现成风格，一句话让 AI 用代码生成短片，无需视频模型，也可自定义自己的风格。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/lemomo-ai/lemo-opuscar",
+      "repo": "lemomo-ai/lemo-opuscar",
+      "stars": 24648,
+      "createdAt": "2026-11-25T04:51:55.254Z"
     },
     {
       "category": "最热门",
@@ -847,16 +877,6 @@
       "repo": "XiaoYouChR/Ghost-Downloader-3",
       "stars": 23570,
       "createdAt": "2026-11-22T01:48:44.371Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "Google 开源的软件设计与评审插件：大象起草规格、金鱼以全新视角评审，暴露未言明的假设与盲点。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/google/elephant-goldfish-model",
-      "repo": "google/elephant-goldfish-model",
-      "stars": 23137,
-      "createdAt": "2026-11-23T01:48:59.377Z"
     },
     {
       "category": "涨星最快",
@@ -879,16 +899,6 @@
       "createdAt": "2026-11-24T01:50:01.758Z"
     },
     {
-      "category": "AI项目",
-      "description": "Claude Code 技能，把 AI 生成的“AI 味”界面改造成有设计感的界面，像设计师逐屏做红线评审。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/heydamir/unslop",
-      "repo": "heydamir/unslop",
-      "stars": 22010,
-      "createdAt": "2026-11-24T07:50:47.539Z"
-    },
-    {
       "category": "新项目",
       "description": "纯 Rust 从零编写的开源 PDF 阅读器与编辑器，支持阅读、整理、合并拆分与加密文档，跨平台离线使用。",
       "growth": "",
@@ -897,16 +907,6 @@
       "repo": "storytold/pdfcraft",
       "stars": 21835,
       "createdAt": "2026-11-24T01:50:01.785Z"
-    },
-    {
-      "category": "新项目",
-      "description": "Claude Code 影片风格工具箱：99 种现成风格，一句话让 AI 用代码生成短片，无需视频模型，也可自定义自己的风格。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/lemomo-ai/lemo-opuscar",
-      "repo": "lemomo-ai/lemo-opuscar",
-      "stars": 21424,
-      "createdAt": "2026-11-25T04:51:55.254Z"
     },
     {
       "category": "其他",
@@ -927,6 +927,16 @@
       "repo": "cursor/plugins",
       "stars": 21114,
       "createdAt": "2026-11-21T19:48:26.833Z"
+    },
+    {
+      "category": "新项目",
+      "description": "开源免费下载管理器，纯 Rust 从零编写，支持 Windows/Mac/Linux，集下载加速、BT 磁力与视频下载于一体。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/anefzaoui/misterdownloadmanager",
+      "repo": "anefzaoui/misterdownloadmanager",
+      "stars": 20922,
+      "createdAt": "2026-11-25T04:52:02.137Z"
     },
     {
       "category": "AI项目",
@@ -999,16 +1009,6 @@
       "createdAt": "2026-11-25T04:51:57.930Z"
     },
     {
-      "category": "新项目",
-      "description": "开源免费下载管理器，纯 Rust 从零编写，支持 Windows/Mac/Linux，集下载加速、BT 磁力与视频下载于一体。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/anefzaoui/misterdownloadmanager",
-      "repo": "anefzaoui/misterdownloadmanager",
-      "stars": 18394,
-      "createdAt": "2026-11-25T04:52:02.137Z"
-    },
-    {
       "category": "最热门",
       "description": "开源 CI/CD 可靠性 Agent：CI 失败时自动读日志、定位原因并推送修复方案供人工审核，支持自托管与自有模型。",
       "growth": "今日 +302",
@@ -1059,6 +1059,26 @@
       "createdAt": "2026-11-21T14:27:48.956Z"
     },
     {
+      "category": "新项目",
+      "description": "逐镜头逆向分析视频是实拍、AI 生成还是代码制作，并给出复刻方案，拆解结果按开放的 VIDEO.md 格式输出。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/JuneYaooo/rea-video",
+      "repo": "JuneYaooo/rea-video",
+      "stars": 15863,
+      "createdAt": "2026-11-27T07:50:36.258Z"
+    },
+    {
+      "category": "新项目",
+      "description": "轻量快速的容器运行时，Docker Desktop 的开源替代品，兼容 docker CLI 与 Compose，自带免费内网穿透分享。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/libracoder/kiri",
+      "repo": "libracoder/kiri",
+      "stars": 15743,
+      "createdAt": "2026-11-25T01:49:49.553Z"
+    },
+    {
       "category": "涨星最快",
       "description": "Google Stitch 的 Agent Skills 与插件库，含设计、构建、工具三类技能，让 Claude Code、Cursor 等编程 Agent 直接做 UI 设计和前端代码生成。",
       "growth": "今日 +400",
@@ -1067,6 +1087,46 @@
       "repo": "google-labs-code/stitch-skills",
       "stars": 15741,
       "createdAt": "2026-11-21T19:48:26.933Z"
+    },
+    {
+      "category": "新项目",
+      "description": "《高性价比人生指南》全书 528 条的在线单页阅读版，手机可读、可搜索、零依赖、支持离线。",
+      "growth": "",
+      "language": "HTML",
+      "link": "https://github.com/cdyforever/how-to-live-better",
+      "repo": "cdyforever/how-to-live-better",
+      "stars": 15271,
+      "createdAt": "2026-12-03T13:53:04.301Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "用 AI Agent 规划并教授难学内容的桌面应用：按理解程度自适应教学，知识图谱跨会话积累。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/amosblomqvist/learnharness",
+      "repo": "amosblomqvist/learnharness",
+      "stars": 14946,
+      "createdAt": "2026-11-23T01:48:59.358Z"
+    },
+    {
+      "category": "新项目",
+      "description": "DeepSeek Harness 的社区维护版插件，提供宿主兼容、状态诊断、提示词管理与本机备份回滚。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "repo": "kingcharleslzy-ai/dsh-purge",
+      "stars": 14892,
+      "createdAt": "2026-11-27T07:50:36.391Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "Jane Street 官方发布的 AI Agent 技能合集，含苏格拉底式一对一家教技能，用提问引导学习。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/janestreet/agent_skills",
+      "repo": "janestreet/agent_skills",
+      "stars": 14892,
+      "createdAt": "2026-11-25T01:49:49.532Z"
     },
     {
       "category": "AI项目",
@@ -1097,16 +1157,6 @@
       "repo": "Marvisak/VIctory",
       "stars": 13895,
       "createdAt": "2026-11-24T16:49:49.821Z"
-    },
-    {
-      "category": "新项目",
-      "description": "逐镜头逆向分析视频是实拍、AI 生成还是代码制作，并给出复刻方案，拆解结果按开放的 VIDEO.md 格式输出。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/JuneYaooo/rea-video",
-      "repo": "JuneYaooo/rea-video",
-      "stars": 13784,
-      "createdAt": "2026-11-27T07:50:36.258Z"
     },
     {
       "category": "AI项目",
@@ -1140,23 +1190,13 @@
     },
     {
       "category": "新项目",
-      "description": "DeepSeek Harness 的社区维护版插件，提供宿主兼容、状态诊断、提示词管理与本机备份回滚。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/kingcharleslzy-ai/dsh-purge",
-      "repo": "kingcharleslzy-ai/dsh-purge",
-      "stars": 13022,
-      "createdAt": "2026-11-27T07:50:36.391Z"
-    },
-    {
-      "category": "新项目",
-      "description": "轻量快速的容器运行时，Docker Desktop 的开源替代品，兼容 docker CLI 与 Compose，自带免费内网穿透分享。",
+      "description": "把应用逐步移植到 Rust 的工具：先录制原程序行为，再逐块重写并对照验证，确认一致才替换。",
       "growth": "",
       "language": "Rust",
-      "link": "https://github.com/libracoder/kiri",
-      "repo": "libracoder/kiri",
-      "stars": 13019,
-      "createdAt": "2026-11-25T01:49:49.553Z"
+      "link": "https://github.com/erkamyaman/rust-anything",
+      "repo": "erkamyaman/rust-anything",
+      "stars": 13353,
+      "createdAt": "2026-11-25T01:49:49.577Z"
     },
     {
       "category": "涨星最快",
@@ -1189,16 +1229,6 @@
       "createdAt": "2026-11-25T01:49:49.596Z"
     },
     {
-      "category": "AI项目",
-      "description": "Jane Street 官方发布的 AI Agent 技能合集，含苏格拉底式一对一家教技能，用提问引导学习。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/janestreet/agent_skills",
-      "repo": "janestreet/agent_skills",
-      "stars": 11613,
-      "createdAt": "2026-11-25T01:49:49.532Z"
-    },
-    {
       "category": "新项目",
       "description": "自己找热点、自己写日报的网站框架，换上自己的信源和精选标准就能做成任意行业的热点站，自动出日报、周报和月报。",
       "growth": "",
@@ -1207,16 +1237,6 @@
       "repo": "KKKKhazix/AIHOT",
       "stars": 11573,
       "createdAt": "2026-11-30T01:49:18.201Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "用 AI Agent 规划并教授难学内容的桌面应用：按理解程度自适应教学，知识图谱跨会话积累。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/amosblomqvist/learnharness",
-      "repo": "amosblomqvist/learnharness",
-      "stars": 11171,
-      "createdAt": "2026-11-23T01:48:59.358Z"
     },
     {
       "category": "AI项目",
@@ -1237,16 +1257,6 @@
       "repo": "lnkiai/m3e-canvas",
       "stars": 10984,
       "createdAt": "2026-11-30T01:49:18.304Z"
-    },
-    {
-      "category": "新项目",
-      "description": "把应用逐步移植到 Rust 的工具：先录制原程序行为，再逐块重写并对照验证，确认一致才替换。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/erkamyaman/rust-anything",
-      "repo": "erkamyaman/rust-anything",
-      "stars": 10904,
-      "createdAt": "2026-11-25T01:49:49.577Z"
     },
     {
       "category": "AI项目",
@@ -1409,6 +1419,16 @@
       "createdAt": "2026-11-25T07:49:49.589Z"
     },
     {
+      "category": "新项目",
+      "description": "用 Rust 从零编写的开源 NVIDIA GPU Linux 内核驱动，可替代英伟达闭源驱动，支持 CUDA 计算、3D 图形与桌面显示输出。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/QuixiAI/nvdriver",
+      "repo": "QuixiAI/nvdriver",
+      "stars": 6054,
+      "createdAt": "2026-12-03T13:53:04.207Z"
+    },
+    {
       "category": "涨星最快",
       "description": "用 Rust 编写的快速原生 WhatsApp 客户端，基于 egui 界面。",
       "growth": "本周 +422",
@@ -1540,6 +1560,16 @@
     },
     {
       "category": "新项目",
+      "description": "仅 1.2MB 的纯 Rust 重写版无头 Blender，面向 AI Agent 的 3D 建模引擎，带命令行与 MCP 服务。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/wrong-nebula/forma",
+      "repo": "wrong-nebula/forma",
+      "stars": 3169,
+      "createdAt": "2026-12-03T13:53:04.244Z"
+    },
+    {
+      "category": "新项目",
       "description": "为 Google Antigravity 打造的光学界面套件：四套配色、512K 上下文试管、推理滑块与像素伙伴。",
       "growth": "",
       "language": "JavaScript",
@@ -1567,6 +1597,26 @@
       "repo": "pookjw/HermesEnabler",
       "stars": 2760,
       "createdAt": "2026-11-22T04:48:52.216Z"
+    },
+    {
+      "category": "新项目",
+      "description": "便携的 GPU 加速 macOS 虚拟机启动器，可在 x86 Windows 上运行带图形加速的 macOS 虚拟机。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/Nwflower/Reims-Go",
+      "repo": "Nwflower/Reims-Go",
+      "stars": 1963,
+      "createdAt": "2026-12-03T13:53:04.285Z"
+    },
+    {
+      "category": "新项目",
+      "description": "在 Windows 桌面上运行 macOS 应用，后台运行时加集成应用窗口。",
+      "growth": "",
+      "language": "C++",
+      "link": "https://github.com/mxhm11cr/WSM",
+      "repo": "mxhm11cr/WSM",
+      "stars": 1774,
+      "createdAt": "2026-12-03T13:53:04.259Z"
     },
     {
       "category": "新项目",

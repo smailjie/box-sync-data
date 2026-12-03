@@ -225,6 +225,20 @@
       "createdAt": "2026-12-02T02:48:09.975Z"
     },
     {
+      "id": "deal-272",
+      "title": "腾讯云 Lighthouse × WorkBuddy：0 元领 1 个月轻量云服务器 2核2G，至 12 月 31 日",
+      "platform": "腾讯云 Lighthouse / WorkBuddy",
+      "category": "免费云",
+      "content": "活动时间：即日起至2026年12月31日。WorkBuddy 联合腾讯云 Lighthouse 推出轻量云专家体验福利：召唤「腾讯轻量云专家」并完成授权与一次有效对话后，可 0 元领取 1 个月云资源。新购：入门型 2核2G4M 轻量应用服务器 1 个月（900 台）；续费：已持有入门型 2核2G4M 或 4核4G3M 实例的用户可 0 元续费 1 个月（各 50 台）。适用地域：北京、上海、广州；镜像类型不限。领取方式：在 WorkBuddy 个人版中找到「腾讯轻量云专家」召唤，完成腾讯云账号 OAuth 授权并进行至少一次有效对话，再到 Lighthouse Agent 活动页点「立即领取」，0 元下单。注意：仅限 WorkBuddy 个人版用户与已实名认证的腾讯云国内站账号参与，同一实名认证主体仅可参与一次；每日限量先到先得，库存每日 0 点刷新；领到后服务器可用 1 个月。来源：腾讯云开发者社区官方活动文章，2026-12-03 核验。",
+      "priceNote": "",
+      "link": "https://developer.cloud.tencent.com/article/2727729",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T14:46:51.788Z"
+    },
+    {
       "id": "deal-269",
       "title": "星火 X2.6-4B 端侧模型限时免费：可本地跑，至 12 月 31 日",
       "platform": "科大讯飞星火",
@@ -645,6 +659,20 @@
       "createdAt": "2026-12-01T20:45:54.230Z"
     },
     {
+      "id": "deal-271",
+      "title": "Steam 游戏 I Missed the Apocalypse：1 月 12 日前入库永久免费，之后变 €4.99",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2027 年 1 月 12 日（开发者公告：2027 年 1 月 12 日起游戏由免费改为 €4.99 付费）。Steam 像素风基地建设生存游戏 I Missed the Apocalypse（2026 年 8 月 6 日发售，含在线联机，Steam 评价多半好评）在 1 月 12 日前入库可永久免费保留，含后续全部更新。领取方式：登录 Steam，进游戏商店页免费入库即可。注意：需在 2027 年 1 月 12 日前完成入库，之后需 €4.99 购买；商店页注明需第三方 Bork One 账号。来源：开发者 Steam 官方公告（2026-11-19），2026-12-03 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/4901850/I_Missed_the_Apocalypse/",
+      "expiresAt": "2027-01-12T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T14:46:51.717Z"
+    },
+    {
       "id": "deal-202",
       "title": "最终幻想14回归福利：150天未登录领30天免费游戏时长，至2027年1月14日",
       "platform": "最终幻想14",
@@ -727,6 +755,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-273",
+      "title": "Nero BackItUp 2026 免费领 1 年授权：原价 $59.95，微软商店直装激活",
+      "platform": "Nero",
+      "category": "软件工具",
+      "content": "Nero BackItUp 2026 官方限时免费领 1 年授权，原价 $59.95。支持自动定时/持续备份、版本历史、AES 256 位加密，备份目标包括本地外接硬盘、NAS、OneDrive 与 Google Drive；支持 Windows 11/10/8.1/8/7。领取方式：进 WinningPC 领取页点官方领取入口（Microsoft Store），登录微软账号安装，启动后 1 年授权自动激活，无需单独激活码。注意：仅限个人非商用；不含免费技术支持；截止时间未注明，先到先得。来源：WinningPC 2026-12 核验（引 Nero 官方 Microsoft Store 领取页）。",
+      "priceNote": "",
+      "link": "https://winningpc.com/nero-backitup-free-license-code-review/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T14:46:51.808Z"
     },
     {
       "id": "deal-270",
