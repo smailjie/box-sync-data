@@ -1430,6 +1430,16 @@
     },
     {
       "category": "涨星最快",
+      "description": "LLM 多智能体自主渗透测试框架全球版，支持英/韩/中/西/日五种语言输出，仅限授权环境与防御研究使用。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/jiwoochris/artex-global",
+      "repo": "jiwoochris/artex-global",
+      "stars": 5761,
+      "createdAt": "2026-12-03T19:48:10.164Z"
+    },
+    {
+      "category": "涨星最快",
       "description": "用 Rust 编写的快速原生 WhatsApp 客户端，基于 egui 界面。",
       "growth": "本周 +422",
       "language": "Rust",

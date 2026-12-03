@@ -113,6 +113,20 @@
       "createdAt": "2026-11-29T02:46:44.280Z"
     },
     {
+      "id": "deal-276",
+      "title": "Epic 移动端免费游戏 Hidden around the World 两款：0 元领永久保留，至 12 月 11 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 4 日至 12 月 11 日。Epic Games Store 移动端（iOS/Android）免费送两款《Hidden around the World》（找茬解谜游戏），原价各约 290 日元，领取后永久保留。领取方式：在手机 Epic Games Store 应用内找到免费游戏页，0 元下单领取即可。注意：仅限 Epic 移动端领取，非 PC 端；同期 PC 端免费游戏为《奇物斋》（站内已有）。来源：hal51 免费游戏汇总 2026-12-04 更新核验（引 Epic 商店页），2026-12-04 核验。",
+      "priceNote": "",
+      "link": "https://hal51.click/game/giveaway-summary",
+      "expiresAt": "2026-12-11T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T20:46:56.540Z"
+    },
+    {
       "id": "deal-234",
       "title": "WorkBuddy DeepSeek V4.1 Flash 免费两周：客户端内不耗 credits，至 12 月 14 日",
       "platform": "WorkBuddy",
@@ -755,6 +769,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-277",
+      "title": "OpenRouter 免费模型 Flint 1.1：39.8B 开源编码模型，输入输出 $0，262K 上下文",
+      "platform": "OpenRouter",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 2 日上架，官方未注明截止日。Recursive 新开源编码模型 Flint 1.1（39.8B MoE，总参数约 39.8B、每 token 激活约 2.5B，Apache 2.0 开源权重）在 OpenRouter 上架免费版 recursive/flint-v1.1:free，输入输出均为 $0，262,144 token 上下文，支持工具调用与 JSON 输出，主打代码 Agent、多轮工具调用与修 bug、写测试。领取方式：注册 OpenRouter 免费账号建 API Key，把客户端 base_url 指到 https://openrouter.ai/api/v1，模型选 recursive/flint-v1.1:free 即可。注意：免费端点限速（未充值账号每天 50 次请求、每分钟 20 次；累计充值满 $10 可提到每天 1000 次）；免费档可能随时调整，以 OpenRouter 模型页实时状态为准。来源：OpenRouter 官方模型页，2026-12-04 核验。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T20:47:04.905Z"
+    },
+    {
+      "id": "deal-275",
+      "title": "Beautiful.ai 学生免费 1 年 Pro：.edu 邮箱验证领，价值约 $174",
+      "platform": "Beautiful.ai",
+      "category": "会员订阅",
+      "content": "活动时间：长期在架，官方未注明截止日。Beautiful.ai 教育优惠：持验证过的 .edu 学生邮箱可免费领 1 年 Pro 订阅（原价 $14.50/月按年付，约 $174/年），含无限 AI 内容生成、Smart Slide 自动排版、AI 图片/写作/翻译、自定义品牌主题、PowerPoint 导入导出等完整 Pro 功能。领取方式：进 Beautiful.ai 教育页（beautiful.ai/education），点 Claim student offer 注册并验证学生邮箱，验证通过后激活，有效期自激活日起 12 个月。注意：仅限新学生订阅用户；无 .edu 邮箱的可邮件联系官方客服用在读证明申请；1 年后恢复标准价，到期前留意续费；不要走普通 14 天试用入口（试用需绑卡，到期自动扣费）。来源：Beautiful.ai 官方教育页，2026-12-04 核验。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://www.beautiful.ai/education",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T20:46:50.135Z"
+    },
+    {
+      "id": "deal-274",
+      "title": "Nodaroo 新增免费 VPS：AMD 9950X / 2核4G/50G，IPv6 免费领",
+      "platform": "Nodaroo",
+      "category": "免费云",
+      "content": "活动时间：2026 年 12 月 3 日起，数量有限，先到先得（官方未注明截止日）。Nodaroo 新开放免费 VPS（不是之前的容器）：AMD 9950X、2 核 CPU、4GB 内存、50GB 存储。IPv6 免费；IPv4 需 2500 积分兑换。领取条件：注册免费账号（Discord 登录），在面板新建 VPS 选择免费配置。注意：如果已领过免费容器且占用了免费额度，需先删掉容器才能领 VPS；美国区 IPv6 余量紧张，部分用户只能选到阿姆斯特丹等区；面板新建后需手动启动。来源：NodeSeek 2026-12-03 帖子核验（引 free.nodaroo.com），2026-12-04 核验。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://free.nodaroo.com/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T20:46:41.295Z"
     },
     {
       "id": "deal-273",
