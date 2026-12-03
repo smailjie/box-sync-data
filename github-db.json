@@ -451,11 +451,11 @@
     {
       "category": "AI项目",
       "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
-      "growth": "本月 +26065",
+      "growth": "本月 +24957",
       "language": "JavaScript",
       "link": "https://github.com/cloudflare/security-audit-skill",
       "repo": "cloudflare/security-audit-skill",
-      "stars": 81233,
+      "stars": 81761,
       "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
@@ -591,11 +591,11 @@
     {
       "category": "AI项目",
       "description": "给 AI Agent 用的浏览器自动化命令行工具，一条命令打开页面、读取无障碍树并操作元素。",
-      "growth": "",
+      "growth": "本周 +1224",
       "language": "Rust",
       "link": "https://github.com/vercel-labs/agent-browser",
       "repo": "vercel-labs/agent-browser",
-      "stars": 53458,
+      "stars": 55226,
       "createdAt": "2026-11-23T04:49:30.647Z"
     },
     {
@@ -647,6 +647,26 @@
       "repo": "wshobson/agents",
       "stars": 43033,
       "createdAt": "2026-11-29T07:49:02.813Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "多智能体蜂群式通信平台，让多个 AI 智能体像蜂群一样协同交流。",
+      "growth": "本周 +148",
+      "language": "Rust",
+      "link": "https://github.com/block/buzz",
+      "repo": "block/buzz",
+      "stars": 37900,
+      "createdAt": "2026-12-03T07:48:18.370Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "开源 S3 兼容高性能对象存储系统，支持与 MinIO、Ceph 等平台迁移共存。",
+      "growth": "本周 +353",
+      "language": "Rust",
+      "link": "https://github.com/rustfs/rustfs",
+      "repo": "rustfs/rustfs",
+      "stars": 36855,
+      "createdAt": "2026-12-03T07:48:18.464Z"
     },
     {
       "category": "新项目",
@@ -1329,6 +1349,16 @@
       "createdAt": "2026-11-24T16:49:49.792Z"
     },
     {
+      "category": "涨星最快",
+      "description": "用 Rust 编写的 WiFi 安全审计软件，用于检测无线网络安全问题。",
+      "growth": "本周 +281",
+      "language": "Rust",
+      "link": "https://github.com/martin-olivier/airgorah",
+      "repo": "martin-olivier/airgorah",
+      "stars": 7353,
+      "createdAt": "2026-12-03T07:48:18.494Z"
+    },
+    {
       "category": "新项目",
       "description": "追踪 GTA VI 能否在 PC 上运行的实时看板，每日更新社区重编译与模拟移植进展并打分排名。",
       "growth": "",
@@ -1359,6 +1389,16 @@
       "createdAt": "2026-11-25T13:48:30.365Z"
     },
     {
+      "category": "涨星最快",
+      "description": "腾讯开源的自托管编码智能体交付工作流，可编排 CodeBuddy、Codex 与 Claude Code 并设人工审批。",
+      "growth": "本周 +695",
+      "language": "Go",
+      "link": "https://github.com/Tencent/LoopForge",
+      "repo": "Tencent/LoopForge",
+      "stars": 6210,
+      "createdAt": "2026-12-03T07:48:18.479Z"
+    },
+    {
       "category": "新项目",
       "description": "把旧安卓手机变成电脑桌面控制面板，124 个小部件、30 套模板，可看系统状态、AI 编程会话与媒体控制。",
       "growth": "",
@@ -1367,6 +1407,16 @@
       "repo": "ersinkoc/phonebox",
       "stars": 6143,
       "createdAt": "2026-11-25T07:49:49.589Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "用 Rust 编写的快速原生 WhatsApp 客户端，基于 egui 界面。",
+      "growth": "本周 +422",
+      "language": "Rust",
+      "link": "https://github.com/crmne/zapfast",
+      "repo": "crmne/zapfast",
+      "stars": 5514,
+      "createdAt": "2026-12-03T07:48:18.447Z"
     },
     {
       "category": "新项目",

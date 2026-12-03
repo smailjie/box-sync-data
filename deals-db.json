@@ -127,6 +127,20 @@
       "createdAt": "2026-12-01T08:45:14.663Z"
     },
     {
+      "id": "deal-266",
+      "title": "Steam 游戏 Ruins To Fortress：1.0 前玩一次永久免费，12 月 15 日后变 $6.99",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 15 日 1.0 版本上线前。Steam 游戏 Ruins To Fortress（2D 像素风开放世界生存建造）在 1.0 版本前免费游玩，1.0 上线后改为 $6.99 付费；1.0 前玩过的玩家永久保留免费。领取方式：在 Steam 安装并实际启动游玩一次（仅加愿望单或只进商店页不算，需 Steam 记录游玩时长），1.0 上线后仍免费。注意：须在 12 月 15 日前实际玩一次，别拖到最后一天（具体切换时间未公布）；可选的 Survivor's Pack DLC 另行付费。来源：开发者公告（tuxdb / 多家媒体 2026-12-01 至 12-03 核验），2026-12-03 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/2585860",
+      "expiresAt": "2026-12-15T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T08:45:43.501Z"
+    },
+    {
       "id": "deal-215",
       "title": "天翼 AI 开放平台：Xing4.1-Preview 10 亿 Tokens 免费领，至 12 月 15 日",
       "platform": "天翼 AI 开放平台",
@@ -209,6 +223,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-02T02:48:09.975Z"
+    },
+    {
+      "id": "deal-269",
+      "title": "星火 X2.6-4B 端侧模型限时免费：可本地跑，至 12 月 31 日",
+      "platform": "科大讯飞星火",
+      "category": "AI订阅",
+      "content": "活动时间：限时免费至北京时间 2026 年 12 月 31 日 10:00（官方模型广场接口标注「限时优惠截止：北京时间 2026-12-31 10:00:00」）。科大讯飞星火 X2.6-4B 端侧模型限时免费，可本地部署运行。领取方式：进讯飞星火 MaaS 模型广场找到 X2.6-4B 端侧模型，按页面指引免费使用。注意：免费的是端侧模型本身，与星火新用户 10 亿 Tokens 体验额度是不同活动；以模型广场页面实时状态为准。来源：赛博鸡蛋 2026-12-03 核验（引讯飞星火官方模型广场）。",
+      "priceNote": "",
+      "link": "https://maas.xfyun.cn/modelSquare",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T08:45:43.567Z"
     },
     {
       "id": "deal-264",
@@ -699,6 +727,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-270",
+      "title": "书生·端砚墨点计划：测试期每月免费领 Token",
+      "platform": "书生·端砚",
+      "category": "AI订阅",
+      "content": "活动时间：公测期免费开放，付费档位即将上线，官方未写具体截止日。书生·端砚（上海人工智能实验室）墨点计划 Token Plan 测试期每月免费发 Token，可调书生系列模型 API。领取方式：进官方 Token Plan 页注册登录领取每月免费额度。注意：官方未写每月具体 Token 数与领取截止日，以页面实时展示为准；截止时间未注明，先到先得。来源：赛博鸡蛋 2026-12-03 核验（引书生·端砚官方页）。",
+      "priceNote": "",
+      "link": "https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T08:45:43.588Z"
+    },
+    {
+      "id": "deal-268",
+      "title": "智谱 AutoClaw 新用户注册领 2 亿 Tokens，升级再领 5000 积分",
+      "platform": "智谱 AutoClaw",
+      "category": "AI订阅",
+      "content": "活动时间：官方未给活动截止日；积分发放后 7 天内有效。智谱 AutoClaw 新用户注册领 2 亿 Tokens；升级到 2.2.0 并登录再领 5000 积分（约 5000 万 Tokens）。领取方式：注册 AutoClaw 账号，升级客户端到 2.2.0 后登录领取。注意：每周登录领 1 亿 Tokens 的活动为 11 月 16 日至 11 月 22 日，已结束；积分到账后 7 天内有效，过期作废；截止时间未注明，先到先得。来源：赛博鸡蛋 2026-12-03 核验（引智谱 AutoClaw 官方博客）。",
+      "priceNote": "",
+      "link": "https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T08:45:43.551Z"
+    },
+    {
+      "id": "deal-267",
+      "title": "AMD Token Factory：共享模型 API 免费调用，不耗 credits",
+      "platform": "AMD Radeon Cloud",
+      "category": "AI订阅",
+      "content": "活动时间：官方未写截止日，以页面实时清单为准。AMD Radeon Cloud 的 Token Factory 共享模型 API 免费调用，不消耗 credits。领取方式：进官方 Token Factory 页注册登录，按接口文档调用共享模型（以 GET /v1/models 返回的实时模型清单为准）。注意：官方未写具体模型清单与额度上限，实际可用模型以接口返回为准；截止时间未注明，先到先得。来源：赛博鸡蛋 2026-12-03 核验（引 AMD 官方页）。",
+      "priceNote": "",
+      "link": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T08:45:43.536Z"
     },
     {
       "id": "deal-265",
