@@ -1,48 +1,6 @@
 {
   "deals": [
     {
-      "id": "deal-225",
-      "title": "Premium App Drops #001：23 款 App 免费兑换码，终身许可/订阅都有，至 12 月 4 日",
-      "platform": "Premium App Drops",
-      "category": "软件工具",
-      "content": "活动时间：2026 年 11 月 27 日 15:00 UTC 至 2026 年 12 月 4 日 15:00 UTC（北京时间 12 月 4 日 23:00），或兑换码提前领完为止。Premium App Drops #001：共 23 款应用（iPhone 19 款、Android 14 款，部分重合）的免费兑换码，包括终身许可（如 Encadra 原价 $6.99、Code Viewer & Text Editor 原价 $19.99、Chess Peace 原价 $8.99）与限期订阅（如 Duolla Plan Together 免费 3 个月，之后 $2.99/月自动续费，iOS 限新订阅用户）。领取方式：进官方活动页免费注册（邮箱/Apple/Google 登录，年满 16 岁），选符合设备与地区的应用领码，尽快在应用商店兑换。注意：不是 23 款全部永久免费，领前核对每款的权益类型；限期订阅可能需绑付款方式，不续要在续费前取消；同款每人每账号每设备限 1 个码。来源：薅 We Go 2026-11-27 整理（引 Premium App Drops 官方页），2026-12-01 核验。",
-      "priceNote": "",
-      "link": "https://haowego.com/offer/premium-app-drops-001-free-app-codes-november-2026/",
-      "expiresAt": "2026-12-04T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-11-30T20:47:01.420Z"
-    },
-    {
-      "id": "deal-217",
-      "title": "itch.io 免费游戏 Ba Bị：原价 $4.99，0 元领永久保留，至 12 月 4 日",
-      "platform": "itch.io",
-      "category": "免费领取",
-      "content": "活动时间：即日起至2026年12月4日。itch.io 平台游戏 Ba Bị 限时 0 元领取，原价 $4.99，领取后永久保留。领取方式：进 itch.io 游戏页面按 0 元下单领取即可。注意：以 itch.io 页面实时状态为准，截止后恢复原价。来源：OrdenTotal 免费游戏汇总（数据来自 GamerPower），2026-11-30 更新核验。",
-      "priceNote": "",
-      "link": "https://ordentotal.com/en/games/free-this-week",
-      "expiresAt": "2026-12-04T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-11-30T08:46:38.442Z"
-    },
-    {
-      "id": "deal-100",
-      "title": "Devin SWE-2 Flash 限时免费：桌面端与 CLI 内免费用到12月4日",
-      "platform": "Devin",
-      "category": "AI订阅",
-      "content": "活动至2026年12月4日 18:00 UTC。Cognition 官方文档：SWE-2 Flash 在 Devin 桌面端与 CLI 内免费使用至 12 月 4 日 18:00 UTC（此前官方博客写 11 月 30 日，文档价格表已更新为 12 月 4 日，以文档为准）。该模型基于 Thinking Machines Inkling-Small，定位自动化脚本、代码评审、小功能开发、文档更新等日常工程任务，速度约为 SWE-2 的 3 倍。领取方式：打开 devin.ai/desktop 或 devin.ai/cli 安装客户端并登录，在模型选择里切到 SWE-2 Flash 直接使用。注意：仅限 Devin Desktop 与 Devin CLI 两个入口，不能通过 API 接入，也没有公开权重；官方未公布每日次数或 Token 上限；免费版可用 Medium 档，High/Max 需付费计划；12 月 4 日后按每百万输入 $0.10、输出 $0.50 收费。来源：Devin 官方文档模型价格表（2026-11-26 复核）与 Cognition 官方博客，2026-11-28 核实。",
-      "priceNote": "",
-      "link": "https://cognition.ai/blog/swe-2-flash",
-      "expiresAt": "2026-12-04T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-11-23T20:46:11.385Z"
-    },
-    {
       "id": "deal-258",
       "title": "GOG 免费游戏 Overclocked：原价 €14.99，0 元领永久保留，至 12 月 5 日",
       "platform": "GOG",
@@ -97,6 +55,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-27T08:47:56.868Z"
+    },
+    {
+      "id": "deal-278",
+      "title": "Epic 免费游戏 MAFIA HOTEL：原价 $1.99，0 元领永久保留，至 12 月 7 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 7 日早上 6 点（英国时间）。Epic Games Store 限时 100% 折扣送社交推理游戏 MAFIA HOTEL，原价 $1.99，领取后永久保留。领取方式：登录 Epic 账号进游戏页面 0 元下单领取即可。注意：这是 10 月底免费过的返场活动，之前领过的话已在库里；游戏主打多人满员局（最多 16 人），适合和朋友一起玩。来源：NerdZap 免费游戏追踪 2026-12-03 晚更新核验，2026-12-04 复核。",
+      "priceNote": "",
+      "link": "https://nerdzap.com/news/free-games-this-week-3-december-2026/",
+      "expiresAt": "2026-12-07T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T02:45:51.332Z"
     },
     {
       "id": "deal-190",
@@ -181,6 +153,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-28T20:46:21.778Z"
+    },
+    {
+      "id": "deal-281",
+      "title": "Steam 免费 DLC：Edge of Memories 服装包，原价 $2.99，至 12 月 17 日",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 17 日。Steam 免费送游戏《Edge of Memories》Legacy Costume Pack DLC，原价 $2.99，领取后永久保留。领取方式：登录 Steam 账号进 DLC 页面 0 元领取即可（需拥有游戏本体才能使用）。注意：仅为服装 DLC，非游戏本体；以 Steam 页面实时状态为准。来源：GamerScout 免费游戏汇总 2026-12-04 核验（引 GamerPower），2026-12-04 复核。",
+      "priceNote": "",
+      "link": "https://www.gamerscout.io/giveaways",
+      "expiresAt": "2026-12-17T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T02:46:00.177Z"
     },
     {
       "id": "deal-209",
@@ -769,6 +755,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-282",
+      "title": "STOVE 免费游戏 GigaBash：原价 $24.99，0 元领永久保留",
+      "platform": "STOVE",
+      "category": "免费领取",
+      "content": "活动时间：进行中，官方未公布截止时间，先到先得。STOVE 平台免费送怪兽乱斗游戏 GigaBash，原价 $24.99，领取后永久保留。领取方式：登录 STOVE 账号进游戏页面按 0 元领取。注意：非 Steam/Epic 平台，需在 STOVE 客户端游玩；以 STOVE 页面实时状态为准。来源：NerdZap 免费游戏追踪 2026-12-03 晚更新核验（引 STOVE），2026-12-04 复核。",
+      "priceNote": "",
+      "link": "https://nerdzap.com/news/free-games-this-week-3-december-2026/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T02:46:00.218Z"
+    },
+    {
+      "id": "deal-280",
+      "title": "You.com 新用户送 $100 免费 API 额度：免绑卡，约 2 万次搜索调用",
+      "platform": "You.com",
+      "category": "AI订阅",
+      "content": "活动时间：常驻新客福利，官方未注明截止时间，先到先得。You.com 新账号注册即送 $100 免费 API 额度，免绑卡，可用于 Web Search API（$5/1000 次）、Contents API（$1/1000 页）、Research API（$12/1000 次起）；另有每天 100 次 Web Search API 免费档。领取方式：注册 You.com 新账号并验证邮箱，到 API 板块生成 Key，在 Billing 确认 $100 额度到账。注意：仅限新账号；官方未公布额度有效期，别囤着不用；个别第三方提到的再领 $100 需完善工作邮箱，未在官方页证实，不计入。来源：aicredits.tech 2026-11-21 核验 You.com 官方定价页与 FAQ，2026-12-04 复核。",
+      "priceNote": "",
+      "link": "https://aicredits.tech/deals/youcom-free-api-credits-100",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T02:45:51.404Z"
+    },
+    {
+      "id": "deal-279",
+      "title": "Runable 免费版：每天送 1,500 AI credits，免绑卡做网站/幻灯片/图片",
+      "platform": "Runable",
+      "category": "AI订阅",
+      "content": "活动时间：常驻免费档，无截止日（官方未公布截止时间，先到先得）。Runable 免费版每天送 1,500 AI credits，无需绑卡、无需订阅，可用来做网站/应用、幻灯片、图片、文档和研究，另含 Notetaker 与 Flow 工具、3000+ 插件。领取方式：进 runable.com/pricing 选 Free 免费版注册账号，当天即得 1,500 credits。注意：每日额度当天重置不累计，每月免费上限 15,000 credits；视频生成功能仅限 Pro（$20/月）及以上，不在免费版内。来源：aicredits.tech 2026-12-01 核验 Runable 官方定价页，2026-12-04 复核。",
+      "priceNote": "",
+      "link": "https://aicredits.tech/deals/runable-free-credits-1500-daily",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T02:45:51.385Z"
     },
     {
       "id": "deal-277",
@@ -2561,6 +2589,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-225",
+      "title": "Premium App Drops #001：23 款 App 免费兑换码，终身许可/订阅都有，至 12 月 4 日",
+      "platform": "Premium App Drops",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 11 月 27 日 15:00 UTC 至 2026 年 12 月 4 日 15:00 UTC（北京时间 12 月 4 日 23:00），或兑换码提前领完为止。Premium App Drops #001：共 23 款应用（iPhone 19 款、Android 14 款，部分重合）的免费兑换码，包括终身许可（如 Encadra 原价 $6.99、Code Viewer & Text Editor 原价 $19.99、Chess Peace 原价 $8.99）与限期订阅（如 Duolla Plan Together 免费 3 个月，之后 $2.99/月自动续费，iOS 限新订阅用户）。领取方式：进官方活动页免费注册（邮箱/Apple/Google 登录，年满 16 岁），选符合设备与地区的应用领码，尽快在应用商店兑换。注意：不是 23 款全部永久免费，领前核对每款的权益类型；限期订阅可能需绑付款方式，不续要在续费前取消；同款每人每账号每设备限 1 个码。来源：薅 We Go 2026-11-27 整理（引 Premium App Drops 官方页），2026-12-01 核验。",
+      "priceNote": "",
+      "link": "https://haowego.com/offer/premium-app-drops-001-free-app-codes-november-2026/",
+      "expiresAt": "2026-12-04T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-30T20:47:01.420Z"
+    },
+    {
+      "id": "deal-217",
+      "title": "itch.io 免费游戏 Ba Bị：原价 $4.99，0 元领永久保留，至 12 月 4 日",
+      "platform": "itch.io",
+      "category": "免费领取",
+      "content": "活动时间：即日起至2026年12月4日。itch.io 平台游戏 Ba Bị 限时 0 元领取，原价 $4.99，领取后永久保留。领取方式：进 itch.io 游戏页面按 0 元下单领取即可。注意：以 itch.io 页面实时状态为准，截止后恢复原价。来源：OrdenTotal 免费游戏汇总（数据来自 GamerPower），2026-11-30 更新核验。",
+      "priceNote": "",
+      "link": "https://ordentotal.com/en/games/free-this-week",
+      "expiresAt": "2026-12-04T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-30T08:46:38.442Z"
+    },
+    {
+      "id": "deal-100",
+      "title": "Devin SWE-2 Flash 限时免费：桌面端与 CLI 内免费用到12月4日",
+      "platform": "Devin",
+      "category": "AI订阅",
+      "content": "活动至2026年12月4日 18:00 UTC。Cognition 官方文档：SWE-2 Flash 在 Devin 桌面端与 CLI 内免费使用至 12 月 4 日 18:00 UTC（此前官方博客写 11 月 30 日，文档价格表已更新为 12 月 4 日，以文档为准）。该模型基于 Thinking Machines Inkling-Small，定位自动化脚本、代码评审、小功能开发、文档更新等日常工程任务，速度约为 SWE-2 的 3 倍。领取方式：打开 devin.ai/desktop 或 devin.ai/cli 安装客户端并登录，在模型选择里切到 SWE-2 Flash 直接使用。注意：仅限 Devin Desktop 与 Devin CLI 两个入口，不能通过 API 接入，也没有公开权重；官方未公布每日次数或 Token 上限；免费版可用 Medium 档，High/Max 需付费计划；12 月 4 日后按每百万输入 $0.10、输出 $0.50 收费。来源：Devin 官方文档模型价格表（2026-11-26 复核）与 Cognition 官方博客，2026-11-28 核实。",
+      "priceNote": "",
+      "link": "https://cognition.ai/blog/swe-2-flash",
+      "expiresAt": "2026-12-04T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-23T20:46:11.385Z"
     },
     {
       "id": "deal-197",

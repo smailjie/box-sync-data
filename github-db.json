@@ -141,11 +141,11 @@
     {
       "category": "AI项目",
       "description": "给编程 Agent 的开发方法论与技能框架，从头脑风暴、设计、TDD 到子代理开发，规范 Agent 的完整开发流程。",
-      "growth": "今日 +973",
+      "growth": "今日 +904",
       "language": "Shell",
       "link": "https://github.com/obra/superpowers",
       "repo": "obra/superpowers",
-      "stars": 331473,
+      "stars": 332281,
       "createdAt": "2026-11-21T14:27:48.935Z"
     },
     {
@@ -261,11 +261,11 @@
     {
       "category": "星星最多",
       "description": "让 AI Agent 更聪明的知识基础设施，一个 API 搞定搜索、抓取与 550+ 数据源访问，支持本地自托管。",
-      "growth": "今日 +839",
+      "growth": "今日 +966",
       "language": "TypeScript",
       "link": "https://github.com/firecrawl/firecrawl",
       "repo": "firecrawl/firecrawl",
-      "stars": 215476,
+      "stars": 216280,
       "createdAt": "2026-11-21T14:27:48.911Z"
     },
     {
@@ -461,21 +461,21 @@
     {
       "category": "AI项目",
       "description": "AI 调研技能，并行搜索 Reddit、X、YouTube、HN、Polymarket 等平台，按真实互动热度打分，综合成一份有依据的近 30 天简报。",
-      "growth": "今日 +693",
+      "growth": "今日 +689",
       "language": "Python",
       "link": "https://github.com/mvanhorn/last30days-skill",
       "repo": "mvanhorn/last30days-skill",
-      "stars": 79616,
+      "stars": 80256,
       "createdAt": "2026-11-21T16:50:37.284Z"
     },
     {
       "category": "最热门",
       "description": "Agent 画图技能，用一句话让 AI 生成品牌风格的编辑级图表，输出单个自包含 HTML+SVG 文件，支持 51 种图表类型，可导入 Mermaid 等格式。",
-      "growth": "今日 +809",
+      "growth": "今日 +759",
       "language": "HTML",
       "link": "https://github.com/cathrynlavery/diagram-design",
       "repo": "cathrynlavery/diagram-design",
-      "stars": 77923,
+      "stars": 78607,
       "createdAt": "2026-11-21T16:50:37.298Z"
     },
     {
@@ -689,6 +689,16 @@
       "createdAt": "2026-11-22T16:52:21.507Z"
     },
     {
+      "category": "最热门",
+      "description": "Claude Code 漏洞挖掘与外部红队技能包，含 83 个技能和 15 条命令，基于 681 份公开漏洞报告整理，覆盖 24 类漏洞。",
+      "growth": "今日 +1422",
+      "language": "Python",
+      "link": "https://github.com/elementalsouls/Claude-BugHunter",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "stars": 34505,
+      "createdAt": "2026-11-21T14:27:48.889Z"
+    },
+    {
       "category": "涨星最快",
       "description": "Meta 开源设计系统：150+ 无障碍组件、品牌级主题定制，面向人与 AI Agent 共同构建界面。",
       "growth": "本周 +1429",
@@ -717,16 +727,6 @@
       "repo": "ProjectLeonida/Leonida",
       "stars": 33290,
       "createdAt": "2026-11-23T22:50:51.537Z"
-    },
-    {
-      "category": "最热门",
-      "description": "Claude Code 漏洞挖掘与外部红队技能包，含 83 个技能和 15 条命令，基于 681 份公开漏洞报告整理，覆盖 24 类漏洞。",
-      "growth": "今日 +1595",
-      "language": "Python",
-      "link": "https://github.com/elementalsouls/Claude-BugHunter",
-      "repo": "elementalsouls/Claude-BugHunter",
-      "stars": 33224,
-      "createdAt": "2026-11-21T14:27:48.889Z"
     },
     {
       "category": "新项目",
@@ -871,11 +871,11 @@
     {
       "category": "最热门",
       "description": "全能下载器：HTTP、磁力/BT、FTP、M3U8、YouTube/B 站等一站式下载，支持 Windows/macOS/Linux/Android 四平台。",
-      "growth": "今日 +771",
+      "growth": "今日 +833",
       "language": "Python",
       "link": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "stars": 23570,
+      "stars": 24299,
       "createdAt": "2026-11-22T01:48:44.371Z"
     },
     {
@@ -909,6 +909,16 @@
       "createdAt": "2026-11-24T01:50:01.785Z"
     },
     {
+      "category": "AI项目",
+      "description": "开源 AI 视频剪辑桌面工具，贴一个链接就能把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok 等平台。",
+      "growth": "今日 +694",
+      "language": "Python",
+      "link": "https://github.com/zhouxiaoka/autoclip",
+      "repo": "zhouxiaoka/autoclip",
+      "stars": 21598,
+      "createdAt": "2026-11-21T22:48:55.366Z"
+    },
+    {
       "category": "其他",
       "description": "Linux 内核模块，解锁 GeForce 20/30/40 系显卡被限制的张量核心算力，AI 推理与训练最高提速约 2 倍。",
       "growth": "",
@@ -937,16 +947,6 @@
       "repo": "anefzaoui/misterdownloadmanager",
       "stars": 20922,
       "createdAt": "2026-11-25T04:52:02.137Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "开源 AI 视频剪辑桌面工具，贴一个链接就能把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok 等平台。",
-      "growth": "今日 +799",
-      "language": "Python",
-      "link": "https://github.com/zhouxiaoka/autoclip",
-      "repo": "zhouxiaoka/autoclip",
-      "stars": 20498,
-      "createdAt": "2026-11-21T22:48:55.366Z"
     },
     {
       "category": "新项目",
@@ -1300,6 +1300,16 @@
     },
     {
       "category": "AI项目",
+      "description": "开源 AI 视频 Agent：把任意编程 Agent 变成视频 Agent，带编辑器可手动修改成片。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/openfilm/openfilm",
+      "repo": "openfilm/openfilm",
+      "stars": 10261,
+      "createdAt": "2026-12-04T01:52:07.464Z"
+    },
+    {
+      "category": "AI项目",
       "description": "仅约 100 行代码的极简 AI 编程 Agent，只用 bash 就能修 GitHub Issue，SWE-bench Verified 得分超 74%。",
       "growth": "",
       "language": "Python",
@@ -1317,6 +1327,16 @@
       "repo": "wangzan101/Mika",
       "stars": 10132,
       "createdAt": "2026-11-27T19:55:25.316Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "面向团队及其 Agent 的 AI 原生引擎，多框架、多 Agent、可自托管。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/mdiri-ai/SoduWork",
+      "repo": "mdiri-ai/SoduWork",
+      "stars": 9826,
+      "createdAt": "2026-12-04T01:52:07.373Z"
     },
     {
       "category": "AI项目",
@@ -1339,6 +1359,16 @@
       "createdAt": "2026-11-21T22:48:55.339Z"
     },
     {
+      "category": "AI项目",
+      "description": "Z.ai 出品的编程 Agent 工作台，提供桌面应用、浏览器界面与终端 Agent。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/zai-org/ZCode",
+      "repo": "zai-org/ZCode",
+      "stars": 9051,
+      "createdAt": "2026-12-04T01:52:07.422Z"
+    },
+    {
       "category": "新项目",
       "description": "iOS 27.x 的 MobileGestalt 编辑器，可改地区码、设备能力预设，支持备份与还原。",
       "growth": "",
@@ -1357,6 +1387,26 @@
       "repo": "xcl-dev/xcl",
       "stars": 8767,
       "createdAt": "2026-11-24T16:49:49.792Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "让 Agent 构建和驱动新一代界面的行为库，覆盖 React、Vue 等多框架。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/vercel-labs/ui",
+      "repo": "vercel-labs/ui",
+      "stars": 8503,
+      "createdAt": "2026-12-04T01:52:07.436Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "给 Claude 等 AI Agent 的 Logo 设计技能，含设计原则、SVG 制作与 1400+ Logo 参考库。",
+      "growth": "",
+      "language": "HTML",
+      "link": "https://github.com/kaankiziltug/logo-design-skill",
+      "repo": "kaankiziltug/logo-design-skill",
+      "stars": 8464,
+      "createdAt": "2026-12-04T01:52:07.451Z"
     },
     {
       "category": "涨星最快",
