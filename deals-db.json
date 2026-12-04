@@ -15,6 +15,20 @@
       "createdAt": "2026-12-02T20:47:24.130Z"
     },
     {
+      "id": "deal-290",
+      "title": "IndieGala 免费游戏 Die Young：开放世界跑酷冒险，DRM-Free 永久保留，至 12 月 6 日",
+      "platform": "IndieGala",
+      "category": "免费领取",
+      "content": "活动时间：即日起至本周日（2026 年 12 月 6 日，IndieGala 官方免费页原文「until this Sunday」）。IndieGala 15 周年庆：开放世界第一人称动作冒险游戏 Die Young 免费领，DRM-Free，入库后永久保留，可离线安装游玩。领取方式：登录免费 IndieGala 账号，进免费页点 Add to Library 即可。注意：游戏含成熟内容（裸露、暴力血腥）；文件较大，官方建议用 GalaClient 下载；同期序章 Die Young: Prologue 也免费。Steam 标价 1200 日元。来源：IndieGala 官方免费页（freebies.indiegala.com/die-young）与 hal51 免费游戏汇总 2026-12-04 更新核验，2026-12-04 核验。",
+      "priceNote": "",
+      "link": "https://freebies.indiegala.com/die-young",
+      "expiresAt": "2026-12-06T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T14:51:22.330Z"
+    },
+    {
       "id": "deal-232",
       "title": "itch.io 免费游戏 Lonely in the Winter：原价 $2.99，0 元领永久保留，至 12 月 6 日",
       "platform": "itch.io",
@@ -211,6 +225,20 @@
       "createdAt": "2026-12-01T14:45:31.451Z"
     },
     {
+      "id": "deal-291",
+      "title": "Steam 免费 DLC：战舰世界入门包石见号，IV 级金币战舰 0 元领，至 12 月 25 日",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 25 日（Steam 官方公告原文「free to claim at a 100% discount until 25 December」）。《战舰世界》Steam 假日活动：入门包：石见号（Starter Pack: Ishizuchi）100% 折扣免费领，含 IV 级金币战舰石见号、港口船位、6 技能点舰长及配套加成道具，领取后永久保留。领取方式：登录 Steam 账号进 DLC 页面 0 元领取即可（需拥有免费本体游戏《战舰世界》）。注意：同期登录游戏还可领 IX 级自选战舰等假日奖励，以 Steam 页面实时状态为准。来源：Steam 官方公告「Holiday Gifts Are Waiting in Port!」（2026-12-03）与 hal51 免费游戏汇总 2026-12-04 更新核验，2026-12-04 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/",
+      "expiresAt": "2026-12-25T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T14:51:38.979Z"
+    },
+    {
       "id": "deal-85",
       "title": "邮储借记卡支付宝还信用卡：单笔满 1500 元减 5 元，每月 1 次，至 12 月 25 日",
       "platform": "中国邮政储蓄银行 / 支付宝",
@@ -237,6 +265,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-02T02:48:09.975Z"
+    },
+    {
+      "id": "deal-292",
+      "title": "ScaleDown：5 款任务模型 12 月免费调用 + 新用户 50M Tokens，免绑卡",
+      "platform": "ScaleDown",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 1 日至 12 月 31 日（官方文档称 12 月内免费；官方未写精确截止时刻，按 12 月结束理解）。ScaleDown 5 款约束解码模型（分类 Classify、抽取 Extract、工具调用 Toolcall、摘要 Summarize、压缩 Compress）12 月内免费调用，共用一个 REST API（api.scaledown.ai），1M 上下文；新用户另送 50M Tokens 起步，免绑卡。领取方式：官网注册账号，在控制台创建 API Key 即可；只用工具调用可直接走 OpenRouter 的 scaledown/toolcall:free（$0）。注意：这是任务型小模型（只做分类/抽取/工具调用等），不是聊天模型；免费期后按 $0.05/百万 Tokens 计费，需绑卡；官方首页目前只列 4 款模型，Toolcall 见于官方文档与 OpenRouter，以控制台实际为准。来源：ScaleDown 官网（scaledown.ai）与官方文档，Deal Hunter 2026-12-02 核验，2026-12-04 复核。",
+      "priceNote": "",
+      "link": "https://scaledown.ai",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T14:52:54.469Z"
     },
     {
       "id": "deal-286",
@@ -811,6 +853,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-289",
+      "title": "Vyce Cloud 免费 VPS：1核2G 完整 Root，免绑卡，需 GitHub 老号",
+      "platform": "Vyce Cloud",
+      "category": "免费云",
+      "content": "活动时间：长期免费套餐（官方未写结束日）。Vps-Mini 免费 Linux VPS：1 核 CPU、2GB 内存、6GB 硬盘，完整 Root 权限（SSH + 网页终端），公网 IPv6，20 个开放端口。领取方式：用注册超过 30 天的 GitHub 账号登录官网，选择 Vps-Mini 免费套餐创建实例即可，免绑卡。注意：需手动续期，忘记续期服务器会停机，连续停机 3 天服务器和数据将被删除；免费名额有限先到先得，2026-12-04 官网显示欧洲、亚洲机房均已满员（Full），需不定期查看库存；无独立公网 IPv4。来源：Vyce Cloud 官网（vyce.cloud）2026-12-04 核验。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://vyce.cloud",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T14:51:06.170Z"
+    },
+    {
+      "id": "deal-288",
+      "title": "100milionseek：每天免费 1 亿 DeepSeek V4.1 Flash Token，免绑卡",
+      "platform": "100milionseek",
+      "category": "AI订阅",
+      "content": "活动时间：长期免费（官方未写结束日）。每账号每天免费 1 亿 DeepSeek V4.1 Flash Token（模型 deepseek-v4.1-flash-free），输入输出合计扣减，每日北京时间 08:00 重置，最多 5 个并发请求，全速不限速。领取方式：用可收信的邮箱在官网注册并完成人机验证即可领 Key，免绑卡；每人只允许一个账号。注意：免费档有注册名额，每小时放 200 个注册位，先到先得（2026-12-04 核验时显示剩 77 位）；这是第三方 Token 服务（非 DeepSeek 官方），以官网页面实时状态为准。来源：TokenMost 2026-12-04 核验（引 100milionseek 官网注册页），2026-12-04 核验。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://100milionseek.top/signup",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T14:50:56.239Z"
     },
     {
       "id": "deal-283",

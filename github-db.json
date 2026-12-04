@@ -120,6 +120,16 @@
     },
     {
       "category": "星星最多",
+      "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
+      "growth": "今日 +743",
+      "language": "Shell",
+      "link": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock/skills",
+      "stars": 339037,
+      "createdAt": "2026-11-22T22:48:52.842Z"
+    },
+    {
+      "category": "星星最多",
       "description": "Python 框架、库与工具的精选清单，按用途分类，帮你快速找到合适的 Python 工具。",
       "growth": "",
       "language": "Python",
@@ -127,16 +137,6 @@
       "repo": "vinta/awesome-python",
       "stars": 336477,
       "createdAt": "2026-11-22T22:48:52.955Z"
-    },
-    {
-      "category": "星星最多",
-      "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
-      "growth": "",
-      "language": "Shell",
-      "link": "https://github.com/mattpocock/skills",
-      "repo": "mattpocock/skills",
-      "stars": 336091,
-      "createdAt": "2026-11-22T22:48:52.842Z"
     },
     {
       "category": "AI项目",
@@ -380,6 +380,16 @@
     },
     {
       "category": "AI项目",
+      "description": "面向金融研究的开源多智能体框架，多个 AI Agent 协作做交易研究与分析。",
+      "growth": "今日 +212",
+      "language": "TypeScript",
+      "link": "https://github.com/TauricResearch/TradingAgents",
+      "repo": "TauricResearch/TradingAgents",
+      "stars": 124787,
+      "createdAt": "2026-12-04T13:48:23.690Z"
+    },
+    {
+      "category": "AI项目",
       "description": "给编程 Agent 的跨会话持久记忆：自动记录会话中的工作内容并压缩成笔记，下次会话自动注入相关上下文，支持十余种编程助手。",
       "growth": "",
       "language": "",
@@ -417,6 +427,16 @@
       "repo": "Ebony-Vinyl/dsh-our-free-model",
       "stars": 91996,
       "createdAt": "2026-11-22T13:51:26.427Z"
+    },
+    {
+      "category": "最热门",
+      "description": "比特币核心客户端的官方源码仓库，比特币网络的参考实现。",
+      "growth": "今日 +47",
+      "language": "C++",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "repo": "bitcoin/bitcoin",
+      "stars": 90894,
+      "createdAt": "2026-12-04T13:48:23.629Z"
     },
     {
       "category": "AI项目",
@@ -541,11 +561,11 @@
     {
       "category": "AI项目",
       "description": "让编程 Agent 通过 MCP 控制和检查真实 Chrome 浏览器，做调试、性能分析与自动化。",
-      "growth": "本周 +922",
+      "growth": "今日 +156",
       "language": "TypeScript",
       "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "stars": 60217,
+      "stars": 60468,
       "createdAt": "2026-11-21T19:48:26.891Z"
     },
     {
@@ -759,6 +779,16 @@
       "createdAt": "2026-11-24T04:49:17.626Z"
     },
     {
+      "category": "最热门",
+      "description": "开源的密钥、证书与 AI Agent 安全管理平台，集中管控敏感凭据。",
+      "growth": "今日 +102",
+      "language": "TypeScript",
+      "link": "https://github.com/Infisical/infisical",
+      "repo": "Infisical/infisical",
+      "stars": 31128,
+      "createdAt": "2026-12-04T13:48:23.727Z"
+    },
+    {
       "category": "AI项目",
       "description": "通义开源的终端 AI 编程 Agent，支持多模型、多协议，可在终端、编辑器、桌面与聊天软件中使用。",
       "growth": "",
@@ -919,6 +949,16 @@
       "createdAt": "2026-11-21T22:48:55.366Z"
     },
     {
+      "category": "最热门",
+      "description": "Cursor 官方插件规范与插件合集，覆盖开发工具、生产力与 Gmail、Slack 等数十个 SaaS 集成。",
+      "growth": "今日 +279",
+      "language": "TypeScript",
+      "link": "https://github.com/cursor/plugins",
+      "repo": "cursor/plugins",
+      "stars": 21530,
+      "createdAt": "2026-11-21T19:48:26.833Z"
+    },
+    {
       "category": "其他",
       "description": "Linux 内核模块，解锁 GeForce 20/30/40 系显卡被限制的张量核心算力，AI 推理与训练最高提速约 2 倍。",
       "growth": "",
@@ -929,16 +969,6 @@
       "createdAt": "2026-11-24T01:50:01.851Z"
     },
     {
-      "category": "最热门",
-      "description": "Cursor 官方插件规范与插件合集，覆盖开发工具、生产力与 Gmail、Slack 等数十个 SaaS 集成。",
-      "growth": "今日 +232",
-      "language": "TypeScript",
-      "link": "https://github.com/cursor/plugins",
-      "repo": "cursor/plugins",
-      "stars": 21114,
-      "createdAt": "2026-11-21T19:48:26.833Z"
-    },
-    {
       "category": "新项目",
       "description": "开源免费下载管理器，纯 Rust 从零编写，支持 Windows/Mac/Linux，集下载加速、BT 磁力与视频下载于一体。",
       "growth": "",
@@ -947,6 +977,16 @@
       "repo": "anefzaoui/misterdownloadmanager",
       "stars": 20922,
       "createdAt": "2026-11-25T04:52:02.137Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "本地优先的 AI 办公助手桌面应用，可调研、写文档、审代码，附带 Agent 开发套件。",
+      "growth": "今日 +291",
+      "language": "Python",
+      "link": "https://github.com/andrewyng/openworker",
+      "repo": "andrewyng/openworker",
+      "stars": 20211,
+      "createdAt": "2026-12-04T13:48:23.758Z"
     },
     {
       "category": "新项目",
@@ -1017,6 +1057,16 @@
       "repo": "Tracer-Cloud/opensre",
       "stars": 17624,
       "createdAt": "2026-11-22T01:48:44.418Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
+      "growth": "今日 +222",
+      "language": "TypeScript",
+      "link": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev/openui",
+      "stars": 16797,
+      "createdAt": "2026-12-04T13:48:23.709Z"
     },
     {
       "category": "新项目",
