@@ -45,7 +45,7 @@
       "language": "TypeScript",
       "link": "https://github.com/morluto/rea",
       "repo": "morluto/rea",
-      "stars": 483804,
+      "stars": 488865,
       "createdAt": "2026-11-22T04:48:52.186Z"
     },
     {
@@ -439,6 +439,16 @@
       "createdAt": "2026-11-22T13:51:26.389Z"
     },
     {
+      "category": "AI项目",
+      "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
+      "growth": "本月 +24416",
+      "language": "JavaScript",
+      "link": "https://github.com/cloudflare/security-audit-skill",
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 82149,
+      "createdAt": "2026-11-23T04:49:30.552Z"
+    },
+    {
       "category": "最热门",
       "description": "开源下一代知识库，把 Notion 式文档与 Miro 式白板融为一体，隐私优先、本地优先，支持自托管与 AI 助手。",
       "growth": "今日 +463",
@@ -447,16 +457,6 @@
       "repo": "toeverything/AFFiNE",
       "stars": 81770,
       "createdAt": "2026-11-21T22:48:55.285Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
-      "growth": "本月 +24957",
-      "language": "JavaScript",
-      "link": "https://github.com/cloudflare/security-audit-skill",
-      "repo": "cloudflare/security-audit-skill",
-      "stars": 81761,
-      "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
       "category": "AI项目",
@@ -591,11 +591,11 @@
     {
       "category": "AI项目",
       "description": "给 AI Agent 用的浏览器自动化命令行工具，一条命令打开页面、读取无障碍树并操作元素。",
-      "growth": "本周 +1224",
+      "growth": "本周 +1226",
       "language": "Rust",
       "link": "https://github.com/vercel-labs/agent-browser",
       "repo": "vercel-labs/agent-browser",
-      "stars": 55226,
+      "stars": 55400,
       "createdAt": "2026-11-23T04:49:30.647Z"
     },
     {
@@ -651,21 +651,21 @@
     {
       "category": "涨星最快",
       "description": "多智能体蜂群式通信平台，让多个 AI 智能体像蜂群一样协同交流。",
-      "growth": "本周 +148",
+      "growth": "本周 +150",
       "language": "Rust",
       "link": "https://github.com/block/buzz",
       "repo": "block/buzz",
-      "stars": 37900,
+      "stars": 37911,
       "createdAt": "2026-12-03T07:48:18.370Z"
     },
     {
       "category": "涨星最快",
       "description": "开源 S3 兼容高性能对象存储系统，支持与 MinIO、Ceph 等平台迁移共存。",
-      "growth": "本周 +353",
+      "growth": "本周 +356",
       "language": "Rust",
       "link": "https://github.com/rustfs/rustfs",
       "repo": "rustfs/rustfs",
-      "stars": 36855,
+      "stars": 36896,
       "createdAt": "2026-12-03T07:48:18.464Z"
     },
     {
@@ -1411,11 +1411,11 @@
     {
       "category": "涨星最快",
       "description": "用 Rust 编写的 WiFi 安全审计软件，用于检测无线网络安全问题。",
-      "growth": "本周 +281",
+      "growth": "本周 +294",
       "language": "Rust",
       "link": "https://github.com/martin-olivier/airgorah",
       "repo": "martin-olivier/airgorah",
-      "stars": 7353,
+      "stars": 7380,
       "createdAt": "2026-12-03T07:48:18.494Z"
     },
     {
@@ -1491,11 +1491,11 @@
     {
       "category": "涨星最快",
       "description": "用 Rust 编写的快速原生 WhatsApp 客户端，基于 egui 界面。",
-      "growth": "本周 +422",
+      "growth": "本周 +441",
       "language": "Rust",
       "link": "https://github.com/crmne/zapfast",
       "repo": "crmne/zapfast",
-      "stars": 5514,
+      "stars": 5560,
       "createdAt": "2026-12-03T07:48:18.447Z"
     },
     {
@@ -1609,6 +1609,16 @@
       "createdAt": "2026-12-02T19:48:32.181Z"
     },
     {
+      "category": "涨星最快",
+      "description": "原生于对象存储的图数据库，支持分支与类型化本体，为 AI Agent 提供可版本化的共享上下文图谱。",
+      "growth": "本周 +119",
+      "language": "Rust",
+      "link": "https://github.com/ModernRelay/omnigraph",
+      "repo": "ModernRelay/omnigraph",
+      "stars": 3414,
+      "createdAt": "2026-12-04T07:48:59.615Z"
+    },
+    {
       "category": "新项目",
       "description": "VIctory 的开发中分支，让 Xbox Series 游戏在 Windows 上原生运行，现基于 VIctory-NVIDIA 并默认开启光线追踪。",
       "growth": "",
@@ -1657,6 +1667,16 @@
       "repo": "pookjw/HermesEnabler",
       "stars": 2760,
       "createdAt": "2026-11-22T04:48:52.216Z"
+    },
+    {
+      "category": "新项目",
+      "description": "用纯 Rust 编写的轻量原生 Discord 桌面客户端，零 Electron，启动快、资源占用低。",
+      "growth": "本周 +238",
+      "language": "Rust",
+      "link": "https://github.com/ViceVerse-cz/Serein",
+      "repo": "ViceVerse-cz/Serein",
+      "stars": 2060,
+      "createdAt": "2026-12-04T07:48:59.662Z"
     },
     {
       "category": "新项目",

@@ -57,6 +57,20 @@
       "createdAt": "2026-11-27T08:47:56.868Z"
     },
     {
+      "id": "deal-287",
+      "title": "Steam 免费游戏 Agent of Strange: Arrival：暗黑 RPG 序章免费玩，12 月 7 日下架",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 7 日（下架日）。Sever 工作室（《The Life and Suffering of Sir Brante》团队）新作《Agent of Strange》的免费独立序章，完整第一章内容，约 2 小时流程，黑暗奇幻 RPG，20 世纪初神秘城市 Brocken 背景。领取方式：登录 Steam 账号进商店页面免费入库即可。注意：序章本身免费游玩；12 月 7 日后从商店下架，入库后仍可下载游玩；以 Steam 页面实时状态为准。来源：Steam 商店页（app 4424740）与 hal51 免费游戏汇总 2026-12-04 更新核验，2026-12-04 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/4424740/Agent_of_Strange_Arrival/",
+      "expiresAt": "2026-12-07T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T08:46:51.169Z"
+    },
+    {
       "id": "deal-278",
       "title": "Epic 免费游戏 MAFIA HOTEL：原价 $1.99，0 元领永久保留，至 12 月 7 日",
       "platform": "Epic Games Store",
@@ -223,6 +237,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-02T02:48:09.975Z"
+    },
+    {
+      "id": "deal-286",
+      "title": "STOVE 免费游戏 Don't Touch Mine：原价 785 日元，0 元领永久保留，至 12 月 31 日",
+      "platform": "STOVE",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日。STOVE 平台免费送游戏《Don't Touch Mine》，原价 785 日元，领取后永久保留。领取方式：登录 STOVE 账号进游戏页面 0 元领取即可。注意：需 STOVE 平台账号；以 STOVE 页面实时状态为准。来源：hal51 免费游戏汇总 2026-12-04 更新核验，2026-12-04 核验。",
+      "priceNote": "",
+      "link": "https://hal51.click/game/giveaway-summary",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T08:46:51.152Z"
+    },
+    {
+      "id": "deal-285",
+      "title": "Steam 免费游戏 uVolley：免费排球游戏，年底下架，入库永久保留",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日。免费排球游戏 uVolley（PC/VR，2020 年上线）发行商 IElectric 于 10 月 18 日宣布年底从 Steam 下架。领取方式：登录 Steam 账号进商店页面免费入库即可。注意：下架前入库可永久保留，之后仍可下载游玩；官方服务器已关闭，在线功能需自行架设服务器（游戏内置自定义服务器功能）；以 Steam 页面实时状态为准。来源：hal51 免费游戏汇总 2026-12-04 更新与 Delisted Games 报道核验，2026-12-04 核验。",
+      "priceNote": "",
+      "link": "https://hal51.click/game/giveaway-summary",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T08:46:51.127Z"
+    },
+    {
+      "id": "deal-284",
+      "title": "Steam 免费游戏 Pearls of Atlantis: The Cove：千关三消免费领，年底下架",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日。Legacy Games 宣布 2027 年起全线游戏从 Steam 下架，旗下免费三消游戏《Pearls of Atlantis: The Cove》（1000+ 关卡，物理弹珠三消）现可免费入库。领取方式：登录 Steam 账号进商店页面免费入库即可。注意：下架前入库可永久保留，之后仍可下载游玩；免费版含广告/内购，另有付费 Premium Edition（$11.99，无广告内购）；以 Steam 页面实时状态为准。来源：Steam 商店页（app 2678160）与 hal51 免费游戏汇总 2026-12-04 更新核验，2026-12-04 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/2678160/Pearls_of_Atlantis_The_Cove/",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T08:46:51.080Z"
     },
     {
       "id": "deal-272",
@@ -755,6 +811,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-283",
+      "title": "Proton Pass 免费企业版 Basic：3-10 人团队永久 $0，共享保险库+2FA",
+      "platform": "Proton",
+      "category": "软件工具",
+      "content": "活动时间：官方页面称 Free forever（永久免费），无截止时间。Proton Pass 团队版 Basic 免费档：3-10 人团队，US$0/月，含 1 个共享保险库、无限登录项/笔记/卡片、内置 2FA、Passkey、每人 10 个 hide-my-email 别名。领取方式：进 Proton 官方免费企业版页面注册（用 Gmail/Outlook 等非 Proton 邮箱），填团队信息后按指引开通；注册后面板会先显示 Pass Professional 免费试用，须点“No thanks, opt out of the trial”取消试用，核对订阅为 Pass Basic、US$0/月再确认。注意：全程不用绑卡；千万别选 Professional（有人选错出了 1796 美元/年账单）；免费版不含 CLI 访问权限；截止时间未注明，先到先得。来源：Proton 官方免费企业版页面，2026-12-04 核验；LINUX DO 2026-12-03 实测帖多人成功。",
+      "priceNote": "",
+      "link": "https://proton.me/business/pass/free-password-manager",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T08:46:51.023Z"
     },
     {
       "id": "deal-282",
