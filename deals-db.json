@@ -785,6 +785,20 @@
       "createdAt": "2026-12-05T02:47:13.080Z"
     },
     {
+      "id": "deal-330",
+      "title": "CLIP STUDIO PAINT EX 再次免费体验：过期用户也能免费用全部功能，至 2027 年 1 月 6 日",
+      "platform": "CLIP STUDIO",
+      "category": "软件工具",
+      "content": "活动时间：即日起至 2027 年 1 月 6 日（周三）。CLIP STUDIO PAINT 官方活动：即使之前用过 30 天免费体验且已过期，也可再次免费体验最新版（Ver.5.2，2026 年 12 月更新版）CLIP STUDIO PAINT EX 全部功能。领取方式：将 CLIP STUDIO PAINT 更新至最新版并启动即可使用；如已卸载，重新安装最新版。注意：已购买产品或订阅套餐的用户（含已解约）不适用；首次使用的用户点击官方页免费体验入口，最长可免费使用 6 个月；适用设备 Windows / macOS / iPad / Android 平板任选一台。来源：CLIP STUDIO 官网公告，2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://www.clipstudio.net/sc/news/202612/01_01",
+      "expiresAt": "2027-01-06T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T20:45:35.157Z"
+    },
+    {
       "id": "deal-191",
       "title": "Epic 12 月免费四款：Ghostrunner 2、LISA、恶魔城合集、纪念碑谷，0 元领至 1 月 7 日",
       "platform": "Epic Games Store",
@@ -951,6 +965,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-334",
+      "title": "Steam 免费游戏 Townlet：删文件长出像素村庄，任务栏上的小镇",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：长期免费，无截止时间（2026-12-07 核验）。Steam 免费像素小游戏《Townlet》，2026 年 11 月 5 日上线，一座迷你中世纪村庄住在 Windows 任务栏上方，删掉的文件会从天而降，村民搬去广场变成新建筑、发现与节日；村庄只在显示桌面时出现，不抢焦点，从一处篝火慢慢长成带城墙的城镇。领取方式：登录 Steam 账号进商店页点击开始游玩即可入库。注意：仅支持 Windows；游戏本身免费，支持者包等 DLC 另行付费；截止时间未注明，先到先得。来源：Steam 商店页（app 5465230，SteamDB 核验 IsFreeApp）与 GPN Central 2026-12-01 免费游戏汇总，2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/5465230/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T20:46:03.007Z"
+    },
+    {
+      "id": "deal-333",
+      "title": "Steam 免费游戏 Beyond DAWN：老派剧情 JRPG 第一章，100% 免费",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：长期免费，无截止时间（2026-12-07 核验）。Steam 免费老派 JRPG《Beyond DAWN》，创作者 Marcus Allard 与 Fredrik Öberg 的剧情向作品，玩家扮演 D.A.W.N 公司侦察队学员 Chance，在能源枯竭的反乌托邦世界中抉择站队；第一章已出最终版 1.5.1，支持 Windows 与 macOS。领取方式：登录 Steam 账号进商店页点击开始游玩即可入库。注意：开发者声明游戏 100% 免费，Patreon 赞助为可选项；截止时间未注明，先到先得。来源：Steam 商店页（app 1295490）与 GPN Central 2026-12-01 免费游戏汇总，2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/1295490/Beyond_DAWN/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T20:45:54.434Z"
+    },
+    {
+      "id": "deal-332",
+      "title": "Steam 免费游戏 HELLBENT：双拳套动作 RPG 闯关，永久免费玩",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：长期免费，无截止时间（2026-12-07 核验）。Steam 免费第三人称动作 RPG《HELLBENT》，2026 年 10 月 18 日上线，双手各戴一只拳套闯关，宝石镶嵌合成构筑，死后重开。领取方式：登录 Steam 账号进商店页点击开始游玩即可入库。注意：仍在开发中，商店页提示有 Bug 与粗糙之处；永久免费，内购另计；截止时间未注明，先到先得。来源：Steam 商店页（app 4694770，Steam 搜索页显示 Free）与 GPN Central 2026-12-01 免费游戏汇总，2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/4694770/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T20:45:48.305Z"
+    },
+    {
+      "id": "deal-331",
+      "title": "Steam 免费游戏 Kingslayers：回合制战术 Roguelite，永久免费玩",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：长期免费，无截止时间（2026-12-07 核验）。Steam 免费回合制战术 Roguelite《Kingslayers》，2026 年 11 月 9 日抢先体验上线，10 个职业组队、选一人为王，单人可钻研构筑，也可双人对战。领取方式：登录 Steam 账号进商店页点击开始游玩即可入库。注意：开发者声明将永久免费游玩，内购为盈利方式；抢先体验阶段预计持续约 2 个月，后续有更新与平衡调整；截止时间未注明，先到先得。来源：Steam 商店页（app 1742040，SteamDB 核验 IsFreeApp）与 GPN Central 2026-12-01 免费游戏汇总，2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/1742040/Kingslayers",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T20:45:42.349Z"
     },
     {
       "id": "deal-328",

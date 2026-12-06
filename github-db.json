@@ -489,6 +489,16 @@
       "createdAt": "2026-11-23T13:48:56.609Z"
     },
     {
+      "category": "AI项目",
+      "description": "让 AI Agent 在单块 GPU 上自动做 nanochat 训练研究，通宵反复实验、改进模型。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/karpathy/autoresearch",
+      "repo": "karpathy/autoresearch",
+      "stars": 101500,
+      "createdAt": "2026-12-06T19:50:31.442Z"
+    },
+    {
       "category": "新项目",
       "description": "在 dsh 里装上这个插件即可免费不限量使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型，无需登录、注册或填 API Key。",
       "growth": "",
@@ -627,6 +637,16 @@
       "repo": "pingdotgg/t3code",
       "stars": 72795,
       "createdAt": "2026-11-23T07:49:26.229Z"
+    },
+    {
+      "category": "最热门",
+      "description": "真正独立的网页浏览器，自研基于 Web 标准的渲染引擎，目前处于 alpha 阶段。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/LadybirdBrowser/ladybird",
+      "repo": "LadybirdBrowser/ladybird",
+      "stars": 70739,
+      "createdAt": "2026-12-06T19:50:31.459Z"
     },
     {
       "category": "最热门",
@@ -777,6 +797,16 @@
       "repo": "wshobson/agents",
       "stars": 43033,
       "createdAt": "2026-11-29T07:49:02.813Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "500 多个 AI Agent 项目与行业用例合集，覆盖 LangGraph、CrewAI 等主流框架并附可运行代码。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+      "repo": "ashishpatel26/500-AI-Agents-Projects",
+      "stars": 41119,
+      "createdAt": "2026-12-06T19:50:31.490Z"
     },
     {
       "category": "新项目",
@@ -1619,6 +1649,16 @@
       "createdAt": "2026-12-04T01:52:07.451Z"
     },
     {
+      "category": "AI项目",
+      "description": "在 Apple 芯片 Mac 上用 MLX 运行、微调大语言模型的 Python 库，支持量化和 Hugging Face 模型。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/ml-explore/mlx-lm",
+      "repo": "ml-explore/mlx-lm",
+      "stars": 7864,
+      "createdAt": "2026-12-06T19:50:31.504Z"
+    },
+    {
       "category": "涨星最快",
       "description": "用 Rust 编写的 WiFi 安全审计软件，用于检测无线网络安全问题。",
       "growth": "本周 +294",
@@ -1639,6 +1679,16 @@
       "createdAt": "2026-12-05T01:48:54.937Z"
     },
     {
+      "category": "AI项目",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
+      "growth": "今日 +2810",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 7076,
+      "createdAt": "2026-12-06T13:48:18.640Z"
+    },
+    {
       "category": "新项目",
       "description": "追踪 GTA VI 能否在 PC 上运行的实时看板，每日更新社区重编译与模拟移植进展并打分排名。",
       "growth": "",
@@ -1647,16 +1697,6 @@
       "repo": "4lwayz/portwatch-vi",
       "stars": 6899,
       "createdAt": "2026-11-28T07:49:42.420Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
-      "growth": "今日 +2810",
-      "language": "Python",
-      "link": "https://github.com/RinDig/icm-architect",
-      "repo": "RinDig/icm-architect",
-      "stars": 6724,
-      "createdAt": "2026-12-06T13:48:18.640Z"
     },
     {
       "category": "新项目",
@@ -1747,6 +1787,16 @@
       "repo": "FlashML-org/FreeVideo",
       "stars": 5273,
       "createdAt": "2026-11-29T07:49:06.872Z"
+    },
+    {
+      "category": "最热门",
+      "description": "基于 Selkies 的 Linux 网页版微信/QQ，支持 AI Agent Skills 操作微信，支持本地中文输入法。",
+      "growth": "今日 +54",
+      "language": "Python",
+      "link": "https://github.com/nickrunning/wechat-selkies",
+      "repo": "nickrunning/wechat-selkies",
+      "stars": 4946,
+      "createdAt": "2026-12-06T19:50:31.405Z"
     },
     {
       "category": "新项目",
