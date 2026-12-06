@@ -253,6 +253,20 @@
       "createdAt": "2026-12-02T02:48:09.975Z"
     },
     {
+      "id": "deal-324",
+      "title": "Steam 免费 DLC：3on3 FreeStyle 十周年纪念包，球衣球鞋套装，至 12 月 30 日",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 30 日（商店页原文“redeem until 12/29 23:59 PST”，即北京时间 12 月 30 日 15:59）。3on3 FreeStyle 十周年纪念礼包：含十周年球衣、护臂、球鞋。领取方式：登录 Steam 账号进 DLC 页面免费领取即可。注意：需拥有免费本体游戏 3on3 FreeStyle: Rebound 才能使用；以 Steam 页面实时状态为准。来源：Steam 商店页（app 5665770）与 hal51 免费游戏汇总 2026-12-06 更新核验，2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/5665770/3on3_FreeStyle_10th_Anniversary_Memory_Pack/",
+      "expiresAt": "2026-12-30T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
       "id": "deal-292",
       "title": "ScaleDown：5 款任务模型 12 月免费调用 + 新用户 50M Tokens，免绑卡",
       "platform": "ScaleDown",
@@ -475,6 +489,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-30T08:46:38.430Z"
+    },
+    {
+      "id": "deal-204",
+      "title": "农行借记卡省钱月卡：0.1 元起购 5 元微信/支付宝立减金，至 12 月 31 日",
+      "platform": "农业银行",
+      "category": "银行活动",
+      "content": "活动时间：即日起至2026年12月31日（12月续期，线报酷 2026-12-04 整理）。农行借记卡用户每日 0 点参与抽奖，0.1 元起购买 5 元微信立减金或 5 元支付宝立减金，微信与支付宝每月各限 1 次。领取方式：农行 APP 或活动细则二维码进入省钱月卡活动页，每日 0 点参与。注意：需抽中购买资格，名额有限，先到先得；具体以活动页实际展示为准。来源：线报酷 2026-12-04 整理，2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://new.xianbao.fun/xinzuanba/7651429.html",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-29T20:45:55.520Z"
     },
     {
       "id": "deal-187",
@@ -895,6 +923,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-323",
+      "title": "Steam 免费游戏 SoundKilla：声音对战多人模式，抢先体验期免费",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。Steam 抢先体验游戏 SoundKilla 目前免费，主打 RUN DI PLACE 声音对战多人模式；开发者在商店页写明抢先体验期免费，正式版将随内容增加而定价。领取方式：登录 Steam 账号进商店页免费入库即可。注意：抢先体验版暂无自定义与多人服务器，单人剧情模式尚未加入；hal51 免费游戏汇总 2026-12-06 更新标注 2027 年 1 月 11 日截止，但商店页未写明具体涨价日，以商店页实时状态为准。来源：Steam 商店页（app 2888190）与 hal51 免费游戏汇总 2026-12-06 更新核验，2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/2888190/SoundKilla/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T08:45:43.144Z"
+    },
+    {
+      "id": "deal-322",
+      "title": "Steam 免费游戏 Dig For Your Lives：抢先体验初期免费，之后将涨价",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。Steam 抢先体验游戏 Dig For Your Lives 目前免费，开发者在商店页写明抢先体验初期免费、后续随内容更新逐步涨价。领取方式：登录 Steam 账号进商店页免费入库即可。注意：为抢先体验版原型，玩法与平衡仍在调整；具体涨价时间商店页未写明，hal51 免费游戏汇总 2026-12-06 更新标注为“近日”截止。来源：Steam 商店页（app 4151820）与 hal51 免费游戏汇总 2026-12-06 更新核验，2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/4151820/Dig_For_Your_Lives/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T08:45:43.131Z"
+    },
+    {
+      "id": "deal-321",
+      "title": "Steam 免费游戏 Crinimal Land：开放世界打怪，抢先体验期免费",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起，截止时间未注明，先到先得。Steam 抢先体验开放世界游戏 Crinimal Land 目前免费游玩，玩家扮演猫咪角色用非致命武器对抗动物敌人；开发者在商店页写明将随更新逐步涨价。领取方式：登录 Steam 账号进商店页免费入库即可。注意：抢先体验版内容仍在打磨，开放世界与驾驶玩法尚未加入；hal51 免费游戏汇总 2026-12-06 更新标注 12 月 21 日截止，但商店页未写明具体涨价日，以商店页实时状态为准。来源：Steam 商店页（app 5192950）与 hal51 免费游戏汇总 2026-12-06 更新核验，2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/5192950/Crinimal_Land/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T08:45:43.090Z"
     },
     {
       "id": "deal-317",
@@ -3415,20 +3485,6 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-30T02:45:55.811Z"
-    },
-    {
-      "id": "deal-204",
-      "title": "农行借记卡省钱月卡：0.1 元起购 5 元微信/支付宝立减金，至 11 月 30 日",
-      "platform": "农业银行",
-      "category": "银行活动",
-      "content": "活动时间：即日起至2026年11月30日。农行借记卡用户每日 0 点参与抽奖，0.1 元起购买 5 元微信立减金或 5 元支付宝立减金，微信与支付宝每月各限 1 次。领取方式：农行 APP 或活动细则二维码进入省钱月卡活动页，每日 0 点参与。注意：需抽中购买资格，名额有限，先到先得；具体以活动页实际展示为准。来源：线报屋 2026-11-29 整理，2026-11-30 核验。",
-      "priceNote": "",
-      "link": "https://www.hxm5.com/t/2969193",
-      "expiresAt": "2026-11-30T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-11-29T20:45:55.520Z"
     },
     {
       "id": "deal-201",

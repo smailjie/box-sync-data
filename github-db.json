@@ -115,7 +115,7 @@
       "language": "",
       "link": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "repo": "awesome-selfhosted/awesome-selfhosted",
-      "stars": 342117,
+      "stars": 343582,
       "createdAt": "2026-11-22T22:48:52.876Z"
     },
     {
@@ -125,7 +125,7 @@
       "language": "Shell",
       "link": "https://github.com/mattpocock/skills",
       "repo": "mattpocock/skills",
-      "stars": 339571,
+      "stars": 340732,
       "createdAt": "2026-11-22T22:48:52.842Z"
     },
     {
@@ -135,7 +135,7 @@
       "language": "Python",
       "link": "https://github.com/vinta/awesome-python",
       "repo": "vinta/awesome-python",
-      "stars": 336477,
+      "stars": 338228,
       "createdAt": "2026-11-22T22:48:52.955Z"
     },
     {
@@ -155,8 +155,18 @@
       "language": "JavaScript",
       "link": "https://github.com/affaan-m/ECC",
       "repo": "affaan-m/ECC",
-      "stars": 313351,
+      "stars": 317270,
       "createdAt": "2026-11-22T22:48:52.925Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "DeepSeek 官方开源 Agent 框架，一切皆插件架构，支持 Web 界面与多插件扩展。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/deepseek-ai/deepseek-harness",
+      "repo": "deepseek-ai/deepseek-harness",
+      "stars": 291367,
+      "createdAt": "2026-11-22T22:48:52.898Z"
     },
     {
       "category": "星星最多",
@@ -167,16 +177,6 @@
       "repo": "practical-tutorials/project-based-learning",
       "stars": 290317,
       "createdAt": "2026-11-23T13:48:56.582Z"
-    },
-    {
-      "category": "星星最多",
-      "description": "DeepSeek 官方开源 Agent 框架，一切皆插件架构，支持 Web 界面与多插件扩展。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/deepseek-ai/deepseek-harness",
-      "repo": "deepseek-ai/deepseek-harness",
-      "stars": 289443,
-      "createdAt": "2026-11-22T22:48:52.898Z"
     },
     {
       "category": "星星最多",
@@ -195,7 +195,7 @@
       "language": "Python",
       "link": "https://github.com/NousResearch/hermes-agent",
       "repo": "NousResearch/hermes-agent",
-      "stars": 265583,
+      "stars": 268621,
       "createdAt": "2026-11-23T13:48:56.595Z"
     },
     {
@@ -205,7 +205,7 @@
       "language": "",
       "link": "https://github.com/trimstray/the-book-of-secret-knowledge",
       "repo": "trimstray/the-book-of-secret-knowledge",
-      "stars": 260702,
+      "stars": 263930,
       "createdAt": "2026-11-23T13:48:56.536Z"
     },
     {
@@ -235,7 +235,7 @@
       "language": "",
       "link": "https://github.com/multica-ai/andrej-karpathy-skills",
       "repo": "multica-ai/andrej-karpathy-skills",
-      "stars": 236764,
+      "stars": 238843,
       "createdAt": "2026-11-29T01:49:24.209Z"
     },
     {
@@ -245,7 +245,7 @@
       "language": "TypeScript",
       "link": "https://github.com/anomalyco/opencode",
       "repo": "anomalyco/opencode",
-      "stars": 229075,
+      "stars": 231294,
       "createdAt": "2026-11-25T10:48:31.632Z"
     },
     {
@@ -267,6 +267,16 @@
       "repo": "firecrawl/firecrawl",
       "stars": 216280,
       "createdAt": "2026-11-21T14:27:48.911Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "功能丰富的命令行音视频下载器，支持数千个网站，是 youtube-dl 的活跃分支。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/yt-dlp/yt-dlp",
+      "repo": "yt-dlp/yt-dlp",
+      "stars": 213254,
+      "createdAt": "2026-11-29T01:49:24.153Z"
     },
     {
       "category": "星星最多",
@@ -297,16 +307,6 @@
       "repo": "ossu/computer-science",
       "stars": 211483,
       "createdAt": "2026-11-24T10:49:13.652Z"
-    },
-    {
-      "category": "星星最多",
-      "description": "功能丰富的命令行音视频下载器，支持数千个网站，是 youtube-dl 的活跃分支。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/yt-dlp/yt-dlp",
-      "repo": "yt-dlp/yt-dlp",
-      "stars": 211410,
-      "createdAt": "2026-11-29T01:49:24.153Z"
     },
     {
       "category": "星星最多",
@@ -485,7 +485,7 @@
       "language": "JavaScript",
       "link": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "repo": "Ebony-Vinyl/dsh-our-free-model",
-      "stars": 91996,
+      "stars": 94984,
       "createdAt": "2026-11-22T13:51:26.427Z"
     },
     {
@@ -635,7 +635,7 @@
       "language": "Python",
       "link": "https://github.com/Gathin23/cleanyourtv",
       "repo": "Gathin23/cleanyourtv",
-      "stars": 62339,
+      "stars": 63386,
       "createdAt": "2026-11-22T13:51:26.324Z"
     },
     {
@@ -715,8 +715,18 @@
       "language": "C++",
       "link": "https://github.com/Niko1221/Strata",
       "repo": "Niko1221/Strata",
-      "stars": 49725,
+      "stars": 52343,
       "createdAt": "2026-11-22T13:51:26.409Z"
+    },
+    {
+      "category": "新项目",
+      "description": "理解任意软件如何运作、并自己动手复刻的工具。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/storytold/craft-anything",
+      "repo": "storytold/craft-anything",
+      "stars": 49293,
+      "createdAt": "2026-11-22T16:52:21.475Z"
     },
     {
       "category": "最热门",
@@ -730,13 +740,13 @@
     },
     {
       "category": "新项目",
-      "description": "理解任意软件如何运作、并自己动手复刻的工具。",
+      "description": "菜单栏工具：让各家编程 Agent 在一个地方切换模型，如在 DeepSeek 上跑 Codex、在 Kimi 上跑 Claude Code。",
       "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/storytold/craft-anything",
-      "repo": "storytold/craft-anything",
-      "stars": 46732,
-      "createdAt": "2026-11-22T16:52:21.475Z"
+      "language": "Go",
+      "link": "https://github.com/yetone/magpie",
+      "repo": "yetone/magpie",
+      "stars": 46059,
+      "createdAt": "2026-11-22T16:52:21.389Z"
     },
     {
       "category": "AI项目",
@@ -749,16 +759,6 @@
       "createdAt": "2026-12-04T19:50:18.663Z"
     },
     {
-      "category": "新项目",
-      "description": "菜单栏工具：让各家编程 Agent 在一个地方切换模型，如在 DeepSeek 上跑 Codex、在 Kimi 上跑 Claude Code。",
-      "growth": "",
-      "language": "Go",
-      "link": "https://github.com/yetone/magpie",
-      "repo": "yetone/magpie",
-      "stars": 44176,
-      "createdAt": "2026-11-22T16:52:21.389Z"
-    },
-    {
       "category": "AI项目",
       "description": "93 个插件、199 个 Agent、185 个技能与 103 条命令的合集，一次编写即可适配 Claude Code、Codex、Cursor、OpenCode 等多款编程助手。",
       "growth": "",
@@ -767,6 +767,16 @@
       "repo": "wshobson/agents",
       "stars": 43033,
       "createdAt": "2026-11-29T07:49:02.813Z"
+    },
+    {
+      "category": "新项目",
+      "description": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑。",
+      "growth": "",
+      "language": "Dart",
+      "link": "https://github.com/ccch1mneyyy/dsh-Go",
+      "repo": "ccch1mneyyy/dsh-Go",
+      "stars": 39154,
+      "createdAt": "2026-11-22T16:52:21.507Z"
     },
     {
       "category": "涨星最快",
@@ -797,16 +807,6 @@
       "repo": "NandhaKishorM/laya",
       "stars": 35985,
       "createdAt": "2026-11-22T16:52:21.525Z"
-    },
-    {
-      "category": "新项目",
-      "description": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑。",
-      "growth": "",
-      "language": "Dart",
-      "link": "https://github.com/ccch1mneyyy/dsh-Go",
-      "repo": "ccch1mneyyy/dsh-Go",
-      "stars": 35922,
-      "createdAt": "2026-11-22T16:52:21.507Z"
     },
     {
       "category": "最热门",
@@ -840,6 +840,16 @@
     },
     {
       "category": "新项目",
+      "description": "免费开源文件转换器：拖放即可离线转换 263 种格式，涵盖图片、PDF、文档、视频、音频、电子书和压缩包，无需上传、无需安装 Office。",
+      "growth": "",
+      "language": "C#",
+      "link": "https://github.com/KnifeLemon/Filee",
+      "repo": "KnifeLemon/Filee",
+      "stars": 34191,
+      "createdAt": "2026-11-22T16:52:21.459Z"
+    },
+    {
+      "category": "新项目",
       "description": "静态重编译项目，让 Xbox 版《GTA 6》在 Windows 上原生运行，需自备游戏副本，目前游戏尚不能启动。",
       "growth": "",
       "language": "Python",
@@ -850,13 +860,13 @@
     },
     {
       "category": "新项目",
-      "description": "免费开源文件转换器：拖放即可离线转换 263 种格式，涵盖图片、PDF、文档、视频、音频、电子书和压缩包，无需上传、无需安装 Office。",
+      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
       "growth": "",
-      "language": "C#",
-      "link": "https://github.com/KnifeLemon/Filee",
-      "repo": "KnifeLemon/Filee",
-      "stars": 33055,
-      "createdAt": "2026-11-22T16:52:21.459Z"
+      "language": "Go",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "repo": "BaaRai/ARTEX",
+      "stars": 33012,
+      "createdAt": "2026-11-23T22:50:59.850Z"
     },
     {
       "category": "涨星最快",
@@ -899,24 +909,34 @@
       "createdAt": "2026-12-02T19:48:32.168Z"
     },
     {
-      "category": "新项目",
-      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
-      "growth": "",
-      "language": "Go",
-      "link": "https://github.com/BaaRai/ARTEX",
-      "repo": "BaaRai/ARTEX",
-      "stars": 30589,
-      "createdAt": "2026-11-23T22:50:59.850Z"
-    },
-    {
       "category": "AI项目",
       "description": "Agent 技能：让 AI 把技术概念画成可交互的等距插画（SVG/WebGL/3D），用于讲解、文档与落地页。",
       "growth": "",
       "language": "JavaScript",
       "link": "https://github.com/wheresryan22/anatomy",
       "repo": "wheresryan22/anatomy",
-      "stars": 29319,
+      "stars": 30561,
       "createdAt": "2026-11-23T01:48:59.340Z"
+    },
+    {
+      "category": "新项目",
+      "description": "DeepSeek 官方高性能大模型推理框架，支撑 DeepSeek 大规模生产服务的离线推理引擎。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/deepseek-ai/DeepInfer",
+      "repo": "deepseek-ai/DeepInfer",
+      "stars": 27817,
+      "createdAt": "2026-11-24T01:50:01.867Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "Google 的递归 Agent 编排框架，通过双层递归自动优化 Agent 的提示词、工具与流程，适配 OpenCode 与 Codex。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/google-research/harness2",
+      "repo": "google-research/harness2",
+      "stars": 27224,
+      "createdAt": "2026-11-24T01:50:01.887Z"
     },
     {
       "category": "AI项目",
@@ -929,34 +949,24 @@
       "createdAt": "2026-11-23T07:49:26.200Z"
     },
     {
-      "category": "新项目",
-      "description": "DeepSeek 官方高性能大模型推理框架，支撑 DeepSeek 大规模生产服务的离线推理引擎。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/deepseek-ai/DeepInfer",
-      "repo": "deepseek-ai/DeepInfer",
-      "stars": 26392,
-      "createdAt": "2026-11-24T01:50:01.867Z"
-    },
-    {
       "category": "AI项目",
       "description": "Claude Code 技能，把 AI 生成的“AI 味”界面改造成有设计感的界面，像设计师逐屏做红线评审。",
       "growth": "",
       "language": "JavaScript",
       "link": "https://github.com/heydamir/unslop",
       "repo": "heydamir/unslop",
-      "stars": 25564,
+      "stars": 26641,
       "createdAt": "2026-11-24T07:50:47.539Z"
     },
     {
-      "category": "AI项目",
-      "description": "Google 的递归 Agent 编排框架，通过双层递归自动优化 Agent 的提示词、工具与流程，适配 OpenCode 与 Codex。",
+      "category": "新项目",
+      "description": "Claude Code 影片风格工具箱：99 种现成风格，一句话让 AI 用代码生成短片，无需视频模型，也可自定义自己的风格。",
       "growth": "",
-      "language": "Python",
-      "link": "https://github.com/google-research/harness2",
-      "repo": "google-research/harness2",
-      "stars": 25299,
-      "createdAt": "2026-11-24T01:50:01.887Z"
+      "language": "JavaScript",
+      "link": "https://github.com/lemomo-ai/lemo-opuscar",
+      "repo": "lemomo-ai/lemo-opuscar",
+      "stars": 26030,
+      "createdAt": "2026-11-25T04:51:55.254Z"
     },
     {
       "category": "AI项目",
@@ -989,16 +999,6 @@
       "createdAt": "2026-11-23T01:48:59.318Z"
     },
     {
-      "category": "新项目",
-      "description": "Claude Code 影片风格工具箱：99 种现成风格，一句话让 AI 用代码生成短片，无需视频模型，也可自定义自己的风格。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/lemomo-ai/lemo-opuscar",
-      "repo": "lemomo-ai/lemo-opuscar",
-      "stars": 24648,
-      "createdAt": "2026-11-25T04:51:55.254Z"
-    },
-    {
       "category": "AI项目",
       "description": "专为 Apple Silicon 打造的 LLM 推理服务器，连续批处理与 SSD 分层缓存，可从 macOS 菜单栏管理。",
       "growth": "",
@@ -1019,6 +1019,16 @@
       "createdAt": "2026-11-22T01:48:44.371Z"
     },
     {
+      "category": "新项目",
+      "description": "把 SteamOS 体验带到安卓上的开源启动器，可在安卓设备上玩 Steam 游戏并使用完整 Linux 桌面。",
+      "growth": "",
+      "language": "Kotlin",
+      "link": "https://github.com/Droid-Deck/DroidDeck",
+      "repo": "Droid-Deck/DroidDeck",
+      "stars": 23634,
+      "createdAt": "2026-11-24T01:50:01.758Z"
+    },
+    {
       "category": "涨星最快",
       "description": "连接 AI Agent 与前端应用的开放协议，用统一事件流让任意 Agent 在网页、手机、终端等前端呈现流式对话、生成式 UI 与共享状态。",
       "growth": "本周 +808",
@@ -1027,16 +1037,6 @@
       "repo": "ag-ui-protocol/ag-ui",
       "stars": 22495,
       "createdAt": "2026-11-21T22:48:55.318Z"
-    },
-    {
-      "category": "新项目",
-      "description": "把 SteamOS 体验带到安卓上的开源启动器，可在安卓设备上玩 Steam 游戏并使用完整 Linux 桌面。",
-      "growth": "",
-      "language": "Kotlin",
-      "link": "https://github.com/Droid-Deck/DroidDeck",
-      "repo": "Droid-Deck/DroidDeck",
-      "stars": 22076,
-      "createdAt": "2026-11-24T01:50:01.758Z"
     },
     {
       "category": "新项目",
