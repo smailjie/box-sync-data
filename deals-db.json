@@ -85,6 +85,20 @@
       "createdAt": "2026-12-03T20:46:56.540Z"
     },
     {
+      "id": "deal-329",
+      "title": "itch.io 免费游戏 Family Manners：原价 $2.99，0 元领永久保留，至 12 月 12 日",
+      "platform": "itch.io",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 12 日 04:07 UTC（北京时间 12 月 12 日 12:07）。itch.io 限时免费游戏 Family Manners，原价 $2.99，0 元领永久保留。领取方式：进 itch.io 游戏页面 0 元领取即可，无需账号也能下载，登录账号后可加入游戏库。注意：限时免费，过期恢复原价；以 itch.io 页面实时状态为准。来源：GiveawayBase 2026-12-06 免费游戏汇总核验，2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://giveawaybase.com/free-games/",
+      "expiresAt": "2026-12-12T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T14:45:57.456Z"
+    },
+    {
       "id": "deal-315",
       "title": "RackNerd抽奖送100台VPS：3核4G免费1年，主抽奖至12月12日",
       "platform": "RackNerd",
@@ -167,6 +181,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-04T02:46:00.177Z"
+    },
+    {
+      "id": "deal-327",
+      "title": "itch.io 免费游戏 MOLOKAUST：原价 $10，0 元领永久保留，至 12 月 20 日",
+      "platform": "itch.io",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 20 日 16:18 UTC（北京时间 12 月 21 日 00:18）。itch.io 限时免费游戏 MOLOKAUST，原价 $10.00，0 元领永久保留。领取方式：进 itch.io 游戏页面 0 元领取即可，无需账号也能下载，登录账号后可加入游戏库。注意：限时免费，过期恢复原价；以 itch.io 页面实时状态为准。来源：GiveawayBase 2026-12-06 免费游戏汇总核验，2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://giveawaybase.com/free-games/",
+      "expiresAt": "2026-12-20T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T14:45:57.428Z"
     },
     {
       "id": "deal-209",
@@ -923,6 +951,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-328",
+      "title": "GitHub Copilot 学生版免费：无限补全+每月200 AI credits，免绑卡",
+      "platform": "GitHub",
+      "category": "AI订阅",
+      "content": "活动时间：常驻学生计划，无公布截止日（截止时间未注明，先到先得）。GitHub Copilot 学生版免费：通过 GitHub Education 认证的学生可领，无限代码补全 + 每月 200 AI credits 用于聊天与 Agent 工作（约合 $2 模型用量），免绑卡。领取方式：GitHub Education 完成学生认证后开通 Copilot Student 计划。注意：学生资格按月复核；这是专用学生计划（非 Copilot Pro），无模型选择器、无第三方 Agent；需学校邮箱认证。来源：aicredits.tech 2026 年 12 月免费 AI 额度汇总，2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://aicredits.tech/blog/free-ai-credits-claim-december-2026",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T14:45:57.443Z"
+    },
+    {
+      "id": "deal-326",
+      "title": "Hax.co.id 免费 IPv6 VPS：SSH 全权限不限带宽，免绑卡每周续",
+      "platform": "Hax.co.id",
+      "category": "免费云",
+      "content": "活动时间：常驻免费档，无公布截止日（截止时间未注明，先到先得）。Hax.co.id 免费 IPv6 VPS：SSH 全权限、不限带宽，每台给一段 /112 IPv6（65536 个地址），免绑卡。领取方式：用 Telegram 账号注册（私信官方机器人 @HaxTG_bot 发 /getid 拿 ID 填表，验证码发到 Telegram），登录与创建时各有一次人机验证；系统可选 Ubuntu 20/22/24、Debian 12、AlmaLinux 8/9。注意：仅 IPv6、无公网 IPv4；每台创建时给 1 周，到期前 3 天内才能续期，过期每天北京时间次日凌晨 1 点清理，每周需手动续一次；无技术支持、无备份，禁挖矿/垃圾邮件/BT/DDoS；官网未公布 CPU、内存、硬盘数字。来源：猎者出海 2026 年 12 月免费 VPS 汇总（引 Hax 官网），2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://www.liezhe.com/mianfeivps/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T14:45:57.414Z"
+    },
+    {
+      "id": "deal-325",
+      "title": "Render 免费层：每月750小时托管服务+免费数据库，免绑卡",
+      "platform": "Render",
+      "category": "免费云",
+      "content": "活动时间：常驻免费档，无公布截止日（截止时间未注明，先到先得）。Render 免费层：免费 Web Service（512MB 内存）+ 免费 Postgres + Key Value + 静态站，每个工作区每月 750 免费实例小时，免绑卡。领取方式：邮箱或 GitHub/GitLab/Bitbucket/Google 账号注册即可，无需填卡。注意：是托管容器服务，非整台 VPS，无 root；15 分钟无入站流量即休眠，再次访问约 1 分钟唤醒；文件系统是临时的，重启/重新部署丢本地数据，免费 Postgres 创建 30 天后到期；禁发邮件端口 25/465/587；官方说明免费实例不用于正式生产。来源：猎者出海 2026 年 12 月免费 VPS 汇总（引 Render 官网文档），2026-12-06 核验。",
+      "priceNote": "",
+      "link": "https://www.liezhe.com/mianfeivps/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T14:45:57.382Z"
     },
     {
       "id": "deal-323",

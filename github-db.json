@@ -55,7 +55,7 @@
       "language": "TypeScript",
       "link": "https://github.com/freeCodeCamp/freeCodeCamp",
       "repo": "freeCodeCamp/freeCodeCamp",
-      "stars": 459461,
+      "stars": 459980,
       "createdAt": "2026-11-22T07:48:43.297Z"
     },
     {
@@ -65,7 +65,7 @@
       "language": "Python",
       "link": "https://github.com/EbookFoundation/free-programming-books",
       "repo": "EbookFoundation/free-programming-books",
-      "stars": 402050,
+      "stars": 403314,
       "createdAt": "2026-11-22T07:48:43.265Z"
     },
     {
@@ -75,7 +75,7 @@
       "language": "TypeScript",
       "link": "https://github.com/openclaw/openclaw",
       "repo": "openclaw/openclaw",
-      "stars": 395001,
+      "stars": 395730,
       "createdAt": "2026-11-22T04:48:52.202Z"
     },
     {
@@ -85,7 +85,7 @@
       "language": "Python",
       "link": "https://github.com/donnemartin/system-design-primer",
       "repo": "donnemartin/system-design-primer",
-      "stars": 378764,
+      "stars": 379476,
       "createdAt": "2026-11-22T07:48:43.246Z"
     },
     {
@@ -95,7 +95,7 @@
       "language": "TypeScript",
       "link": "https://github.com/nilbuild/developer-roadmap",
       "repo": "nilbuild/developer-roadmap",
-      "stars": 372533,
+      "stars": 373389,
       "createdAt": "2026-11-22T10:47:51.286Z"
     },
     {
@@ -105,7 +105,7 @@
       "language": "",
       "link": "https://github.com/jwasham/coding-interview-university",
       "repo": "jwasham/coding-interview-university",
-      "stars": 364772,
+      "stars": 365424,
       "createdAt": "2026-11-22T10:47:51.320Z"
     },
     {
@@ -145,7 +145,7 @@
       "language": "Shell",
       "link": "https://github.com/obra/superpowers",
       "repo": "obra/superpowers",
-      "stars": 332281,
+      "stars": 333635,
       "createdAt": "2026-11-21T14:27:48.935Z"
     },
     {
@@ -450,6 +450,16 @@
     },
     {
       "category": "AI项目",
+      "description": "完全本地运行的开源 AI 语音工作室，ElevenLabs 的开源替代品，支持声音克隆、语音设计、视频配音、听写转录和有声书制作，覆盖 646 种语言。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/debpalash/VoiceStudio",
+      "repo": "debpalash/VoiceStudio",
+      "stars": 123937,
+      "createdAt": "2026-12-06T13:48:18.595Z"
+    },
+    {
+      "category": "AI项目",
       "description": "给编程 Agent 的跨会话持久记忆：自动记录会话中的工作内容并压缩成笔记，下次会话自动注入相关上下文，支持十余种编程助手。",
       "growth": "",
       "language": "",
@@ -515,7 +525,7 @@
       "language": "Rust",
       "link": "https://github.com/storytold/photocraft",
       "repo": "storytold/photocraft",
-      "stars": 82579,
+      "stars": 83276,
       "createdAt": "2026-11-22T13:51:26.389Z"
     },
     {
@@ -1409,6 +1419,16 @@
       "createdAt": "2026-11-27T07:50:36.312Z"
     },
     {
+      "category": "其他",
+      "description": "轻量跨平台远程桌面软件，支持 Web 客户端，可从电脑、浏览器、手机和终端远程控制桌面，支持自托管和局域网直连。",
+      "growth": "",
+      "language": "C++",
+      "link": "https://github.com/kunkundi/crossdesk",
+      "repo": "kunkundi/crossdesk",
+      "stars": 11975,
+      "createdAt": "2026-12-06T13:48:18.623Z"
+    },
+    {
       "category": "新项目",
       "description": "通过插件连接内容源的通用视频播放器，浏览、搜索、播放与个人片库集中在一个应用里。",
       "growth": "",
@@ -1627,6 +1647,16 @@
       "repo": "4lwayz/portwatch-vi",
       "stars": 6899,
       "createdAt": "2026-11-28T07:49:42.420Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
+      "growth": "今日 +2810",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 6724,
+      "createdAt": "2026-12-06T13:48:18.640Z"
     },
     {
       "category": "新项目",
