@@ -490,6 +490,16 @@
     },
     {
       "category": "AI项目",
+      "description": "让 AI 智能体把想法、计划或代码库变成可交互架构图与一页纸答案的 Agent 技能。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/tt-a1i/archify",
+      "repo": "tt-a1i/archify",
+      "stars": 104945,
+      "createdAt": "2026-12-07T13:48:53.178Z"
+    },
+    {
+      "category": "AI项目",
       "description": "让 AI Agent 在单块 GPU 上自动做 nanochat 训练研究，通宵反复实验、改进模型。",
       "growth": "",
       "language": "Python",
@@ -749,6 +759,16 @@
       "createdAt": "2026-11-22T13:51:26.409Z"
     },
     {
+      "category": "其他",
+      "description": "远程工作资源精选清单，涵盖远程招聘网站、工具、书籍与社区。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/lukasz-madon/awesome-remote-job",
+      "repo": "lukasz-madon/awesome-remote-job",
+      "stars": 53603,
+      "createdAt": "2026-12-07T13:48:53.226Z"
+    },
+    {
       "category": "新项目",
       "description": "理解任意软件如何运作、并自己动手复刻的工具。",
       "growth": "",
@@ -917,6 +937,16 @@
       "repo": "dream-num/univer",
       "stars": 32423,
       "createdAt": "2026-11-22T01:48:44.449Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "把任意网站变成命令行工具，让 AI 智能体通过已登录的浏览器操作网页。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/jackwener/OpenCLI",
+      "repo": "jackwener/OpenCLI",
+      "stars": 31981,
+      "createdAt": "2026-12-07T13:48:53.241Z"
     },
     {
       "category": "AI项目",
@@ -1480,6 +1510,16 @@
     },
     {
       "category": "AI项目",
+      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "repo": "magnitudedev/magnitude",
+      "stars": 11135,
+      "createdAt": "2026-12-07T13:48:53.210Z"
+    },
+    {
+      "category": "AI项目",
       "description": "设备端大模型推理框架：145B 模型跑在笔记本上、35B 跑在手机上，基于潜在 MoE 与 SSD 流式加载，支持 Mac、iPhone、安卓和 Windows。",
       "growth": "",
       "language": "C++",
@@ -1650,6 +1690,16 @@
     },
     {
       "category": "AI项目",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
+      "growth": "今日 +1292",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 8027,
+      "createdAt": "2026-12-06T13:48:18.640Z"
+    },
+    {
+      "category": "AI项目",
       "description": "在 Apple 芯片 Mac 上用 MLX 运行、微调大语言模型的 Python 库，支持量化和 Hugging Face 模型。",
       "growth": "",
       "language": "Python",
@@ -1667,16 +1717,6 @@
       "repo": "martin-olivier/airgorah",
       "stars": 7380,
       "createdAt": "2026-12-03T07:48:18.494Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
-      "growth": "今日 +2723",
-      "language": "Python",
-      "link": "https://github.com/RinDig/icm-architect",
-      "repo": "RinDig/icm-architect",
-      "stars": 7360,
-      "createdAt": "2026-12-06T13:48:18.640Z"
     },
     {
       "category": "AI项目",
@@ -1977,6 +2017,16 @@
       "repo": "pookjw/HermesEnabler",
       "stars": 2760,
       "createdAt": "2026-11-22T04:48:52.216Z"
+    },
+    {
+      "category": "最热门",
+      "description": "原生轻量邮件客户端，启动快、内存占用极低，集成邮件、日历与联系人。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/flectar/mail",
+      "repo": "flectar/mail",
+      "stars": 2598,
+      "createdAt": "2026-12-07T13:48:53.144Z"
     },
     {
       "category": "最热门",
