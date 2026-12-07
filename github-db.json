@@ -1670,6 +1670,16 @@
     },
     {
       "category": "AI项目",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
+      "growth": "今日 +2723",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 7360,
+      "createdAt": "2026-12-06T13:48:18.640Z"
+    },
+    {
+      "category": "AI项目",
       "description": "自主红队黑客 Agent，自动执行侦察、渗透、提权、横向移动等真实攻击链，像真实攻击者一样工作而非简单扫描。",
       "growth": "今日 +28",
       "language": "Python",
@@ -1677,16 +1687,6 @@
       "repo": "BitterSecurity/Decepticon",
       "stars": 7208,
       "createdAt": "2026-12-05T01:48:54.937Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
-      "growth": "今日 +2810",
-      "language": "Python",
-      "link": "https://github.com/RinDig/icm-architect",
-      "repo": "RinDig/icm-architect",
-      "stars": 7076,
-      "createdAt": "2026-12-06T13:48:18.640Z"
     },
     {
       "category": "新项目",
@@ -1887,6 +1887,16 @@
       "repo": "ardia-browser/ardia",
       "stars": 3545,
       "createdAt": "2026-12-02T19:48:32.181Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "专为 NVIDIA Blackwell 显卡优化的本地大模型推理引擎，支持 Qwen、DeepSeek、Gemma 等模型，兼容 OpenAI 与 Anthropic API，超大模型可放系统内存运行。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/jesdga95/basalt",
+      "repo": "jesdga95/basalt",
+      "stars": 3446,
+      "createdAt": "2026-12-07T01:47:50.141Z"
     },
     {
       "category": "涨星最快",

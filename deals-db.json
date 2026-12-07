@@ -1,34 +1,6 @@
 {
   "deals": [
     {
-      "id": "deal-287",
-      "title": "Steam 免费游戏 Agent of Strange: Arrival：暗黑 RPG 序章免费玩，12 月 7 日下架",
-      "platform": "Steam",
-      "category": "免费领取",
-      "content": "活动时间：即日起至 2026 年 12 月 7 日（下架日）。Sever 工作室（《The Life and Suffering of Sir Brante》团队）新作《Agent of Strange》的免费独立序章，完整第一章内容，约 2 小时流程，黑暗奇幻 RPG，20 世纪初神秘城市 Brocken 背景。领取方式：登录 Steam 账号进商店页面免费入库即可。注意：序章本身免费游玩；12 月 7 日后从商店下架，入库后仍可下载游玩；以 Steam 页面实时状态为准。来源：Steam 商店页（app 4424740）与 hal51 免费游戏汇总 2026-12-04 更新核验，2026-12-04 核验。",
-      "priceNote": "",
-      "link": "https://store.steampowered.com/app/4424740/Agent_of_Strange_Arrival/",
-      "expiresAt": "2026-12-07T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-04T08:46:51.169Z"
-    },
-    {
-      "id": "deal-278",
-      "title": "Epic 免费游戏 MAFIA HOTEL：原价 $1.99，0 元领永久保留，至 12 月 7 日",
-      "platform": "Epic Games Store",
-      "category": "免费领取",
-      "content": "活动时间：即日起至 2026 年 12 月 7 日早上 6 点（英国时间）。Epic Games Store 限时 100% 折扣送社交推理游戏 MAFIA HOTEL，原价 $1.99，领取后永久保留。领取方式：登录 Epic 账号进游戏页面 0 元下单领取即可。注意：这是 10 月底免费过的返场活动，之前领过的话已在库里；游戏主打多人满员局（最多 16 人），适合和朋友一起玩。来源：NerdZap 免费游戏追踪 2026-12-03 晚更新核验，2026-12-04 复核。",
-      "priceNote": "",
-      "link": "https://nerdzap.com/news/free-games-this-week-3-december-2026/",
-      "expiresAt": "2026-12-07T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-04T02:45:51.332Z"
-    },
-    {
       "id": "deal-318",
       "title": "Bethesda免费礼包：辐射76服装+星空武器皮肤，订阅邮件即可领，至12月9日",
       "platform": "Bethesda.net",
@@ -293,6 +265,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-339",
+      "title": "腾讯 WorkBuddy 混元Hy4 flash限免延至12月31日：日常办公任务免费调用",
+      "platform": "腾讯 WorkBuddy",
+      "category": "AI订阅",
+      "content": "活动时间：2026年11月16日上线，11月30日官方公告延期至2026年12月31日23:59。WorkBuddy客户端内选混元Hy4 flash模型，日常文本、文档、图片理解类任务在每日免费额度内不耗积分；订阅用户每日免费额度更高。领取方式：打开WorkBuddy客户端，在模型选择中选「混元Hy4 flash」直接使用，无需单独领取。注意：图片/视频生成类任务会自动切换其他模型，正常扣积分，不参与限免；每日免费额度用完后可消耗积分继续使用，繁忙时段可能排队；仅限WorkBuddy客户端内使用，与腾讯云TokenHub的API五折是两条独立通道。来源：IT之家2026-11-30报道（引腾讯WorkBuddy与混元联合项目团队官方延期公告），2026-12-07核验。",
+      "priceNote": "",
+      "link": "https://www.ithome.com/1/034/565.htm",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T02:45:38.977Z"
     },
     {
       "id": "deal-292",
@@ -965,6 +951,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-338",
+      "title": "Runable免费档：每天1500 credits，免绑卡做网站/PPT/图片",
+      "platform": "Runable",
+      "category": "AI订阅",
+      "content": "长期免费档（官方定价页常驻）：注册即得每天1500 credits，每月上限15000 credits，每日额度午夜重置、不累计；免绑卡、无需订阅。可用功能包括建网站、做PPT、生成图片、做调研、文档与会议记录；视频生成需Pro（$20/月）或Max。领取方式：官网注册免费账号即可。注意：活动起止区间为长期免费档，官方未公布结束日，截止时间未注明，先到先得；额度按天重置，用不完不累计。来源：AI Credits 2026-12-06核实（引Runable官方定价页，2026-12-01复核），2026-12-07核验。",
+      "priceNote": "",
+      "link": "https://aicredits.tech/blog/free-ai-credits-claim-december-2026",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T02:45:38.964Z"
+    },
+    {
+      "id": "deal-337",
+      "title": "You.com注册送$100 API免费额度：搜索API约2万次调用，免绑卡",
+      "platform": "You.com",
+      "category": "AI订阅",
+      "content": "长期免费额度（官方定价页常驻）：新账号注册送$100免费API额度，可用于Web Search API（$5/1000次调用，约2万次）、Contents API（$1/1000页）、Answer API（$5/1000次）与Research API（$12/1000次起）；另有免费档每天100次Web Search查询，无需API Key也可用MCP端点。领取方式：在You.com API平台注册账号、创建API Key即可，免绑卡。注意：活动起止区间为长期免费额度，官方未公布结束日，截止时间未注明，先到先得；按官方文档口径，未用额度在发放后60天过期，领到后尽早用；按量计费，用完额度后如不充值服务会停止，不会偷偷扣费。来源：You.com官方定价页2026-12-07核验。",
+      "priceNote": "",
+      "link": "https://about.you.com/pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T02:45:38.949Z"
+    },
+    {
+      "id": "deal-336",
+      "title": "Gamma注册送400 credits：AI生成PPT约可做10套，免绑卡",
+      "platform": "Gamma",
+      "category": "AI订阅",
+      "content": "长期免费档（官方定价页常驻）：新注册送400 credits一次性额度，约可做10套AI演示文稿（每套约40 credits），单次提示最多生成10页，可导入PDF/PPTX，导出PPTX、PDF、PNG与Google Slides，免绑卡。领取方式：官网注册免费账号，额度到账即用。注意：活动起止区间为长期免费档，官方未公布结束日，截止时间未注明，先到先得；400 credits用完不补充，免费版导出的演示文稿带Gamma品牌标识；邀请好友每人另得200 credits（上限2000）。来源：AI Credits 2026-12-06核实；HowToAI 2026-12-02对照Gamma官方定价页核实，2026-12-07核验。",
+      "priceNote": "",
+      "link": "https://howtoai.com/gamma-pricing/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T02:45:38.933Z"
+    },
+    {
+      "id": "deal-335",
+      "title": "GratisVPS免费VPS：2核2G/40GB NVMe免费用1年，免绑卡",
+      "platform": "GratisVPS",
+      "category": "免费云",
+      "content": "免费试用：2 vCPU / 2GB内存 / 40GB NVMe / 5TB流量，免费使用1年，覆盖8个地区。领取方式：邮箱注册即可，无需绑卡、PayPal或手机号。注意：活动起止区间：官方未公布活动结束日，截止时间未注明，先到先得，领到后免费期为1年；广告赞助模式、共享IPv4，一年后续费需付费、服务器到期删除；免费规则以官网实时说明为准。来源：Free VPS指南2026-12-01核验，2026-12-07复核。",
+      "priceNote": "",
+      "link": "https://free-vps-guide.netlify.app/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T02:45:38.904Z"
     },
     {
       "id": "deal-334",
@@ -3261,6 +3303,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-287",
+      "title": "Steam 免费游戏 Agent of Strange: Arrival：暗黑 RPG 序章免费玩，12 月 7 日下架",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 7 日（下架日）。Sever 工作室（《The Life and Suffering of Sir Brante》团队）新作《Agent of Strange》的免费独立序章，完整第一章内容，约 2 小时流程，黑暗奇幻 RPG，20 世纪初神秘城市 Brocken 背景。领取方式：登录 Steam 账号进商店页面免费入库即可。注意：序章本身免费游玩；12 月 7 日后从商店下架，入库后仍可下载游玩；以 Steam 页面实时状态为准。来源：Steam 商店页（app 4424740）与 hal51 免费游戏汇总 2026-12-04 更新核验，2026-12-04 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/4424740/Agent_of_Strange_Arrival/",
+      "expiresAt": "2026-12-07T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T08:46:51.169Z"
+    },
+    {
+      "id": "deal-278",
+      "title": "Epic 免费游戏 MAFIA HOTEL：原价 $1.99，0 元领永久保留，至 12 月 7 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 7 日早上 6 点（英国时间）。Epic Games Store 限时 100% 折扣送社交推理游戏 MAFIA HOTEL，原价 $1.99，领取后永久保留。领取方式：登录 Epic 账号进游戏页面 0 元下单领取即可。注意：这是 10 月底免费过的返场活动，之前领过的话已在库里；游戏主打多人满员局（最多 16 人），适合和朋友一起玩。来源：NerdZap 免费游戏追踪 2026-12-03 晚更新核验，2026-12-04 复核。",
+      "priceNote": "",
+      "link": "https://nerdzap.com/news/free-games-this-week-3-december-2026/",
+      "expiresAt": "2026-12-07T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-04T02:45:51.332Z"
     },
     {
       "id": "deal-290",
