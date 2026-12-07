@@ -323,6 +323,20 @@
       "createdAt": "2026-12-06T08:45:43.158Z"
     },
     {
+      "id": "deal-352",
+      "title": "POVNOMAD 免费 eSIM：只填邮箱领 100MB，12 月 31 日前免费",
+      "platform": "POVNOMAD",
+      "category": "话费流量",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日，2027 年 1 月 1 日起试用改收 €1.49。POVNOMAD 免费 eSIM 试用：只填邮箱即可 €0 领 100MB 全球流量，有效期 7 天，含中国内地。领取方式：在 POVNOMAD 官网/ App 只填邮箱下单领取。注意：纯数据流量，无电话号码；需在 2026-12-31 前下单领取，过期改价；国行机型需支持 eSIM。来源：羊毛情报局 2026 免费 eSIM 盘点 2026-12-07 核验（2027-01-01 改价规则），2026-12-08 复核。",
+      "priceNote": "",
+      "link": "http://bricksub.com/guides/free-esim-trials/",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T20:45:20.394Z"
+    },
+    {
       "id": "deal-345",
       "title": "魔搭×AMD 送100小时GPU Notebook：MI300X 192GB显存免费跑，至12月31日",
       "platform": "魔搭 ModelScope × AMD",
@@ -1021,6 +1035,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-353",
+      "title": "怪物猎人：荒野免费送 10 张角色编辑券 + 10 张随从猫编辑券",
+      "platform": "怪物猎人：荒野 / Capcom",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 3 日更新起。《怪物猎人：荒野》停售角色编辑券，更新后向所有玩家免费发放 10 张角色编辑券与 10 张随从猫编辑券，此前付费购买者可获挂饰补偿。领取方式：更新游戏后直接发放，无需会员、无需额外操作。注意：编辑券原需 6.99 美元买 3 张礼包且仅限一次，现改为免费发放；细则以官方公告为准。来源：18183 2026-12-04 汇总核验，2026-12-08 复核。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://news.18183.com/yxxw/202612/9228055.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T20:45:20.408Z"
+    },
+    {
+      "id": "deal-351",
+      "title": "Ashampoo Backup Pro 26 完整版免费领：原价 $60，约 2027 年 1 月中旬截止",
+      "platform": "Ashampoo",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月官方活动页显示剩余约 40 天（2026-12-05 核验时），约 2027 年 1 月中旬截止，具体以官方页倒计时为准。Ashampoo Backup Pro 26（v26.03）完整版免费领，原价 $60：整盘/分区/文件夹备份、实时文件夹备份、AES-256 加密、可启动救援 U 盘。领取方式：在 Ashampoo 官方活动页填邮箱，登录或注册免费 myAshampoo 账号后复制授权码，下载安装器粘贴激活。注意：仅限 Windows 11/10 64 位，不支持 ARM，8TB 及以上硬盘/分区不支持；仅为 v26 版本授权，不含升级到 v27；需联网激活。来源：Techno360 2026-12-05 实测核验（引 Ashampoo 官方活动页），2026-12-08 复核。截止时间未注明精确日期，约 2027 年 1 月中旬，先到先得。",
+      "priceNote": "",
+      "link": "https://techno360.in/ashampoo-backup-pro-26-free-license/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T20:45:20.379Z"
+    },
+    {
+      "id": "deal-350",
+      "title": "Roamless 免费 eSIM：激活送约 500MB，免绑卡不过期",
+      "platform": "Roamless",
+      "category": "话费流量",
+      "content": "活动时间：常青免费档，2026-12-07 核验仍在。Roamless 免费 eSIM 试用：注册激活即送 $1.25 余额，约合 500MB 全球流量，按目的地单价折算。领取方式：下载 Roamless App 注册并安装 eSIM，激活即到账。注意：免绑卡、余额不过期；纯数据流量，无电话号码，收不到验证码；免费档为一次性；国行机型需支持 eSIM（多数国行机型需写进实体 eUICC 卡）。来源：羊毛情报局 2026 免费 eSIM 盘点 2026-12-07 核验，2026-12-08 复核。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "http://bricksub.com/guides/free-esim-trials/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T20:45:20.359Z"
+    },
+    {
+      "id": "deal-349",
+      "title": "Nomad 免费 eSIM：新用户领 1GB，3 天有效，免绑卡可热点",
+      "platform": "Nomad",
+      "category": "话费流量",
+      "content": "活动时间：常青免费档，2026-12-07 核验仍在。Nomad 免费 eSIM 试用：新用户免费领 1GB 流量，有效期 3 天，覆盖 76 国，含中国内地。领取方式：下载 Nomad App 注册领取，可提前 15 天安装，到落地联网起算。注意：免绑卡、可开热点；纯数据流量，无电话号码；领了试用后不再算新客，首购折扣没了；国行机型需支持 eSIM。来源：羊毛情报局 2026 免费 eSIM 盘点 2026-12-07 核验，2026-12-08 复核。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "http://bricksub.com/guides/free-esim-trials/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T20:45:20.320Z"
     },
     {
       "id": "deal-346",

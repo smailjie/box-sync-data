@@ -351,11 +351,11 @@
     {
       "category": "星星最多",
       "description": "Go 语言框架、库与软件的精选清单，按用途分类整理。",
-      "growth": "",
+      "growth": "今日 +219",
       "language": "Go",
       "link": "https://github.com/avelino/awesome-go",
       "repo": "avelino/awesome-go",
-      "stars": 197630,
+      "stars": 198129,
       "createdAt": "2026-12-05T07:50:39.136Z"
     },
     {
@@ -491,11 +491,11 @@
     {
       "category": "AI项目",
       "description": "让 AI 智能体把想法、计划或代码库变成可交互架构图与一页纸答案的 Agent 技能。",
-      "growth": "",
-      "language": "",
+      "growth": "今日 +712",
+      "language": "JavaScript",
       "link": "https://github.com/tt-a1i/archify",
       "repo": "tt-a1i/archify",
-      "stars": 104945,
+      "stars": 105246,
       "createdAt": "2026-12-07T13:48:53.178Z"
     },
     {
@@ -521,11 +521,11 @@
     {
       "category": "最热门",
       "description": "比特币核心客户端的官方源码仓库，比特币网络的参考实现。",
-      "growth": "今日 +49",
+      "growth": "今日 +573",
       "language": "C++",
       "link": "https://github.com/bitcoin/bitcoin",
       "repo": "bitcoin/bitcoin",
-      "stars": 91041,
+      "stars": 92026,
       "createdAt": "2026-12-04T13:48:23.629Z"
     },
     {
@@ -559,6 +559,16 @@
       "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
+      "category": "AI项目",
+      "description": "本地运行和训练大模型与扩散模型的桌面应用，微调速度提升 2 倍、显存占用降低约 70%。",
+      "growth": "今日 +483",
+      "language": "Python",
+      "link": "https://github.com/unslothai/unsloth",
+      "repo": "unslothai/unsloth",
+      "stars": 82045,
+      "createdAt": "2026-12-05T13:49:28.190Z"
+    },
+    {
       "category": "最热门",
       "description": "开源下一代知识库，把 Notion 式文档与 Miro 式白板融为一体，隐私优先、本地优先，支持自托管与 AI 助手。",
       "growth": "今日 +463",
@@ -567,16 +577,6 @@
       "repo": "toeverything/AFFiNE",
       "stars": 81770,
       "createdAt": "2026-11-21T22:48:55.285Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "本地运行和训练大模型与扩散模型的桌面应用，微调速度提升 2 倍、显存占用降低约 70%。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/unslothai/unsloth",
-      "repo": "unslothai/unsloth",
-      "stars": 80994,
-      "createdAt": "2026-12-05T13:49:28.190Z"
     },
     {
       "category": "AI项目",
@@ -691,11 +691,11 @@
     {
       "category": "AI项目",
       "description": "让编程 Agent 通过 MCP 控制和检查真实 Chrome 浏览器，做调试、性能分析与自动化。",
-      "growth": "今日 +158",
+      "growth": "今日 +432",
       "language": "TypeScript",
       "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "stars": 60615,
+      "stars": 61709,
       "createdAt": "2026-11-21T19:48:26.891Z"
     },
     {
@@ -729,6 +729,16 @@
       "createdAt": "2026-11-21T16:50:37.263Z"
     },
     {
+      "category": "新项目",
+      "description": "在消费级硬件上一键安装运行 Qwen3.8-Flash-Next 的推理引擎，支持 Windows/Linux，兼容 OpenAI/Anthropic API。",
+      "growth": "今日 +2852",
+      "language": "C++",
+      "link": "https://github.com/Niko1221/Strata",
+      "repo": "Niko1221/Strata",
+      "stars": 55956,
+      "createdAt": "2026-11-22T13:51:26.409Z"
+    },
+    {
       "category": "涨星最快",
       "description": "Obsidian 官方 Agent Skills：教 AI Agent 使用 Obsidian 及 Markdown、Bases、JSON Canvas 等开放格式，支持 Claude Code、ChatGPT、Cursor 等多款编程助手。",
       "growth": "本周 +2082",
@@ -749,23 +759,13 @@
       "createdAt": "2026-11-23T04:49:30.647Z"
     },
     {
-      "category": "新项目",
-      "description": "在消费级硬件上一键安装运行 Qwen3.8-Flash-Next 的推理引擎，支持 Windows/Linux，兼容 OpenAI/Anthropic API。",
-      "growth": "",
-      "language": "C++",
-      "link": "https://github.com/Niko1221/Strata",
-      "repo": "Niko1221/Strata",
-      "stars": 54935,
-      "createdAt": "2026-11-22T13:51:26.409Z"
-    },
-    {
       "category": "其他",
       "description": "远程工作资源精选清单，涵盖远程招聘网站、工具、书籍与社区。",
-      "growth": "",
+      "growth": "今日 +1780",
       "language": "",
       "link": "https://github.com/lukasz-madon/awesome-remote-job",
       "repo": "lukasz-madon/awesome-remote-job",
-      "stars": 53603,
+      "stars": 54060,
       "createdAt": "2026-12-07T13:48:53.226Z"
     },
     {
@@ -929,6 +929,16 @@
       "createdAt": "2026-11-23T22:50:59.850Z"
     },
     {
+      "category": "最热门",
+      "description": "开源的密钥、证书与 AI Agent 安全管理平台，集中管控敏感凭据。",
+      "growth": "今日 +582",
+      "language": "TypeScript",
+      "link": "https://github.com/Infisical/infisical",
+      "repo": "Infisical/infisical",
+      "stars": 33004,
+      "createdAt": "2026-12-04T13:48:23.727Z"
+    },
+    {
       "category": "涨星最快",
       "description": "开源 AI 办公 SDK：把表格、文档、演示等可编辑 Office 能力嵌进自己的产品，供人与 Agent 使用。",
       "growth": "本周 +731",
@@ -941,11 +951,11 @@
     {
       "category": "AI项目",
       "description": "把任意网站变成命令行工具，让 AI 智能体通过已登录的浏览器操作网页。",
-      "growth": "",
+      "growth": "今日 +124",
       "language": "TypeScript",
       "link": "https://github.com/jackwener/OpenCLI",
       "repo": "jackwener/OpenCLI",
-      "stars": 31981,
+      "stars": 32109,
       "createdAt": "2026-12-07T13:48:53.241Z"
     },
     {
@@ -957,16 +967,6 @@
       "repo": "AgriciDaniel/claude-seo",
       "stars": 31966,
       "createdAt": "2026-11-24T04:49:17.626Z"
-    },
-    {
-      "category": "最热门",
-      "description": "开源的密钥、证书与 AI Agent 安全管理平台，集中管控敏感凭据。",
-      "growth": "今日 +66",
-      "language": "TypeScript",
-      "link": "https://github.com/Infisical/infisical",
-      "repo": "Infisical/infisical",
-      "stars": 31385,
-      "createdAt": "2026-12-04T13:48:23.727Z"
     },
     {
       "category": "AI项目",
@@ -1040,6 +1040,16 @@
     },
     {
       "category": "AI项目",
+      "description": "专为 Apple Silicon 打造的 LLM 推理服务器，连续批处理与 SSD 分层缓存，可从 macOS 菜单栏管理。",
+      "growth": "今日 +305",
+      "language": "Python",
+      "link": "https://github.com/jundot/omlx",
+      "repo": "jundot/omlx",
+      "stars": 24984,
+      "createdAt": "2026-12-05T13:49:28.126Z"
+    },
+    {
+      "category": "AI项目",
       "description": "最快最便宜的网页 Agent：动态索引操作空间，一次请求完成决策，7 秒跑通机票搜索等浏览器任务。",
       "growth": "",
       "language": "Python",
@@ -1067,16 +1077,6 @@
       "repo": "deepseek-ai/dsh-superagent-prototype",
       "stars": 24650,
       "createdAt": "2026-11-23T01:48:59.318Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "专为 Apple Silicon 打造的 LLM 推理服务器，连续批处理与 SSD 分层缓存，可从 macOS 菜单栏管理。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/jundot/omlx",
-      "repo": "jundot/omlx",
-      "stars": 24334,
-      "createdAt": "2026-12-05T13:49:28.126Z"
     },
     {
       "category": "最热门",
@@ -1180,6 +1180,16 @@
     },
     {
       "category": "AI项目",
+      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
+      "growth": "今日 +1306",
+      "language": "TypeScript",
+      "link": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev/openui",
+      "stars": 20405,
+      "createdAt": "2026-12-04T13:48:23.709Z"
+    },
+    {
+      "category": "AI项目",
       "description": "为 LLM 与 Agent 工作流构建语义图谱推理层的 Python 框架：从数据库元数据自动生成本体，让 Agent 用业务术语准确查询数据并返回可验证的 SQL。",
       "growth": "",
       "language": "Python",
@@ -1257,16 +1267,6 @@
       "repo": "Tracer-Cloud/opensre",
       "stars": 17624,
       "createdAt": "2026-11-22T01:48:44.418Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
-      "growth": "今日 +231",
-      "language": "TypeScript",
-      "link": "https://github.com/thesysdev/openui",
-      "repo": "thesysdev/openui",
-      "stars": 17226,
-      "createdAt": "2026-12-04T13:48:23.709Z"
     },
     {
       "category": "新项目",
@@ -1511,11 +1511,11 @@
     {
       "category": "AI项目",
       "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
-      "growth": "",
-      "language": "",
+      "growth": "今日 +1026",
+      "language": "Rust",
       "link": "https://github.com/magnitudedev/magnitude",
       "repo": "magnitudedev/magnitude",
-      "stars": 11135,
+      "stars": 11564,
       "createdAt": "2026-12-07T13:48:53.210Z"
     },
     {
@@ -1670,6 +1670,16 @@
     },
     {
       "category": "AI项目",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
+      "growth": "今日 +1293",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 8506,
+      "createdAt": "2026-12-06T13:48:18.640Z"
+    },
+    {
+      "category": "AI项目",
       "description": "让 Agent 构建和驱动新一代界面的行为库，覆盖 React、Vue 等多框架。",
       "growth": "",
       "language": "TypeScript",
@@ -1690,13 +1700,13 @@
     },
     {
       "category": "AI项目",
-      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
-      "growth": "今日 +1292",
+      "description": "自主红队黑客 Agent，自动执行侦察、渗透、提权、横向移动等真实攻击链，像真实攻击者一样工作而非简单扫描。",
+      "growth": "今日 +684",
       "language": "Python",
-      "link": "https://github.com/RinDig/icm-architect",
-      "repo": "RinDig/icm-architect",
-      "stars": 8027,
-      "createdAt": "2026-12-06T13:48:18.640Z"
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 8425,
+      "createdAt": "2026-12-05T01:48:54.937Z"
     },
     {
       "category": "AI项目",
@@ -1717,16 +1727,6 @@
       "repo": "martin-olivier/airgorah",
       "stars": 7380,
       "createdAt": "2026-12-03T07:48:18.494Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "自主红队黑客 Agent，自动执行侦察、渗透、提权、横向移动等真实攻击链，像真实攻击者一样工作而非简单扫描。",
-      "growth": "今日 +28",
-      "language": "Python",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "repo": "BitterSecurity/Decepticon",
-      "stars": 7208,
-      "createdAt": "2026-12-05T01:48:54.937Z"
     },
     {
       "category": "新项目",
@@ -1910,6 +1910,16 @@
     },
     {
       "category": "AI项目",
+      "description": "专为 NVIDIA Blackwell 显卡优化的本地大模型推理引擎，支持 Qwen、DeepSeek、Gemma 等模型，兼容 OpenAI 与 Anthropic API，超大模型可放系统内存运行。",
+      "growth": "今日 +523",
+      "language": "C++",
+      "link": "https://github.com/jesdga95/basalt",
+      "repo": "jesdga95/basalt",
+      "stars": 3945,
+      "createdAt": "2026-12-07T01:47:50.141Z"
+    },
+    {
+      "category": "AI项目",
       "description": "纯 x86-64 汇编写的大模型三件套：Qwen3-0.6B 推理引擎、可启动的裸机大模型操作系统、从零训练 Mini-GPT 的训练器，零 C 代码、零依赖。",
       "growth": "",
       "language": "Assembly",
@@ -1927,16 +1937,6 @@
       "repo": "ardia-browser/ardia",
       "stars": 3545,
       "createdAt": "2026-12-02T19:48:32.181Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "专为 NVIDIA Blackwell 显卡优化的本地大模型推理引擎，支持 Qwen、DeepSeek、Gemma 等模型，兼容 OpenAI 与 Anthropic API，超大模型可放系统内存运行。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/jesdga95/basalt",
-      "repo": "jesdga95/basalt",
-      "stars": 3446,
-      "createdAt": "2026-12-07T01:47:50.141Z"
     },
     {
       "category": "涨星最快",
@@ -2009,6 +2009,16 @@
       "createdAt": "2026-11-28T07:49:42.457Z"
     },
     {
+      "category": "最热门",
+      "description": "原生轻量邮件客户端，启动快、内存占用极低，集成邮件、日历与联系人。",
+      "growth": "今日 +270",
+      "language": "Rust",
+      "link": "https://github.com/flectar/mail",
+      "repo": "flectar/mail",
+      "stars": 2837,
+      "createdAt": "2026-12-07T13:48:53.144Z"
+    },
+    {
       "category": "涨星最快",
       "description": "让任意 Apple Watch 用上爱马仕表盘的工具，通过侧载安装，需开启开发者模式。",
       "growth": "本周 +251",
@@ -2017,16 +2027,6 @@
       "repo": "pookjw/HermesEnabler",
       "stars": 2760,
       "createdAt": "2026-11-22T04:48:52.216Z"
-    },
-    {
-      "category": "最热门",
-      "description": "原生轻量邮件客户端，启动快、内存占用极低，集成邮件、日历与联系人。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/flectar/mail",
-      "repo": "flectar/mail",
-      "stars": 2598,
-      "createdAt": "2026-12-07T13:48:53.144Z"
     },
     {
       "category": "最热门",
