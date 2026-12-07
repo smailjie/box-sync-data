@@ -85,6 +85,20 @@
       "createdAt": "2026-12-05T20:47:36.737Z"
     },
     {
+      "id": "deal-342",
+      "title": "模拟人生4免费 Maker Packs：PC/PS4/Xbox 可领，至 12 月 14 日",
+      "platform": "The Sims 4 / EA",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 14 日。《模拟人生4》免费 Maker Packs（创作者内容包），PC、PlayStation 4、Xbox One 平台可领。领取方式：进 GamerPower 活动页按指引领取（经 GamerScout 免费游戏汇总收录）。注意：需拥有《模拟人生4》游戏本体才能使用；具体包内容与领取入口以活动页实时状态为准。来源：GamerScout 免费游戏汇总 2026-12-07 核验（引 GamerPower）。",
+      "priceNote": "",
+      "link": "https://www.gamerscout.io/giveaways",
+      "expiresAt": "2026-12-14T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T08:45:16.758Z"
+    },
+    {
       "id": "deal-234",
       "title": "WorkBuddy DeepSeek V4.1 Flash 免费两周：客户端内不耗 credits，至 12 月 14 日",
       "platform": "WorkBuddy",
@@ -251,6 +265,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-02T02:48:09.975Z"
+    },
+    {
+      "id": "deal-341",
+      "title": "阿里云双十二：百炼新用户领超7000万免费Token，千问AI会场申领，至12月30日",
+      "platform": "阿里云百炼 / 千问AI",
+      "category": "AI订阅",
+      "content": "活动时间：2026年12月1日至12月30日24点（阿里云双十二）。新用户首次进入千问AI会场，可直接申领累计超7000万免费Token额度；完成企业认证的用户可领累计1亿以上；千问AI平台新用户注册即赠送1亿+Token额度。另有全平台176款产品免费试用（30+款AI产品和旗舰模型可免费体验，140+款云产品新客最长12个月免费试用）。领取方式：进阿里云免费试用中心 AI 产品页（free.aliyun.com/product/ai）申领，领取前建议先完成实名/学生/企业认证。注意：免费额度按新用户身份发放，不同身份对应不同券池与礼包；Token Plan 新客首购5折为付费套餐，不在免费领取范围内。来源：阿里云开发者社区双十二攻略 2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://developer.aliyun.com/article/1795077",
+      "expiresAt": "2026-12-30T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T08:45:16.736Z"
     },
     {
       "id": "deal-324",
@@ -951,6 +979,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-344",
+      "title": "OpusClip 免费版每月送 60 credits：AI 短视频剪辑免绑卡，另有 7 天 Pro 试用",
+      "platform": "OpusClip",
+      "category": "AI订阅",
+      "content": "OpusClip 免费档：注册即得每月 60 credits 免费额度（约可剪 1 小时源视频），免绑卡；另有 7 天 Pro 免费试用（同样免绑卡）。领取方式：注册 OpusClip 账号即享免费档，无需绑卡。注意：免费档剪出的视频带水印，导出文件 3 天后过期；视频生成等高级功能需 Pro（$20/月起）。截止时间未注明，先到先得。来源：aicredits.tech 2026年12月免费AI额度汇总，2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://aicredits.tech/blog/free-ai-credits-claim-december-2026",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T08:45:16.807Z"
+    },
+    {
+      "id": "deal-343",
+      "title": "Nero BackItUp 2026 免费领 1 年授权：原价 $59.95，自动备份+版本历史",
+      "platform": "Nero",
+      "category": "软件工具",
+      "content": "Nero BackItUp 2026 官方限时免费送 1 年授权，原价 $59.95。功能：自动/定时/持续备份、版本历史、AES 256 位加密，备份目的地为本地硬盘、外置硬盘、NAS、OneDrive 与 Google Drive。领取方式：进 WinningPC 活动页点官方领取链接（Microsoft Store），点 Free 后用微软账号登录并安装，启动后 1 年授权自动激活，无需单独输激活码。注意：仅限个人非商业使用、不含技术支持；需登录微软账号安装；仅支持 Windows 11/10/8.1/8/7 SP1。截止时间未注明，先到先得。来源：WinningPC 官方活动页，2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://winningpc.com/nero-backitup-free-license-code-review/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T08:45:16.778Z"
+    },
+    {
+      "id": "deal-340",
+      "title": "VPSFree 免费 VPS：1核192M/3GB NVMe 完整 root，邮箱注册免绑卡，10 天免费续期",
+      "platform": "VPSFree.io",
+      "category": "免费云",
+      "content": "VPSFree.io 免费 Linux VPS：1 vCPU（30%，AMD EPYC 7402P）、192MB 内存+64MB swap、3GB NVMe、100GB 流量、共享 IPv4（NAT，20 个端口）、30Mbps，阿姆斯特丹机房，完整 root SSH，支持 Ubuntu 24.04 / Debian 12 / AlmaLinux 9，可跑 Docker。领取方式：仅需邮箱注册，无绑卡、无 KYC、无手机号；开通前需完成一个短赞助步骤（看广告），服务器每 10 天免费续期一次（续期同样走赞助步骤，或付 $0.29/30 天跳过广告）。注意：配置极小，只适合跑机器人、脚本、轻量网站与学 Linux；无 IPv6、无客服支持；2026-12-07 核验时阿姆斯特丹有 51 个空位。截止时间未注明，先到先得。来源：VPSFree.io 官网，2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://vpsfree.io",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T08:45:16.705Z"
     },
     {
       "id": "deal-338",
