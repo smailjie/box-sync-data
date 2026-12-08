@@ -459,6 +459,16 @@
       "createdAt": "2026-12-06T13:48:18.595Z"
     },
     {
+      "category": "最热门",
+      "description": "开源跨平台 JavaScript 运行时环境。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/nodejs/node",
+      "repo": "nodejs/node",
+      "stars": 123680,
+      "createdAt": "2026-12-08T13:48:30.282Z"
+    },
+    {
       "category": "AI项目",
       "description": "给编程 Agent 的跨会话持久记忆：自动记录会话中的工作内容并压缩成笔记，下次会话自动注入相关上下文，支持十余种编程助手。",
       "growth": "",
@@ -550,6 +560,26 @@
     },
     {
       "category": "AI项目",
+      "description": "面向 Claude Code 与 Codex 的多智能体编排框架，支持多 Agent 群组协作、自适应记忆与 MCP 集成。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/ruvnet/ruflo",
+      "repo": "ruvnet/ruflo",
+      "stars": 83226,
+      "createdAt": "2026-12-08T13:48:30.264Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "从零手写实现 AI 工程的开源课程，542 课、20 个阶段，涵盖模型原理、检索与 Agent 开发。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "stars": 82192,
+      "createdAt": "2026-12-08T13:48:30.228Z"
+    },
+    {
+      "category": "AI项目",
       "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
       "growth": "本月 +24416",
       "language": "JavaScript",
@@ -587,6 +617,16 @@
       "repo": "mvanhorn/last30days-skill",
       "stars": 80256,
       "createdAt": "2026-11-21T16:50:37.284Z"
+    },
+    {
+      "category": "最热门",
+      "description": "免费开源的分布式搜索与分析引擎，支持全文检索、向量搜索与 RAG 应用。",
+      "growth": "",
+      "language": "Java",
+      "link": "https://github.com/elastic/elasticsearch",
+      "repo": "elastic/elasticsearch",
+      "stars": 79022,
+      "createdAt": "2026-12-08T13:48:43.398Z"
     },
     {
       "category": "最热门",
@@ -667,6 +707,16 @@
       "repo": "HKUDS/CLI-Anything",
       "stars": 70002,
       "createdAt": "2026-11-21T16:50:37.325Z"
+    },
+    {
+      "category": "最热门",
+      "description": "开源系统与服务监控系统，采集指标、支持 PromQL 查询与告警。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/prometheus/prometheus",
+      "repo": "prometheus/prometheus",
+      "stars": 68328,
+      "createdAt": "2026-12-08T13:48:43.416Z"
     },
     {
       "category": "新项目",
