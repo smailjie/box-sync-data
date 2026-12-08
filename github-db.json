@@ -819,6 +819,16 @@
       "createdAt": "2026-12-07T13:48:53.226Z"
     },
     {
+      "category": "最热门",
+      "description": "代码格式化工具，统一 JavaScript、TypeScript、CSS 等多种语言的代码风格。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/prettier/prettier",
+      "repo": "prettier/prettier",
+      "stars": 52616,
+      "createdAt": "2026-12-08T19:47:53.875Z"
+    },
+    {
       "category": "新项目",
       "description": "理解任意软件如何运作、并自己动手复刻的工具。",
       "growth": "",
@@ -1029,6 +1039,16 @@
       "createdAt": "2026-12-02T19:48:32.168Z"
     },
     {
+      "category": "最热门",
+      "description": "Kubernetes 的包管理工具，像 apt/homebrew 一样打包和管理 K8s 应用。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/helm/helm",
+      "repo": "helm/helm",
+      "stars": 30696,
+      "createdAt": "2026-12-08T19:47:53.895Z"
+    },
+    {
       "category": "AI项目",
       "description": "Agent 技能：让 AI 把技术概念画成可交互的等距插画（SVG/WebGL/3D），用于讲解、文档与落地页。",
       "growth": "",
@@ -1037,6 +1057,16 @@
       "repo": "wheresryan22/anatomy",
       "stars": 30561,
       "createdAt": "2026-11-23T01:48:59.340Z"
+    },
+    {
+      "category": "最热门",
+      "description": "云原生容器镜像仓库，支持镜像签名、漏洞扫描与权限管理。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/goharbor/harbor",
+      "repo": "goharbor/harbor",
+      "stars": 29980,
+      "createdAt": "2026-12-08T19:47:53.813Z"
     },
     {
       "category": "新项目",
@@ -1077,6 +1107,16 @@
       "repo": "milind-soni/OpenMausBot",
       "stars": 26961,
       "createdAt": "2026-11-23T07:49:26.200Z"
+    },
+    {
+      "category": "最热门",
+      "description": "开源容器管理平台，让 Kubernetes 的部署和管理更简单。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/rancher/rancher",
+      "repo": "rancher/rancher",
+      "stars": 26184,
+      "createdAt": "2026-12-08T19:47:53.841Z"
     },
     {
       "category": "新项目",
@@ -1680,6 +1720,16 @@
     },
     {
       "category": "AI项目",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
+      "growth": "今日 +1704",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 9885,
+      "createdAt": "2026-12-06T13:48:18.640Z"
+    },
+    {
+      "category": "AI项目",
       "description": "面向团队及其 Agent 的 AI 原生引擎，多框架、多 Agent、可自托管。",
       "growth": "",
       "language": "JavaScript",
@@ -1710,16 +1760,6 @@
     },
     {
       "category": "AI项目",
-      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
-      "growth": "今日 +1293",
-      "language": "Python",
-      "link": "https://github.com/RinDig/icm-architect",
-      "repo": "RinDig/icm-architect",
-      "stars": 9318,
-      "createdAt": "2026-12-06T13:48:18.640Z"
-    },
-    {
-      "category": "AI项目",
       "description": "Z.ai 出品的编程 Agent 工作台，提供桌面应用、浏览器界面与终端 Agent。",
       "growth": "",
       "language": "TypeScript",
@@ -1747,6 +1787,16 @@
       "repo": "xcl-dev/xcl",
       "stars": 8767,
       "createdAt": "2026-11-24T16:49:49.792Z"
+    },
+    {
+      "category": "最热门",
+      "description": "基于 GitOps 的 Kubernetes 持续交付工具，让集群与 Git 配置保持同步并自动更新。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/fluxcd/flux2",
+      "repo": "fluxcd/flux2",
+      "stars": 8656,
+      "createdAt": "2026-12-08T19:47:53.913Z"
     },
     {
       "category": "AI项目",
