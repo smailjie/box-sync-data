@@ -1,20 +1,6 @@
 {
   "deals": [
     {
-      "id": "deal-348",
-      "title": "暗黑破坏神4 Xbox 免费试玩：无需会员，至 12 月 8 日",
-      "platform": "Xbox",
-      "category": "免费领取",
-      "content": "活动时间：2026 年 12 月 1 日至 12 月 8 日。Xbox Free Play Days：暗黑破坏神 4 免费试玩，所有 Xbox 玩家可玩，无需 Game Pass 会员。领取方式：在 Xbox 上直接下载试玩即可。注意：仅限 Xbox 平台的限时试玩，非永久入库；试玩期内成就与进度保留，购买后可继承。来源：Xbox 官方公告（经 Polygon 每周汇总与 suaragarut 2026-12-06 整理），2026-12-07 核验。",
-      "priceNote": "",
-      "link": "https://suaragarut.id/en/free-games-xbox-steam-epic-december",
-      "expiresAt": "2026-12-08T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-07T14:46:04.431Z"
-    },
-    {
       "id": "deal-318",
       "title": "Bethesda免费礼包：辐射76服装+星空武器皮肤，订阅邮件即可领，至12月9日",
       "platform": "Bethesda.net",
@@ -1035,6 +1021,76 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-358",
+      "title": "AWS Amplify 新推免费 Basic 档：每月 $0 全栈托管，额度用完自动暂停",
+      "platform": "AWS Amplify",
+      "category": "免费云",
+      "content": "活动时间：未注明（2026-12-03 雷达精选首发）。AWS Amplify 新推每月 0 美元的永久免费 Basic 档，全栈开箱即用：GitHub 一推送就部署，内置数据库、用户登录、文件存储、自动扩容和免费 HTTPS，不用再单独租 VPS、配 Nginx。核心是零扣费风险：免费额度耗尽自动暂停服务。领取方式：进 AWS Amplify 官网开通 Basic 档即可。注意：门槛只需要一个 AWS 账号；具体免费额度以官网实时说明为准。来源：以北的碎碎念「雷达精选 · 12月3日」2026-12-03 核验（引 NodeSeek），2026-12-08 复核。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://yibeilife.eu.cc/posts/2026-12-03-radar-picks.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-08T02:45:25.266Z"
+    },
+    {
+      "id": "deal-357",
+      "title": "椒图 AI 生图：新用户送 35 张，每天再送 15 张",
+      "platform": "椒图 AI",
+      "category": "AI订阅",
+      "content": "活动时间：未注明（2026-12-03 雷达精选首发）。AI 生图平台「椒图 AI」，新用户直接送 35 张生图，每天再送 15 张，轻度使用几乎不需要花钱。领取方式：进椒图 AI 官网注册领取。注意：每日赠送额度与可用模型以平台实时规则为准。来源：以北的碎碎念「雷达精选 · 12月3日」2026-12-03 核验（引小众软件），2026-12-08 复核。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://yibeilife.eu.cc/posts/2026-12-03-radar-picks.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-08T02:45:25.249Z"
+    },
+    {
+      "id": "deal-356",
+      "title": "阶跃星辰 Step Code 桌面端：登录送 200M credits，16 个模型可用",
+      "platform": "阶跃星辰 Step Code",
+      "category": "AI订阅",
+      "content": "活动时间：未注明（2026-12-03 雷达精选首发）。阶跃星辰 Step Code 桌面端上线，登录就送 200M credits，可用模型列表有 16 个。领取方式：下载 Step Code 桌面端，登录领取。注意：领取时会提示账号需要实名制，点去认证实名后才能领到；额度有效期与使用规则以客户端实时显示为准。来源：以北的碎碎念「雷达精选 · 12月3日」2026-12-03 核验（引 LINUX DO），2026-12-08 复核。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://yibeilife.eu.cc/posts/2026-12-03-radar-picks.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-08T02:45:25.234Z"
+    },
+    {
+      "id": "deal-355",
+      "title": "Gleam 免费领 Steam 游戏《Shadowlight》：做任务领 Key，先到先得",
+      "platform": "Steam / Gleam",
+      "category": "免费领取",
+      "content": "活动时间：未注明（2026-12-03 雷达精选首发）。完成 Gleam 上的任务（关注、转发类操作）可以免费领 Steam 游戏《Shadowlight》的 Key，领到 Key 后去 Steam 激活即可。领取方式：进 Gleam 活动页完成任务领 Key。注意：Key 数量有限，先到先得；任务内容与 Key 余量以活动页实时状态为准。来源：以北的碎碎念「雷达精选 · 12月3日」2026-12-03 核验（引 Keylol 喜加一帖），2026-12-08 复核。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://yibeilife.eu.cc/posts/2026-12-03-radar-picks.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-08T02:45:25.219Z"
+    },
+    {
+      "id": "deal-354",
+      "title": "阿里 Qoder QBot 云电脑：每人一台 4核8G 常驻云端，试插件另送超市卡",
+      "platform": "阿里 Qoder",
+      "category": "免费云",
+      "content": "活动时间：未注明（2026-12-03 雷达精选首发）。阿里 Qoder 新上线 QBot 常驻云端，每人配一台 4 核 8G 的云电脑。另有拉新赠品：试用一下 Word 或 Excel 插件，送 10 元天猫超市卡；连续用满三天，再送 18 元咖啡免单卡。领取方式：入口在 qoder.cn，进 Qoder 开通 QBot。注意：会员 59、169、559 三档为付费档不用理；赠品数量与领取条件以页面实时显示为准。来源：以北的碎碎念「雷达精选 · 12月3日」2026-12-03 核验（引 NodeLoc），2026-12-08 复核。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://yibeilife.eu.cc/posts/2026-12-03-radar-picks.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-08T02:45:25.195Z"
     },
     {
       "id": "deal-353",
@@ -3499,6 +3555,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-348",
+      "title": "暗黑破坏神4 Xbox 免费试玩：无需会员，至 12 月 8 日",
+      "platform": "Xbox",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 1 日至 12 月 8 日。Xbox Free Play Days：暗黑破坏神 4 免费试玩，所有 Xbox 玩家可玩，无需 Game Pass 会员。领取方式：在 Xbox 上直接下载试玩即可。注意：仅限 Xbox 平台的限时试玩，非永久入库；试玩期内成就与进度保留，购买后可继承。来源：Xbox 官方公告（经 Polygon 每周汇总与 suaragarut 2026-12-06 整理），2026-12-07 核验。",
+      "priceNote": "",
+      "link": "https://suaragarut.id/en/free-games-xbox-steam-epic-december",
+      "expiresAt": "2026-12-08T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-07T14:46:04.431Z"
     },
     {
       "id": "deal-287",

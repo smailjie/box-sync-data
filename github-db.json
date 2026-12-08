@@ -45,7 +45,7 @@
       "language": "TypeScript",
       "link": "https://github.com/morluto/rea",
       "repo": "morluto/rea",
-      "stars": 490550,
+      "stars": 492586,
       "createdAt": "2026-11-22T04:48:52.186Z"
     },
     {
@@ -145,7 +145,7 @@
       "language": "Shell",
       "link": "https://github.com/obra/superpowers",
       "repo": "obra/superpowers",
-      "stars": 333635,
+      "stars": 334483,
       "createdAt": "2026-11-21T14:27:48.935Z"
     },
     {
@@ -735,7 +735,7 @@
       "language": "C++",
       "link": "https://github.com/Niko1221/Strata",
       "repo": "Niko1221/Strata",
-      "stars": 55956,
+      "stars": 56303,
       "createdAt": "2026-11-22T13:51:26.409Z"
     },
     {
@@ -1170,6 +1170,16 @@
     },
     {
       "category": "AI项目",
+      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
+      "growth": "今日 +1306",
+      "language": "TypeScript",
+      "link": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev/openui",
+      "stars": 20651,
+      "createdAt": "2026-12-04T13:48:23.709Z"
+    },
+    {
+      "category": "AI项目",
       "description": "本地优先的 AI 办公助手桌面应用，可调研、写文档、审代码，附带 Agent 开发套件。",
       "growth": "今日 +297",
       "language": "Python",
@@ -1177,16 +1187,6 @@
       "repo": "andrewyng/openworker",
       "stars": 20428,
       "createdAt": "2026-12-04T13:48:23.758Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
-      "growth": "今日 +1306",
-      "language": "TypeScript",
-      "link": "https://github.com/thesysdev/openui",
-      "repo": "thesysdev/openui",
-      "stars": 20405,
-      "createdAt": "2026-12-04T13:48:23.709Z"
     },
     {
       "category": "AI项目",
@@ -1489,6 +1489,16 @@
       "createdAt": "2026-12-06T13:48:18.623Z"
     },
     {
+      "category": "AI项目",
+      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
+      "growth": "今日 +1026",
+      "language": "Rust",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "repo": "magnitudedev/magnitude",
+      "stars": 11842,
+      "createdAt": "2026-12-07T13:48:53.210Z"
+    },
+    {
       "category": "新项目",
       "description": "通过插件连接内容源的通用视频播放器，浏览、搜索、播放与个人片库集中在一个应用里。",
       "growth": "",
@@ -1507,16 +1517,6 @@
       "repo": "KKKKhazix/AIHOT",
       "stars": 11573,
       "createdAt": "2026-11-30T01:49:18.201Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
-      "growth": "今日 +1026",
-      "language": "Rust",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "repo": "magnitudedev/magnitude",
-      "stars": 11564,
-      "createdAt": "2026-12-07T13:48:53.210Z"
     },
     {
       "category": "AI项目",
@@ -1659,6 +1659,16 @@
       "createdAt": "2026-11-25T01:49:49.614Z"
     },
     {
+      "category": "AI项目",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
+      "growth": "今日 +1293",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 8889,
+      "createdAt": "2026-12-06T13:48:18.640Z"
+    },
+    {
       "category": "新项目",
       "description": "Xbox Series 游戏在 Windows 上的兼容层，原生运行主机游戏代码并重写系统库、把 RDNA2 着色器重编译为 DXIL，已可玩《我的世界》等游戏。",
       "growth": "",
@@ -1670,13 +1680,13 @@
     },
     {
       "category": "AI项目",
-      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
-      "growth": "今日 +1293",
+      "description": "自主红队黑客 Agent，自动执行侦察、渗透、提权、横向移动等真实攻击链，像真实攻击者一样工作而非简单扫描。",
+      "growth": "今日 +684",
       "language": "Python",
-      "link": "https://github.com/RinDig/icm-architect",
-      "repo": "RinDig/icm-architect",
-      "stars": 8506,
-      "createdAt": "2026-12-06T13:48:18.640Z"
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 8566,
+      "createdAt": "2026-12-05T01:48:54.937Z"
     },
     {
       "category": "AI项目",
@@ -1697,16 +1707,6 @@
       "repo": "kaankiziltug/logo-design-skill",
       "stars": 8464,
       "createdAt": "2026-12-04T01:52:07.451Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "自主红队黑客 Agent，自动执行侦察、渗透、提权、横向移动等真实攻击链，像真实攻击者一样工作而非简单扫描。",
-      "growth": "今日 +684",
-      "language": "Python",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "repo": "BitterSecurity/Decepticon",
-      "stars": 8425,
-      "createdAt": "2026-12-05T01:48:54.937Z"
     },
     {
       "category": "AI项目",
@@ -1989,6 +1989,16 @@
       "createdAt": "2026-12-04T19:50:18.694Z"
     },
     {
+      "category": "最热门",
+      "description": "原生轻量邮件客户端，启动快、内存占用极低，集成邮件、日历与联系人。",
+      "growth": "今日 +270",
+      "language": "Rust",
+      "link": "https://github.com/flectar/mail",
+      "repo": "flectar/mail",
+      "stars": 3042,
+      "createdAt": "2026-12-07T13:48:53.144Z"
+    },
+    {
       "category": "新项目",
       "description": "为 Google Antigravity 打造的光学界面套件：四套配色、512K 上下文试管、推理滑块与像素伙伴。",
       "growth": "",
@@ -2007,16 +2017,6 @@
       "repo": "ProjectLeonida/mandy",
       "stars": 3019,
       "createdAt": "2026-11-28T07:49:42.457Z"
-    },
-    {
-      "category": "最热门",
-      "description": "原生轻量邮件客户端，启动快、内存占用极低，集成邮件、日历与联系人。",
-      "growth": "今日 +270",
-      "language": "Rust",
-      "link": "https://github.com/flectar/mail",
-      "repo": "flectar/mail",
-      "stars": 2837,
-      "createdAt": "2026-12-07T13:48:53.144Z"
     },
     {
       "category": "涨星最快",
