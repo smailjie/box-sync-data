@@ -835,7 +835,7 @@
       "language": "Dart",
       "link": "https://github.com/ccch1mneyyy/dsh-Go",
       "repo": "ccch1mneyyy/dsh-Go",
-      "stars": 39154,
+      "stars": 40494,
       "createdAt": "2026-11-22T16:52:21.507Z"
     },
     {
@@ -889,6 +889,16 @@
       "createdAt": "2026-11-22T01:48:44.434Z"
     },
     {
+      "category": "新项目",
+      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "repo": "BaaRai/ARTEX",
+      "stars": 34375,
+      "createdAt": "2026-11-23T22:50:59.850Z"
+    },
+    {
       "category": "最热门",
       "description": "NGINX 官方开源仓库，高性能 Web 服务器、负载均衡、反向代理与 API 网关。",
       "growth": "今日 +130",
@@ -917,16 +927,6 @@
       "repo": "ProjectLeonida/Leonida",
       "stars": 33290,
       "createdAt": "2026-11-23T22:50:51.537Z"
-    },
-    {
-      "category": "新项目",
-      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
-      "growth": "",
-      "language": "Go",
-      "link": "https://github.com/BaaRai/ARTEX",
-      "repo": "BaaRai/ARTEX",
-      "stars": 33012,
-      "createdAt": "2026-11-23T22:50:59.850Z"
     },
     {
       "category": "最热门",
@@ -1000,6 +1000,16 @@
     },
     {
       "category": "AI项目",
+      "description": "Claude Code 技能，把 AI 生成的“AI 味”界面改造成有设计感的界面，像设计师逐屏做红线评审。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/heydamir/unslop",
+      "repo": "heydamir/unslop",
+      "stars": 27534,
+      "createdAt": "2026-11-24T07:50:47.539Z"
+    },
+    {
+      "category": "AI项目",
       "description": "Google 的递归 Agent 编排框架，通过双层递归自动优化 Agent 的提示词、工具与流程，适配 OpenCode 与 Codex。",
       "growth": "",
       "language": "Python",
@@ -1017,16 +1027,6 @@
       "repo": "milind-soni/OpenMausBot",
       "stars": 26961,
       "createdAt": "2026-11-23T07:49:26.200Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "Claude Code 技能，把 AI 生成的“AI 味”界面改造成有设计感的界面，像设计师逐屏做红线评审。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/heydamir/unslop",
-      "repo": "heydamir/unslop",
-      "stars": 26641,
-      "createdAt": "2026-11-24T07:50:47.539Z"
     },
     {
       "category": "新项目",
@@ -1459,6 +1459,16 @@
       "createdAt": "2026-11-25T01:49:49.577Z"
     },
     {
+      "category": "新项目",
+      "description": "仅 1.2MB 的纯 Rust 版无头 Blender 重写，面向 AI Agent 的 3D 曲面建模引擎，带命令行与 MCP 服务。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/wrong-nebula/sculta",
+      "repo": "wrong-nebula/sculta",
+      "stars": 13167,
+      "createdAt": "2026-12-08T07:49:27.755Z"
+    },
+    {
       "category": "涨星最快",
       "description": "把 262 项最新 Web 平台最佳实践和浏览器兼容数据做成 Agent 技能，让编程助手按现代标准写代码，少用过时写法。",
       "growth": "本周 +1420",
@@ -1609,6 +1619,16 @@
       "createdAt": "2026-11-27T19:55:25.316Z"
     },
     {
+      "category": "新项目",
+      "description": "Xbox Series 到 Windows 的 D3D12 兼容层，让 Xbox 游戏能在 Windows 上运行。",
+      "growth": "",
+      "language": "HLSL",
+      "link": "https://github.com/larpcity/larp",
+      "repo": "larpcity/larp",
+      "stars": 10047,
+      "createdAt": "2026-12-08T07:49:27.826Z"
+    },
+    {
       "category": "AI项目",
       "description": "面向团队及其 Agent 的 AI 原生引擎，多框架、多 Agent、可自托管。",
       "growth": "",
@@ -1640,6 +1660,16 @@
     },
     {
       "category": "AI项目",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
+      "growth": "今日 +1293",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 9318,
+      "createdAt": "2026-12-06T13:48:18.640Z"
+    },
+    {
+      "category": "AI项目",
       "description": "Z.ai 出品的编程 Agent 工作台，提供桌面应用、浏览器界面与终端 Agent。",
       "growth": "",
       "language": "TypeScript",
@@ -1657,16 +1687,6 @@
       "repo": "huami1314/GestaltX",
       "stars": 8913,
       "createdAt": "2026-11-25T01:49:49.614Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
-      "growth": "今日 +1293",
-      "language": "Python",
-      "link": "https://github.com/RinDig/icm-architect",
-      "repo": "RinDig/icm-architect",
-      "stars": 8889,
-      "createdAt": "2026-12-06T13:48:18.640Z"
     },
     {
       "category": "新项目",
@@ -1827,6 +1847,16 @@
       "repo": "FlashML-org/FreeVideo",
       "stars": 5273,
       "createdAt": "2026-11-29T07:49:06.872Z"
+    },
+    {
+      "category": "新项目",
+      "description": "在 Windows 桌面上运行 macOS 应用，后台运行时加集成应用窗口。",
+      "growth": "",
+      "language": "C++",
+      "link": "https://github.com/mxhm11cr/WSM",
+      "repo": "mxhm11cr/WSM",
+      "stars": 5269,
+      "createdAt": "2026-12-03T13:53:04.259Z"
     },
     {
       "category": "最热门",
@@ -2019,6 +2049,16 @@
       "createdAt": "2026-11-28T07:49:42.457Z"
     },
     {
+      "category": "新项目",
+      "description": "边玩游戏边学习：AI 智能体把任意游戏变成学习环境，在游戏中学习知识。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/HKUDS/Game-Anything",
+      "repo": "HKUDS/Game-Anything",
+      "stars": 2944,
+      "createdAt": "2026-12-08T07:49:27.713Z"
+    },
+    {
       "category": "涨星最快",
       "description": "让任意 Apple Watch 用上爱马仕表盘的工具，通过侧载安装，需开启开发者模式。",
       "growth": "本周 +251",
@@ -2050,6 +2090,16 @@
     },
     {
       "category": "新项目",
+      "description": "让 GPU/昇腾加速器内核直接读写 NVMe SSD 上 4KB 数据块的存储库，支持 CUDA 与 Ascend 双后端。",
+      "growth": "",
+      "language": "C++",
+      "link": "https://github.com/MiniMax-AI/MFlashKV",
+      "repo": "MiniMax-AI/MFlashKV",
+      "stars": 1964,
+      "createdAt": "2026-12-08T07:49:27.778Z"
+    },
+    {
+      "category": "新项目",
       "description": "便携的 GPU 加速 macOS 虚拟机启动器，可在 x86 Windows 上运行带图形加速的 macOS 虚拟机。",
       "growth": "",
       "language": "Go",
@@ -2070,13 +2120,13 @@
     },
     {
       "category": "新项目",
-      "description": "在 Windows 桌面上运行 macOS 应用，后台运行时加集成应用窗口。",
+      "description": "仅用一张 RTX 3060 Ti 从零训练的 3.26 亿参数解码器 Transformer，含预训练、微调与推理全流程。",
       "growth": "",
-      "language": "C++",
-      "link": "https://github.com/mxhm11cr/WSM",
-      "repo": "mxhm11cr/WSM",
-      "stars": 1774,
-      "createdAt": "2026-12-03T13:53:04.259Z"
+      "language": "Python",
+      "link": "https://github.com/luka0x12/Lyra",
+      "repo": "luka0x12/Lyra",
+      "stars": 1843,
+      "createdAt": "2026-12-08T07:49:27.805Z"
     },
     {
       "category": "新项目",
