@@ -1,20 +1,6 @@
 {
   "deals": [
     {
-      "id": "deal-318",
-      "title": "Bethesda免费礼包：辐射76服装+星空武器皮肤，订阅邮件即可领，至12月9日",
-      "platform": "Bethesda.net",
-      "category": "免费领取",
-      "content": "活动时间：2025年12月9日10:00 ET至2026年12月9日10:00 ET（北京时间12月9日23:00）。免费领游戏内物品包：辐射76的Vault 21连体服与约书亚树C.A.M.P.装饰、星空的Battle-Hardened Beowulf武器皮肤。领取方式：登录Bethesda.net账号并订阅官方营销邮件，点CLAIM NOW领取，物品进账号交易记录，之后在游戏内按指引领取。注意：领完后可退订邮件，已领物品保留；需拥有对应游戏本体。来源：Bethesda官方活动页（经GamerPower汇总），2026-12-06核验。",
-      "priceNote": "",
-      "link": "https://www.gamerpower.com/open/bethesda-bundle-giveaway",
-      "expiresAt": "2026-12-09T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-06T02:46:45.992Z"
-    },
-    {
       "id": "deal-367",
       "title": "itch.io 免费游戏 Lord of Chaos：原价 $3.99，0 元领永久保留，至 12 月 10 日",
       "platform": "itch.io",
@@ -167,6 +153,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-01T08:45:14.663Z"
+    },
+    {
+      "id": "deal-375",
+      "title": "Steam 免费周末：马拉松 Marathon 免费试玩，至 12 月 15 日",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 15 日 16:00 UTC（北京时间 12 月 16 日 00:00）。Steam 免费周末：《马拉松》（Marathon）限时免费试玩，FPS 射击游戏，需免费 Steam 账号。领取方式：活动期内在 Steam 商店页安装即可免费玩。注意：仅为免费试玩，不入库保留，结束后需购买才能继续玩；同期 5 折售价 $19.99 为付费内容，不在免费范围内。来源：GiveawayBase 2026-12-09 免费游戏汇总核验，2026-12-09 核验。",
+      "priceNote": "",
+      "link": "https://giveawaybase.com/free-games/",
+      "expiresAt": "2026-12-15T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-09T02:45:16.753Z"
     },
     {
       "id": "deal-266",
@@ -391,6 +391,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-378",
+      "title": "超算互联网年终新人礼：新用户领 1 亿 Tokens（GLM-5.3-Flash），至 12 月 31 日",
+      "platform": "国家超算互联网",
+      "category": "AI订阅",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日 23:59（北京时间）。超算互联网 11.11 年终钜惠新人礼：新用户注册登录后，在客户端「新人专享」入口领取 1 亿 Tokens 量包（首期默认 GLM-5.3-Flash，实际以到账型号为准），免费体验大模型与智能体。领取方式：注册超算互联网账号 → 下载登录客户端 → 客户端「新人专享」领取。注意：每新账号限领一次，每日限量；到账后 30 天内有效；用完后会自动扣现金余额，不再用请勿充值、及时停用；与站内 1000 万 Tokens 活动的叠加规则未确认。旧版新人礼已于 11 月 30 日到期，本条为年终钜惠新一轮。来源：超算互联网年终钜惠官方活动页 2026-12-09 核验（awesome-free-token 汇总引官方活动页确认截止时间），2026-12-09 核验。",
+      "priceNote": "",
+      "link": "https://www.scnet.cn/home/subject/double11/index.html",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-09T02:45:16.828Z"
+    },
+    {
+      "id": "deal-374",
+      "title": "itch.io 免费游戏 Night Clerk：原价 $2.00，0 元领永久保留，至 12 月 31 日",
+      "platform": "itch.io",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日 06:00 UTC（北京时间 12 月 31 日 14:00）。itch.io 限时免费游戏 Night Clerk，原价 $2.00，0 元领永久保留。领取方式：进 itch.io 游戏页面 0 元领取即可，无需账号也能下载，登录账号后可加入游戏库。注意：限时免费，过期恢复原价；以 itch.io 页面实时状态为准。来源：GiveawayBase 2026-12-09 免费游戏汇总核验，2026-12-09 核验。",
+      "priceNote": "",
+      "link": "https://giveawaybase.com/free-games/",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-09T02:45:16.721Z"
     },
     {
       "id": "deal-363",
@@ -1133,6 +1161,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-377",
+      "title": "ACE Music 免费档：每天免费生成 4 首歌，ACE-Step 可下载商用",
+      "platform": "ACE Music",
+      "category": "AI订阅",
+      "content": "长期免费档，无固定截止时间。ACE Music 免费版：每天免费生成 4 首歌，可上传最长 10 分钟音频，共享创作队列；ACE-Step v1.5 模型不限量生成、MP3 免费下载且可商用。领取方式：官网注册免费账号即可用，无需绑卡。注意：免费档 v1/v1.1 Preview 生成的歌曲不可下载、不可商用；免费额度每日重置。截止时间未注明，先到先得。来源：ACE Music 官方定价页 2026-12-09 核验，2026-12-09 核验。",
+      "priceNote": "",
+      "link": "https://acemusic.ai/pricing/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-09T02:45:16.804Z"
     },
     {
       "id": "deal-373",
@@ -3765,6 +3807,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-376",
+      "title": "Steam 免费周末：辐射76 免费试玩，今晚 18:00 UTC 结束",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 9 日 18:00 UTC（北京时间 12 月 10 日 02:00）。Steam 免费周末：《辐射76》（Fallout 76）限时免费试玩，开放世界 RPG，需免费 Steam 账号。领取方式：活动期内在 Steam 商店页安装即可免费玩。注意：仅为免费试玩，不入库保留，结束后需购买才能继续玩；同期 8 折售价 $7.99 为付费内容，不在免费范围内。来源：GiveawayBase 2026-12-09 免费游戏汇总核验，2026-12-09 核验。",
+      "priceNote": "",
+      "link": "https://giveawaybase.com/free-games/",
+      "expiresAt": "2026-12-09T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-09T02:45:16.776Z"
+    },
+    {
+      "id": "deal-318",
+      "title": "Bethesda免费礼包：辐射76服装+星空武器皮肤，订阅邮件即可领，至12月9日",
+      "platform": "Bethesda.net",
+      "category": "免费领取",
+      "content": "活动时间：2025年12月9日10:00 ET至2026年12月9日10:00 ET（北京时间12月9日23:00）。免费领游戏内物品包：辐射76的Vault 21连体服与约书亚树C.A.M.P.装饰、星空的Battle-Hardened Beowulf武器皮肤。领取方式：登录Bethesda.net账号并订阅官方营销邮件，点CLAIM NOW领取，物品进账号交易记录，之后在游戏内按指引领取。注意：领完后可退订邮件，已领物品保留；需拥有对应游戏本体。来源：Bethesda官方活动页（经GamerPower汇总），2026-12-06核验。",
+      "priceNote": "",
+      "link": "https://www.gamerpower.com/open/bethesda-bundle-giveaway",
+      "expiresAt": "2026-12-09T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-06T02:46:45.992Z"
     },
     {
       "id": "deal-348",

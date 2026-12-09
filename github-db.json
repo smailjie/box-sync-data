@@ -1069,6 +1069,16 @@
       "createdAt": "2026-12-08T19:47:53.813Z"
     },
     {
+      "category": "最热门",
+      "description": "像 Prometheus、但为日志而生的可横向扩展日志聚合系统，只索引标签、不做全文索引，成本低、易运维。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/grafana/loki",
+      "repo": "grafana/loki",
+      "stars": 29535,
+      "createdAt": "2026-12-09T01:47:56.825Z"
+    },
+    {
       "category": "新项目",
       "description": "DeepSeek 官方高性能大模型推理框架，支撑 DeepSeek 大规模生产服务的离线推理引擎。",
       "growth": "",
@@ -1757,6 +1767,16 @@
       "repo": "tradermonty/claude-trading-skills",
       "stars": 9514,
       "createdAt": "2026-11-21T22:48:55.339Z"
+    },
+    {
+      "category": "最热门",
+      "description": "让网格模型更小、渲染更快的网格优化库，提供顶点缓存优化、网格简化与压缩等算法。",
+      "growth": "",
+      "language": "C++",
+      "link": "https://github.com/zeux/meshoptimizer",
+      "repo": "zeux/meshoptimizer",
+      "stars": 9321,
+      "createdAt": "2026-12-09T01:47:56.859Z"
     },
     {
       "category": "AI项目",
