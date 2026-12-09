@@ -390,6 +390,16 @@
     },
     {
       "category": "AI项目",
+      "description": "开源 Agent IDE：用自己的 Claude Code、Codex 等订阅跑一队机器人，支持并行工作区、手机远程操控与 Slack/GitHub 集成。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/stablyai/orca",
+      "repo": "stablyai/orca",
+      "stars": 167661,
+      "createdAt": "2026-11-24T16:49:49.867Z"
+    },
+    {
+      "category": "AI项目",
       "description": "开源大模型应用开发平台，可视化搭建 AI 工作流、RAG 流程与自主 Agent，支持数百种模型，可云端或自托管部署。",
       "growth": "",
       "language": "Python",
@@ -409,6 +419,16 @@
       "createdAt": "2026-11-29T07:49:02.791Z"
     },
     {
+      "category": "涨星最快",
+      "description": "收录各大品牌设计系统的 DESIGN.md 分析文件，交给 AI 编程助手后可生成风格一致的界面。",
+      "growth": "",
+      "language": "Markdown",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "repo": "VoltAgent/awesome-design-md",
+      "stars": 137754,
+      "createdAt": "2026-12-04T19:50:18.642Z"
+    },
+    {
       "category": "最热门",
       "description": "用 C/C++ 实现的本地大模型推理框架，极简部署、性能强劲，支持多种硬件本地与云端推理。",
       "growth": "",
@@ -417,26 +437,6 @@
       "repo": "ggml-org/llama.cpp",
       "stars": 137437,
       "createdAt": "2026-12-05T13:49:28.104Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "开源 Agent IDE：用自己的 Claude Code、Codex 等订阅跑一队机器人，支持并行工作区、手机远程操控与 Slack/GitHub 集成。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/stablyai/orca",
-      "repo": "stablyai/orca",
-      "stars": 135703,
-      "createdAt": "2026-11-24T16:49:49.867Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "收录各大品牌设计系统的 DESIGN.md 分析文件，交给 AI 编程助手后可生成风格一致的界面。",
-      "growth": "",
-      "language": "Markdown",
-      "link": "https://github.com/VoltAgent/awesome-design-md",
-      "repo": "VoltAgent/awesome-design-md",
-      "stars": 133026,
-      "createdAt": "2026-12-04T19:50:18.642Z"
     },
     {
       "category": "AI项目",
@@ -849,6 +849,16 @@
       "createdAt": "2026-12-02T19:48:32.138Z"
     },
     {
+      "category": "AI项目",
+      "description": "无需训练即可修改本地大模型的工具，可去除审查、减少奉承与低质输出（仓库已归档）。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/p-e-w/heretic",
+      "repo": "p-e-w/heretic",
+      "stars": 46485,
+      "createdAt": "2026-12-04T19:50:18.663Z"
+    },
+    {
       "category": "新项目",
       "description": "菜单栏工具：让各家编程 Agent 在一个地方切换模型，如在 DeepSeek 上跑 Codex、在 Kimi 上跑 Claude Code。",
       "growth": "",
@@ -857,16 +867,6 @@
       "repo": "yetone/magpie",
       "stars": 46059,
       "createdAt": "2026-11-22T16:52:21.389Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "无需训练即可修改本地大模型的工具，可去除审查、减少奉承与低质输出（仓库已归档）。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/p-e-w/heretic",
-      "repo": "p-e-w/heretic",
-      "stars": 45452,
-      "createdAt": "2026-12-04T19:50:18.663Z"
     },
     {
       "category": "AI项目",
@@ -2199,6 +2199,16 @@
       "createdAt": "2026-12-05T19:49:21.473Z"
     },
     {
+      "category": "涨星最快",
+      "description": "Anthropic 发布的机器验证 Lean 4 数学形式化证明集，收录黎曼 zeta 函数、3SUM、VP≠VNP 等前沿定理的形式化证明。",
+      "growth": "",
+      "language": "Lean",
+      "link": "https://github.com/anthropics/formal-math",
+      "repo": "anthropics/formal-math",
+      "stars": 2338,
+      "createdAt": "2026-12-05T01:48:54.965Z"
+    },
+    {
       "category": "新项目",
       "description": "用纯 Rust 编写的轻量原生 Discord 桌面客户端，零 Electron，启动快、资源占用低。",
       "growth": "本周 +238",
@@ -2227,16 +2237,6 @@
       "repo": "Nwflower/Reims-Go",
       "stars": 1963,
       "createdAt": "2026-12-03T13:53:04.285Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "Anthropic 发布的机器验证 Lean 4 数学形式化证明集，收录黎曼 zeta 函数、3SUM、VP≠VNP 等前沿定理的形式化证明。",
-      "growth": "",
-      "language": "Lean",
-      "link": "https://github.com/anthropics/formal-math",
-      "repo": "anthropics/formal-math",
-      "stars": 1920,
-      "createdAt": "2026-12-05T01:48:54.965Z"
     },
     {
       "category": "新项目",
