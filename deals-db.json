@@ -211,6 +211,20 @@
       "createdAt": "2026-11-28T20:46:21.778Z"
     },
     {
+      "id": "deal-386",
+      "title": "TRAE 匿名模型 Kuka-T 限免两周：限额内 0 积分编程，至 12 月 17 日",
+      "platform": "TRAE",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 3 日 12:00 至 12 月 17 日 12:00（北京时间）。TRAE 中国版匿名模型 Kuka-T 限免两周：活动期内个人版全部用户（新老账号、付费与否均可）在客户端模型选择器里选中 Kuka-T 完成编程任务，所耗 Token 全由官方买单，限额内调用扣 0 积分、不占套餐计费额度。领取方式：打开 TRAE 中国版客户端，在模型列表选 Kuka-T 即可，无需领券。注意：企业版不参与；每日可用次数有上限（具体次数未公布），当天用完需等次日 0 点重置，不结转；须手动选 Kuka-T，不要用 Auto 模式（Auto 可能按路由模型计费）；匿名模型来源未公布，敏感代码慎用；有用户反馈排队很长（数千人），需耐心等待。来源：TRAE 官方中文社区公告帖，2026-12-09 核验。",
+      "priceNote": "",
+      "link": "https://forum.trae.cn/t/topic/608213",
+      "expiresAt": "2026-12-17T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-09T14:45:46.766Z"
+    },
+    {
       "id": "deal-365",
       "title": "itch.io 免费游戏 THE MIDNIGHT BUS：原价 $1.99，0 元领永久保留，至 12 月 17 日",
       "platform": "itch.io",
@@ -1175,6 +1189,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-387",
+      "title": "Epic 圣诞神秘喜加一：12 月 11 日 0 点起每天一款，24 小时限领",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：首款神秘游戏北京时间 2026 年 12 月 11 日 0 点解锁（Epic 免费游戏页倒计时核实，约 12 月 10 日 16:00 UTC）。Epic 年底神秘喜加一：活动期间每天送一款游戏，领了永久入库，每款只挂 24 小时，当天不领就换下一款，补不回来。领取方式：活动期间每天进 Epic 免费游戏页，当天那款点「获取」走一遍 0 元结账，看到「已在库中」才算领到。注意：每天一款、每款 24 小时限领的规则来自多家媒体对照 Epic 促销数据的报道，商店页本身暂未印出该规则与结束日；总款数、每天送什么官方全程保密，结束日未确认（有推测称 12 月 31 日前后收官，以商店页实时状态为准）；首款神秘游戏在 Epic 促销数据里的窗口为 12 月 10 日至 12 月 17 日，但按 24 小时规则首款实际可领窗口约为 12 月 11 日 0 点至 12 月 12 日 0 点（北京时间），以页面倒计时为准。来源：Epic 免费游戏页 2026-12-09 22:47 实测倒计时 + 多家媒体核对 Epic 促销数据。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://store.epicgames.com/en-US/free-games",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-09T14:48:04.473Z"
+    },
+    {
+      "id": "deal-385",
+      "title": "Zed Pro 14 天免费试用：$5 GPT-6 Luna 用量+无限代码补全，免绑卡",
+      "platform": "Zed",
+      "category": "AI订阅",
+      "content": "活动时间：长期提供，试用期自开始之日起 14 天，无固定结束日。Zed Pro 14 天免费试用：含 $5 GPT-6 Luna 托管模型用量 + 无限次 Edit Predictions，试用期内仅可用 GPT-6 Luna 这一款托管模型；Zed 与 Delta 共用同一 $5 试用额度。领取方式：在 Zed 内开启 Pro 试用即可，无需绑卡；试用到期自动转回免费版，无需取消，不会自动扣费。注意：学生计划是另一项活动（站内已有），本条为面向所有用户的 Pro 试用。来源：Zed 官方定价文档，2026-12-09 核验。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://zed.dev/docs/account/plans-and-pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-09T14:45:41.929Z"
+    },
+    {
+      "id": "deal-384",
+      "title": "Reducto 新账户送 $150 免费额度：文档解析/抽取全模型可用，免绑卡",
+      "platform": "Reducto",
+      "category": "AI订阅",
+      "content": "活动时间：长期免费额度，官方定价页未写截止时间，先到先得。Reducto 新 Standard 账户送 $150 免费使用额度，可用于 r-1 / r-1 mini 文档解析、Extract 抽取、Split、Edit 等全部模型与功能（含 30+ 文件类型、Reducto Studio 最多 5 个席位），用完后按标准价计费（r-1 mini 解析 $1/千页起）。领取方式：Reducto 官网注册 Standard 账户即可，无需单独领券。注意：邮箱域名此前不能领取过免费额度；上传文档可能用于训练；赠额有效期及免绑卡条件官方未公布，以账户实际状态为准。来源：Reducto 官方定价页，2026-12-09 核验。截止时间未注明，先到先得。",
+      "priceNote": "",
+      "link": "https://reducto.ai/pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-09T14:45:37.017Z"
     },
     {
       "id": "deal-383",

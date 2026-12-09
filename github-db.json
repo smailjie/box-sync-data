@@ -719,6 +719,16 @@
       "createdAt": "2026-12-08T13:48:43.416Z"
     },
     {
+      "category": "AI项目",
+      "description": "会学习的 Agent 记忆系统，让 Agent 越用越聪明，支持 25+ 模型与 60+ 集成，长期记忆基准成绩领先。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/hindsightai/hindsight",
+      "repo": "hindsightai/hindsight",
+      "stars": 66986,
+      "createdAt": "2026-12-09T13:49:05.701Z"
+    },
+    {
       "category": "新项目",
       "description": "通过 Wi-Fi 精简安卓电视或 Google TV，获得类似 Apple TV 的清爽主页。",
       "growth": "",
@@ -927,6 +937,16 @@
       "repo": "NandhaKishorM/laya",
       "stars": 35985,
       "createdAt": "2026-11-22T16:52:21.525Z"
+    },
+    {
+      "category": "最热门",
+      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，上下文占用可减少 99%，支持 Claude Code 等 11 种 Agent。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/mksglu/context-mode",
+      "repo": "mksglu/context-mode",
+      "stars": 35240,
+      "createdAt": "2026-12-09T13:49:05.730Z"
     },
     {
       "category": "最热门",
@@ -1769,6 +1789,16 @@
       "createdAt": "2026-11-21T22:48:55.339Z"
     },
     {
+      "category": "AI项目",
+      "description": "开源拓客平台，跑在 Claude 或 ChatGPT 订阅上，自动找客户、验邮箱、写个性化冷邮件并处理回复。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/ethanplusai/sellbird",
+      "repo": "ethanplusai/sellbird",
+      "stars": 9425,
+      "createdAt": "2026-12-09T13:49:05.747Z"
+    },
+    {
       "category": "最热门",
       "description": "让网格模型更小、渲染更快的网格优化库，提供顶点缓存优化、网格简化与压缩等算法。",
       "growth": "",
@@ -1929,6 +1959,16 @@
       "createdAt": "2026-12-03T13:53:04.207Z"
     },
     {
+      "category": "AI项目",
+      "description": "本地一体 AI 工作室：聊天、图片视频生成、编程 Agent 全在本机运行，无需 Docker、终端或云端。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "stars": 5848,
+      "createdAt": "2026-12-09T13:49:05.765Z"
+    },
+    {
       "category": "涨星最快",
       "description": "LLM 多智能体自主渗透测试框架全球版，支持英/韩/中/西/日五种语言输出，仅限授权环境与防御研究使用。",
       "growth": "",
@@ -2057,6 +2097,16 @@
       "repo": "havenicec/google-qr-sms-helper",
       "stars": 4299,
       "createdAt": "2026-11-23T22:50:55.699Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "跨工具的 Agent 记忆层，采集多款编程 Agent 的会话历史，把有用的工作流与调试经验变成可复用知识。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/Asymptote-Labs/agent-beacon",
+      "repo": "Asymptote-Labs/agent-beacon",
+      "stars": 4298,
+      "createdAt": "2026-12-09T13:49:05.779Z"
     },
     {
       "category": "AI项目",
