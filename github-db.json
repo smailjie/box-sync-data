@@ -1300,6 +1300,16 @@
     },
     {
       "category": "AI项目",
+      "description": "生产级多平台 AI 即时通讯机器人开发平台，支持 Discord、Telegram、微信等十余个平台，接入多种大模型与知识库，带插件生态和 Web 管理面板。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/langbot-app/LangBot",
+      "repo": "langbot-app/LangBot",
+      "stars": 20515,
+      "createdAt": "2026-12-09T19:48:14.333Z"
+    },
+    {
+      "category": "AI项目",
       "description": "本地优先的 AI 办公助手桌面应用，可调研、写文档、审代码，附带 Agent 开发套件。",
       "growth": "今日 +297",
       "language": "Python",
@@ -1777,6 +1787,16 @@
       "repo": "Jakeschincariol/instagram-agent-skill",
       "stars": 9681,
       "createdAt": "2026-11-23T04:49:30.601Z"
+    },
+    {
+      "category": "其他",
+      "description": "AI 副业赚钱方法与案例合集，涵盖技术变现、自媒体、音频直播等多种思路与已验证方案。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "stars": 9592,
+      "createdAt": "2026-12-09T19:48:14.386Z"
     },
     {
       "category": "涨星最快",
