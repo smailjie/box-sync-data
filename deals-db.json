@@ -1,48 +1,6 @@
 {
   "deals": [
     {
-      "id": "deal-367",
-      "title": "itch.io 免费游戏 Lord of Chaos：原价 $3.99，0 元领永久保留，至 12 月 10 日",
-      "platform": "itch.io",
-      "category": "免费领取",
-      "content": "活动时间：即日起至 2026 年 12 月 10 日 18:00 UTC（北京时间 12 月 11 日 02:00）。itch.io 限时免费游戏 Lord of Chaos，原价 $3.99，0 元领永久保留。领取方式：进 itch.io 游戏页面 0 元领取即可，无需账号也能下载，登录账号后可加入游戏库。注意：限时免费，过期恢复原价；以 itch.io 页面实时状态为准。来源：GiveawayBase 2026-12-08 免费游戏汇总核验，2026-12-08 核验。",
-      "priceNote": "",
-      "link": "https://giveawaybase.com/free-games/",
-      "expiresAt": "2026-12-10T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-08T14:45:16.751Z"
-    },
-    {
-      "id": "deal-300",
-      "title": "Audio Silence Cutter 终身授权免费领：原价 $39.99，语音静音批量剪辑，至 12 月 10 日",
-      "platform": "GRTSoft",
-      "category": "软件工具",
-      "content": "活动时间：即日起至 2026 年 12 月 10 日。GRTSoft 音频静音剪辑工具 Audio Silence Cutter 限时免费领终身授权，原价 $39.99，语音识别式批量剪除音视频中的静音段，离线本地处理。领取方式：在 WinningPC 活动页填邮箱，授权码发到邮箱；从 GRTSoft 官网下载安装器，点 Register 粘贴授权码激活。注意：仅限个人非商业使用、v1.0 版本、无后续升级；针对语音优化，不适合音乐；仅支持 Windows。来源：WinningPC 2026-12-03 核实，2026-12-05 核验。",
-      "priceNote": "",
-      "link": "https://winningpc.com/audio-silence-cutter-free-license-key-giveaway/",
-      "expiresAt": "2026-12-10T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-05T02:47:13.154Z"
-    },
-    {
-      "id": "deal-190",
-      "title": "Epic 下周免费游戏《奇物斋》：原价 $17.99，12 月 4 日起 0 元领永久保留",
-      "platform": "Epic Games Store",
-      "category": "免费领取",
-      "content": "活动时间：2026年12月4日 00:00 至 2026年12月11日 00:00（北京时间；Epic 官方促销接口时间为 12月3日 16:00 UTC 至 12月10日 16:00 UTC）。Epic 下周免费游戏：神秘学解谜冒险《奇物斋》（Strange Antiquities），原价 17.99 美元，活动期内 0 元领取，领取后永久入库。领取方式：活动开始后在 Epic Games Store 免费游戏页完成 0 元下单领取（需登录并开启双重验证）。注意：窗口未到无法提前领取；发行方可能临时调整，以商店页实时状态为准。来源：PriceSpawn 2026-11-27 核对 Epic 官方促销接口数据，2026-11-29 复核。",
-      "priceNote": "",
-      "link": "https://pricespawn.com/news/free-games/epic-free-games-coming-up",
-      "expiresAt": "2026-12-10T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-11-29T02:46:44.280Z"
-    },
-    {
       "id": "deal-276",
       "title": "Epic 移动端免费游戏 Hidden around the World 两款：0 元领永久保留，至 12 月 11 日",
       "platform": "Epic Games Store",
@@ -55,6 +13,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-03T20:46:56.540Z"
+    },
+    {
+      "id": "deal-397",
+      "title": "Qoder MiniMax M4 限免 5 天：新注册与付费个人用户每天免费调用，至 12 月 12 日",
+      "platform": "Qoder",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 8 日 01:00 至 12 月 12 日 24:00（北京时间）。Qoder CN 限免 5 天：新注册用户与已有付费个人用户（Pro、Pro+、Ultra、会员卡）每天可免费调用 MiniMax M4 新旗舰模型（2.74 万亿参数、100 万 Token 上下文），额度内按 0× 计费、不扣 Credits，Credits 余额为 0 也能用。领取方式：无需报名兑换，注册或登录 Qoder CN 客户端/IDE/CLI/网页版，在模型选择器选 MiniMax M4 即自动生效。注意：每日免费额度具体数额官方未公布，以产品内提示为准，每天 00:00 重置、当天不用完作废；超额后继续用按 0.16×（8 折）扣 Credits；试用期已过的免费版老用户与团队版/企业版用户无免费额度，只有 8 折。来源：Qoder CN 官方文档活动页（VPS录 2026-12-08 核对），2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://vpslu.com/yangmao/qoder-minimax-m4-free-dec12.html",
+      "expiresAt": "2026-12-12T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T02:46:26.621Z"
+    },
+    {
+      "id": "deal-394",
+      "title": "Steam 免费游戏 Call of Juarez: Gunslinger：原价 $14.99，0 元领永久保留，至 12 月 12 日",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 9 日至 12 月 11 日 10:00 PT（北京时间 12 月 12 日凌晨 2 点）。Techland 庆祝成立 35 周年，Steam 限时免费送西部射击游戏《Call of Juarez: Gunslinger》，原价 $14.99，领取后永久保留。领取方式：登录 Steam 账号，进商店页 0 元添加到库即可，无需订阅、无需付款。注意：仅限 Steam PC 版；领到库里即永久保留，过期恢复原价。来源：GameRant / Polygon / IGN 2026-12-09 报道核验，2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/app/204450",
+      "expiresAt": "2026-12-12T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T02:46:26.578Z"
     },
     {
       "id": "deal-347",
@@ -293,6 +279,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-30T02:45:55.787Z"
+    },
+    {
+      "id": "deal-393",
+      "title": "腾讯云 OpenClaw 云服务器免费领：2核4G+1000 AI积分，迁移成功最长用4个月，至12月24日",
+      "platform": "腾讯云",
+      "category": "免费云",
+      "content": "活动时间：即日起至 2026 年 12 月 24 日。腾讯云「给 QClaw 搬个家，云上新家免费领」：免费领 OpenClaw 云服务器（轻量应用服务器 AI 型套餐，2 核 4G、3M 带宽，含 1000 AI 积分）用 1 个月，把本机 OpenClaw/QClaw 的 Agent 数据迁移上云并成功后，再免费续 3 个月，最长 4 个月。领取方式：登录腾讯云账号（完成个人或企业实名认证，协作者与子用户除外），在官方活动页按四步流程领取并迁移，迁移成功后点「领取奖励」拿续期。注意：每日限量 100 个，先到先得，抢不到次日再试；每人限领 1 次；只领不迁移就是 1 个月；硬盘与流量包大小活动页未公布，以领取页实际显示为准；到期后按官网刊例价续费。来源：腾讯云官方活动页（VPS录 2026-12-07 核对），2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://vpslu.com/yangmao/tencent-openclaw-migration-free-4-months.html",
+      "expiresAt": "2026-12-24T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T02:46:26.553Z"
     },
     {
       "id": "deal-241",
@@ -1189,6 +1189,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-396",
+      "title": "Dahl Inference 注册送 1 亿 Token：DeepSeek V4 Flash 与 GLM-5.3 Flash 免费调",
+      "platform": "Dahl Inference",
+      "category": "AI订阅",
+      "content": "活动时间：截止时间未注明，先到先得。Dahl Inference 去中心化推理 API：新账号注册送 1 亿 Token，可调 MiniMax M2.7（180K 上下文）、DeepSeek V4 Flash（400K）、GLM-5.3 Flash（400K）三款模型，OpenAI 兼容接口（https://inference.dahl.global/v1），Cherry Studio、OpenCode 等客户端改 Base URL 即可接。领取方式：官网注册账号（据帖子实测只需用户名，不用绑卡），在账号页把池子里的 Token 分配给 Key 才能调用，新 Key 初始额度为 0。注意：免费额度连续 7 天无任何请求即清零（调一次重新计时），领完放着不用一周就没了，适合手头有批量任务时领；用完后按 $0.02/百万 Token 付费；模型随算力轮换，调用前以 GET /v1/models 返回为准；第三方推理服务，敏感内容慎喂。来源：Dahl Inference 官网文档与定价页（VPS录 2026-12-08 核对），2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://inference.dahl.global/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T02:46:26.607Z"
+    },
+    {
+      "id": "deal-395",
+      "title": "Wise Care 365 PRO 终身版免费领：原价 $69.95，Windows 清理优化工具",
+      "platform": "Wise Care 365",
+      "category": "软件工具",
+      "content": "活动时间：截止时间未注明，先到先得。Wise Care 365 PRO v8.0.8 终身版免费领（原价 $69.95）：Windows 系统清理优化套件，含一键体检、系统清理、注册表清理、隐私擦除、实时防护、静默自动清理与开机加速。领取方式：下载 WinningPC 提供的 WiseCleaner 官方签名预激活安装包，活动期内安装即自动激活 PRO，无需注册账号、无需输序列号。注意：仅 Windows 11/10/8/8.1/7，1 台电脑、个人使用；赠送版锁定 v8.0.8、无后续升级与技术支持，装新版零售版会覆盖免费 PRO 授权，安装后请关闭自动更新检查。来源：WinningPC 2026-12-06 核验（引 WiseCleaner 官网与 EULA），2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://winningpc.com/wise-care-365-pro-coupon-code-review/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T02:46:26.592Z"
     },
     {
       "id": "deal-392",
@@ -4003,6 +4031,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-367",
+      "title": "itch.io 免费游戏 Lord of Chaos：原价 $3.99，0 元领永久保留，至 12 月 10 日",
+      "platform": "itch.io",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 10 日 18:00 UTC（北京时间 12 月 11 日 02:00）。itch.io 限时免费游戏 Lord of Chaos，原价 $3.99，0 元领永久保留。领取方式：进 itch.io 游戏页面 0 元领取即可，无需账号也能下载，登录账号后可加入游戏库。注意：限时免费，过期恢复原价；以 itch.io 页面实时状态为准。来源：GiveawayBase 2026-12-08 免费游戏汇总核验，2026-12-08 核验。",
+      "priceNote": "",
+      "link": "https://giveawaybase.com/free-games/",
+      "expiresAt": "2026-12-10T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-08T14:45:16.751Z"
+    },
+    {
+      "id": "deal-300",
+      "title": "Audio Silence Cutter 终身授权免费领：原价 $39.99，语音静音批量剪辑，至 12 月 10 日",
+      "platform": "GRTSoft",
+      "category": "软件工具",
+      "content": "活动时间：即日起至 2026 年 12 月 10 日。GRTSoft 音频静音剪辑工具 Audio Silence Cutter 限时免费领终身授权，原价 $39.99，语音识别式批量剪除音视频中的静音段，离线本地处理。领取方式：在 WinningPC 活动页填邮箱，授权码发到邮箱；从 GRTSoft 官网下载安装器，点 Register 粘贴授权码激活。注意：仅限个人非商业使用、v1.0 版本、无后续升级；针对语音优化，不适合音乐；仅支持 Windows。来源：WinningPC 2026-12-03 核实，2026-12-05 核验。",
+      "priceNote": "",
+      "link": "https://winningpc.com/audio-silence-cutter-free-license-key-giveaway/",
+      "expiresAt": "2026-12-10T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-05T02:47:13.154Z"
+    },
+    {
+      "id": "deal-190",
+      "title": "Epic 下周免费游戏《奇物斋》：原价 $17.99，12 月 4 日起 0 元领永久保留",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月4日 00:00 至 2026年12月11日 00:00（北京时间；Epic 官方促销接口时间为 12月3日 16:00 UTC 至 12月10日 16:00 UTC）。Epic 下周免费游戏：神秘学解谜冒险《奇物斋》（Strange Antiquities），原价 17.99 美元，活动期内 0 元领取，领取后永久入库。领取方式：活动开始后在 Epic Games Store 免费游戏页完成 0 元下单领取（需登录并开启双重验证）。注意：窗口未到无法提前领取；发行方可能临时调整，以商店页实时状态为准。来源：PriceSpawn 2026-11-27 核对 Epic 官方促销接口数据，2026-11-29 复核。",
+      "priceNote": "",
+      "link": "https://pricespawn.com/news/free-games/epic-free-games-coming-up",
+      "expiresAt": "2026-12-10T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-29T02:46:44.280Z"
     },
     {
       "id": "deal-376",

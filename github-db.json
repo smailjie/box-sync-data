@@ -425,7 +425,7 @@
       "language": "Markdown",
       "link": "https://github.com/VoltAgent/awesome-design-md",
       "repo": "VoltAgent/awesome-design-md",
-      "stars": 137754,
+      "stars": 138180,
       "createdAt": "2026-12-04T19:50:18.642Z"
     },
     {
@@ -1219,6 +1219,16 @@
       "createdAt": "2026-11-24T01:50:01.758Z"
     },
     {
+      "category": "AI项目",
+      "description": "本地优先的 AI 办公助手桌面应用，可调研、写文档、审代码，附带 Agent 开发套件。",
+      "growth": "今日 +297",
+      "language": "Python",
+      "link": "https://github.com/andrewyng/openworker",
+      "repo": "andrewyng/openworker",
+      "stars": 22571,
+      "createdAt": "2026-12-04T13:48:23.758Z"
+    },
+    {
       "category": "涨星最快",
       "description": "连接 AI Agent 与前端应用的开放协议，用统一事件流让任意 Agent 在网页、手机、终端等前端呈现流式对话、生成式 UI 与共享状态。",
       "growth": "本周 +808",
@@ -1227,6 +1237,16 @@
       "repo": "ag-ui-protocol/ag-ui",
       "stars": 22495,
       "createdAt": "2026-11-21T22:48:55.318Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
+      "growth": "今日 +1306",
+      "language": "TypeScript",
+      "link": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev/openui",
+      "stars": 22089,
+      "createdAt": "2026-12-04T13:48:23.709Z"
     },
     {
       "category": "新项目",
@@ -1290,16 +1310,6 @@
     },
     {
       "category": "AI项目",
-      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
-      "growth": "今日 +1306",
-      "language": "TypeScript",
-      "link": "https://github.com/thesysdev/openui",
-      "repo": "thesysdev/openui",
-      "stars": 20651,
-      "createdAt": "2026-12-04T13:48:23.709Z"
-    },
-    {
-      "category": "AI项目",
       "description": "生产级多平台 AI 即时通讯机器人开发平台，支持 Discord、Telegram、微信等十余个平台，接入多种大模型与知识库，带插件生态和 Web 管理面板。",
       "growth": "",
       "language": "Python",
@@ -1307,16 +1317,6 @@
       "repo": "langbot-app/LangBot",
       "stars": 20515,
       "createdAt": "2026-12-09T19:48:14.333Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "本地优先的 AI 办公助手桌面应用，可调研、写文档、审代码，附带 Agent 开发套件。",
-      "growth": "今日 +297",
-      "language": "Python",
-      "link": "https://github.com/andrewyng/openworker",
-      "repo": "andrewyng/openworker",
-      "stars": 20428,
-      "createdAt": "2026-12-04T13:48:23.758Z"
     },
     {
       "category": "AI项目",
@@ -1520,6 +1520,16 @@
     },
     {
       "category": "AI项目",
+      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
+      "growth": "今日 +1026",
+      "language": "Rust",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "repo": "magnitudedev/magnitude",
+      "stars": 14887,
+      "createdAt": "2026-12-07T13:48:53.210Z"
+    },
+    {
+      "category": "AI项目",
       "description": "OpenAI 官方的代码安全扫描 CLI 与 TypeScript SDK，可发现、验证并修复代码漏洞，支持 CI 与批量扫描。",
       "growth": "",
       "language": "TypeScript",
@@ -1627,16 +1637,6 @@
       "repo": "kunkundi/crossdesk",
       "stars": 11975,
       "createdAt": "2026-12-06T13:48:18.623Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
-      "growth": "今日 +1026",
-      "language": "Rust",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "repo": "magnitudedev/magnitude",
-      "stars": 11842,
-      "createdAt": "2026-12-07T13:48:53.210Z"
     },
     {
       "category": "新项目",
@@ -1760,6 +1760,16 @@
     },
     {
       "category": "AI项目",
+      "description": "自主红队黑客 Agent，自动执行侦察、渗透、提权、横向移动等真实攻击链，像真实攻击者一样工作而非简单扫描。",
+      "growth": "今日 +684",
+      "language": "Python",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 9988,
+      "createdAt": "2026-12-05T01:48:54.937Z"
+    },
+    {
+      "category": "AI项目",
       "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
       "growth": "今日 +1704",
       "language": "Python",
@@ -1867,16 +1877,6 @@
       "repo": "fluxcd/flux2",
       "stars": 8656,
       "createdAt": "2026-12-08T19:47:53.913Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "自主红队黑客 Agent，自动执行侦察、渗透、提权、横向移动等真实攻击链，像真实攻击者一样工作而非简单扫描。",
-      "growth": "今日 +684",
-      "language": "Python",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "repo": "BitterSecurity/Decepticon",
-      "stars": 8566,
-      "createdAt": "2026-12-05T01:48:54.937Z"
     },
     {
       "category": "AI项目",
@@ -2039,6 +2039,16 @@
       "createdAt": "2026-12-03T13:53:04.259Z"
     },
     {
+      "category": "AI项目",
+      "description": "专为 NVIDIA Blackwell 显卡优化的本地大模型推理引擎，支持 Qwen、DeepSeek、Gemma 等模型，兼容 OpenAI 与 Anthropic API，超大模型可放系统内存运行。",
+      "growth": "今日 +523",
+      "language": "C++",
+      "link": "https://github.com/jesdga95/basalt",
+      "repo": "jesdga95/basalt",
+      "stars": 5139,
+      "createdAt": "2026-12-07T01:47:50.141Z"
+    },
+    {
       "category": "最热门",
       "description": "基于 Selkies 的 Linux 网页版微信/QQ，支持 AI Agent Skills 操作微信，支持本地中文输入法。",
       "growth": "今日 +54",
@@ -2127,16 +2137,6 @@
       "repo": "Asymptote-Labs/agent-beacon",
       "stars": 4298,
       "createdAt": "2026-12-09T13:49:05.779Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "专为 NVIDIA Blackwell 显卡优化的本地大模型推理引擎，支持 Qwen、DeepSeek、Gemma 等模型，兼容 OpenAI 与 Anthropic API，超大模型可放系统内存运行。",
-      "growth": "今日 +523",
-      "language": "C++",
-      "link": "https://github.com/jesdga95/basalt",
-      "repo": "jesdga95/basalt",
-      "stars": 3945,
-      "createdAt": "2026-12-07T01:47:50.141Z"
     },
     {
       "category": "AI项目",
