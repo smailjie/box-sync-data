@@ -45,7 +45,7 @@
       "language": "TypeScript",
       "link": "https://github.com/morluto/rea",
       "repo": "morluto/rea",
-      "stars": 492586,
+      "stars": 495374,
       "createdAt": "2026-11-22T04:48:52.186Z"
     },
     {
@@ -537,6 +537,16 @@
       "repo": "Ebony-Vinyl/dsh-our-free-model",
       "stars": 94984,
       "createdAt": "2026-11-22T13:51:26.427Z"
+    },
+    {
+      "category": "最热门",
+      "description": "开源实时全球情报仪表盘，提供 REST API 与 MCP 服务，追踪地缘政治、冲突、航运咽喉、市场与国家风险。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/koala73/worldmonitor",
+      "repo": "koala73/worldmonitor",
+      "stars": 92042,
+      "createdAt": "2026-12-10T13:47:41.710Z"
     },
     {
       "category": "最热门",
@@ -2179,6 +2189,16 @@
       "createdAt": "2026-12-09T13:49:05.779Z"
     },
     {
+      "category": "最热门",
+      "description": "GPU 加速的开源 Rust UI 框架，结合即时模式与保留模式，出自 Zed 团队。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/zed-industries/gpui",
+      "repo": "zed-industries/gpui",
+      "stars": 4120,
+      "createdAt": "2026-12-10T13:47:41.621Z"
+    },
+    {
       "category": "AI项目",
       "description": "纯 x86-64 汇编写的大模型三件套：Qwen3-0.6B 推理引擎、可启动的裸机大模型操作系统、从零训练 Mini-GPT 的训练器，零 C 代码、零依赖。",
       "growth": "",
@@ -2259,6 +2279,16 @@
       "createdAt": "2026-12-04T19:50:18.694Z"
     },
     {
+      "category": "新项目",
+      "description": "Laravel 的 Rust 版全栈 Web 框架，面向大型应用开发。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/laravel/rust",
+      "repo": "laravel/rust",
+      "stars": 3073,
+      "createdAt": "2026-12-10T13:47:41.731Z"
+    },
+    {
       "category": "最热门",
       "description": "原生轻量邮件客户端，启动快、内存占用极低，集成邮件、日历与联系人。",
       "growth": "今日 +270",
@@ -2297,6 +2327,16 @@
       "repo": "HKUDS/Game-Anything",
       "stars": 2944,
       "createdAt": "2026-12-08T07:49:27.713Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "MiniMax 开源的智能体编程框架与本地运行时，含终端界面、CLI 与多智能体协调。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "repo": "MiniMax-AI/minimax-code",
+      "stars": 2827,
+      "createdAt": "2026-12-10T13:47:41.683Z"
     },
     {
       "category": "涨星最快",
@@ -2377,6 +2417,16 @@
       "repo": "os6/nospeaker",
       "stars": 1686,
       "createdAt": "2026-11-24T16:49:49.839Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "Salesforce 官方精选的 Agent 技能合集，用于构建 Salesforce 应用，兼容各类 AI 工具。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/forcedotcom/sf-skills",
+      "repo": "forcedotcom/sf-skills",
+      "stars": 1254,
+      "createdAt": "2026-12-10T13:47:41.668Z"
     }
   ]
 }

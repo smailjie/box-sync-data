@@ -1205,6 +1205,48 @@
       "createdAt": "2026-11-24T02:46:26.907Z"
     },
     {
+      "id": "deal-405",
+      "title": "STOVE 免费游戏 TTPK：原价 $2.99，0 元领永久保留",
+      "platform": "STOVE",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 9 日在 STOVE 上线即 100% 折扣，截止时间未注明，先到先得。像素风竖版节奏动作游戏，键盘踩拍打敌人。领取方式：登录 STOVE 账号，进商店页 0 元领取加入库，领取后永久保留。注意：额外音乐包为付费 DLC，不在免费范围内；以 STOVE 商店页实时状态为准。来源：360 Reader 2026-12-10 免费游戏汇总核验（称已在官方商店页复核），2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://360-reader.com/paid-windows-games-gone-free/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T14:44:31.328Z"
+    },
+    {
+      "id": "deal-404",
+      "title": "Natbox 免费 VPS 试用 1 个月：256MB免付款，Telegram 放码抢",
+      "platform": "Natbox",
+      "category": "免费云",
+      "content": "活动时间：截止时间未注明，先到先得（限量放码抢订）。免费权益：试用 1 个月，256MB 内存、0.5 共享核、3GB SSD、100GB 流量，欧洲机房，5 个转发 IPv4 端口+IPv6 /80，root SSH，可选 Debian/Ubuntu 等系统。领取方式：先在 my.natbox.io 用真实个人邮箱注册（一次性邮箱会被拒），盯 Telegram 频道 @natboxio 放码（提前约 10 分钟预告），在 my.natbox.io/free-trial/claim 输入当次代码下单，选系统开通。注意：免绑卡、结账不问付款信息、不自动扣费；每账号限一次；名额极少，官方统计平均约 1 分 35 秒抢完；到期不续自动停止、14 天后删除。来源：AI指南站 2026-12-10 核验页（引 Natbox 官方 FAQ），2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://taofai.com/resources/natbox",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T14:44:29.491Z"
+    },
+    {
+      "id": "deal-403",
+      "title": "Simafri 免费 VPS：0.5核512MB免绑卡，挂署名无到期日",
+      "platform": "Simafri",
+      "category": "免费云",
+      "content": "活动时间：官方页未注明截止时间，先到先得（排队制，每天放新名额）。免费权益：0.5 vCPU、512MB 内存+1GB swap、5GB NVMe SSD、root SSH、Docker、独立公网 IPv6，网站经其前端走 IPv4 HTTP/HTTPS，欧洲机房。领取方式：姓名+邮箱注册（免绑卡），填自有域名并介绍项目，项目入选后按邮件加 TXT 记录验证域名进入排队，轮到时收到 7 天有效的激活邀请，选系统加 SSH 密钥开通。注意：须有自有域名，每域名限 1 台；开通 7 天内须在网站首页挂「Hosted by Simafri」及 Markleex 页面两个链接，署名在则无到期日，撤下署名会被停机、30 天后删数据；禁挖矿、扫描、垃圾邮件、开放代理。来源：Simafri 官方免费 VPS 页，2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://www.simafri.com/en/free-vps/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T14:44:27.247Z"
+    },
+    {
       "id": "deal-402",
       "title": "Qoder Developer Pass：开源贡献者免费领 1 个月 Ultra（2 万 Credits，约 $200）",
       "platform": "Qoder",
