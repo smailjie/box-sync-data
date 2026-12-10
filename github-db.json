@@ -1979,6 +1979,16 @@
       "createdAt": "2026-11-28T07:49:42.420Z"
     },
     {
+      "category": "AI项目",
+      "description": "为 Cursor、Claude Code、Kiro 与 Codex 提供 94 个 Blender 专业技能，经 MCP 驱动从建模到引擎导出的生产流程。",
+      "growth": "本月 +4221",
+      "language": "TypeScript",
+      "link": "https://github.com/arjun988/blender-skills",
+      "repo": "arjun988/blender-skills",
+      "stars": 6621,
+      "createdAt": "2026-12-10T19:47:53.502Z"
+    },
+    {
       "category": "新项目",
       "description": "轻量自动化中台，让命令行 Agent 在后台自己接活、跟进到底，拿不准时发卡片请人拍板。",
       "growth": "",

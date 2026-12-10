@@ -263,6 +263,46 @@
       "detail": "史密森尼学会官方开放获取库，可免费下载、分享、再利用其博物馆与研究机构的 2D/3D 数字藏品图片与数据。标 CC0 的条目已放弃版权限制，可商用、免署名、免许可费；未标 CC0 的条目有使用条件，第三方权利（如商标、肖像）仍可能受限，逐条看标注。",
       "link": "https://www.si.edu/openaccess",
       "createdAt": "2026-12-10T10:52:20.036Z"
+    },
+    {
+      "id": "res-34",
+      "title": "OpenStax",
+      "category": "学习课程",
+      "detail": "Rice University 非营利开放教材库，大学与高中阶段教材可免费在线阅读、下载 PDF。授权 CC BY-NC-SA 4.0：可免费使用、改编与翻译，但必须署名 OpenStax 并链接免费版、不得商用、改编作品须以相同协议分享；商用需另行申请许可。",
+      "link": "https://openstax.org",
+      "createdAt": "2026-12-10T16:52:11.970Z"
+    },
+    {
+      "id": "res-35",
+      "title": "Wikimedia Commons 维基共享资源",
+      "category": "图片素材",
+      "detail": "维基媒体的自由媒体库，图片、音频、视频等文件免费下载。站内只收公有领域或自由授权内容，常见为 CC0、CC BY、CC BY-SA，不收带 NC（非商用）或 ND（禁改作）限制的 CC 内容；逐个文件看描述页授权：CC BY/CC BY-SA 可商用但须署名并链接授权，CC BY-SA 改编须同协议分享，公版/CC0 一般免署名。",
+      "link": "https://commons.wikimedia.org",
+      "createdAt": "2026-12-10T16:52:13.694Z"
+    },
+    {
+      "id": "res-36",
+      "title": "LibriVox",
+      "category": "电子书",
+      "detail": "志愿者朗读的公有领域有声书库，免费在线听与下载，免注册、无订阅。录音在美国为公有领域，可自由使用；官网提醒非美国用户下载前自行核对本国版权状态。",
+      "link": "https://librivox.org/",
+      "createdAt": "2026-12-10T16:52:15.054Z"
+    },
+    {
+      "id": "res-37",
+      "title": "得意黑 Smiley Sans",
+      "category": "字体",
+      "detail": "atelierAnchor 出品的开源中文窄斜黑体，适合标题、海报与视频封面，官网提供下载并链接 GitHub 仓库。SIL OFL 1.1 授权：可免费商用、可嵌入与修改，成品图文中无需署名；禁止单独出售字体文件，再分发字体文件须附 OFL 授权全文，衍生字体须同守 OFL 且不得使用保留名称「得意黑/Smiley」。",
+      "link": "https://atelier-anchor.com/typefaces/smiley-sans",
+      "createdAt": "2026-12-10T16:52:16.362Z"
+    },
+    {
+      "id": "res-38",
+      "title": "散佚海外的珍稀中医古籍427种（网盘）",
+      "category": "电子书",
+      "detail": "海外图书馆藏中医古籍公开影像合集，涵盖医经、伤寒温病、诊法、针灸、本草、医方等类，原帖目录所列多为宋元明清刻本/抄本，作品已进入公有领域；资料来源为海外各大图书馆的古籍公开影像，整理者为守村人古籍。百度网盘提取码 8888，分享页已核实可访问；另有夸克网盘 https://pan.quark.cn/s/9b42599e5501。体积较大，仅供个人学习研究，具体影像的馆藏使用条件以原馆说明为准。",
+      "link": "https://pan.baidu.com/s/1rjCvLby-cyeJGtNQSpfEzg?pwd=8888",
+      "createdAt": "2026-12-10T16:52:40.541Z"
     }
   ]
 }
