@@ -439,6 +439,16 @@
       "createdAt": "2026-12-05T13:49:28.104Z"
     },
     {
+      "category": "其他",
+      "description": "开源远程桌面软件，可自托管的 TeamViewer 替代品，开箱即用，数据完全自主可控。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/rustdesk/rustdesk",
+      "repo": "rustdesk/rustdesk",
+      "stars": 134360,
+      "createdAt": "2026-12-10T07:49:45.373Z"
+    },
+    {
       "category": "AI项目",
       "description": "面向金融研究的开源多智能体框架，多个 AI Agent 协作做交易研究与分析。",
       "growth": "今日 +215",
@@ -937,6 +947,16 @@
       "repo": "NandhaKishorM/laya",
       "stars": 35985,
       "createdAt": "2026-11-22T16:52:21.525Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "让 AI 助手操作电脑的开源平台，提供跨系统沙箱、桌面自动化驱动、本地虚拟机和评测基准，支持在代码、API 与图形界面之间完成任务。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/trycua/cua",
+      "repo": "trycua/cua",
+      "stars": 35320,
+      "createdAt": "2026-12-10T07:49:45.401Z"
     },
     {
       "category": "最热门",
@@ -1449,6 +1469,16 @@
       "createdAt": "2026-11-21T14:27:48.956Z"
     },
     {
+      "category": "AI项目",
+      "description": "本地优先的 AI 队友桌面工作台，让 Codex、Claude、Grok 等多个 AI 助手各自拥有独立工作区，支持任务队列、文件传输、内置浏览器和助手间协作。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/nightly-labs/openbot",
+      "repo": "nightly-labs/openbot",
+      "stars": 15864,
+      "createdAt": "2026-12-10T07:49:45.431Z"
+    },
+    {
       "category": "新项目",
       "description": "逐镜头逆向分析视频是实拍、AI 生成还是代码制作，并给出复刻方案，拆解结果按开放的 VIDEO.md 格式输出。",
       "growth": "",
@@ -1829,6 +1859,16 @@
       "createdAt": "2026-12-09T13:49:05.747Z"
     },
     {
+      "category": "其他",
+      "description": "Epic Games 开源的下一代版本控制系统，面向代码与大型二进制资产混合项目，内容寻址存储与按需同步，专为游戏等大规模团队设计。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/EpicGames/lore",
+      "repo": "EpicGames/lore",
+      "stars": 9372,
+      "createdAt": "2026-12-10T07:49:45.446Z"
+    },
+    {
       "category": "最热门",
       "description": "让网格模型更小、渲染更快的网格优化库，提供顶点缓存优化、网格简化与压缩等算法。",
       "growth": "",
@@ -2147,6 +2187,16 @@
       "repo": "alesha-pro/llm.asm",
       "stars": 3598,
       "createdAt": "2026-11-29T19:50:51.197Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "本地 AI 路由网关，复用各家 AI 客户端的登录态，一个地址调用 50 多家模型额度，统一 OpenAI/Anthropic 接口，支持多账号选路、签到与用量报表。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/aimod-cc/Agent2API",
+      "repo": "aimod-cc/Agent2API",
+      "stars": 3555,
+      "createdAt": "2026-12-10T07:49:45.418Z"
     },
     {
       "category": "其他",

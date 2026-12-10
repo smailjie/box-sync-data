@@ -1,1 +1,228 @@
-{"resources":[{"category":"软件工具","createdAt":"2026-12-08T04:52:44.377Z","detail":"只收免费开源软件的安卓应用商店，全部应用有源码可查，无广告无追踪，免注册；国内访问官网可能需要代理。","id":"res-1","link":"https://f-droid.org","title":"F-Droid"},{"category":"软件工具","createdAt":"2026-12-08T04:52:45.377Z","detail":"450+ 款免费便携软件平台，免安装、免注册、无捆绑，可装进 U 盘随身用，均为免费软件。","id":"res-2","link":"https://portableapps.com","title":"PortableApps"},{"category":"软件工具","createdAt":"2026-12-08T04:52:46.377Z","detail":"全球最大开源平台，海量免费开源软件在 Releases 页直接下载；逐个项目看其开源协议。","id":"res-3","link":"https://github.com","title":"GitHub"},{"category":"学习课程","createdAt":"2026-12-08T04:52:47.377Z","detail":"完全免费的编程学习平台，项目制互动课程，学完可拿免费证书，全程无付费墙。","id":"res-4","link":"https://www.freecodecamp.org","title":"freeCodeCamp"},{"category":"学习课程","createdAt":"2026-12-08T04:52:48.377Z","detail":"MIT 官方免费公开课，2500+ 门课程的讲义、作业、考试与部分视频，免注册，CC BY-NC-SA 协议。","id":"res-5","link":"https://ocw.mit.edu","title":"MIT OpenCourseWare"},{"category":"学习课程","createdAt":"2026-12-08T04:52:49.377Z","detail":"国内名校课程平台，课程免费学习，认证证书需付费（不需要证书可全程免费）。","id":"res-6","link":"https://www.icourse163.org","title":"中国大学MOOC"},{"category":"学习课程","createdAt":"2026-12-08T04:52:50.377Z","detail":"清华等名校中文课程平台，大量课程免费学习，证书付费可选。","id":"res-7","link":"https://www.xuetangx.com","title":"学堂在线"},{"category":"学习课程","createdAt":"2026-12-08T04:52:51.377Z","detail":"非营利免费学习平台，数学、科学、计算机等课程全免费无广告，适合打基础，有中文版内容。","id":"res-8","link":"https://www.khanacademy.org","title":"Khan Academy"},{"category":"电子书","createdAt":"2026-12-08T04:52:52.377Z","detail":"最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。","id":"res-9","link":"https://www.gutenberg.org","title":"Project Gutenberg"},{"category":"电子书","createdAt":"2026-12-08T04:52:53.377Z","detail":"把公版书重新精校排版的公益项目，约 1300+ 本，排版接近付费版，EPUB/AZW3/KEPUB 免费下载，免注册。","id":"res-10","link":"https://standardebooks.org","title":"Standard Ebooks"},{"category":"电子书","createdAt":"2026-12-08T04:52:54.377Z","detail":"互联网档案馆的开放图书馆，300 万+ 图书可在线借阅（含部分版权期内图书，限时借阅到期归还），免费注册账号。","id":"res-11","link":"https://openlibrary.org","title":"Open Library"},{"category":"电子书","createdAt":"2026-12-08T04:52:55.377Z","detail":"中文公版古籍善本数字图书馆，高清彩色影像 PDF 免费下载，无水印不加密，免注册；文件较大，适合大屏看书影。","id":"res-12","link":"https://www.shuge.org","title":"书格"},{"category":"图片素材","createdAt":"2026-12-08T04:52:56.377Z","detail":"高质量照片库，Unsplash License：免费商用、免署名；不能原样转售照片、不能拿去做竞品图库；站内 Unsplash+ 是付费区，别混。","id":"res-13","link":"https://unsplash.com","title":"Unsplash"},{"category":"图片素材","createdAt":"2026-12-08T04:52:57.377Z","detail":"照片与视频素材，Pexels License：免费商用、免署名，支持中文搜索；不能原样转售未改动素材，不能暗示图中人物为产品代言。","id":"res-14","link":"https://www.pexels.com","title":"Pexels"},{"category":"图片素材","createdAt":"2026-12-08T04:52:58.377Z","detail":"一站式素材站，照片/插画/矢量/视频/音乐共 400 万+，Pixabay Content License：免费商用、免署名；画面含可识别商标时不可商用。","id":"res-15","link":"https://pixabay.com","title":"Pixabay"},{"category":"视频素材","createdAt":"2026-12-08T04:52:59.377Z","detail":"免费视频素材站，Coverr License：免费商用、免署名，免登录可下载，主打网站背景与氛围感片段。","id":"res-16","link":"https://coverr.co","title":"Coverr"},{"category":"视频素材","createdAt":"2026-12-08T04:53:00.377Z","detail":"免费视频、音乐、音效与剪辑模板，只选标注 Free 的素材可商用、免署名；标注 Restricted 的仅限个人使用。","id":"res-17","link":"https://mixkit.co","title":"Mixkit"},{"category":"音乐音效","createdAt":"2026-12-08T04:53:01.377Z","detail":"Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。","id":"res-18","link":"https://pixabay.com/music","title":"Pixabay Music"},{"category":"音乐音效","createdAt":"2026-12-08T04:53:02.377Z","detail":"海量用户上传音效样本，逐条授权不同：选 CC0 或 CC BY（需署名）的可商用，避开 CC BY-NC 的商用场景。","id":"res-19","link":"https://freesound.org","title":"Freesound"},{"category":"字体","createdAt":"2026-12-08T04:53:03.377Z","detail":"免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。","id":"res-20","link":"https://fonts.google.com","title":"Google Fonts"},{"category":"字体","createdAt":"2026-12-08T04:53:04.377Z","detail":"阿里官方中文字体，全球永久免费正版商用，7 档字重；边界：不可修改字形、不可用于商标注册、不可转售字体文件。","id":"res-21","link":"https://www.alibabafonts.com","title":"阿里巴巴普惠体"},{"category":"字体","createdAt":"2026-12-08T04:53:05.377Z","detail":"站酷公益字体合集页：快乐体、高端黑、庆科黄油体、文艺体等免费商用（含商用授权声明）；注意站酷部分新款字体需另行授权，下载前逐款看授权说明。","id":"res-22","link":"https://www.zcool.com.cn/special/zcoolfonts/","title":"站酷字体"},{"category":"图标插画","createdAt":"2026-12-08T04:53:06.377Z","detail":"聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。","id":"res-23","link":"https://iconify.design","title":"Iconify"},{"category":"图标插画","createdAt":"2026-12-08T04:53:07.377Z","detail":"免费开源风格插画库，可在线改配色下载 SVG，unDraw 协议：免费商用、免署名。","id":"res-24","link":"https://undraw.co","title":"unDraw"},{"category":"图标插画","createdAt":"2026-12-08T04:53:08.377Z","detail":"海量图标库，免费版下载需署名（attribution），不署名要开 Premium；下载时看清每个图标的授权标注。","id":"res-25","link":"https://www.flaticon.com","title":"Flaticon"}]}
+{
+ "resources": [
+  {
+   "category": "软件工具",
+   "createdAt": "2026-12-08T04:52:44.377Z",
+   "detail": "只收免费开源软件的安卓应用商店，全部应用有源码可查，无广告无追踪，免注册；国内访问官网可能需要代理。",
+   "id": "res-1",
+   "link": "https://f-droid.org",
+   "title": "F-Droid"
+  },
+  {
+   "category": "软件工具",
+   "createdAt": "2026-12-08T04:52:45.377Z",
+   "detail": "450+ 款免费便携软件平台，免安装、免注册、无捆绑，可装进 U 盘随身用，均为免费软件。",
+   "id": "res-2",
+   "link": "https://portableapps.com",
+   "title": "PortableApps"
+  },
+  {
+   "category": "软件工具",
+   "createdAt": "2026-12-08T04:52:46.377Z",
+   "detail": "全球最大开源平台，海量免费开源软件在 Releases 页直接下载；逐个项目看其开源协议。",
+   "id": "res-3",
+   "link": "https://github.com",
+   "title": "GitHub"
+  },
+  {
+   "category": "学习课程",
+   "createdAt": "2026-12-08T04:52:47.377Z",
+   "detail": "完全免费的编程学习平台，项目制互动课程，学完可拿免费证书，全程无付费墙。",
+   "id": "res-4",
+   "link": "https://www.freecodecamp.org",
+   "title": "freeCodeCamp"
+  },
+  {
+   "category": "学习课程",
+   "createdAt": "2026-12-08T04:52:48.377Z",
+   "detail": "MIT 官方免费公开课，2500+ 门课程的讲义、作业、考试与部分视频，免注册，CC BY-NC-SA 协议。",
+   "id": "res-5",
+   "link": "https://ocw.mit.edu",
+   "title": "MIT OpenCourseWare"
+  },
+  {
+   "category": "学习课程",
+   "createdAt": "2026-12-08T04:52:49.377Z",
+   "detail": "国内名校课程平台，课程免费学习，认证证书需付费（不需要证书可全程免费）。",
+   "id": "res-6",
+   "link": "https://www.icourse163.org",
+   "title": "中国大学MOOC"
+  },
+  {
+   "category": "学习课程",
+   "createdAt": "2026-12-08T04:52:50.377Z",
+   "detail": "清华等名校中文课程平台，大量课程免费学习，证书付费可选。",
+   "id": "res-7",
+   "link": "https://www.xuetangx.com",
+   "title": "学堂在线"
+  },
+  {
+   "category": "学习课程",
+   "createdAt": "2026-12-08T04:52:51.377Z",
+   "detail": "非营利免费学习平台，数学、科学、计算机等课程全免费无广告，适合打基础，有中文版内容。",
+   "id": "res-8",
+   "link": "https://www.khanacademy.org",
+   "title": "Khan Academy"
+  },
+  {
+   "category": "电子书",
+   "createdAt": "2026-12-08T04:52:52.377Z",
+   "detail": "最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。",
+   "id": "res-9",
+   "link": "https://www.gutenberg.org",
+   "title": "Project Gutenberg"
+  },
+  {
+   "category": "电子书",
+   "createdAt": "2026-12-08T04:52:53.377Z",
+   "detail": "把公版书重新精校排版的公益项目，约 1300+ 本，排版接近付费版，EPUB/AZW3/KEPUB 免费下载，免注册。",
+   "id": "res-10",
+   "link": "https://standardebooks.org",
+   "title": "Standard Ebooks"
+  },
+  {
+   "category": "电子书",
+   "createdAt": "2026-12-08T04:52:54.377Z",
+   "detail": "互联网档案馆的开放图书馆，300 万+ 图书可在线借阅（含部分版权期内图书，限时借阅到期归还），免费注册账号。",
+   "id": "res-11",
+   "link": "https://openlibrary.org",
+   "title": "Open Library"
+  },
+  {
+   "category": "电子书",
+   "createdAt": "2026-12-08T04:52:55.377Z",
+   "detail": "中文公版古籍善本数字图书馆，高清彩色影像 PDF 免费下载，无水印不加密，免注册；文件较大，适合大屏看书影。",
+   "id": "res-12",
+   "link": "https://www.shuge.org",
+   "title": "书格"
+  },
+  {
+   "category": "图片素材",
+   "createdAt": "2026-12-08T04:52:56.377Z",
+   "detail": "高质量照片库，Unsplash License：免费商用、免署名；不能原样转售照片、不能拿去做竞品图库；站内 Unsplash+ 是付费区，别混。",
+   "id": "res-13",
+   "link": "https://unsplash.com",
+   "title": "Unsplash"
+  },
+  {
+   "category": "图片素材",
+   "createdAt": "2026-12-08T04:52:57.377Z",
+   "detail": "照片与视频素材，Pexels License：免费商用、免署名，支持中文搜索；不能原样转售未改动素材，不能暗示图中人物为产品代言。",
+   "id": "res-14",
+   "link": "https://www.pexels.com",
+   "title": "Pexels"
+  },
+  {
+   "category": "图片素材",
+   "createdAt": "2026-12-08T04:52:58.377Z",
+   "detail": "一站式素材站，照片/插画/矢量/视频/音乐共 400 万+，Pixabay Content License：免费商用、免署名；画面含可识别商标时不可商用。",
+   "id": "res-15",
+   "link": "https://pixabay.com",
+   "title": "Pixabay"
+  },
+  {
+   "category": "视频素材",
+   "createdAt": "2026-12-08T04:52:59.377Z",
+   "detail": "免费视频素材站，Coverr License：免费商用、免署名，免登录可下载，主打网站背景与氛围感片段。",
+   "id": "res-16",
+   "link": "https://coverr.co",
+   "title": "Coverr"
+  },
+  {
+   "category": "视频素材",
+   "createdAt": "2026-12-08T04:53:00.377Z",
+   "detail": "免费视频、音乐、音效与剪辑模板，只选标注 Free 的素材可商用、免署名；标注 Restricted 的仅限个人使用。",
+   "id": "res-17",
+   "link": "https://mixkit.co",
+   "title": "Mixkit"
+  },
+  {
+   "category": "音乐音效",
+   "createdAt": "2026-12-08T04:53:01.377Z",
+   "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
+   "id": "res-18",
+   "link": "https://pixabay.com/music",
+   "title": "Pixabay Music"
+  },
+  {
+   "category": "音乐音效",
+   "createdAt": "2026-12-08T04:53:02.377Z",
+   "detail": "海量用户上传音效样本，逐条授权不同：选 CC0 或 CC BY（需署名）的可商用，避开 CC BY-NC 的商用场景。",
+   "id": "res-19",
+   "link": "https://freesound.org",
+   "title": "Freesound"
+  },
+  {
+   "category": "字体",
+   "createdAt": "2026-12-08T04:53:03.377Z",
+   "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
+   "id": "res-20",
+   "link": "https://fonts.google.com",
+   "title": "Google Fonts"
+  },
+  {
+   "category": "字体",
+   "createdAt": "2026-12-08T04:53:04.377Z",
+   "detail": "阿里官方中文字体，全球永久免费正版商用，7 档字重；边界：不可修改字形、不可用于商标注册、不可转售字体文件。",
+   "id": "res-21",
+   "link": "https://www.alibabafonts.com",
+   "title": "阿里巴巴普惠体"
+  },
+  {
+   "category": "字体",
+   "createdAt": "2026-12-08T04:53:05.377Z",
+   "detail": "站酷公益字体合集页：快乐体、高端黑、庆科黄油体、文艺体等免费商用（含商用授权声明）；注意站酷部分新款字体需另行授权，下载前逐款看授权说明。",
+   "id": "res-22",
+   "link": "https://www.zcool.com.cn/special/zcoolfonts/",
+   "title": "站酷字体"
+  },
+  {
+   "category": "图标插画",
+   "createdAt": "2026-12-08T04:53:06.377Z",
+   "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
+   "id": "res-23",
+   "link": "https://iconify.design",
+   "title": "Iconify"
+  },
+  {
+   "category": "图标插画",
+   "createdAt": "2026-12-08T04:53:07.377Z",
+   "detail": "免费开源风格插画库，可在线改配色下载 SVG，unDraw 协议：免费商用、免署名。",
+   "id": "res-24",
+   "link": "https://undraw.co",
+   "title": "unDraw"
+  },
+  {
+   "category": "图标插画",
+   "createdAt": "2026-12-08T04:53:08.377Z",
+   "detail": "海量图标库，免费版下载需署名（attribution），不署名要开 Premium；下载时看清每个图标的授权标注。",
+   "id": "res-25",
+   "link": "https://www.flaticon.com",
+   "title": "Flaticon"
+  },
+  {
+   "id": "res-26",
+   "title": "《历代名画记》多版本PDF合集（网盘）",
+   "category": "电子书",
+   "detail": "唐代张彦远画史名著，收录汲古阁津逮秘书本、明郧阳原刊本、丛书集成初编本等 7 个版本 PDF，约 426.7MB。作者为唐代人，作品已进入公有领域，可自由阅读研究。百度网盘提取码 ne6z；另有夸克网盘 https://pan.quark.cn/s/ad15d8ee51cd 提取码 e7v9。来源：13号仓库公版古籍分享页，页面标注入库时实测可用；仅供个人学习研究。",
+   "link": "https://pan.baidu.com/s/1bMObzIF3o-4qBDEVGNGKEA?pwd=ne6z",
+   "createdAt": "2026-12-10T05:15:23.354Z"
+  },
+  {
+   "id": "res-27",
+   "title": "《默记》六版本古籍PDF合集（网盘）",
+   "category": "电子书",
+   "detail": "南宋王铚笔记，收录明嘉靖刊本、清道光活字印本、知不足斋丛书本等 6 个版本扫描 PDF，约 121MB。作者卒于 12 世纪，作品已进入公有领域，可自由阅读研究。百度网盘提取码 et63；另有夸克网盘 https://pan.quark.cn/s/8b87f37514fd 提取码 9rju。来源：13号仓库公版古籍分享页，页面标注入库时实测可用；仅供个人学习研究。",
+   "link": "https://pan.baidu.com/s/1i4aTY3IhzIDm0BkC_MHGLg?pwd=et63",
+   "createdAt": "2026-12-10T05:15:23.420Z"
+  },
+  {
+   "id": "res-28",
+   "title": "清华大学出版社《算法不难》配书资源（网盘）",
+   "category": "学习课程",
+   "detail": "清华大学出版社在官网该书详情页公开发布的配书资源（教学PPT、示例代码等），供读者免费下载，百度网盘提取码 y3q1。来源为出版社官网（权利人自发，合法免费），只含配书资源，不含图书正文。",
+   "link": "https://pan.baidu.com/s/1XpAR_NF5eUaxuumIEUxWXA?pwd=y3q1",
+   "createdAt": "2026-12-10T05:15:23.443Z"
+  }
+ ]
+}

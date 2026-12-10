@@ -407,6 +407,20 @@
       "createdAt": "2026-12-06T08:45:43.158Z"
     },
     {
+      "id": "deal-398",
+      "title": "三大运营商积分年底兑话费：发短信查积分兑换，积分年底清零",
+      "platform": "中国移动/联通/电信",
+      "category": "话费流量",
+      "content": "活动时间：2026 年内，运营商积分年底清零前兑换。三大运营商积分可兑话费，短信查询兑换（以各运营商实际规则为准）：中国移动发 HF 到 10658999；中国联通发 JFJF#Q 到 10010（也可打 10010 回复“积分兑换”）；中国电信发 JFDH 到 10001（部分地区需进电信营业厅 App 搜“积分兑换”/“积分商城”搜“话费”，有 1000/2000/3000、5000/10000 积分档）。领取方式：按上面短信指令操作，或进各自 App 积分商城搜“话费”兑换，兑换的话费一般 24 小时内到账。注意：各省规则与档位不同，移动部分用户反馈短信兑换不成功，电信部分地区只有 App 渠道且有 50 元分 5 个月返还的档位；积分年底清零，兑换前先查自己剩余积分（移动 400 AI 豆兑过 4 元话费的实测、联通 600 多积分兑 3.63 元、电信兑到 80 元均有网友反馈）。来源：LINUX DO 2026-12-06 帖子及多名网友实测反馈核验。",
+      "priceNote": "",
+      "link": "https://linux.do/t/topic/3313757",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T08:47:03.583Z"
+    },
+    {
       "id": "deal-381",
       "title": "硅基流动实名认证礼：领 16 元通用代金券，全平台可用，至 12 月 31 日",
       "platform": "硅基流动",
@@ -1189,6 +1203,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-402",
+      "title": "Qoder Developer Pass：开源贡献者免费领 1 个月 Ultra（2 万 Credits，约 $200）",
+      "platform": "Qoder",
+      "category": "AI订阅",
+      "content": "活动时间：长期开放申请（官方文档写明持续开放，规则变化会提前公告），截止时间未注明，先到先得。Qoder Developer Pass 开源贡献者计划：审核通过后，新用户及无付费订阅的个人账号免费得 1 个月 Qoder Ultra（含 20,000 Credits，官方标价 $200）；已有付费个人订阅的得 20,000 Add-on Credits 有效期 3 个月。申请条件：个人 Qoder 账号（支持地区）、GitHub 账号至少 2 年、近 90 天有公开开源活动，并满足任一贡献指标（维护仓库累计 1000+ Stars、被 100+ 公开仓库依赖、月下载 5 万+、近 12 个月合并 20+ 外部 PR、近 12 个月 10+ 外部贡献者、知名基金会/语言项目核心成员；未达指标但在积极维护开源项目也可申请）。领取方式：进 Qoder 活动页填 GitHub 主页、Qoder 账号邮箱、1-3 个代表仓库，5-7 个工作日内滚动审核，仅通知通过者，通过后直接加到账号、无需手动激活。注意：每人限领一次；1 个月 Ultra 到期自动回落免费版，不自动续费、不扣费；申请与领取均免费，无需绑卡、无发帖/拉人要求。来源：Qoder 官方文档与活动页 2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://qoder.com/open-source-activity",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T08:47:03.715Z"
+    },
+    {
+      "id": "deal-400",
+      "title": "智谱 GLM Coding Plan 7 天体验卡：免费领 2000 积分试用 GLM-5.4",
+      "platform": "智谱 BigModel",
+      "category": "AI订阅",
+      "content": "活动时间：进行中，官方活动页只写限时、未注明具体截止日，截止时间未注明，先到先得。智谱 BigModel 活动页送 GLM Coding Plan 7 天体验卡：2,000 体验积分，领取后立即生效，领取之日起 7 天内有效，过期作废。领取条件：从未订阅过 GLM Coding Plan 的账号，每人限领一次，需手机验证登录 bigmodel.cn。领取方式：登录 bigmodel.cn 进活动页点领取，再到个人版套餐概览创建 API Key，粘贴到支持的工具配置里使用。注意：积分仅限 Coding Plan 渠道使用，支持 ZCode、AutoClaw、Claude Code、Codex、WorkBuddy、Cursor、OpenClaw 等工具及 GLM-5.4 等模型，不能用于普通 API 调用、不能提现转让；2000 积分在 Claude Code 这类重型工具里消耗较快，7 天内用完。来源：智谱官方活动页（bricksub 2026-12-01 核读，LINUX DO 网友 2026-12-02 实测领到），2026-12-10 核验。",
+      "priceNote": "",
+      "link": "https://bigmodel.cn/activity/trial-card/PU9MTWGOPM",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T08:47:03.650Z"
+    },
+    {
+      "id": "deal-399",
+      "title": "流放之路 2 正式版 12 月 11 日起永久免费：1.0 六章全剧情免费玩",
+      "platform": "Steam / Epic / PS5 / Xbox",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 11 日 11:00 PST（北京时间 12 月 12 日 03:00）起，1.0 正式版上线后永久免费游玩，无截止日。暗黑类动作 RPG《Path of Exile 2》（流放之路 2）结束抢先体验，1.0 正式版起完全免费：六章完整剧情、24 个新区域、18 个新 Boss、新增决斗者与暗影两个职业及各自升华职业、新赛季“征服者联赛”，PC（Steam / Epic / 官方客户端）、Mac、PS5、Xbox Series X|S 全平台免费下载游玩。领取方式：12 月 11 日后在 Steam 或 Epic 商店页免费下载即可，无需购买抢先体验包；新玩家 Steam 需等上线后才能下载（无预载，客户端约 150GB）。注意：之前抢先体验需付费购买，12 月 11 日后直接免费；游戏内购仅限外观与仓库页等，不影响职业、章节与终局内容。来源：Grinding Gear Games 官网 1.0 发布 FAQ（2026-12-07 更新）核验。",
+      "priceNote": "",
+      "link": "https://pathofexile2.com/community/post/93",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T08:47:03.618Z"
     },
     {
       "id": "deal-396",
