@@ -1,18 +1,18 @@
 {
   "deals": [
     {
-      "id": "deal-276",
-      "title": "Epic 移动端免费游戏 Hidden around the World 两款：0 元领永久保留，至 12 月 11 日",
-      "platform": "Epic Games Store",
-      "category": "免费领取",
-      "content": "活动时间：2026 年 12 月 4 日至 12 月 11 日。Epic Games Store 移动端（iOS/Android）免费送两款《Hidden around the World》（找茬解谜游戏），原价各约 290 日元，领取后永久保留。领取方式：在手机 Epic Games Store 应用内找到免费游戏页，0 元下单领取即可。注意：仅限 Epic 移动端领取，非 PC 端；同期 PC 端免费游戏为《奇物斋》（站内已有）。来源：hal51 免费游戏汇总 2026-12-04 更新核验（引 Epic 商店页），2026-12-04 核验。",
+      "id": "deal-413",
+      "title": "ETK Image Compressor Pro 免费终身授权：原价 $30，2 台电脑，至 12 月 12 日",
+      "platform": "WinningPC / ETK",
+      "category": "软件工具",
+      "content": "活动时间：即日起至 2026 年 12 月 12 日（共 2,000 个授权码，先到先得）。ETK Image Compressor Pro v1.5.6 图片批量压缩工具免费领终身授权，原价 $30，可用 2 台 Windows 电脑，含 1 年免费更新，本地离线压缩不上传云端。领取方式：在 WinningPC 活动页填邮箱收授权码，从 Microsoft Store 安装后在 LICENSE 页粘贴激活。注意：仅 Windows 10/11 64 位；12 月 12 日只是领取截止，激活后终身可用。来源：WinningPC 2026-12-05 核验页，2026-12-11 复核。",
       "priceNote": "",
-      "link": "https://hal51.click/game/giveaway-summary",
-      "expiresAt": "2026-12-11T00:00:00.000Z",
+      "link": "https://winningpc.com/etk-image-compressor-pro-giveaway/",
+      "expiresAt": "2026-12-12T00:00:00.000Z",
       "image": null,
       "pinned": false,
       "grabbed": 0,
-      "createdAt": "2026-12-03T20:46:56.540Z"
+      "createdAt": "2026-12-11T02:44:53.846Z"
     },
     {
       "id": "deal-397",
@@ -139,6 +139,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-01T08:45:14.663Z"
+    },
+    {
+      "id": "deal-412",
+      "title": "Steam 免费周末：幻兽帕鲁 Palworld 本体免费玩，至 12 月 15 日凌晨",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 11 日 03:00 至 12 月 15 日 03:00（日本时间，北京时间 12 月 11 日 02:00 至 12 月 15 日 02:00）。Steam 免费周末开放《幻兽帕鲁》Palworld 游戏本体免费游玩，非试玩版。领取方式：登录 Steam 账号，进游戏商店页安装即可免费玩。注意：仅限时免费、不入库保留，结束后需购买才能继续；同账号购买后免费期存档可继承；同期 7 折售价为付费内容，不在免费范围。来源：Game*Spark 2026-12-11 报道核验，2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://en.gamespark.jp/article/2026/12/11/3204.html",
+      "expiresAt": "2026-12-15T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-11T02:44:51.351Z"
+    },
+    {
+      "id": "deal-410",
+      "title": "Linen AI 设计智能体全站限免：注册免费生成界面设计，至 12 月 15 日",
+      "platform": "Linen",
+      "category": "AI订阅",
+      "content": "活动时间：即日起至 2026 年 12 月 15 日（太平洋时间 12 月 16 日零点结束）。AI 界面设计智能体 Linen（原 DiffUI）全站限时免费，注册登录后在画布里用提示词或参考截图生成界面设计，设计不限额；ChatGPT 插件免费至 2027 年 1 月 1 日。领取方式：进 Linen 官网注册登录后直接使用。注意：全站免费窗口结束后恢复按设计计费；付费套餐与 AppSumo 终身档不属于免费福利。来源：AI工具网 2026-12-11 汇总核验（引官方），2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://www.aihr.wang/18231.html",
+      "expiresAt": "2026-12-15T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-11T02:44:46.156Z"
+    },
+    {
+      "id": "deal-409",
+      "title": "Meta Muse Ember 1.1 API 限免：1M 上下文免费调用，至 12 月 15 日",
+      "platform": "Meta Model API",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 8 日至 12 月 15 日 23:59 PT（北京时间 12 月 16 日 15:59）。Meta 新模型 muse-ember-1.1 在 Meta Model API 与 Muse Code 限时免费调用，1M Token 上下文；免费期速率上限 150 RPM、3,000,000 TPM，Standard 模式。领取方式：在 Meta Model API（或 OpenRouter、Vercel AI Gateway 等合作渠道）选模型 muse-ember-1.1 直接调用。注意：12 月 15 日后恢复计费，输入 $0.07/百万 Token、输出 $0.35/百万 Token，到期前留意自动转付费。来源：Meta 官方研究博客 2026-12-08，2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://research.meta.ai/blog/muse-ember-1-1",
+      "expiresAt": "2026-12-15T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-11T02:44:43.573Z"
     },
     {
       "id": "deal-375",
@@ -433,6 +475,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-411",
+      "title": "LangSmith Plus 新订阅用户免费至年底：Plus 席位 0 元，至 12 月 31 日",
+      "platform": "LangSmith",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 9 日起至 2026 年 12 月 31 日（官方口径 through the end of 2026）。LangChain 上线 Managed Agents，新订阅用户可免费使用 LangSmith Plus 订阅席位至年底。领取方式：经 LangChain 官方博客活动文章进入 LangSmith Studio，注册新账号并开通 Plus。注意：仅限新订阅用户，老订阅用户不在范围；免费的是 Plus 席位，Agent Server 计算、数据库、沙盒与追踪等按量消费另计，注册时留意到期后自动续费。来源：LangChain 官方博客 2026-12-09，AI工具网 2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://www.langchain.com/blog/langsmith-managed-agents",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-11T02:44:48.781Z"
     },
     {
       "id": "deal-398",
@@ -4171,6 +4227,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-276",
+      "title": "Epic 移动端免费游戏 Hidden around the World 两款：0 元领永久保留，至 12 月 11 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 4 日至 12 月 11 日。Epic Games Store 移动端（iOS/Android）免费送两款《Hidden around the World》（找茬解谜游戏），原价各约 290 日元，领取后永久保留。领取方式：在手机 Epic Games Store 应用内找到免费游戏页，0 元下单领取即可。注意：仅限 Epic 移动端领取，非 PC 端；同期 PC 端免费游戏为《奇物斋》（站内已有）。来源：hal51 免费游戏汇总 2026-12-04 更新核验（引 Epic 商店页），2026-12-04 核验。",
+      "priceNote": "",
+      "link": "https://hal51.click/game/giveaway-summary",
+      "expiresAt": "2026-12-11T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-03T20:46:56.540Z"
     },
     {
       "id": "deal-367",

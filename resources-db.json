@@ -303,6 +303,46 @@
       "detail": "海外图书馆藏中医古籍公开影像合集，涵盖医经、伤寒温病、诊法、针灸、本草、医方等类，原帖目录所列多为宋元明清刻本/抄本，作品已进入公有领域；资料来源为海外各大图书馆的古籍公开影像，整理者为守村人古籍。百度网盘提取码 8888，分享页已核实可访问；另有夸克网盘 https://pan.quark.cn/s/9b42599e5501。体积较大，仅供个人学习研究，具体影像的馆藏使用条件以原馆说明为准。",
       "link": "https://pan.baidu.com/s/1rjCvLby-cyeJGtNQSpfEzg?pwd=8888",
       "createdAt": "2026-12-10T16:52:40.541Z"
+    },
+    {
+      "id": "res-39",
+      "title": "Flathub",
+      "category": "软件工具",
+      "detail": "Linux 应用商店（Flatpak 中央仓库），各发行版均可安装其中应用，官网免费浏览与下载。授权逐个应用不同：多数为开源免费软件，也有专有/付费应用，安装前看应用页的许可证标注；开源应用按其协议可免费使用与商用。",
+      "link": "https://flathub.org",
+      "createdAt": "2026-12-10T22:52:29.343Z"
+    },
+    {
+      "id": "res-40",
+      "title": "国家智慧教育公共服务平台",
+      "category": "学习课程",
+      "detail": "教育部指导的官方公共服务平台，含国家中小学、职业教育、高等教育智慧教育平台，课程教学、教师研修等资源免费在线学习，部分内容需登录。资源供个人学习使用，转载或商用须遵守平台及原资源提供方的版权说明，不得擅自用于商业用途。",
+      "link": "https://www.smartedu.cn/",
+      "createdAt": "2026-12-10T22:52:34.108Z"
+    },
+    {
+      "id": "res-41",
+      "title": "The Met Open Access 大都会艺术博物馆开放获取",
+      "category": "图片素材",
+      "detail": "大都会艺术博物馆官方开放获取库，公有领域艺术品图片与藏品数据免费下载。标有 Open Access（OA）图标的图片为 CC0：可免费商用、改编与再分发，免署名、免许可费；未标 OA 的作品可能仍受版权或其它限制，不在此免费范围内，逐件看标注。",
+      "link": "https://www.metmuseum.org/hubs/open-access",
+      "createdAt": "2026-12-10T22:52:36.087Z"
+    },
+    {
+      "id": "res-42",
+      "title": "Incompetech（Kevin MacLeod 免费配乐）",
+      "category": "音乐音效",
+      "detail": "作曲家 Kevin MacLeod 官网的免版税配乐库，适合视频、播客与游戏配乐。免费使用走 CC BY 4.0：可商用（含变现视频）、可改编，但必须按站内格式署名（曲名 + Kevin MacLeod (incompetech.com) + CC BY 4.0 链接）；不想署名需另购其付费标准授权。音乐本身有版权，不是公有领域。",
+      "link": "https://incompetech.com",
+      "createdAt": "2026-12-10T22:52:38.269Z"
+    },
+    {
+      "id": "res-43",
+      "title": "小米 MiSans 字体",
+      "category": "字体",
+      "detail": "小米官方字体（MiSans Global），官网免费下载，含多字重与可变字体。官方说明为全球免费商用字体，可用于任何平台与商业项目，可嵌入软件（嵌入时须在软件中注明使用了 MiSans）；可调字重、间距，但不得改变字形外观或组件，不得单独转售/再分发字体文件。",
+      "link": "https://hyperos.mi.com/font/en/faq/",
+      "createdAt": "2026-12-10T22:52:42.187Z"
     }
   ]
 }

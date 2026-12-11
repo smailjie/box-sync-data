@@ -2437,6 +2437,16 @@
       "repo": "forcedotcom/sf-skills",
       "stars": 1254,
       "createdAt": "2026-12-10T13:47:41.668Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "Laravel 的 Rust 实现版全栈 Web 框架核心代码，含路由、校验、ORM、队列等组件。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/laravel/rust-framework",
+      "repo": "laravel/rust-framework",
+      "stars": 1235,
+      "createdAt": "2026-12-11T01:48:00.034Z"
     }
   ]
 }
