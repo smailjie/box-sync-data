@@ -343,6 +343,46 @@
       "detail": "小米官方字体（MiSans Global），官网免费下载，含多字重与可变字体。官方说明为全球免费商用字体，可用于任何平台与商业项目，可嵌入软件（嵌入时须在软件中注明使用了 MiSans）；可调字重、间距，但不得改变字形外观或组件，不得单独转售/再分发字体文件。",
       "link": "https://hyperos.mi.com/font/en/faq/",
       "createdAt": "2026-12-10T22:52:42.187Z"
+    },
+    {
+      "id": "res-44",
+      "title": "Poly Haven",
+      "category": "其他",
+      "detail": "免费 3D 素材库，提供 HDRI 环境贴图、PBR 纹理与 3D 模型，官网免费下载。全部素材为 CC0（等同公有领域）：可用于任何目的含商用，可改编、再分发甚至包含在出售的产品中，免署名（署名受欢迎但非必须）；网站 Logo 与非素材内容不在 CC0 范围内。",
+      "link": "https://polyhaven.com/hdris",
+      "createdAt": "2026-12-11T04:52:10.797Z"
+    },
+    {
+      "id": "res-45",
+      "title": "Kenney 游戏素材",
+      "category": "图标插画",
+      "detail": "免费游戏素材库，含 2D、3D、UI、音频、像素与纹理素材包，官网逐包免费下载。素材包页标注 Creative Commons CC0：可免费商用、改编与再分发，免署名；下载前仍看具体素材包页的授权标注，Kenney 标志本身不在 CC0 范围内、不要冒用。另有付费打包版只是方便合集，单包免费下载不受影响。",
+      "link": "https://kenney.nl/assets",
+      "createdAt": "2026-12-11T04:52:14.063Z"
+    },
+    {
+      "id": "res-46",
+      "title": "Rijksmuseum Collection 荷兰国立博物馆藏品",
+      "category": "图片素材",
+      "detail": "荷兰国立博物馆官方在线藏品库，艺术品高清图片与元数据免费下载。多数条目标 Public Domain 或 CC0：可自由使用含商用、免许可费，博物馆希望（非强制）注明来源；少数条目标 CC BY 4.0，须署名 Rijksmuseum；仍在版权期的作品照片不免费，逐件看版权标注。",
+      "link": "https://www.rijksmuseum.nl/en/rijksstudio",
+      "createdAt": "2026-12-11T04:52:16.193Z"
+    },
+    {
+      "id": "res-47",
+      "title": "Musopen",
+      "category": "音乐音效",
+      "detail": "非营利古典音乐库，提供录音、乐谱与教材，官网称免费向公众提供且无版权限制，适合配乐与学习。授权逐曲/逐份乐谱看页面标注（公有领域或 CC 授权居多），商用前确认该条目的具体授权与是否需署名；站内另有付费会员选项，免费范围以官网当前说明为准。",
+      "link": "https://musopen.org/",
+      "createdAt": "2026-12-11T04:52:22.657Z"
+    },
+    {
+      "id": "res-48",
+      "title": "NASA Image and Video Library",
+      "category": "视频素材",
+      "detail": "NASA 官方图片与视频库，航天照片、视频与音频免费搜索下载。NASA 自有内容在美国一般不受版权保护，可用于教育与信息用途，须注明来源为 NASA、不得暗示 NASA 背书；商用（尤其广告、周边、含可识别人物或 NASA 标志的画面）有额外限制，第三方版权素材会单独标注、须向权利人申请，逐条看说明。",
+      "link": "https://images.nasa.gov/",
+      "createdAt": "2026-12-11T04:52:26.468Z"
     }
   ]
 }

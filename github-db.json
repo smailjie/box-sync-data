@@ -310,6 +310,26 @@
     },
     {
       "category": "星星最多",
+      "description": "为所有人提供免费域名注册与实用的 DNS 学习资源。",
+      "growth": "",
+      "language": "Markdown",
+      "link": "https://github.com/DigitalPlatDev/FreeDomain",
+      "repo": "DigitalPlatDev/FreeDomain",
+      "stars": 210783,
+      "createdAt": "2026-12-11T07:49:06.963Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "开源的 Windows 与 Office 激活脚本工具，支持 HWID、Ohook、TSforge 与在线 KMS 等激活方式。",
+      "growth": "",
+      "language": "Batchfile",
+      "link": "https://github.com/massgravel/Microsoft-Activation-Scripts",
+      "repo": "massgravel/Microsoft-Activation-Scripts",
+      "stars": 202848,
+      "createdAt": "2026-12-11T07:49:06.985Z"
+    },
+    {
+      "category": "星星最多",
       "description": "谷歌开源的端到端机器学习框架，覆盖研究与生产部署的完整生态。",
       "growth": "",
       "language": "C++",
@@ -389,13 +409,43 @@
       "createdAt": "2026-11-25T10:48:31.618Z"
     },
     {
+      "category": "星星最多",
+      "description": "分享 GitHub 上有趣、入门级的开源项目。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/521xueweihan/HelloGitHub",
+      "repo": "521xueweihan/HelloGitHub",
+      "stars": 194377,
+      "createdAt": "2026-12-11T07:49:25.698Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "社区驱动的 zsh 配置管理框架，带大量插件。",
+      "growth": "",
+      "language": "Shell",
+      "link": "https://github.com/ohmyzsh/ohmyzsh",
+      "repo": "ohmyzsh/ohmyzsh",
+      "stars": 191223,
+      "createdAt": "2026-12-11T07:49:25.713Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "为研究、内容、销售与运营提供一支 AI 专家团队，可用托管平台或自托管。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/Significant-Gravitas/AutoGPT",
+      "repo": "Significant-Gravitas/AutoGPT",
+      "stars": 188440,
+      "createdAt": "2026-12-11T07:49:31.280Z"
+    },
+    {
       "category": "AI项目",
       "description": "开源 Agent IDE：用自己的 Claude Code、Codex 等订阅跑一队机器人，支持并行工作区、手机远程操控与 Slack/GitHub 集成。",
-      "growth": "",
+      "growth": "本周 +18651",
       "language": "TypeScript",
       "link": "https://github.com/stablyai/orca",
       "repo": "stablyai/orca",
-      "stars": 167661,
+      "stars": 174057,
       "createdAt": "2026-11-24T16:49:49.867Z"
     },
     {
@@ -729,6 +779,16 @@
       "createdAt": "2026-11-21T16:50:37.325Z"
     },
     {
+      "category": "AI项目",
+      "description": "会学习的 Agent 记忆系统，让 Agent 越用越聪明，支持 25+ 模型与 60+ 集成，长期记忆基准成绩领先。",
+      "growth": "今日 +2235",
+      "language": "",
+      "link": "https://github.com/hindsightai/hindsight",
+      "repo": "hindsightai/hindsight",
+      "stars": 69955,
+      "createdAt": "2026-12-09T13:49:05.701Z"
+    },
+    {
       "category": "最热门",
       "description": "开源系统与服务监控系统，采集指标、支持 PromQL 查询与告警。",
       "growth": "",
@@ -737,16 +797,6 @@
       "repo": "prometheus/prometheus",
       "stars": 68328,
       "createdAt": "2026-12-08T13:48:43.416Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "会学习的 Agent 记忆系统，让 Agent 越用越聪明，支持 25+ 模型与 60+ 集成，长期记忆基准成绩领先。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/hindsightai/hindsight",
-      "repo": "hindsightai/hindsight",
-      "stars": 66986,
-      "createdAt": "2026-12-09T13:49:05.701Z"
     },
     {
       "category": "新项目",
@@ -779,6 +829,16 @@
       "createdAt": "2026-11-21T19:48:26.891Z"
     },
     {
+      "category": "新项目",
+      "description": "在消费级硬件上一键安装运行 Qwen3.8-Flash-Next 的推理引擎，支持 Windows/Linux，兼容 OpenAI/Anthropic API。",
+      "growth": "本周 +9398",
+      "language": "C++",
+      "link": "https://github.com/Niko1221/Strata",
+      "repo": "Niko1221/Strata",
+      "stars": 60099,
+      "createdAt": "2026-11-22T13:51:26.409Z"
+    },
+    {
       "category": "AI项目",
       "description": "拒绝 AI 味的设计技能，让编程 Agent 做出不像 AI 生成的页面设计，含 50 套主题与真实浏览器检查。",
       "growth": "",
@@ -807,16 +867,6 @@
       "repo": "alibaba/open-code-review",
       "stars": 57906,
       "createdAt": "2026-11-21T16:50:37.263Z"
-    },
-    {
-      "category": "新项目",
-      "description": "在消费级硬件上一键安装运行 Qwen3.8-Flash-Next 的推理引擎，支持 Windows/Linux，兼容 OpenAI/Anthropic API。",
-      "growth": "今日 +2852",
-      "language": "C++",
-      "link": "https://github.com/Niko1221/Strata",
-      "repo": "Niko1221/Strata",
-      "stars": 56303,
-      "createdAt": "2026-11-22T13:51:26.409Z"
     },
     {
       "category": "涨星最快",
@@ -1259,6 +1309,16 @@
       "createdAt": "2026-12-04T13:48:23.758Z"
     },
     {
+      "category": "AI项目",
+      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
+      "growth": "本周 +5893",
+      "language": "TypeScript",
+      "link": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev/openui",
+      "stars": 22545,
+      "createdAt": "2026-12-04T13:48:23.709Z"
+    },
+    {
       "category": "涨星最快",
       "description": "连接 AI Agent 与前端应用的开放协议，用统一事件流让任意 Agent 在网页、手机、终端等前端呈现流式对话、生成式 UI 与共享状态。",
       "growth": "本周 +808",
@@ -1270,13 +1330,13 @@
     },
     {
       "category": "AI项目",
-      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
-      "growth": "今日 +1306",
-      "language": "TypeScript",
-      "link": "https://github.com/thesysdev/openui",
-      "repo": "thesysdev/openui",
-      "stars": 22089,
-      "createdAt": "2026-12-04T13:48:23.709Z"
+      "description": "生产级多平台 AI 即时通讯机器人开发平台，支持 Discord、Telegram、微信等十余个平台，接入多种大模型与知识库，带插件生态和 Web 管理面板。",
+      "growth": "今日 +832",
+      "language": "Python",
+      "link": "https://github.com/langbot-app/LangBot",
+      "repo": "langbot-app/LangBot",
+      "stars": 22345,
+      "createdAt": "2026-12-09T19:48:14.333Z"
     },
     {
       "category": "新项目",
@@ -1337,16 +1397,6 @@
       "repo": "anefzaoui/misterdownloadmanager",
       "stars": 20922,
       "createdAt": "2026-11-25T04:52:02.137Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "生产级多平台 AI 即时通讯机器人开发平台，支持 Discord、Telegram、微信等十余个平台，接入多种大模型与知识库，带插件生态和 Web 管理面板。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/langbot-app/LangBot",
-      "repo": "langbot-app/LangBot",
-      "stars": 20515,
-      "createdAt": "2026-12-09T19:48:14.333Z"
     },
     {
       "category": "AI项目",
@@ -1427,6 +1477,16 @@
       "repo": "Tracer-Cloud/opensre",
       "stars": 17624,
       "createdAt": "2026-11-22T01:48:44.418Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
+      "growth": "本周 +6347",
+      "language": "Rust",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "repo": "magnitudedev/magnitude",
+      "stars": 16906,
+      "createdAt": "2026-12-07T13:48:53.210Z"
     },
     {
       "category": "新项目",
@@ -1557,16 +1617,6 @@
       "repo": "janestreet/agent_skills",
       "stars": 14892,
       "createdAt": "2026-11-25T01:49:49.532Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
-      "growth": "今日 +1026",
-      "language": "Rust",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "repo": "magnitudedev/magnitude",
-      "stars": 14887,
-      "createdAt": "2026-12-07T13:48:53.210Z"
     },
     {
       "category": "AI项目",

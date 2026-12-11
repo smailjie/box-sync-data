@@ -85,6 +85,34 @@
       "createdAt": "2026-12-05T20:47:36.737Z"
     },
     {
+      "id": "deal-414",
+      "title": "Epic 免费 DLC：消逝的光芒 Hellraid 原价 $9.99，0 元领，至 12 月 13 日凌晨",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 12 日 18:00 EST（北京时间 12 月 13 日 07:00）。Epic Games Store 限时免费送《消逝的光芒》地牢模式 DLC Hellraid，原价 $9.99，0 元领取后入库。领取方式：登录 Epic 账号，进 Hellraid 商店页点 Get 并 0 元结账。注意：仅 Windows，约 40GB；游玩需本体《消逝的光芒》，商店页未注明领取是否必须先有本体，以结账页为准；所在地区能否领以商店页实时显示为准。来源：BrickSub 2026-12-11 核验（引 Epic 商店页），2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://bricksub.com/en/d/dying-light-hellraid-dlc-free/",
+      "expiresAt": "2026-12-13T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-11T08:44:42.363Z"
+    },
+    {
+      "id": "deal-415",
+      "title": "Chants of Sennaar 免费 PC 兑换码：Focus Together 会员领，至 12 月 14 日凌晨",
+      "platform": "Focus Together / Microsoft Store",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 13 日 23:59 CET（北京时间 12 月 14 日 06:59）。为庆祝新作 The Fall of Sil Myrrha 公布，Rundisc 与 Focus Entertainment 向 Focus Together 会员免费送解谜游戏《Chants of Sennaar》PC 版 Microsoft Store 兑换码。领取方式：注册/登录 Focus Together，按官方活动页指引领取兑换码，再到 Microsoft Store 兑换。注意：是 Microsoft Store PC 版，不是 Steam 版；需成为 Focus Together 会员。来源：Focus Together 官方活动页，2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://community.focus-entmt.com/focus-entertainment/focus-together/blogs/496-we-just-unveiled-the-fall-of-sil-myrrha",
+      "expiresAt": "2026-12-14T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-11T08:44:49.342Z"
+    },
+    {
       "id": "deal-362",
       "title": "Epic 免费游戏 Zi：原价 $8.99，0 元领永久保留，至 12 月 14 日",
       "platform": "Epic Games Store",
@@ -251,6 +279,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-28T20:46:21.778Z"
+    },
+    {
+      "id": "deal-416",
+      "title": "Focus Stacker Pro 免费终身授权：原价 $19.99，1 台 Windows，12 月 18 日前激活",
+      "platform": "WinningPC / GRTSoft",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月 11 日起，须在 2026 年 12 月 18 日前激活。Focus Stacker Pro v1.3 焦点堆叠工具免费领终身授权，原价 $19.99，限 1 台 Windows 10/11 64 位电脑，个人非商业使用，解锁无水印保存。领取方式：在 WinningPC 活动页填邮箱收授权码，安装后点右上角钥匙图标，填邮箱和授权码激活。注意：不含免费升级和技术支持；激活后该版本永久可用。来源：WinningPC 2026-12-11 核验页，2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://winningpc.com/focus-stacker-pro-giveaway/",
+      "expiresAt": "2026-12-17T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-11T08:44:52.274Z"
     },
     {
       "id": "deal-386",
@@ -1287,6 +1329,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-417",
+      "title": "Hasleo Disk Clone Professional 免费 1 年授权：原价 $39.95，1 台 Windows",
+      "platform": "SharewareOnSale / Hasleo",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月 10 日核验时活动页倒计时约剩 6 天，截止时间未注明，先到先得。Hasleo Disk Clone Professional 磁盘/系统克隆工具免费领 1 年授权，原价 $39.95，限 1 台 Windows 电脑，可商用，含增量克隆、WinPE 应急盘等专业版功能。领取方式：进 SharewareOnSale 活动页 0 元结账（只填邮箱、免绑卡），授权码发到邮箱，安装后在 Menu > Register 粘贴激活。注意：不含免费更新，更新可能使授权失效，保留领取时的安装包；克隆需第二块硬盘或外置盘。来源：SawaHits 2026-12-10 实测领取激活，2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://www.sawahits.com/hasleo-disk-clone-professional-giveaway/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-11T08:44:55.772Z"
     },
     {
       "id": "deal-408",
