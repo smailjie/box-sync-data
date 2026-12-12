@@ -543,6 +543,46 @@
       "detail": "Internet Archive 上的 Prelinger 影像合集，含广告、教育、工业与业余/家庭影片，可免费在线观看与下载，适合复古画面、纪录片与视频剪辑取材。授权边界须逐条核对：只有条目页带 Creative Commons Public Domain Dedication（公有领域奉献）标注的影片才可免费无限制使用含商用、改编与再分发；并非全合集都是公有领域，无此标注的影片不要默认免费商用，应另找带标注的版本或联系 Prelinger Archives 付费授权。",
       "link": "https://archive.org/details/prelinger",
       "createdAt": "2026-12-12T04:53:34.040Z"
+    },
+    {
+      "id": "res-69",
+      "title": "GIMP",
+      "category": "软件工具",
+      "detail": "免费开源图像编辑软件，官网提供 Windows、macOS、Linux 版免费下载，适合照片修图、合成与平面设计。GNU GPL v3 授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的作品归创作者所有。注意苹果 App Store 上无官方包，第三方上架的与 GIMP 团队无关，认准官网下载。",
+      "link": "https://www.gimp.org/downloads/",
+      "createdAt": "2026-12-12T10:52:13.113Z"
+    },
+    {
+      "id": "res-70",
+      "title": "LibreTexts",
+      "category": "学习课程",
+      "detail": "非营利开放教育资源平台，教师编写的开放教材免费在线阅读，官网明确教材访问始终免费；ADAPT 作业、Jupyter Hub 等学生服务为可选付费，不用也可免费读教材。授权逐本/逐页不同，多为 Creative Commons（如 CC BY 可商用须署名，CC BY-NC-SA 不可商用、改编须同协议分享），再利用前看该书的 Licensing 说明与详细授权清单。",
+      "link": "https://LibreTexts.org",
+      "createdAt": "2026-12-12T10:52:16.414Z"
+    },
+    {
+      "id": "res-71",
+      "title": "National Gallery of Art Open Access 美国国家美术馆开放获取",
+      "category": "图片素材",
+      "detail": "美国国家美术馆官方开放获取图片，在藏品页可免费下载开放获取图片。官网说明：这些作品图片可免费用于任何用途，含商用与非商用，不收使用/许可/图片访问费；藏品事实数据以 CC0 发布。边界：仅限开放获取范围内的图片，非开放获取作品需另行联系其影像服务；馆方认为开放获取图片属公有领域，但不保证第三方不主张权利，使用时请勿冒用馆方标志或暗示背书。",
+      "link": "https://www.nga.gov/artworks/free-images-and-open-access",
+      "createdAt": "2026-12-12T10:52:19.228Z"
+    },
+    {
+      "id": "res-72",
+      "title": "ccMixter",
+      "category": "音乐音效",
+      "detail": "社区音乐混音站点，混音、采样与人声素材免费下载与采样分享，适合视频、播客与再创作。授权逐曲不同、每条投稿都标明所用 Creative Commons 授权：带 Noncommercial 的禁止任何商用，只允许非商用分享与采样；部分授权允许商用采样；Sampling 授权不得用于广告或推广。用前逐曲核对授权标注并按要求署名。",
+      "link": "https://ccmixter.org/",
+      "createdAt": "2026-12-12T10:52:23.199Z"
+    },
+    {
+      "id": "res-73",
+      "title": "Bootstrap Icons",
+      "category": "图标插画",
+      "detail": "Bootstrap 官方开源 SVG 图标库，提供单个 SVG、SVG sprite、图标字体与 CSS/Sass，可脱离 Bootstrap 独立用于任何项目，官网可浏览搜索并下载。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。",
+      "link": "https://icons.getbootstrap.com/docs/",
+      "createdAt": "2026-12-12T10:52:25.976Z"
     }
   ]
 }

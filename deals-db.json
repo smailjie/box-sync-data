@@ -365,6 +365,20 @@
       "createdAt": "2026-11-30T02:45:55.787Z"
     },
     {
+      "id": "deal-438",
+      "title": "Steam 游戏 Escape Initiative：12 月 24 日转 $7.99 前免费入库保留",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 24 日转付费前（官方公告 2026-12-07 发布；具体切换时刻未注明，建议 12 月 23 日前领）。硬核精准平台跳跃游戏，60 关，普通/硬核双难度。领取方式：登录 Steam 账号进游戏页点 Add to Library，入库后转付费仍永久保留。注意：12 月 24 日起售价 $7.99，之后未入库需付费购买。来源：Steam 官方公告与 GG.deals 2026-12-09 核验，2026-12-12 复核。",
+      "priceNote": "",
+      "link": "https://gg.deals/freebie/hardcore-platformer-escape-initiative-is-free-to-keep-on-steam-before-it-jumps-to-799-later-this-month/",
+      "expiresAt": "2026-12-23T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T14:45:08.598Z"
+    },
+    {
       "id": "deal-393",
       "title": "腾讯云 OpenClaw 云服务器免费领：2核4G+1000 AI积分，迁移成功最长用4个月，至12月24日",
       "platform": "腾讯云",
@@ -503,6 +517,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-439",
+      "title": "潜水员戴夫哥斯拉 DLC 免费领：全平台 0 元入库，至 12 月 31 日下架前",
+      "platform": "Steam / PlayStation / Switch / Xbox",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 9 日至 12 月 31 日。《潜水员戴夫》Godzilla Content Pack 联动 DLC 全平台免费领取，含哥斯拉与 Ebirah 任务；12 月 31 日后永久下架，领过后库内永久保留可重下。领取方式：Steam 版 12 月 9–18 日自动发到符合条件账号，也可手动进商店页领取；主机版到对应商店（PS/eShop 为美区）手动加库。注意：需拥有游戏本体，剧情需推进到第 5 章后解锁。来源：DualShockers 2026-12-09 核验（引 Mintrocket 公告），2026-12-12 复核。",
+      "priceNote": "",
+      "link": "https://www.dualshockers.com/dave-the-diver-s-best-expansion-is-now-free-on-all-platforms/",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T14:45:08.616Z"
     },
     {
       "id": "deal-428",
@@ -1191,6 +1219,20 @@
       "createdAt": "2026-12-12T08:44:48.612Z"
     },
     {
+      "id": "deal-437",
+      "title": "itch.io 免费游戏 Will Glow the Wisp：原价 $2.99，0 元领永久保留，至 1 月 5 日",
+      "platform": "itch.io",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2027 年 1 月 5 日。极简霓虹弹幕平台游戏 Will Glow the Wisp 在 itch.io 限时 100% 折扣，原价 $2.99，现 $0 领取永久保留（DRM-Free）。领取方式：进 itch.io 游戏页点 Download or claim，登录免费 itch 账号选 Claim 入库，之后随时从库内下载。注意：只下载不 Claim 不入库，务必登录账号领取。来源：FreeGG 2026-12-12 核验，2026-12-12 复核。",
+      "priceNote": "",
+      "link": "https://freegg.gg/free/will-glow-the-wisp/",
+      "expiresAt": "2027-01-05T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T14:45:08.574Z"
+    },
+    {
       "id": "deal-432",
       "title": "Zapier MCP 工具调用限免：不耗 tasks，至 2027 年 1 月 5 日",
       "platform": "Zapier",
@@ -1385,6 +1427,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-440",
+      "title": "Steam 游戏 Back Then 转永久免费：叙事冒险 0 元入库",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 8 日宣布起永久免费，无截止日期（官方原文「Starting now, Back Then is permanently FREE on Steam!」）。第一人称叙事冒险游戏，讲述患阿尔茨海默症的老作家 Thomas Eilian 的故事，探索+轻解谜。领取方式：登录 Steam 账号进游戏页点 Add to Library 入库；GOG/PlayStation 版同步免费。注意：永久免费非限时促销，不用抢；原价各来源口径不一（$12.99–$14.99），以商店页为准。来源：Steam 官方公告 2026-12-08，2026-12-12 核验。",
+      "priceNote": "",
+      "link": "https://store.steampowered.com/news/app/1573860/view/688650038741568294",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T14:45:08.635Z"
+    },
+    {
+      "id": "deal-436",
+      "title": "Cohere 免费试用 API Key：每月 1,000 次调用，覆盖全部模型",
+      "platform": "Cohere",
+      "category": "AI订阅",
+      "content": "活动时间：长期免费试用档，截止时间未注明，先到先得。Cohere 每个账号自动获得免费 Trial API Key，可调用全部模型与 API（Command 对话、Embed 向量、Rerank 重排等），额度每月 1,000 次 API 调用，Chat 约 20 次/分钟限速。领取方式：注册 Cohere 账号后在控制台 API Keys 页取试用 Key 直接调用。注意：仅限原型/评估，禁止生产与商业用途；超额或商用需申请 Production Key 按量付费。来源：Revoyant 2026-11-20 对照 Cohere 官方定价页核验，2026-12-12 复核。",
+      "priceNote": "",
+      "link": "https://www.revoyant.com/product/cohere",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T14:44:56.531Z"
     },
     {
       "id": "deal-434",

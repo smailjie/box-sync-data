@@ -1719,6 +1719,16 @@
       "createdAt": "2026-11-21T19:48:26.933Z"
     },
     {
+      "category": "最热门",
+      "description": "可自托管的开源 AI 机器人工作台，任意 Agent、任意模型、任意工具都能接入，是闭源 AI 机器人的开放替代方案。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/CopilotKit/OpenBot",
+      "repo": "CopilotKit/OpenBot",
+      "stars": 15346,
+      "createdAt": "2026-12-12T13:48:16.251Z"
+    },
+    {
       "category": "新项目",
       "description": "《高性价比人生指南》全书 528 条的在线单页阅读版，手机可读、可搜索、零依赖、支持离线。",
       "growth": "",
