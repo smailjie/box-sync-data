@@ -329,14 +329,44 @@
       "createdAt": "2026-12-11T07:49:06.963Z"
     },
     {
+      "category": "星星最多",
+      "description": "让 AI Agent 像最“懒”的资深开发一样思考：最好的代码是根本不用写的代码。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "stars": 210379,
+      "createdAt": "2026-12-12T19:50:03.627Z"
+    },
+    {
       "category": "AI项目",
       "description": "让 AI Agent 像最“懒”的资深开发一样思考：只写真正必要的代码，少写代码、少花钱，还自带评审与审计命令。",
       "growth": "",
       "language": "JavaScript",
       "link": "https://github.com/DietrichGebert/ponytail",
       "repo": "DietrichGebert/ponytail",
-      "stars": 209443,
+      "stars": 210379,
       "createdAt": "2026-11-25T10:48:31.576Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "Anthropic 官方 Agent Skills 公开仓库，含技能示例、规范与模板。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/anthropics/skills",
+      "repo": "anthropics/skills",
+      "stars": 207378,
+      "createdAt": "2026-12-12T19:50:03.565Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "Anthropic 官方 Agent Skills 仓库，含创意、开发、企业与文档类技能示例、规范与模板。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/anthropics/skills",
+      "repo": "anthropics/skills",
+      "stars": 207378,
+      "createdAt": "2026-11-23T04:49:30.633Z"
     },
     {
       "category": "星星最多",
@@ -359,14 +389,14 @@
       "createdAt": "2026-12-05T07:50:39.166Z"
     },
     {
-      "category": "AI项目",
-      "description": "Anthropic 官方 Agent Skills 仓库，含创意、开发、企业与文档类技能示例、规范与模板。",
+      "category": "星星最多",
+      "description": "微软的 Python 工具，把文件与 Office 文档转换成 Markdown，供大模型与文本分析使用。",
       "growth": "",
-      "language": "",
-      "link": "https://github.com/anthropics/skills",
-      "repo": "anthropics/skills",
-      "stars": 199100,
-      "createdAt": "2026-11-23T04:49:30.633Z"
+      "language": "Python",
+      "link": "https://github.com/microsoft/markitdown",
+      "repo": "microsoft/markitdown",
+      "stars": 201201,
+      "createdAt": "2026-12-12T19:50:03.593Z"
     },
     {
       "category": "AI项目",
@@ -375,7 +405,7 @@
       "language": "Python",
       "link": "https://github.com/microsoft/markitdown",
       "repo": "microsoft/markitdown",
-      "stars": 198906,
+      "stars": 201201,
       "createdAt": "2026-11-29T07:49:02.757Z"
     },
     {
@@ -449,13 +479,23 @@
       "createdAt": "2026-12-11T07:49:31.280Z"
     },
     {
-      "category": "AI项目",
-      "description": "开源 Agent IDE：用自己的 Claude Code、Codex 等订阅跑一队机器人，支持并行工作区、手机远程操控与 Slack/GitHub 集成。",
-      "growth": "本周 +18651",
+      "category": "涨星最快",
+      "description": "用自己的 Claude Code、Codex、Grok 等订阅跑一队机器人，支持桌面、手机与远程运行时。",
+      "growth": "",
       "language": "TypeScript",
       "link": "https://github.com/stablyai/orca",
       "repo": "stablyai/orca",
-      "stars": 174057,
+      "stars": 177548,
+      "createdAt": "2026-12-12T19:50:03.611Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "开源 Agent IDE：用自己的 Claude Code、Codex 等订阅跑一队机器人，支持并行工作区、手机远程操控与 Slack/GitHub 集成。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/stablyai/orca",
+      "repo": "stablyai/orca",
+      "stars": 177548,
       "createdAt": "2026-11-24T16:49:49.867Z"
     },
     {
@@ -1059,6 +1099,26 @@
       "createdAt": "2026-11-22T16:52:21.507Z"
     },
     {
+      "category": "最热门",
+      "description": "自托管的 AI 自主渗透测试系统，不绑定模型，每个发现都附带可核查的证据。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "repo": "BaaRai/ARTEX",
+      "stars": 38955,
+      "createdAt": "2026-12-12T19:49:54.835Z"
+    },
+    {
+      "category": "新项目",
+      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "repo": "BaaRai/ARTEX",
+      "stars": 38955,
+      "createdAt": "2026-11-23T22:50:59.850Z"
+    },
+    {
       "category": "涨星最快",
       "description": "多智能体蜂群式通信平台，让多个 AI 智能体像蜂群一样协同交流。",
       "growth": "本周 +150",
@@ -1127,16 +1187,6 @@
       "repo": "meta/astryx",
       "stars": 34491,
       "createdAt": "2026-11-22T01:48:44.434Z"
-    },
-    {
-      "category": "新项目",
-      "description": "自托管的 LLM 驱动自主渗透测试平台，规划器拆解目标、多 Agent 执行真实工具，每个发现都附带请求/响应证据。",
-      "growth": "",
-      "language": "Go",
-      "link": "https://github.com/BaaRai/ARTEX",
-      "repo": "BaaRai/ARTEX",
-      "stars": 34375,
-      "createdAt": "2026-11-23T22:50:59.850Z"
     },
     {
       "category": "最热门",

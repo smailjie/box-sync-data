@@ -463,6 +463,20 @@
       "createdAt": "2026-11-30T20:46:53.222Z"
     },
     {
+      "id": "deal-441",
+      "title": "SwifDoo PDF Pro 免费 6 个月 + 圣诞日历 21 款软件：至 12 月 28 日",
+      "platform": "SwifDoo",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月 1 日至 12 月 28 日（伙伴软件 12 月 1 日至 21 日逐日解锁，全部可领至 12 月 28 日）。SwifDoo PDF Pro（Windows）用码 m-swifdoo-xmas26 免费解锁 6 个月；另有 21 款伙伴软件（Ashampoo、AOMEI、SoftOrbits、Hasleo 等，官方估值 $985+），多数为终身授权，Hasleo Backup Suite、XenArmor Browser Password Recovery、AOMEI Backupper Home 为 1 年授权。领取方式：安装 SwifDoo PDF 后先登录免费账号，再到 Help > Activate License 输入激活码；伙伴软件在圣诞日历页点 Claim Free Gift / Get It Free，按弹窗领密钥并用弹窗内的赠送版安装包安装。注意：仅 Windows；Pro 6 个月后恢复免费版；伙伴授权通常仅当前版本、无免费升级，以各卡片标注为准。来源：Techno360 2026-12-11 核验（引 SwifDoo 官方活动页），2026-12-13 复核。",
+      "priceNote": "",
+      "link": "https://techno360.in/swifdoo-pdf-christmas-2026-giveaway/",
+      "expiresAt": "2026-12-28T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T20:45:34.569Z"
+    },
+    {
       "id": "deal-251",
       "title": "WinXDVD 圣诞免费领 22 款正版软件：Ashampoo 备份等，至 12 月 28 日",
       "platform": "WinXDVD",
@@ -1427,6 +1441,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-445",
+      "title": "Jina AI 新 API Key 免费送 1000 万 Tokens：注册即领",
+      "platform": "Jina AI",
+      "category": "AI订阅",
+      "content": "活动时间：截止时间未注明，先到先得。Jina AI 官方原文「Every new API key comes with 10M free tokens」：每个新 API Key 自带 1000 万免费 Tokens，可用于其嵌入/重排等 API。领取方式：在 Jina AI 官网注册并创建 API Key，免费额度随 Key 发放。注意：额度有效期、是否需绑卡来源未注明，以官网注册页实时显示为准；用完后按量计费，留意自动转付费。来源：perq.sh 2026-12-12 核验（引 Jina AI 官方页），2026-12-13 复核。",
+      "priceNote": "",
+      "link": "https://perq.sh/compare/llm-api-free-tiers",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T20:46:04.303Z"
+    },
+    {
+      "id": "deal-444",
+      "title": "AI21 Labs 新账号免费试用 $10 额度：免绑卡，定价页称 7 天有效",
+      "platform": "AI21 Labs",
+      "category": "AI订阅",
+      "content": "活动时间：截止时间未注明，先到先得。AI21 Labs 新账号免费试用送 $10 额度，免绑卡；官方定价页原文「$10 credits for 7 days, no credit card」。领取方式：在 AI21 平台注册新账号并开始免费试用，额度用于 API/SDK/Playground。注意：有资料称 AI21 文档页写额度有效期为 3 个月，与定价页 7 天口径不一致，以账号内实际到期日为准并优先用完；试用结束或额度用完后需填付款信息才能继续，留意自动转付费。来源：perq.sh 2026-12-12 核验（引 AI21 官方定价页），2026-12-13 复核。",
+      "priceNote": "",
+      "link": "https://perq.sh/compare/llm-api-free-tiers",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T20:45:50.710Z"
+    },
+    {
+      "id": "deal-443",
+      "title": "Isaacus 新用户免费领 $100 API 额度：法律 AI 嵌入/重排模型",
+      "platform": "Isaacus",
+      "category": "AI订阅",
+      "content": "活动时间：截止时间未注明，先到先得。Isaacus 官方定价页原文「$100 in free credits for new users」：新用户注册 Pay as you go 方案即送 $100 免费额度，无预付费用。额度可用于其云端 API 模型（Kanon 2.5/2 Embedder、Reranker 每百万 Tokens $0.35，Universal Classifier $1.00、Answer Extractor $1.50、Enricher $3.50）。领取方式：在 Isaacus 官网注册账号开通 API，额度自动计入新用户账户。注意：是否需绑卡、额度有效期官方定价页未注明，以注册页实时显示为准；额度用完后按 Token 计费，留意自动转付费。来源：Isaacus 官方定价页，2026-12-13 核验（perq.sh 2026-12-12 亦核验）。",
+      "priceNote": "",
+      "link": "https://isaacus.com/pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T20:45:45.000Z"
+    },
+    {
+      "id": "deal-442",
+      "title": "Articul8 Bivia 免费领 10 亿 Tokens：前 1 万名早期用户，免订阅",
+      "platform": "Articul8 Bivia",
+      "category": "AI订阅",
+      "content": "活动时间：截止时间未注明，先到先得（官方原文「Launch offer · First 10,000 early adopters. Get 1 billion tokens free. No subscription」）。Articul8 多模态决策模型 Bivia 上线福利：前 10,000 名早期用户免费领 10 亿 Tokens，无需订阅、免绑卡。领取方式：在 Bivia 产品页点 Claim yours 注册 Articul8 账号，再创建 API Key 调用（支持 HTTP 与 Python/Node.js/Go/Rust SDK）。注意：仅前 1 万名，剩余名额、额度有效期官方未公布，注册不保证拿到，以账号内实际到账为准；Bivia 是面向 Agent 的决策/分类/路由模型，不是通用聊天模型。来源：perq.sh 2026-12-12 核验（引 Articul8 官方页），2026-12-13 复核。",
+      "priceNote": "",
+      "link": "https://perq.sh/compare/llm-api-free-tiers",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-12T20:45:40.390Z"
     },
     {
       "id": "deal-440",

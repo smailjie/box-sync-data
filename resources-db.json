@@ -583,6 +583,46 @@
       "detail": "Bootstrap 官方开源 SVG 图标库，提供单个 SVG、SVG sprite、图标字体与 CSS/Sass，可脱离 Bootstrap 独立用于任何项目，官网可浏览搜索并下载。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。",
       "link": "https://icons.getbootstrap.com/docs/",
       "createdAt": "2026-12-12T10:52:25.976Z"
+    },
+    {
+      "id": "res-74",
+      "title": "Inkscape",
+      "category": "软件工具",
+      "detail": "免费开源矢量图形编辑软件，官网提供 Windows、macOS、Linux 版免费下载，适合 Logo、图标、插画与 SVG 设计。GNU GPL v2 或更高版本授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的作品归创作者所有。认准官网下载，避免第三方改包。",
+      "link": "https://inkscape.org/release/",
+      "createdAt": "2026-12-12T16:52:11.394Z"
+    },
+    {
+      "id": "res-75",
+      "title": "The Odin Project",
+      "category": "学习课程",
+      "detail": "免费开源的全栈 Web 开发自学课程，含 Foundations、Full Stack JavaScript、Full Stack Ruby on Rails 等路径，以项目制学习为主，官网免费在线学习、无付费墙，注册仅用于记录进度。授权边界：课程内容为 CC BY-NC-SA 4.0，可免费分享与改编，但必须署名、不得商用（如拿去办收费培训须另行取得许可）、改编作品须以相同协议分享；课程引用的外部教程保留各自授权。无证书，以作品集为主。",
+      "link": "https://www.theodinproject.com/",
+      "createdAt": "2026-12-12T16:52:16.514Z"
+    },
+    {
+      "id": "res-76",
+      "title": "Europeana 欧洲文化遗产数字馆藏",
+      "category": "图片素材",
+      "detail": "欧洲博物馆、图书馆、档案馆的数字化文化遗产聚合平台，含艺术品、照片、地图、书籍、音视频等，官网免费检索浏览。授权逐条不同：全部元数据为 CC0 可自由再利用（建议注明数据来源）；数字对象只能按其页面旁的权利标注使用，用站内可再利用筛选器选 Public Domain / CC0 / CC BY 等允许商用的条目，标保留所有权利的不可自由使用；无权利标注时去数据提供方网站核对。",
+      "link": "https://www.europeana.eu",
+      "createdAt": "2026-12-12T16:52:19.176Z"
+    },
+    {
+      "id": "res-77",
+      "title": "Jamendo",
+      "category": "音乐音效",
+      "detail": "独立音乐人平台，音乐免费在线听与下载（下载通常需免费账号），适合视频、播客配乐与个人收听。授权逐曲不同，站内曲目采用 Creative Commons 授权且都含 BY（必须署名艺人并链接授权）：CC BY / CC BY-SA 可商用（BY-SA 改编须同协议分享），带 NC 的不可商用，带 ND 的不可改作/不可配视频再分发改编版；商用前逐曲核对授权标注，站内另有付费商用授权渠道。不支持 CC0。",
+      "link": "https://www.jamendo.com",
+      "createdAt": "2026-12-12T16:52:22.124Z"
+    },
+    {
+      "id": "res-78",
+      "title": "Remix Icon",
+      "category": "图标插画",
+      "detail": "中性风格系统图标库，线条与填充两种风格，官网可搜索并下载 SVG/PNG，也有网页字体与 React/Vue 包。Remix Icon License v1.0（2026 年 1 月更新）：可免费用于个人、商用与客户项目，可修改，署名受欢迎但非必须；限制：不得单独出售/打包成图标包或图标字体、不得做成竞品图标库、不得用作 Logo/商标/品牌标识（含 App 图标）；品牌图标只能用于指向对应品牌。注意旧资料写的 Apache 2.0 已过时。",
+      "link": "https://remixicon.com",
+      "createdAt": "2026-12-12T16:52:26.274Z"
     }
   ]
 }
