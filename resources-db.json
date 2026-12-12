@@ -503,6 +503,46 @@
       "detail": "开源线条 SVG 图标库，官网可预览、调尺寸/线宽/颜色并下载，也可通过 npm 包用于网页项目。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。不含品牌 Logo（第三方品牌图标包另有授权）。",
       "link": "https://feathericons.com/",
       "createdAt": "2026-12-11T22:52:39.598Z"
+    },
+    {
+      "id": "res-64",
+      "title": "Natural Earth 公有领域地图数据",
+      "category": "其他",
+      "detail": "公有领域世界地图数据集，提供 1:10m、1:50m、1:110m 三种比例尺的矢量与栅格数据（国家边界、城市、河流、道路、地形晕渲等），官网免费下载，适合制图与 GIS 可视化。授权：全部数据为公有领域，可免费商用、修改与再分发，无需许可、署名非强制（官网建议可注明 Made with Natural Earth）；边界为实际控制线并提供不同视角版本，正式出版前自行核对所需版本。",
+      "link": "https://www.naturalearthdata.com/",
+      "createdAt": "2026-12-12T04:52:05.007Z"
+    },
+    {
+      "id": "res-65",
+      "title": "Krita",
+      "category": "软件工具",
+      "detail": "免费开源数字绘画软件，官网提供 Windows、macOS、Linux 版免费下载，适合插画、漫画与概念设计。GNU GPL v3 授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的作品归创作者所有。注意 Microsoft Store、Steam 等商店版为付费支持渠道，官网直下免费。",
+      "link": "https://krita.org/en/download/",
+      "createdAt": "2026-12-12T04:52:05.049Z"
+    },
+    {
+      "id": "res-66",
+      "title": "Art Institute of Chicago Open Access 芝加哥艺术博物馆开放获取",
+      "category": "图片素材",
+      "detail": "芝加哥艺术博物馆官方开放获取图片库，公有领域作品图片可在藏品页免费下载。标有「CC0 Public Domain Designation」的图片为 CC0：可免费用于任何目的含商用，免许可费、免额外许可，博物馆希望（非强制）注明艺术家、作品名、年代与馆名；无下载按钮的作品默认仍受版权保护，不在此免费范围内，第三方权利需使用者自行核对，逐件看标注。",
+      "link": "https://www.artic.edu/open-access-images",
+      "createdAt": "2026-12-12T04:52:05.064Z"
+    },
+    {
+      "id": "res-67",
+      "title": "Phosphor Icons",
+      "category": "图标插画",
+      "detail": "开源界面图标库，同一图标有 Thin、Light、Regular、Bold、Fill、Duotone 六种字重，官网可搜索预览并下载/复制 SVG，也有 React、Vue、Web 等官方包。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发图标副本时须保留版权与 MIT 许可声明。",
+      "link": "https://phosphoricons.com/",
+      "createdAt": "2026-12-12T04:52:05.082Z"
+    },
+    {
+      "id": "res-68",
+      "title": "Prelinger Archives 影像档案（Internet Archive）",
+      "category": "视频素材",
+      "detail": "Internet Archive 上的 Prelinger 影像合集，含广告、教育、工业与业余/家庭影片，可免费在线观看与下载，适合复古画面、纪录片与视频剪辑取材。授权边界须逐条核对：只有条目页带 Creative Commons Public Domain Dedication（公有领域奉献）标注的影片才可免费无限制使用含商用、改编与再分发；并非全合集都是公有领域，无此标注的影片不要默认免费商用，应另找带标注的版本或联系 Prelinger Archives 付费授权。",
+      "link": "https://archive.org/details/prelinger",
+      "createdAt": "2026-12-12T04:53:34.040Z"
     }
   ]
 }

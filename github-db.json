@@ -139,13 +139,23 @@
       "createdAt": "2026-11-22T22:48:52.955Z"
     },
     {
+      "category": "星星最多",
+      "description": "给编程 Agent 的开发方法论与技能框架，从头脑风暴、设计、TDD 到子代理开发，规范 Agent 的完整开发流程。",
+      "growth": "",
+      "language": "Shell",
+      "link": "https://github.com/obra/superpowers",
+      "repo": "obra/superpowers",
+      "stars": 336559,
+      "createdAt": "2026-12-12T07:48:13.040Z"
+    },
+    {
       "category": "AI项目",
       "description": "给编程 Agent 的开发方法论与技能框架，从头脑风暴、设计、TDD 到子代理开发，规范 Agent 的完整开发流程。",
       "growth": "今日 +904",
       "language": "Shell",
       "link": "https://github.com/obra/superpowers",
       "repo": "obra/superpowers",
-      "stars": 334483,
+      "stars": 336559,
       "createdAt": "2026-11-21T14:27:48.935Z"
     },
     {
@@ -669,6 +679,26 @@
       "createdAt": "2026-11-24T04:49:17.575Z"
     },
     {
+      "category": "最热门",
+      "description": "Cloudflare 官方编程 Agent 安全审计技能，多阶段审计代码库，输出经独立验证的机器可读发现。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/cloudflare/security-audit-skill",
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 85580,
+      "createdAt": "2026-12-12T07:48:19.109Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
+      "growth": "本月 +24416",
+      "language": "JavaScript",
+      "link": "https://github.com/cloudflare/security-audit-skill",
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 85580,
+      "createdAt": "2026-11-23T04:49:30.552Z"
+    },
+    {
       "category": "新项目",
       "description": "用纯 Rust 从零编写的开源照片编辑器。",
       "growth": "",
@@ -697,16 +727,6 @@
       "repo": "rohitg00/ai-engineering-from-scratch",
       "stars": 82192,
       "createdAt": "2026-12-08T13:48:30.228Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "Cloudflare 官方编程 Agent 安全审计技能，分六阶段对代码库做安全审计，输出经独立验证的机器可读发现。",
-      "growth": "本月 +24416",
-      "language": "JavaScript",
-      "link": "https://github.com/cloudflare/security-audit-skill",
-      "repo": "cloudflare/security-audit-skill",
-      "stars": 82149,
-      "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
       "category": "AI项目",
@@ -1379,6 +1399,46 @@
       "createdAt": "2026-12-11T13:48:18.797Z"
     },
     {
+      "category": "最热门",
+      "description": "让 AI Agent 在聊天应用里干活的平台，支持工作流、知识库编排与插件，接入微信、飞书、钉钉、QQ、Discord 等。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/langbot-app/LangBot",
+      "repo": "langbot-app/LangBot",
+      "stars": 23333,
+      "createdAt": "2026-12-12T07:48:19.089Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "生产级多平台 AI 即时通讯机器人开发平台，支持 Discord、Telegram、微信等十余个平台，接入多种大模型与知识库，带插件生态和 Web 管理面板。",
+      "growth": "今日 +832",
+      "language": "Python",
+      "link": "https://github.com/langbot-app/LangBot",
+      "repo": "langbot-app/LangBot",
+      "stars": 23333,
+      "createdAt": "2026-12-09T19:48:14.333Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "生成式 UI 的开放标准，用紧凑的流式语言让模型生成可跨框架渲染的界面。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev/openui",
+      "stars": 22877,
+      "createdAt": "2026-12-12T07:48:19.150Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
+      "growth": "本周 +5893",
+      "language": "TypeScript",
+      "link": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev/openui",
+      "stars": 22877,
+      "createdAt": "2026-12-04T13:48:23.709Z"
+    },
+    {
       "category": "AI项目",
       "description": "本地优先的 AI 办公助手桌面应用，可调研、写文档、审代码，附带 Agent 开发套件。",
       "growth": "今日 +297",
@@ -1389,16 +1449,6 @@
       "createdAt": "2026-12-04T13:48:23.758Z"
     },
     {
-      "category": "AI项目",
-      "description": "生成式 UI 的开放标准，让 AI 生成的界面组件可跨应用复用。",
-      "growth": "本周 +5893",
-      "language": "TypeScript",
-      "link": "https://github.com/thesysdev/openui",
-      "repo": "thesysdev/openui",
-      "stars": 22545,
-      "createdAt": "2026-12-04T13:48:23.709Z"
-    },
-    {
       "category": "涨星最快",
       "description": "连接 AI Agent 与前端应用的开放协议，用统一事件流让任意 Agent 在网页、手机、终端等前端呈现流式对话、生成式 UI 与共享状态。",
       "growth": "本周 +808",
@@ -1407,16 +1457,6 @@
       "repo": "ag-ui-protocol/ag-ui",
       "stars": 22495,
       "createdAt": "2026-11-21T22:48:55.318Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "生产级多平台 AI 即时通讯机器人开发平台，支持 Discord、Telegram、微信等十余个平台，接入多种大模型与知识库，带插件生态和 Web 管理面板。",
-      "growth": "今日 +832",
-      "language": "Python",
-      "link": "https://github.com/langbot-app/LangBot",
-      "repo": "langbot-app/LangBot",
-      "stars": 22345,
-      "createdAt": "2026-12-09T19:48:14.333Z"
     },
     {
       "category": "新项目",
@@ -1549,6 +1589,26 @@
       "createdAt": "2026-11-25T04:51:57.930Z"
     },
     {
+      "category": "涨星最快",
+      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑大模型。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "repo": "magnitudedev/magnitude",
+      "stars": 17801,
+      "createdAt": "2026-12-12T07:48:19.128Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
+      "growth": "本周 +6347",
+      "language": "Rust",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "repo": "magnitudedev/magnitude",
+      "stars": 17801,
+      "createdAt": "2026-12-07T13:48:53.210Z"
+    },
+    {
       "category": "最热门",
       "description": "开源 CI/CD 可靠性 Agent：CI 失败时自动读日志、定位原因并推送修复方案供人工审核，支持自托管与自有模型。",
       "growth": "今日 +302",
@@ -1567,16 +1627,6 @@
       "repo": "xtool-org/xtool",
       "stars": 17227,
       "createdAt": "2026-12-11T13:48:32.512Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
-      "growth": "本周 +6347",
-      "language": "Rust",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "repo": "magnitudedev/magnitude",
-      "stars": 16906,
-      "createdAt": "2026-12-07T13:48:53.210Z"
     },
     {
       "category": "新项目",
