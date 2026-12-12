@@ -319,6 +319,16 @@
       "createdAt": "2026-12-11T07:49:06.963Z"
     },
     {
+      "category": "AI项目",
+      "description": "让 AI Agent 像最“懒”的资深开发一样思考：只写真正必要的代码，少写代码、少花钱，还自带评审与审计命令。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "stars": 209443,
+      "createdAt": "2026-11-25T10:48:31.576Z"
+    },
+    {
       "category": "星星最多",
       "description": "开源的 Windows 与 Office 激活脚本工具，支持 HWID、Ohook、TSforge 与在线 KMS 等激活方式。",
       "growth": "",
@@ -357,16 +367,6 @@
       "repo": "microsoft/markitdown",
       "stars": 198906,
       "createdAt": "2026-11-29T07:49:02.757Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "让 AI Agent 像最“懒”的资深开发一样思考：只写真正必要的代码，少写代码、少花钱，还自带评审与审计命令。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/DietrichGebert/ponytail",
-      "repo": "DietrichGebert/ponytail",
-      "stars": 198397,
-      "createdAt": "2026-11-25T10:48:31.576Z"
     },
     {
       "category": "星星最多",
@@ -577,6 +577,56 @@
       "repo": "karpathy/autoresearch",
       "stars": 101500,
       "createdAt": "2026-12-06T19:50:31.442Z"
+    },
+    {
+      "category": "其他",
+      "description": "实现 Google Material Design 的 React 组件库，免费开源。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/mui/material-ui",
+      "repo": "mui/material-ui",
+      "stars": 99479,
+      "createdAt": "2026-12-12T01:48:01.747Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "只用一张图片就能实时换脸和一键生成视频 deepfake 的工具。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/hacksider/Deep-Live-Cam",
+      "repo": "hacksider/Deep-Live-Cam",
+      "stars": 99455,
+      "createdAt": "2026-12-12T01:48:01.771Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "MCP 服务器精选合集，汇总各类 Model Context Protocol 服务端实现，方便给 AI 工具接外部能力。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/punkpeye/awesome-mcp-servers",
+      "repo": "punkpeye/awesome-mcp-servers",
+      "stars": 99060,
+      "createdAt": "2026-12-12T01:47:58.014Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "高吞吐、省显存的大语言模型推理与服务引擎，支持 OpenAI 兼容 API。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/vllm-project/vllm",
+      "repo": "vllm-project/vllm",
+      "stars": 98686,
+      "createdAt": "2026-12-12T01:48:01.820Z"
+    },
+    {
+      "category": "其他",
+      "description": "开源 PDF 编辑平台，可在桌面、浏览器或自托管服务器上编辑、合并、转换和 OCR 处理 PDF。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "repo": "Stirling-Tools/Stirling-PDF",
+      "stars": 98651,
+      "createdAt": "2026-12-12T01:48:01.798Z"
     },
     {
       "category": "新项目",
@@ -2089,6 +2139,16 @@
       "createdAt": "2026-11-28T07:49:42.420Z"
     },
     {
+      "category": "AI项目",
+      "description": "为 Cursor、Claude Code、Kiro 与 Codex 提供 94 个 Blender 专业技能，经 MCP 驱动从建模到引擎导出的生产流程。",
+      "growth": "本月 +4330",
+      "language": "TypeScript",
+      "link": "https://github.com/arjun988/blender-skills",
+      "repo": "arjun988/blender-skills",
+      "stars": 6894,
+      "createdAt": "2026-12-10T19:47:53.502Z"
+    },
+    {
       "category": "涨星最快",
       "description": "用代码生成视频的高速渲染框架，主打快速迭代、实时预览和高渲染速度。",
       "growth": "",
@@ -2097,16 +2157,6 @@
       "repo": "dmtrKovalenko/fframes",
       "stars": 6691,
       "createdAt": "2026-12-11T13:48:35.429Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "为 Cursor、Claude Code、Kiro 与 Codex 提供 94 个 Blender 专业技能，经 MCP 驱动从建模到引擎导出的生产流程。",
-      "growth": "本月 +4221",
-      "language": "TypeScript",
-      "link": "https://github.com/arjun988/blender-skills",
-      "repo": "arjun988/blender-skills",
-      "stars": 6621,
-      "createdAt": "2026-12-10T19:47:53.502Z"
     },
     {
       "category": "新项目",
