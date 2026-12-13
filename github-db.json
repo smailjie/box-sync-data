@@ -769,6 +769,26 @@
       "createdAt": "2026-11-23T04:49:30.552Z"
     },
     {
+      "category": "涨星最快",
+      "description": "本地运行和训练大模型与扩散模型的界面，支持 GGUF、MLX 等多种模型格式。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/unslothai/unsloth",
+      "repo": "unslothai/unsloth",
+      "stars": 83735,
+      "createdAt": "2026-12-13T07:49:08.420Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "本地运行和训练大模型与扩散模型的桌面应用，微调速度提升 2 倍、显存占用降低约 70%。",
+      "growth": "今日 +483",
+      "language": "Python",
+      "link": "https://github.com/unslothai/unsloth",
+      "repo": "unslothai/unsloth",
+      "stars": 83735,
+      "createdAt": "2026-12-05T13:49:28.190Z"
+    },
+    {
       "category": "新项目",
       "description": "用纯 Rust 从零编写的开源照片编辑器。",
       "growth": "",
@@ -797,16 +817,6 @@
       "repo": "rohitg00/ai-engineering-from-scratch",
       "stars": 82192,
       "createdAt": "2026-12-08T13:48:30.228Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "本地运行和训练大模型与扩散模型的桌面应用，微调速度提升 2 倍、显存占用降低约 70%。",
-      "growth": "今日 +483",
-      "language": "Python",
-      "link": "https://github.com/unslothai/unsloth",
-      "repo": "unslothai/unsloth",
-      "stars": 82045,
-      "createdAt": "2026-12-05T13:49:28.190Z"
     },
     {
       "category": "最热门",
@@ -959,6 +969,26 @@
       "createdAt": "2026-12-11T19:48:43.741Z"
     },
     {
+      "category": "涨星最快",
+      "description": "在消费级硬件上一键运行大型 AI 模型的推理引擎，支持 Intel、AMD、Nvidia 与 Apple 硬件，覆盖 Windows/Linux/Mac。",
+      "growth": "",
+      "language": "C++",
+      "link": "https://github.com/Niko1221/Strata",
+      "repo": "Niko1221/Strata",
+      "stars": 61860,
+      "createdAt": "2026-12-13T07:48:59.902Z"
+    },
+    {
+      "category": "新项目",
+      "description": "在消费级硬件上一键安装运行 Qwen3.8-Flash-Next 的推理引擎，支持 Windows/Linux，兼容 OpenAI/Anthropic API。",
+      "growth": "本周 +9398",
+      "language": "C++",
+      "link": "https://github.com/Niko1221/Strata",
+      "repo": "Niko1221/Strata",
+      "stars": 61860,
+      "createdAt": "2026-11-22T13:51:26.409Z"
+    },
+    {
       "category": "AI项目",
       "description": "终身个性化 AI 家教：带知识库、深度研究与多 Agent 协作的学习助手，支持书籍阅读、测验与学习路径规划。",
       "growth": "",
@@ -977,16 +1007,6 @@
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "stars": 61709,
       "createdAt": "2026-11-21T19:48:26.891Z"
-    },
-    {
-      "category": "新项目",
-      "description": "在消费级硬件上一键安装运行 Qwen3.8-Flash-Next 的推理引擎，支持 Windows/Linux，兼容 OpenAI/Anthropic API。",
-      "growth": "本周 +9398",
-      "language": "C++",
-      "link": "https://github.com/Niko1221/Strata",
-      "repo": "Niko1221/Strata",
-      "stars": 60099,
-      "createdAt": "2026-11-22T13:51:26.409Z"
     },
     {
       "category": "AI项目",
@@ -1239,14 +1259,14 @@
       "createdAt": "2026-11-22T16:52:21.459Z"
     },
     {
-      "category": "新项目",
-      "description": "静态重编译项目，让 Xbox 版《GTA 6》在 Windows 上原生运行，需自备游戏副本，目前游戏尚不能启动。",
+      "category": "涨星最快",
+      "description": "开源的密钥、证书、访问权限与 AI Agent 安全管理平台，集中管控敏感凭据。",
       "growth": "",
-      "language": "Python",
-      "link": "https://github.com/ProjectLeonida/Leonida",
-      "repo": "ProjectLeonida/Leonida",
-      "stars": 33290,
-      "createdAt": "2026-11-23T22:50:51.537Z"
+      "language": "TypeScript",
+      "link": "https://github.com/Infisical/infisical",
+      "repo": "Infisical/infisical",
+      "stars": 33933,
+      "createdAt": "2026-12-13T07:49:03.717Z"
     },
     {
       "category": "最热门",
@@ -1255,8 +1275,18 @@
       "language": "TypeScript",
       "link": "https://github.com/Infisical/infisical",
       "repo": "Infisical/infisical",
-      "stars": 33004,
+      "stars": 33933,
       "createdAt": "2026-12-04T13:48:23.727Z"
+    },
+    {
+      "category": "新项目",
+      "description": "静态重编译项目，让 Xbox 版《GTA 6》在 Windows 上原生运行，需自备游戏副本，目前游戏尚不能启动。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/ProjectLeonida/Leonida",
+      "repo": "ProjectLeonida/Leonida",
+      "stars": 33290,
+      "createdAt": "2026-11-23T22:50:51.537Z"
     },
     {
       "category": "涨星最快",
@@ -1409,13 +1439,23 @@
       "createdAt": "2026-11-25T04:51:55.254Z"
     },
     {
+      "category": "涨星最快",
+      "description": "专为 Apple Silicon 打造的 LLM 推理服务器，连续批处理与 SSD 缓存，可从 macOS 菜单栏管理。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/jundot/omlx",
+      "repo": "jundot/omlx",
+      "stars": 25609,
+      "createdAt": "2026-12-13T07:49:06.359Z"
+    },
+    {
       "category": "AI项目",
       "description": "专为 Apple Silicon 打造的 LLM 推理服务器，连续批处理与 SSD 分层缓存，可从 macOS 菜单栏管理。",
       "growth": "今日 +305",
       "language": "Python",
       "link": "https://github.com/jundot/omlx",
       "repo": "jundot/omlx",
-      "stars": 24984,
+      "stars": 25609,
       "createdAt": "2026-12-05T13:49:28.126Z"
     },
     {
@@ -1469,6 +1509,26 @@
       "createdAt": "2026-11-24T01:50:01.758Z"
     },
     {
+      "category": "涨星最快",
+      "description": "本地优先的 AI 办公助手桌面应用，可调研、写文档、审代码，附带 Agent 开发套件。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/andrewyng/openworker",
+      "repo": "andrewyng/openworker",
+      "stars": 23380,
+      "createdAt": "2026-12-13T07:49:01.737Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "本地优先的 AI 办公助手桌面应用，可调研、写文档、审代码，附带 Agent 开发套件。",
+      "growth": "今日 +297",
+      "language": "Python",
+      "link": "https://github.com/andrewyng/openworker",
+      "repo": "andrewyng/openworker",
+      "stars": 23380,
+      "createdAt": "2026-12-04T13:48:23.758Z"
+    },
+    {
       "category": "AI项目",
       "description": "数字生命卡兹克开源的 AI Skills 合集，含多模型协作、目标定义、磁盘清理、AI 资讯、文档对齐、横纵分析和写作等技能，适配 Claude Code、Codex 等 40+ Agent。",
       "growth": "",
@@ -1517,16 +1577,6 @@
       "repo": "thesysdev/openui",
       "stars": 22877,
       "createdAt": "2026-12-04T13:48:23.709Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "本地优先的 AI 办公助手桌面应用，可调研、写文档、审代码，附带 Agent 开发套件。",
-      "growth": "今日 +297",
-      "language": "Python",
-      "link": "https://github.com/andrewyng/openworker",
-      "repo": "andrewyng/openworker",
-      "stars": 22571,
-      "createdAt": "2026-12-04T13:48:23.758Z"
     },
     {
       "category": "涨星最快",

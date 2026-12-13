@@ -519,6 +519,20 @@
       "createdAt": "2026-12-06T08:45:43.158Z"
     },
     {
+      "id": "deal-452",
+      "title": "环亚机场贵宾室免费会员领 1GB 全球 eSIM 流量，至 12 月 31 日",
+      "platform": "Plaza Premium 环亚机场贵宾室",
+      "category": "话费流量",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日。Plaza Premium 环亚机场贵宾室 Smart Traveller 会员免费注册，在 App 里可领 1GB 全球流量 eSIM。领取方式：免费注册 Smart Traveller 会员，登录 App 按指引领取。注意：流量有效期与覆盖国家以 App 内实时显示为准；来源为 2026-11-18 官网口径整理，出行前再确认。来源：web3生活免费 eSIM 汇总（2026-11-26 发布），2026-12-13 核验。",
+      "priceNote": "",
+      "link": "https://web3life.dev/sim/free-esim/",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T08:44:51.834Z"
+    },
+    {
       "id": "deal-439",
       "title": "潜水员戴夫哥斯拉 DLC 免费领：全平台 0 元入库，至 12 月 31 日下架前",
       "platform": "Steam / PlayStation / Switch / Xbox",
@@ -1427,6 +1441,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-451",
+      "title": "Cerebras 新账号送 $5 免费额度：30 天有效，需绑支付方式",
+      "platform": "Cerebras",
+      "category": "AI订阅",
+      "content": "活动时间：长期进行中，截止时间未注明，先到先得（官方文档 2026-12-11 更新）。新账号添加已验证的支付方式后送 $5 免费额度，发放后 30 天过期，可用于全部公开模型（如 gpt-oss-120b、qwen-3.8-27b、inkling-2-small，免费档有每分钟/每日限流）。领取方式：注册 Cerebras Cloud 账号，添加支付方式激活额度，再创建 API Key 调用。注意：必须绑卡/支付方式才激活，不绑则 API 与 Playground 不可用；官方称不主动购买不扣费，无永久免费档，额度用完或过期后访问暂停。来源：Cerebras 官方推理文档 Rate Limits 页，2026-12-13 核验。",
+      "priceNote": "",
+      "link": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T08:44:47.313Z"
+    },
+    {
+      "id": "deal-450",
+      "title": "Regolo.ai 免费试用 30 天：每天 100 万 Token，免绑卡",
+      "platform": "Regolo.ai",
+      "category": "AI订阅",
+      "content": "活动时间：长期进行中，截止时间未注明，先到先得（来源页 Period: Ongoing）。新账号 30 天免费试用，每天 1M（100 万）Token，可用全部 Core 模型（含 Qwen3.8-27B、DeepSeek V4.1 Flash、GLM-5.2、GPT-OSS-120B 等，以官网模型库为准），OpenAI 兼容接口 base_url https://api.regolo.ai/v1。领取方式：在 regolo.ai 注册（免绑卡），控制台生成 API Key 后接入。注意：试用期速率限制更严、有公平使用限流；30 天后转按量付费/订阅，官方称不自动扣费，到期前留意；欧盟机房，亚洲访问延迟较高。来源：BrickSub 2026-12-01 复核 Regolo 官方定价页，2026-12-13 核验。",
+      "priceNote": "",
+      "link": "https://bricksub.com/en/d/regolo-free-30-day-1m-tokens/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T08:44:43.263Z"
     },
     {
       "id": "deal-449",
