@@ -703,6 +703,46 @@
       "detail": "单色品牌 SVG 图标库，官网可搜索下载，也可通过 CDN 或 NPM 包引用，适合技术栈展示、集成目录与页脚链接。项目本身以 CC0 发布，图标文件可免费商用、修改与再分发，免署名；但并非每个图标都是 CC0，少数图标另有单独授权，逐个看图标卡的 license 链接。重要边界：品牌 Logo 的商标权归各品牌所有，只能用于指代对应品牌，不得暗示合作或背书，使用前看品牌规范。",
       "link": "https://simpleicons.org/",
       "createdAt": "2026-12-13T04:54:55.792Z"
+    },
+    {
+      "id": "res-89",
+      "title": "VLC media player",
+      "category": "软件工具",
+      "detail": "免费开源跨平台多媒体播放器，官网提供 Windows、macOS、Linux、iOS、Android 等版本免费下载，可播放多数音视频文件、光盘与流媒体，无广告、无用户追踪。授权以 GPL v2 或更高版本为主（部分库为 LGPL，iOS 版另有 MPL 2.0）：可免费使用含商用，可研究、修改与再分发；公开分发修改版软件须按对应协议提供源码。用它播放/转码产出的内容归使用者所有。认准官网下载，避免第三方改包。",
+      "link": "https://www.videolan.org/vlc/",
+      "createdAt": "2026-12-13T10:52:08.416Z"
+    },
+    {
+      "id": "res-90",
+      "title": "Shotcut",
+      "category": "软件工具",
+      "detail": "免费开源跨平台视频编辑软件，官网提供 Windows、macOS、Linux 版免费下载，多轨时间线剪辑，无水印、无分辨率/时长付费墙。GNU GPL v3 授权：可免费使用含商用（剪辑作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的视频归创作者所有。注意 Microsoft Store 版为付费支持渠道，官网直下免费，认准官网。",
+      "link": "https://www.shotcut.org/download/",
+      "createdAt": "2026-12-13T10:52:11.060Z"
+    },
+    {
+      "id": "res-91",
+      "title": "Wikibooks 维基教科书（英文版）",
+      "category": "电子书",
+      "detail": "维基媒体基金会运营的免费开放内容教科书库，涵盖编程、语言、科学等方向，免费在线阅读，免注册。文本以 CC BY-SA 4.0 为主（多数与 GFDL 双授权）：可免费复制、修改与再分发含商用，但必须署名作者（回链原书/页面一般可满足）、改编作品须以相同协议分享并附授权说明；非文本媒体逐个看描述页授权，Wikibooks/Wikimedia 标志不在自由授权内。",
+      "link": "https://en.wikibooks.org/",
+      "createdAt": "2026-12-13T10:52:13.994Z"
+    },
+    {
+      "id": "res-92",
+      "title": "Open Doodles 手绘插画",
+      "category": "图标插画",
+      "detail": "设计师 Pablo Stanley 的免费手绘人物插画集，官网可直接下载 SVG、PNG，部分含 GIF，适合网页、演示与社交配图。授权 CC0：可免费复制、编辑、混编、分享或重绘用于任何目的含商用，免署名、免另行许可；站内跳转 Blush 编辑等第三方服务另有其条款，CC0 只覆盖插画本身。",
+      "link": "https://www.opendoodles.com/",
+      "createdAt": "2026-12-13T10:52:25.697Z"
+    },
+    {
+      "id": "res-93",
+      "title": "Font Awesome Free 图标",
+      "category": "图标插画",
+      "detail": "免费开源图标库的 Free 版，官网可下载图标包用于网页、桌面与移动应用。授权分三部分：图标（SVG/JS）为 CC BY 4.0、字体文件为 SIL OFL 1.1、代码为 MIT，均可免费商用；署名要求已内嵌在下载文件的注释中，正常使用保留注释即可，不要主动删除。边界：仅 Free 版在此范围内，Pro 图标需付费授权；品牌图标商标归各品牌所有，只能用于指代对应品牌，不得暗示背书。",
+      "link": "https://fontawesome.com/",
+      "createdAt": "2026-12-13T10:52:29.020Z"
     }
   ]
 }

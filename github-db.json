@@ -725,7 +725,7 @@
       "language": "TypeScript",
       "link": "https://github.com/koala73/worldmonitor",
       "repo": "koala73/worldmonitor",
-      "stars": 92042,
+      "stars": 93853,
       "createdAt": "2026-12-10T13:47:41.710Z"
     },
     {
@@ -1069,6 +1069,16 @@
       "createdAt": "2026-12-07T13:48:53.226Z"
     },
     {
+      "category": "AI项目",
+      "description": "面向 Web 应用和 API 的 AI 渗透测试工具，分析源码找出攻击路径并实际利用漏洞来证明风险。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/KeygraphHQ/shannon",
+      "repo": "KeygraphHQ/shannon",
+      "stars": 53148,
+      "createdAt": "2026-12-13T13:48:02.338Z"
+    },
+    {
       "category": "最热门",
       "description": "代码格式化工具，统一 JavaScript、TypeScript、CSS 等多种语言的代码风格。",
       "growth": "",
@@ -1087,6 +1097,16 @@
       "repo": "storytold/craft-anything",
       "stars": 49293,
       "createdAt": "2026-11-22T16:52:21.475Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "面向金融市场 K 线序列的基础模型，用金融数据的“语言”做量化预测。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/shiyu-coder/Kronos",
+      "repo": "shiyu-coder/Kronos",
+      "stars": 48911,
+      "createdAt": "2026-12-13T13:48:15.509Z"
     },
     {
       "category": "最热门",
@@ -1149,6 +1169,16 @@
       "createdAt": "2026-11-22T16:52:21.507Z"
     },
     {
+      "category": "AI项目",
+      "description": "一条命令检测你的硬件能跑哪些大模型，覆盖数百个模型与提供方并给出适配推荐。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/AlexsJones/llmfit",
+      "repo": "AlexsJones/llmfit",
+      "stars": 40016,
+      "createdAt": "2026-12-13T13:48:15.550Z"
+    },
+    {
       "category": "最热门",
       "description": "自托管的 AI 自主渗透测试系统，不绑定模型，每个发现都附带可核查的证据。",
       "growth": "",
@@ -1167,6 +1197,16 @@
       "repo": "BaaRai/ARTEX",
       "stars": 38955,
       "createdAt": "2026-11-23T22:50:59.850Z"
+    },
+    {
+      "category": "最热门",
+      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，上下文占用可减少 99%，支持 Claude Code 等 11 种 Agent。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/mksglu/context-mode",
+      "repo": "mksglu/context-mode",
+      "stars": 38497,
+      "createdAt": "2026-12-09T13:49:05.730Z"
     },
     {
       "category": "涨星最快",
@@ -1207,16 +1247,6 @@
       "repo": "trycua/cua",
       "stars": 35320,
       "createdAt": "2026-12-10T07:49:45.401Z"
-    },
-    {
-      "category": "最热门",
-      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，上下文占用可减少 99%，支持 Claude Code 等 11 种 Agent。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/mksglu/context-mode",
-      "repo": "mksglu/context-mode",
-      "stars": 35240,
-      "createdAt": "2026-12-09T13:49:05.730Z"
     },
     {
       "category": "最热门",
@@ -2099,6 +2129,16 @@
       "createdAt": "2026-11-30T01:49:18.275Z"
     },
     {
+      "category": "最热门",
+      "description": "OSINT 工具，按用户名和邮箱在社交网络平台上搜索对应账号。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/antoniaci/blackbird",
+      "repo": "antoniaci/blackbird",
+      "stars": 10600,
+      "createdAt": "2026-12-13T13:48:15.528Z"
+    },
+    {
       "category": "新项目",
       "description": "Windows 上的安卓应用运行器：双击 APK 即安装，每个应用生成独立桌面图标与窗口，像原生软件一样使用，自带 QEMU 运行时。",
       "growth": "",
@@ -2597,6 +2637,16 @@
       "repo": "zed-industries/gpui",
       "stars": 4120,
       "createdAt": "2026-12-10T13:47:41.621Z"
+    },
+    {
+      "category": "最热门",
+      "description": "开源自托管客服台，单二进制部署，是 Intercom、Zendesk、Chatwoot 的轻量替代。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/abhinavxd/libredesk",
+      "repo": "abhinavxd/libredesk",
+      "stars": 3874,
+      "createdAt": "2026-12-13T13:48:15.576Z"
     },
     {
       "category": "AI项目",

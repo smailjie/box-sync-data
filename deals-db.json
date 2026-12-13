@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-456",
+      "title": "Switchmas 第7弹 Graviter 免费领：原价$7.99，至12月14日下午",
+      "platform": "Nintendo Switch eShop",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月13日至12月14日00:00 PT（北京时间12月14日16:00）。No Gravity Games 年度 Switchmas 每日免费游戏第7弹 Graviter，原价$7.99，101关重力物理解谜，203MB，Switch与Switch 2均可领。领取方式：通过 Switchmas 网站指引在 Nintendo eShop 领取。注意：门槛较高——需美洲区 Nintendo 账号、拥有至少一款该发行商游戏、且已按顺序领齐前6弹；漏领的需每款$1.99补购才能解锁本弹，没跟上前几天的用户实际要花钱，不建议为此补购；新人可订阅其 newsletter 免费得 Pirates: All Aboard 入门。来源：GameRant 2026-12-13 报道核验。",
+      "priceNote": "",
+      "link": "https://gamerant.com/nintendo-switch-free-games-switchmas-december-13-2026/",
+      "expiresAt": "2026-12-14T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T14:45:03.051Z"
+    },
+    {
       "id": "deal-433",
       "title": "智谱 ZCode 周末免费领 1 亿 GLM-5.4 Tokens，至 12 月 14 日上午",
       "platform": "智谱 ZCode",
@@ -1331,6 +1345,20 @@
       "createdAt": "2026-12-03T14:46:51.717Z"
     },
     {
+      "id": "deal-455",
+      "title": "Amazon Prime 会员免费领 ABRISS（Epic版）：原价1700日元，至2027年1月14日",
+      "platform": "Amazon Prime / Epic",
+      "category": "会员订阅",
+      "content": "活动时间：即日起至2027年1月14日。Amazon Prime会员特典免费送物理破坏建筑解谜游戏 ABRISS – build to destroy（Epic版），Steam参考定价1700日元，领取后永久加入Epic库。含7个世界、多彩关卡与沙盒模式。领取方式：用Prime会员Amazon账号进特典页点领取，首次需关联Epic Games账号，自动加入Epic库。注意：需Amazon Prime会员（付费会员本身不在免费范围），无会员领不了；以特典页实时状态为准。来源：RISINGHISA 2026-12-13 PC游戏免费配布汇总核验。",
+      "priceNote": "",
+      "link": "https://risinghisa.com/pc-games-free-sale-2026-12-13/",
+      "expiresAt": "2027-01-14T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T14:44:59.426Z"
+    },
+    {
       "id": "deal-320",
       "title": "模拟人生4免费领13款Maker Pack：0 Moola领创作者内容包，至2027年1月14日",
       "platform": "EA / The Sims 4",
@@ -1441,6 +1469,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-454",
+      "title": "空洞骑士：丝之歌免费资料片「悲伤之海」上线：本体玩家更新即得",
+      "platform": "PC/PS5/Xbox/Switch",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月11日上线，截止时间未注明，先到先得（免费资料片，永久入库口径以商店页为准）。《空洞骑士：丝之歌》免费资料片「悲伤之海」Sea of Sorrow 已上线，含新区域、新Boss、新纹章/工具与新配乐，PC、PS5、Xbox Series、Switch与Switch 2全平台本体玩家免费获得。领取方式：拥有游戏本体后更新游戏即可，无需单独购买；Game Pass Ultimate/PC/Premium订阅用户无需购买本体也能玩。注意：进入扩展需主线推进至第二章中段；没有本体的玩家不在免费范围。来源：18183 2026-12-13 喜加一汇总核验。",
+      "priceNote": "",
+      "link": "https://news.18183.com/yxxw/202612/9249104.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T14:44:55.907Z"
+    },
+    {
+      "id": "deal-453",
+      "title": "AtomGit AtomCode CodingPlan 每日限量免费：Lite 30天/Pro体验7天",
+      "platform": "AtomGit AtomCode",
+      "category": "AI订阅",
+      "content": "活动时间：每日限量发放，官方文档未写整体截止时间，截止时间未注明，先到先得。AtomCode 内执行 /login 自动申领当前可获得的最高 CodingPlan 权益：Lite 30天、限量1000人/日，支持 deepseek-v4-flash、Qwen/Qwen3-VL-8B-Instruct；Pro体验版7天、每日10:00限量100人，额外支持 GLM-5.2；Pro 30天需在活动仓库合入PR，额外支持 GLM-5.2。调用额度按5小时滚动窗口计量。领取方式：安装 AtomCode 后执行 /login，完成 AtomGit 授权即自动申领并配好模型。注意：需 AtomGit 账号；官方文档未提绑卡、实名要求；名额当天领完即止。来源：AtomCode 官方文档，2026-12-13 核验。",
+      "priceNote": "",
+      "link": "https://atomcode.atomgit.com/docs/zh/login.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T14:44:50.970Z"
     },
     {
       "id": "deal-451",
