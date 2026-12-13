@@ -623,6 +623,46 @@
       "detail": "中性风格系统图标库，线条与填充两种风格，官网可搜索并下载 SVG/PNG，也有网页字体与 React/Vue 包。Remix Icon License v1.0（2026 年 1 月更新）：可免费用于个人、商用与客户项目，可修改，署名受欢迎但非必须；限制：不得单独出售/打包成图标包或图标字体、不得做成竞品图标库、不得用作 Logo/商标/品牌标识（含 App 图标）；品牌图标只能用于指向对应品牌。注意旧资料写的 Apache 2.0 已过时。",
       "link": "https://remixicon.com",
       "createdAt": "2026-12-12T16:52:26.274Z"
+    },
+    {
+      "id": "res-79",
+      "title": "Audacity",
+      "category": "软件工具",
+      "detail": "免费开源音频录制与编辑软件，官网提供 Windows、macOS、Linux 版免费下载，适合播客、配音与音乐剪辑。GNU GPL 授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的音频归创作者所有。官网另有可选的云存储等付费服务，不用也可免费使用本体；认准官网下载，无官方 iOS/Android 版。",
+      "link": "https://www.audacityteam.org/download/",
+      "createdAt": "2026-12-12T22:52:35.304Z"
+    },
+    {
+      "id": "res-80",
+      "title": "Harvard CS50 Python 入门课程",
+      "category": "学习课程",
+      "detail": "哈佛大学官方免费公开课 CS50's Introduction to Programming with Python，非哈佛学生也可通过 OpenCourseWare 免费学习全部课程材料（讲座、作业与最终项目），提交作业反馈需免费 edX 账号；edX 认证证书为可选付费，不买也可免费学。授权 CC BY-NC-SA 4.0：可免费分享与改编，但必须署名并链接授权、不得商用、改编作品须以相同协议分享。",
+      "link": "https://cs50.harvard.edu/python/",
+      "createdAt": "2026-12-12T22:52:38.203Z"
+    },
+    {
+      "id": "res-81",
+      "title": "HathiTrust Digital Library",
+      "category": "电子书",
+      "detail": "研究型图书馆合作的数字图书馆，免费检索馆藏图书与期刊。标为 Full View 的公有领域或 CC 授权作品可免费阅读全文，公版作品可逐页下载（整本下载多限成员机构登录，非 Google 数字化条目例外）；标为 Limited（search only）的版权期内作品只能检索、不能阅读。授权逐本不同：公版作品可自由使用，CC 作品按其标注（能否商用、是否署名），可用范围还受所在地区影响。",
+      "link": "https://www.hathitrust.org/",
+      "createdAt": "2026-12-12T22:52:43.628Z"
+    },
+    {
+      "id": "res-82",
+      "title": "Material Symbols（Google 图标）",
+      "category": "图标插画",
+      "detail": "Google 官方 Material Symbols 图标库，官网可浏览并下载单个 SVG/PNG，也可下载可变字体文件或通过 Google Fonts 引用，适合网页、Android 与 iOS 界面。Apache License 2.0 授权：可免费商用、修改与再分发，页面使用无需署名（署名受欢迎但非必须）；分发副本时须保留版权与许可声明。不含第三方品牌 Logo。",
+      "link": "https://fonts.google.com/icons",
+      "createdAt": "2026-12-12T22:52:48.740Z"
+    },
+    {
+      "id": "res-83",
+      "title": "OpenStreetMap 开放地图数据",
+      "category": "其他",
+      "detail": "志愿者共建的免费世界地图，官网可免费浏览、搜索与路线规划，地图数据可免费下载用于制图与 GIS。数据为 ODbL 1.0 授权：可免费商用、复制与改编，但必须署名「© OpenStreetMap contributors」并说明数据适用 ODbL；公开分发改编后的数据库须以相同协议分享。注意官方瓦片服务器有使用政策，不可批量抓取瓦片冒充免费托管。",
+      "link": "https://www.openstreetmap.org/",
+      "createdAt": "2026-12-12T22:52:53.000Z"
     }
   ]
 }
