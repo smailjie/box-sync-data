@@ -1303,6 +1303,20 @@
       "createdAt": "2026-11-29T02:46:51.965Z"
     },
     {
+      "id": "deal-459",
+      "title": "Epic 送 Discord Nitro 1 个月：免费试用，至 2027 年 1 月 8 日凌晨",
+      "platform": "Epic Games Store / Discord",
+      "category": "会员订阅",
+      "content": "活动时间：2026 年 12 月 10 日 11:00 EST 至 2027 年 1 月 7 日 11:00 EST（北京时间 2027 年 1 月 8 日 00:00）。Epic 用户可免费领 1 个月 Discord Nitro（含 HD 直播、500MB 上传、2 个服务器助力等）。领取方式：在 Epic 商店搜索 Discord，先把 Discord 应用加入账号，再点 Nitro 促销；Epic 会发兑换链接到账号邮箱（最长等 24 小时，查垃圾箱），在 Discord 登录后兑换，须在截止前完成兑换。注意：过去 12 个月有 Nitro 订阅/试用者不符合资格；兑换需绑付款方式，试用结束自动转按月付费，不想续费务必提前在 Discord 设置里取消；激活有临时预授权冻结。来源：Discord 官方支持页，2026-12-14 核验。",
+      "priceNote": "",
+      "link": "https://support.discord.com/hc/en-us/articles/45484345266071-1-Month-of-Discord-Nitro-for-Epic-Games-Store-Members",
+      "expiresAt": "2027-01-08T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T20:45:08.453Z"
+    },
+    {
       "id": "deal-306",
       "title": "Glary Utilities Pro 免费领 1 年授权：原价 $39.95，12 月 7 日开领至 1 月 8 日",
       "platform": "Glarysoft",
@@ -1329,6 +1343,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-01T20:45:54.230Z"
+    },
+    {
+      "id": "deal-458",
+      "title": "Epic 免费游戏 PInlody Midnight Gold：原价 $4.99，0 元领永久保留，至 2027 年 1 月 9 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2027 年 1 月 9 日 09:28（北京时间，GMT+8）。Epic Games Store 限时免费送 Windows 音乐弹珠游戏 PInlody Midnight Gold，原价 $4.99，0 元领取后永久保留。内容：14 位插画角色、11 首原创音乐，含弹射器、坡道与多球大奖计分。领取方式：登录 Epic 账号，在商店搜索游戏名，点 Get 完成 0 元下单。注意：与同批 Wondering Heart 需分别领取；以商店页实时价格为准，确认合计 $0 再下单。来源：GameGeeker 2026-12-13 核验（价格快照 2026-12-13 16:39 GMT+8，引 Epic 商店页）。",
+      "priceNote": "",
+      "link": "https://gamegeeker.com/news/epic-wondering-heart-pinlody-free",
+      "expiresAt": "2027-01-09T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T20:45:04.642Z"
+    },
+    {
+      "id": "deal-457",
+      "title": "Epic 免费游戏 Wondering Heart：原价 $4.99，0 元领永久保留，至 2027 年 1 月 9 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2027 年 1 月 9 日 09:27（北京时间，GMT+8）。Epic Games Store 限时免费送 Windows 拼图游戏 Wondering Heart，原价 $4.99，0 元领取后永久保留。内容：21 幅插画拼图，无计时，12/24/48 片可选，带提示与完成动画；商店注明插画与动画含生成式 AI 素材。领取方式：登录 Epic 账号，在商店搜索游戏名，点 Get 完成 0 元下单。注意：需分别领取，与同批 PInlody 是两款独立游戏；以商店页实时价格为准，确认合计 $0 再下单。来源：GameGeeker 2026-12-13 核验（价格快照 2026-12-13 16:39 GMT+8，引 Epic 商店页）。",
+      "priceNote": "",
+      "link": "https://gamegeeker.com/news/epic-wondering-heart-pinlody-free",
+      "expiresAt": "2027-01-09T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T20:45:00.094Z"
     },
     {
       "id": "deal-271",
@@ -1469,6 +1511,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-461",
+      "title": "Antares Vocal Reverb 免费授权：人声混响插件，节日活动领了永久保留",
+      "platform": "Antares",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月节日活动，截止时间未注明，先到先得（来源 2026-12-13 核验时官方页未显示结束日）。Antares 免费送 Vocal Reverb 人声混响插件授权，确认页注明授权归领取者保留；含大厅/板式/房间三种混响、两种延迟与音高感知 Auto-EQ。领取方式：走官方节日注册页登记（需同意接收推广邮件与短信），经 Auto-Tune Central 安装，按 iLok 流程激活；支持 macOS 14+ 与 Windows 10/11，VST3/AAX（Mac 另有 AU），最多 2 台电脑。注意：需留邮箱+手机号收营销短信，短信可回 STOP 退订；地区可用性未注明，以官方页为准。来源：Audiartist 2026-12-13 核验（引 Antares 官方注册页与支持 FAQ）。",
+      "priceNote": "",
+      "link": "https://www.audiartist.com/antares-vocal-reverb-free-holiday-license-2026/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T20:45:16.795Z"
+    },
+    {
+      "id": "deal-460",
+      "title": "O&O DiskImage 22 Premium 免费正版授权：系统备份/克隆，邮箱领序列号",
+      "platform": "O&O Software / COMPUTER BILD",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月 13 日 COMPUTER BILD 圣诞日历第 13 天活动，截止时间未注明，先到先得。免费送 O&O DiskImage 22 Premium（22.6.1231）完整版序列号，Windows 10/11 64 位，整机/分区镜像、文件备份、磁盘克隆、启动 U 盘恢复。领取方式：进 O&O 活动页填邮箱申请免费授权，点确认邮件链接，再收序列号邮件，安装英文 64 位版后点 Enter license 激活。注意：授权仅限 22 版、绑定 1 台电脑（换机先在旧机解除），升级 23 版需付费，别点升级；确认邮件可能进垃圾箱。来源：Techno360 2026-12-13 实测核验（引 O&O 与 COMPUTER BILD）。",
+      "priceNote": "",
+      "link": "https://techno360.in/oo-diskimage-22-premium-free-license/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-13T20:45:11.653Z"
     },
     {
       "id": "deal-454",

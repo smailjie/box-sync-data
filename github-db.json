@@ -639,13 +639,23 @@
       "createdAt": "2026-11-23T13:48:56.609Z"
     },
     {
+      "category": "涨星最快",
+      "description": "让 AI 智能体把想法、计划或代码库变成可交互图表与一页纸答案的 Agent 技能，支持 10 种图表类型与架构诊断。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/tt-a1i/archify",
+      "repo": "tt-a1i/archify",
+      "stars": 109532,
+      "createdAt": "2026-12-13T19:48:57.736Z"
+    },
+    {
       "category": "AI项目",
       "description": "让 AI 智能体把想法、计划或代码库变成可交互架构图与一页纸答案的 Agent 技能。",
       "growth": "今日 +712",
       "language": "JavaScript",
       "link": "https://github.com/tt-a1i/archify",
       "repo": "tt-a1i/archify",
-      "stars": 105246,
+      "stars": 109532,
       "createdAt": "2026-12-07T13:48:53.178Z"
     },
     {
@@ -909,6 +919,26 @@
       "createdAt": "2026-11-23T07:49:26.229Z"
     },
     {
+      "category": "涨星最快",
+      "description": "会学习的 Agent 记忆系统，让智能体随使用不断学习而非只回忆对话历史。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/hindsightai/hindsight",
+      "repo": "hindsightai/hindsight",
+      "stars": 72515,
+      "createdAt": "2026-12-13T19:49:02.731Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "会学习的 Agent 记忆系统，让 Agent 越用越聪明，支持 25+ 模型与 60+ 集成，长期记忆基准成绩领先。",
+      "growth": "今日 +2235",
+      "language": "Python",
+      "link": "https://github.com/hindsightai/hindsight",
+      "repo": "hindsightai/hindsight",
+      "stars": 72515,
+      "createdAt": "2026-12-09T13:49:05.701Z"
+    },
+    {
       "category": "最热门",
       "description": "真正独立的网页浏览器，自研基于 Web 标准的渲染引擎，目前处于 alpha 阶段。",
       "growth": "",
@@ -927,16 +957,6 @@
       "repo": "HKUDS/CLI-Anything",
       "stars": 70002,
       "createdAt": "2026-11-21T16:50:37.325Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "会学习的 Agent 记忆系统，让 Agent 越用越聪明，支持 25+ 模型与 60+ 集成，长期记忆基准成绩领先。",
-      "growth": "今日 +2235",
-      "language": "",
-      "link": "https://github.com/hindsightai/hindsight",
-      "repo": "hindsightai/hindsight",
-      "stars": 69955,
-      "createdAt": "2026-12-09T13:49:05.701Z"
     },
     {
       "category": "最热门",
@@ -1069,13 +1089,23 @@
       "createdAt": "2026-12-07T13:48:53.226Z"
     },
     {
+      "category": "最热门",
+      "description": "面向 Web 应用与 API 的 AI 渗透测试工具，分析源码找攻击路径并真实利用漏洞来证明风险。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/KeygraphHQ/shannon",
+      "repo": "KeygraphHQ/shannon",
+      "stars": 53301,
+      "createdAt": "2026-12-13T19:49:02.680Z"
+    },
+    {
       "category": "AI项目",
       "description": "面向 Web 应用和 API 的 AI 渗透测试工具，分析源码找出攻击路径并实际利用漏洞来证明风险。",
       "growth": "",
       "language": "TypeScript",
       "link": "https://github.com/KeygraphHQ/shannon",
       "repo": "KeygraphHQ/shannon",
-      "stars": 53148,
+      "stars": 53301,
       "createdAt": "2026-12-13T13:48:02.338Z"
     },
     {
@@ -1309,6 +1339,26 @@
       "createdAt": "2026-12-04T13:48:23.727Z"
     },
     {
+      "category": "涨星最快",
+      "description": "把任意网站变成命令行工具，并让 AI 智能体操作已登录的 Chrome，内置 170+ 站点适配器。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/jackwener/OpenCLI",
+      "repo": "jackwener/OpenCLI",
+      "stars": 33303,
+      "createdAt": "2026-12-13T19:49:02.654Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "把任意网站变成命令行工具，让 AI 智能体通过已登录的浏览器操作网页。",
+      "growth": "今日 +124",
+      "language": "JavaScript",
+      "link": "https://github.com/jackwener/OpenCLI",
+      "repo": "jackwener/OpenCLI",
+      "stars": 33303,
+      "createdAt": "2026-12-07T13:48:53.241Z"
+    },
+    {
       "category": "新项目",
       "description": "静态重编译项目，让 Xbox 版《GTA 6》在 Windows 上原生运行，需自备游戏副本，目前游戏尚不能启动。",
       "growth": "",
@@ -1337,16 +1387,6 @@
       "repo": "browser-use/video-use",
       "stars": 32235,
       "createdAt": "2026-12-11T19:48:49.627Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "把任意网站变成命令行工具，让 AI 智能体通过已登录的浏览器操作网页。",
-      "growth": "今日 +124",
-      "language": "TypeScript",
-      "link": "https://github.com/jackwener/OpenCLI",
-      "repo": "jackwener/OpenCLI",
-      "stars": 32109,
-      "createdAt": "2026-12-07T13:48:53.241Z"
     },
     {
       "category": "AI项目",
@@ -2039,6 +2079,26 @@
       "createdAt": "2026-12-06T13:48:18.623Z"
     },
     {
+      "category": "涨星最快",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 11934,
+      "createdAt": "2026-12-13T19:49:02.703Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
+      "growth": "今日 +1704",
+      "language": "Python",
+      "link": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig/icm-architect",
+      "stars": 11934,
+      "createdAt": "2026-12-06T13:48:18.640Z"
+    },
+    {
       "category": "新项目",
       "description": "通过插件连接内容源的通用视频播放器，浏览、搜索、播放与个人片库集中在一个应用里。",
       "growth": "",
@@ -2197,16 +2257,6 @@
       "repo": "MervinPraison/PraisonAI",
       "stars": 9950,
       "createdAt": "2026-12-11T13:48:21.838Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "把任意流程、想法或问题设计成 ICM 工作空间（以文件夹结构作为 Agent 架构）的 Agent 技能，也可重组现有文件夹、仓库或笔记库。",
-      "growth": "今日 +1704",
-      "language": "Python",
-      "link": "https://github.com/RinDig/icm-architect",
-      "repo": "RinDig/icm-architect",
-      "stars": 9885,
-      "createdAt": "2026-12-06T13:48:18.640Z"
     },
     {
       "category": "AI项目",
