@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-117",
+      "title": "Syncthing 文件同步",
+      "category": "软件工具",
+      "detail": "免费开源跨设备文件同步工具，官网下载页提供各系统版本，设备间直连同步、无需中心云服务器与订阅。Mozilla Public License 2.0（MPL-2.0）授权：可免费使用含商用，可研究、修改与再分发；分发修改过的源文件须按 MPL 提供对应源码。用它同步的文件归使用者所有。无官方 iOS 版，手机端第三方应用需自行甄别，认准官网下载。",
+      "link": "https://syncthing.net/downloads/",
+      "createdAt": "2026-12-14T16:52:16.106Z"
+    },
+    {
       "id": "res-113",
       "title": "KeePassXC 密码管理器",
       "category": "软件工具",
@@ -497,6 +505,14 @@
       "createdAt": "2026-12-08T04:52:56.377Z"
     },
     {
+      "id": "res-114",
+      "title": "Videezy 免费视频素材",
+      "category": "视频素材",
+      "detail": "免费视频素材与动态背景库，官网可浏览下载 Standard 免费素材。免费范围：Standard 素材可免费用于个人、教育、编辑与商业项目，但必须按站方要求署名 Videezy/贡献者；免署名商用与 Pro 素材需付费积分，不在免费范围内。标为 Editorial Use Only 的素材不得用于广告等商业宣传，下载前逐条看素材页授权标注；不得把未修改的原文件转售或再分发。",
+      "link": "https://www.videezy.com/",
+      "createdAt": "2026-12-14T16:52:09.934Z"
+    },
+    {
       "id": "res-109",
       "title": "Vecteezy 免费视频素材",
       "category": "视频素材",
@@ -543,6 +559,14 @@
       "detail": "免费视频素材站，Coverr License：免费商用、免署名，免登录可下载，主打网站背景与氛围感片段。",
       "link": "https://coverr.co",
       "createdAt": "2026-12-08T04:52:59.377Z"
+    },
+    {
+      "id": "res-115",
+      "title": "ZapSplat 免费音效与配乐",
+      "category": "音乐音效",
+      "detail": "免费音效与配乐库，官网 Standard License 写明：免费 Basic 用户可下载并用于不限数量的个人、商业与广播项目（含视频、广告、游戏、播客），但免费版仅提供 MP3 且有下载限额，必须在片尾字幕、简介等合理位置明确署名 ZapSplat。音频须嵌入作品使用，不得单独分享、转售、再分发，不得作为音效类产品的主要价值，也不得用于训练 AI 模型；免署名与 WAV 为付费 Premium 范围。",
+      "link": "https://www.zapsplat.com/",
+      "createdAt": "2026-12-14T16:52:12.279Z"
     },
     {
       "id": "res-111",
@@ -631,6 +655,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-116",
+      "title": "Huninn 粉圆开源圆体",
+      "category": "字体",
+      "detail": "justfont 开源繁体中文圆体，官方 GitHub 仓库免费下载，含台湾常用字、注音及台语/客语拼音符号。SIL OFL 1.1 授权：可免费使用含商用，无需通知或署名，可复制、分发、安装与修改；字体本身不得单独出售，修改衍生版须以相同 OFL 授权分享。字形按繁体中文习惯设计，简体场景使用前先确认缺字情况。",
+      "link": "https://github.com/justfont/Huninn",
+      "createdAt": "2026-12-14T16:52:14.340Z"
     },
     {
       "id": "res-110",
@@ -847,6 +879,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-118",
+      "title": "GBIF 全球生物多样性开放数据",
+      "category": "其他",
+      "detail": "全球生物多样性信息机构的开放数据平台，官网免费检索与下载物种分布等生物多样性数据。授权逐数据集标注，只接受三种 CC 授权：CC0 可任意使用含商用、无需署名；CC BY 可商用但须按要求署名数据来源；CC BY-NC 须署名且不得商用。使用前看数据集页的授权标注并按要求引用，站内图片等媒体的授权可能与数据集不同，需单独确认。",
+      "link": "https://www.gbif.org/",
+      "createdAt": "2026-12-14T16:52:18.078Z"
     },
     {
       "id": "res-112",
