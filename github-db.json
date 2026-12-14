@@ -729,13 +729,23 @@
       "createdAt": "2026-11-22T13:51:26.427Z"
     },
     {
+      "category": "涨星最快",
+      "description": "开源实时全球情报仪表盘，提供 REST API 与 MCP 服务，追踪地缘政治、冲突、航运咽喉、市场与国家风险。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/koala73/worldmonitor",
+      "repo": "koala73/worldmonitor",
+      "stars": 94205,
+      "createdAt": "2026-12-14T01:48:14.543Z"
+    },
+    {
       "category": "最热门",
       "description": "开源实时全球情报仪表盘，提供 REST API 与 MCP 服务，追踪地缘政治、冲突、航运咽喉、市场与国家风险。",
       "growth": "",
       "language": "TypeScript",
       "link": "https://github.com/koala73/worldmonitor",
       "repo": "koala73/worldmonitor",
-      "stars": 93853,
+      "stars": 94205,
       "createdAt": "2026-12-10T13:47:41.710Z"
     },
     {
@@ -1129,13 +1139,23 @@
       "createdAt": "2026-11-22T16:52:21.475Z"
     },
     {
+      "category": "最热门",
+      "description": "面向金融市场 K 线序列的基础模型，用金融数据的“语言”做量化预测。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/shiyu-coder/Kronos",
+      "repo": "shiyu-coder/Kronos",
+      "stars": 49085,
+      "createdAt": "2026-12-14T01:48:14.493Z"
+    },
+    {
       "category": "AI项目",
       "description": "面向金融市场 K 线序列的基础模型，用金融数据的“语言”做量化预测。",
       "growth": "",
       "language": "Python",
       "link": "https://github.com/shiyu-coder/Kronos",
       "repo": "shiyu-coder/Kronos",
-      "stars": 48911,
+      "stars": 49085,
       "createdAt": "2026-12-13T13:48:15.509Z"
     },
     {
@@ -1199,14 +1219,44 @@
       "createdAt": "2026-11-22T16:52:21.507Z"
     },
     {
+      "category": "最热门",
+      "description": "一条命令检测你的硬件能跑哪些大模型，覆盖数百个模型与提供方并给出适配推荐。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/AlexsJones/llmfit",
+      "repo": "AlexsJones/llmfit",
+      "stars": 40221,
+      "createdAt": "2026-12-14T01:48:09.209Z"
+    },
+    {
       "category": "AI项目",
       "description": "一条命令检测你的硬件能跑哪些大模型，覆盖数百个模型与提供方并给出适配推荐。",
       "growth": "",
       "language": "Rust",
       "link": "https://github.com/AlexsJones/llmfit",
       "repo": "AlexsJones/llmfit",
-      "stars": 40016,
+      "stars": 40221,
       "createdAt": "2026-12-13T13:48:15.550Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，支持 Claude Code、Codex 等多种 Agent。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/mksglu/context-mode",
+      "repo": "mksglu/context-mode",
+      "stars": 39132,
+      "createdAt": "2026-12-14T01:48:14.529Z"
+    },
+    {
+      "category": "最热门",
+      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，上下文占用可减少 99%，支持 Claude Code 等 11 种 Agent。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/mksglu/context-mode",
+      "repo": "mksglu/context-mode",
+      "stars": 39132,
+      "createdAt": "2026-12-09T13:49:05.730Z"
     },
     {
       "category": "最热门",
@@ -1227,16 +1277,6 @@
       "repo": "BaaRai/ARTEX",
       "stars": 38955,
       "createdAt": "2026-11-23T22:50:59.850Z"
-    },
-    {
-      "category": "最热门",
-      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，上下文占用可减少 99%，支持 Claude Code 等 11 种 Agent。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/mksglu/context-mode",
-      "repo": "mksglu/context-mode",
-      "stars": 38497,
-      "createdAt": "2026-12-09T13:49:05.730Z"
     },
     {
       "category": "涨星最快",
@@ -1559,6 +1599,36 @@
       "createdAt": "2026-11-23T01:48:59.318Z"
     },
     {
+      "category": "涨星最快",
+      "description": "让 AI Agent 在聊天应用里干活的平台，支持工作流、知识库编排与插件，接入微信、飞书、钉钉、QQ、Discord 等。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/langbot-app/LangBot",
+      "repo": "langbot-app/LangBot",
+      "stars": 24434,
+      "createdAt": "2026-12-14T01:48:14.514Z"
+    },
+    {
+      "category": "最热门",
+      "description": "让 AI Agent 在聊天应用里干活的平台，支持工作流、知识库编排与插件，接入微信、飞书、钉钉、QQ、Discord 等。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/langbot-app/LangBot",
+      "repo": "langbot-app/LangBot",
+      "stars": 24434,
+      "createdAt": "2026-12-12T07:48:19.089Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "生产级多平台 AI 即时通讯机器人开发平台，支持 Discord、Telegram、微信等十余个平台，接入多种大模型与知识库，带插件生态和 Web 管理面板。",
+      "growth": "今日 +832",
+      "language": "Python",
+      "link": "https://github.com/langbot-app/LangBot",
+      "repo": "langbot-app/LangBot",
+      "stars": 24434,
+      "createdAt": "2026-12-09T19:48:14.333Z"
+    },
+    {
       "category": "最热门",
       "description": "全能下载器：HTTP、磁力/BT、FTP、M3U8、YouTube/B 站等一站式下载，支持 Windows/macOS/Linux/Android 四平台。",
       "growth": "今日 +833",
@@ -1607,26 +1677,6 @@
       "repo": "KKKKhazix/khazix-skills",
       "stars": 23351,
       "createdAt": "2026-12-11T13:48:18.797Z"
-    },
-    {
-      "category": "最热门",
-      "description": "让 AI Agent 在聊天应用里干活的平台，支持工作流、知识库编排与插件，接入微信、飞书、钉钉、QQ、Discord 等。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/langbot-app/LangBot",
-      "repo": "langbot-app/LangBot",
-      "stars": 23333,
-      "createdAt": "2026-12-12T07:48:19.089Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "生产级多平台 AI 即时通讯机器人开发平台，支持 Discord、Telegram、微信等十余个平台，接入多种大模型与知识库，带插件生态和 Web 管理面板。",
-      "growth": "今日 +832",
-      "language": "Python",
-      "link": "https://github.com/langbot-app/LangBot",
-      "repo": "langbot-app/LangBot",
-      "stars": 23333,
-      "createdAt": "2026-12-09T19:48:14.333Z"
     },
     {
       "category": "涨星最快",
