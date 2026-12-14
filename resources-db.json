@@ -1,788 +1,12 @@
 {
   "resources": [
     {
-      "id": "res-1",
-      "title": "F-Droid",
+      "id": "res-104",
+      "title": "darktable RAW 照片处理",
       "category": "软件工具",
-      "detail": "只收免费开源软件的安卓应用商店，全部应用有源码可查，无广告无追踪，免注册；国内访问官网可能需要代理。",
-      "link": "https://f-droid.org",
-      "createdAt": "2026-12-08T04:52:44.377Z"
-    },
-    {
-      "id": "res-2",
-      "title": "PortableApps",
-      "category": "软件工具",
-      "detail": "450+ 款免费便携软件平台，免安装、免注册、无捆绑，可装进 U 盘随身用，均为免费软件。",
-      "link": "https://portableapps.com",
-      "createdAt": "2026-12-08T04:52:45.377Z"
-    },
-    {
-      "id": "res-3",
-      "title": "GitHub",
-      "category": "软件工具",
-      "detail": "全球最大开源平台，海量免费开源软件在 Releases 页直接下载；逐个项目看其开源协议。",
-      "link": "https://github.com",
-      "createdAt": "2026-12-08T04:52:46.377Z"
-    },
-    {
-      "id": "res-4",
-      "title": "freeCodeCamp",
-      "category": "学习课程",
-      "detail": "完全免费的编程学习平台，项目制互动课程，学完可拿免费证书，全程无付费墙。",
-      "link": "https://www.freecodecamp.org",
-      "createdAt": "2026-12-08T04:52:47.377Z"
-    },
-    {
-      "id": "res-5",
-      "title": "MIT OpenCourseWare",
-      "category": "学习课程",
-      "detail": "MIT 官方免费公开课，2500+ 门课程的讲义、作业、考试与部分视频，免注册，CC BY-NC-SA 协议。",
-      "link": "https://ocw.mit.edu",
-      "createdAt": "2026-12-08T04:52:48.377Z"
-    },
-    {
-      "id": "res-6",
-      "title": "中国大学MOOC",
-      "category": "学习课程",
-      "detail": "国内名校课程平台，课程免费学习，认证证书需付费（不需要证书可全程免费）。",
-      "link": "https://www.icourse163.org",
-      "createdAt": "2026-12-08T04:52:49.377Z"
-    },
-    {
-      "id": "res-7",
-      "title": "学堂在线",
-      "category": "学习课程",
-      "detail": "清华等名校中文课程平台，大量课程免费学习，证书付费可选。",
-      "link": "https://www.xuetangx.com",
-      "createdAt": "2026-12-08T04:52:50.377Z"
-    },
-    {
-      "id": "res-8",
-      "title": "Khan Academy",
-      "category": "学习课程",
-      "detail": "非营利免费学习平台，数学、科学、计算机等课程全免费无广告，适合打基础，有中文版内容。",
-      "link": "https://www.khanacademy.org",
-      "createdAt": "2026-12-08T04:52:51.377Z"
-    },
-    {
-      "id": "res-9",
-      "title": "Project Gutenberg",
-      "category": "电子书",
-      "detail": "最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。",
-      "link": "https://www.gutenberg.org",
-      "createdAt": "2026-12-08T04:52:52.377Z"
-    },
-    {
-      "id": "res-10",
-      "title": "Standard Ebooks",
-      "category": "电子书",
-      "detail": "把公版书重新精校排版的公益项目，约 1300+ 本，排版接近付费版，EPUB/AZW3/KEPUB 免费下载，免注册。",
-      "link": "https://standardebooks.org",
-      "createdAt": "2026-12-08T04:52:53.377Z"
-    },
-    {
-      "id": "res-11",
-      "title": "Open Library",
-      "category": "电子书",
-      "detail": "互联网档案馆的开放图书馆，300 万+ 图书可在线借阅（含部分版权期内图书，限时借阅到期归还），免费注册账号。",
-      "link": "https://openlibrary.org",
-      "createdAt": "2026-12-08T04:52:54.377Z"
-    },
-    {
-      "id": "res-12",
-      "title": "书格",
-      "category": "电子书",
-      "detail": "中文公版古籍善本数字图书馆，高清彩色影像 PDF 免费下载，无水印不加密，免注册；文件较大，适合大屏看书影。",
-      "link": "https://www.shuge.org",
-      "createdAt": "2026-12-08T04:52:55.377Z"
-    },
-    {
-      "id": "res-13",
-      "title": "Unsplash",
-      "category": "图片素材",
-      "detail": "高质量照片库，Unsplash License：免费商用、免署名；不能原样转售照片、不能拿去做竞品图库；站内 Unsplash+ 是付费区，别混。",
-      "link": "https://unsplash.com",
-      "createdAt": "2026-12-08T04:52:56.377Z"
-    },
-    {
-      "id": "res-14",
-      "title": "Pexels",
-      "category": "图片素材",
-      "detail": "照片与视频素材，Pexels License：免费商用、免署名，支持中文搜索；不能原样转售未改动素材，不能暗示图中人物为产品代言。",
-      "link": "https://www.pexels.com",
-      "createdAt": "2026-12-08T04:52:57.377Z"
-    },
-    {
-      "id": "res-15",
-      "title": "Pixabay",
-      "category": "图片素材",
-      "detail": "一站式素材站，照片/插画/矢量/视频/音乐共 400 万+，Pixabay Content License：免费商用、免署名；画面含可识别商标时不可商用。",
-      "link": "https://pixabay.com",
-      "createdAt": "2026-12-08T04:52:58.377Z"
-    },
-    {
-      "id": "res-16",
-      "title": "Coverr",
-      "category": "视频素材",
-      "detail": "免费视频素材站，Coverr License：免费商用、免署名，免登录可下载，主打网站背景与氛围感片段。",
-      "link": "https://coverr.co",
-      "createdAt": "2026-12-08T04:52:59.377Z"
-    },
-    {
-      "id": "res-17",
-      "title": "Mixkit",
-      "category": "视频素材",
-      "detail": "免费视频、音乐、音效与剪辑模板，只选标注 Free 的素材可商用、免署名；标注 Restricted 的仅限个人使用。",
-      "link": "https://mixkit.co",
-      "createdAt": "2026-12-08T04:53:00.377Z"
-    },
-    {
-      "id": "res-18",
-      "title": "Pixabay Music",
-      "category": "音乐音效",
-      "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
-      "link": "https://pixabay.com/music",
-      "createdAt": "2026-12-08T04:53:01.377Z"
-    },
-    {
-      "id": "res-19",
-      "title": "Freesound",
-      "category": "音乐音效",
-      "detail": "海量用户上传音效样本，逐条授权不同：选 CC0 或 CC BY（需署名）的可商用，避开 CC BY-NC 的商用场景。",
-      "link": "https://freesound.org",
-      "createdAt": "2026-12-08T04:53:02.377Z"
-    },
-    {
-      "id": "res-20",
-      "title": "Google Fonts",
-      "category": "字体",
-      "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
-      "link": "https://fonts.google.com",
-      "createdAt": "2026-12-08T04:53:03.377Z"
-    },
-    {
-      "id": "res-21",
-      "title": "阿里巴巴普惠体",
-      "category": "字体",
-      "detail": "阿里官方中文字体，全球永久免费正版商用，7 档字重；边界：不可修改字形、不可用于商标注册、不可转售字体文件。",
-      "link": "https://www.alibabafonts.com",
-      "createdAt": "2026-12-08T04:53:04.377Z"
-    },
-    {
-      "id": "res-22",
-      "title": "站酷字体",
-      "category": "字体",
-      "detail": "站酷公益字体合集页：快乐体、高端黑、庆科黄油体、文艺体等免费商用（含商用授权声明）；注意站酷部分新款字体需另行授权，下载前逐款看授权说明。",
-      "link": "https://www.zcool.com.cn/special/zcoolfonts/",
-      "createdAt": "2026-12-08T04:53:05.377Z"
-    },
-    {
-      "id": "res-23",
-      "title": "Iconify",
-      "category": "图标插画",
-      "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
-      "link": "https://iconify.design",
-      "createdAt": "2026-12-08T04:53:06.377Z"
-    },
-    {
-      "id": "res-24",
-      "title": "unDraw",
-      "category": "图标插画",
-      "detail": "免费开源风格插画库，可在线改配色下载 SVG，unDraw 协议：免费商用、免署名。",
-      "link": "https://undraw.co",
-      "createdAt": "2026-12-08T04:53:07.377Z"
-    },
-    {
-      "id": "res-25",
-      "title": "Flaticon",
-      "category": "图标插画",
-      "detail": "海量图标库，免费版下载需署名（attribution），不署名要开 Premium；下载时看清每个图标的授权标注。",
-      "link": "https://www.flaticon.com",
-      "createdAt": "2026-12-08T04:53:08.377Z"
-    },
-    {
-      "id": "res-26",
-      "title": "《历代名画记》多版本PDF合集（网盘）",
-      "category": "电子书",
-      "detail": "唐代张彦远画史名著，收录汲古阁津逮秘书本、明郧阳原刊本、丛书集成初编本等 7 个版本 PDF，约 426.7MB。作者为唐代人，作品已进入公有领域，可自由阅读研究。百度网盘提取码 ne6z；另有夸克网盘 https://pan.quark.cn/s/ad15d8ee51cd 提取码 e7v9。来源：13号仓库公版古籍分享页，页面标注入库时实测可用；仅供个人学习研究。",
-      "link": "https://pan.baidu.com/s/1bMObzIF3o-4qBDEVGNGKEA?pwd=ne6z",
-      "createdAt": "2026-12-10T05:15:23.354Z"
-    },
-    {
-      "id": "res-27",
-      "title": "《默记》六版本古籍PDF合集（网盘）",
-      "category": "电子书",
-      "detail": "南宋王铚笔记，收录明嘉靖刊本、清道光活字印本、知不足斋丛书本等 6 个版本扫描 PDF，约 121MB。作者卒于 12 世纪，作品已进入公有领域，可自由阅读研究。百度网盘提取码 et63；另有夸克网盘 https://pan.quark.cn/s/8b87f37514fd 提取码 9rju。来源：13号仓库公版古籍分享页，页面标注入库时实测可用；仅供个人学习研究。",
-      "link": "https://pan.baidu.com/s/1i4aTY3IhzIDm0BkC_MHGLg?pwd=et63",
-      "createdAt": "2026-12-10T05:15:23.420Z"
-    },
-    {
-      "id": "res-28",
-      "title": "清华大学出版社《算法不难》配书资源（网盘）",
-      "category": "学习课程",
-      "detail": "清华大学出版社在官网该书详情页公开发布的配书资源（教学PPT、示例代码等），供读者免费下载，百度网盘提取码 y3q1。来源为出版社官网（权利人自发，合法免费），只含配书资源，不含图书正文。",
-      "link": "https://pan.baidu.com/s/1XpAR_NF5eUaxuumIEUxWXA?pwd=y3q1",
-      "createdAt": "2026-12-10T05:15:23.443Z"
-    },
-    {
-      "id": "res-29",
-      "title": "Openverse",
-      "category": "图片素材",
-      "detail": "WordPress 社区维护的开放授权媒体搜索引擎，可搜图片与音频；全部内容为 Creative Commons 授权或公有领域。授权逐条不同：商用前用筛选器选 CC0 或 CC BY 等允许商用的类型，CC BY 需署名，带 NC 的不可商用、带 ND 的不可改作。",
-      "link": "https://openverse.org",
-      "createdAt": "2026-12-10T10:52:15.343Z"
-    },
-    {
-      "id": "res-30",
-      "title": "维基文库 Wikisource",
-      "category": "电子书",
-      "detail": "维基媒体基金会运营的自由图书馆中文版，收录公有领域或自由授权的典籍、史书、小说、诗歌等文本，免费在线阅读，免注册。作品本身多为公版可自由使用；站内录入与注释内容为 CC BY-SA，再利用时需署名且衍生作品以相同协议分享，逐篇看版权说明。",
-      "link": "https://zh.wikisource.org",
-      "createdAt": "2026-12-10T10:52:19.992Z"
-    },
-    {
-      "id": "res-31",
-      "title": "霞鹜文楷 LXGW WenKai",
-      "category": "字体",
-      "detail": "开源中文字体（仿宋与楷体风格，简繁日韩多字重），在 GitHub Releases 免费下载 TTF。SIL OFL 1.1 授权：个人与企业均可免费商用、可嵌入软件或 APP、可修改制作衍生字体（衍生须同守 OFL 且不得使用保留名称「霞鹜/LXGW」）；禁止单独出售字体文件，再分发需附 OFL.txt 全文。",
-      "link": "https://github.com/lxgw/LxgwWenKai",
-      "createdAt": "2026-12-10T10:52:20.008Z"
-    },
-    {
-      "id": "res-32",
-      "title": "Lucide",
-      "category": "图标插画",
-      "detail": "社区维护的开源线条图标库，SVG 格式，可调颜色、尺寸与线宽，有各主流框架的官方包。ISC 授权（源自 Feather 的图标为 MIT）：可免费商用、修改与再分发，无需页面署名，但分发副本时需保留版权与许可声明；不含品牌 Logo。",
-      "link": "https://lucide.dev",
-      "createdAt": "2026-12-10T10:52:20.022Z"
-    },
-    {
-      "id": "res-33",
-      "title": "Smithsonian Open Access",
-      "category": "其他",
-      "detail": "史密森尼学会官方开放获取库，可免费下载、分享、再利用其博物馆与研究机构的 2D/3D 数字藏品图片与数据。标 CC0 的条目已放弃版权限制，可商用、免署名、免许可费；未标 CC0 的条目有使用条件，第三方权利（如商标、肖像）仍可能受限，逐条看标注。",
-      "link": "https://www.si.edu/openaccess",
-      "createdAt": "2026-12-10T10:52:20.036Z"
-    },
-    {
-      "id": "res-34",
-      "title": "OpenStax",
-      "category": "学习课程",
-      "detail": "Rice University 非营利开放教材库，大学与高中阶段教材可免费在线阅读、下载 PDF。授权 CC BY-NC-SA 4.0：可免费使用、改编与翻译，但必须署名 OpenStax 并链接免费版、不得商用、改编作品须以相同协议分享；商用需另行申请许可。",
-      "link": "https://openstax.org",
-      "createdAt": "2026-12-10T16:52:11.970Z"
-    },
-    {
-      "id": "res-35",
-      "title": "Wikimedia Commons 维基共享资源",
-      "category": "图片素材",
-      "detail": "维基媒体的自由媒体库，图片、音频、视频等文件免费下载。站内只收公有领域或自由授权内容，常见为 CC0、CC BY、CC BY-SA，不收带 NC（非商用）或 ND（禁改作）限制的 CC 内容；逐个文件看描述页授权：CC BY/CC BY-SA 可商用但须署名并链接授权，CC BY-SA 改编须同协议分享，公版/CC0 一般免署名。",
-      "link": "https://commons.wikimedia.org",
-      "createdAt": "2026-12-10T16:52:13.694Z"
-    },
-    {
-      "id": "res-36",
-      "title": "LibriVox",
-      "category": "电子书",
-      "detail": "志愿者朗读的公有领域有声书库，免费在线听与下载，免注册、无订阅。录音在美国为公有领域，可自由使用；官网提醒非美国用户下载前自行核对本国版权状态。",
-      "link": "https://librivox.org/",
-      "createdAt": "2026-12-10T16:52:15.054Z"
-    },
-    {
-      "id": "res-37",
-      "title": "得意黑 Smiley Sans",
-      "category": "字体",
-      "detail": "atelierAnchor 出品的开源中文窄斜黑体，适合标题、海报与视频封面，官网提供下载并链接 GitHub 仓库。SIL OFL 1.1 授权：可免费商用、可嵌入与修改，成品图文中无需署名；禁止单独出售字体文件，再分发字体文件须附 OFL 授权全文，衍生字体须同守 OFL 且不得使用保留名称「得意黑/Smiley」。",
-      "link": "https://atelier-anchor.com/typefaces/smiley-sans",
-      "createdAt": "2026-12-10T16:52:16.362Z"
-    },
-    {
-      "id": "res-38",
-      "title": "散佚海外的珍稀中医古籍427种（网盘）",
-      "category": "电子书",
-      "detail": "海外图书馆藏中医古籍公开影像合集，涵盖医经、伤寒温病、诊法、针灸、本草、医方等类，原帖目录所列多为宋元明清刻本/抄本，作品已进入公有领域；资料来源为海外各大图书馆的古籍公开影像，整理者为守村人古籍。百度网盘提取码 8888，分享页已核实可访问；另有夸克网盘 https://pan.quark.cn/s/9b42599e5501。体积较大，仅供个人学习研究，具体影像的馆藏使用条件以原馆说明为准。",
-      "link": "https://pan.baidu.com/s/1rjCvLby-cyeJGtNQSpfEzg?pwd=8888",
-      "createdAt": "2026-12-10T16:52:40.541Z"
-    },
-    {
-      "id": "res-39",
-      "title": "Flathub",
-      "category": "软件工具",
-      "detail": "Linux 应用商店（Flatpak 中央仓库），各发行版均可安装其中应用，官网免费浏览与下载。授权逐个应用不同：多数为开源免费软件，也有专有/付费应用，安装前看应用页的许可证标注；开源应用按其协议可免费使用与商用。",
-      "link": "https://flathub.org",
-      "createdAt": "2026-12-10T22:52:29.343Z"
-    },
-    {
-      "id": "res-40",
-      "title": "国家智慧教育公共服务平台",
-      "category": "学习课程",
-      "detail": "教育部指导的官方公共服务平台，含国家中小学、职业教育、高等教育智慧教育平台，课程教学、教师研修等资源免费在线学习，部分内容需登录。资源供个人学习使用，转载或商用须遵守平台及原资源提供方的版权说明，不得擅自用于商业用途。",
-      "link": "https://www.smartedu.cn/",
-      "createdAt": "2026-12-10T22:52:34.108Z"
-    },
-    {
-      "id": "res-41",
-      "title": "The Met Open Access 大都会艺术博物馆开放获取",
-      "category": "图片素材",
-      "detail": "大都会艺术博物馆官方开放获取库，公有领域艺术品图片与藏品数据免费下载。标有 Open Access（OA）图标的图片为 CC0：可免费商用、改编与再分发，免署名、免许可费；未标 OA 的作品可能仍受版权或其它限制，不在此免费范围内，逐件看标注。",
-      "link": "https://www.metmuseum.org/hubs/open-access",
-      "createdAt": "2026-12-10T22:52:36.087Z"
-    },
-    {
-      "id": "res-42",
-      "title": "Incompetech（Kevin MacLeod 免费配乐）",
-      "category": "音乐音效",
-      "detail": "作曲家 Kevin MacLeod 官网的免版税配乐库，适合视频、播客与游戏配乐。免费使用走 CC BY 4.0：可商用（含变现视频）、可改编，但必须按站内格式署名（曲名 + Kevin MacLeod (incompetech.com) + CC BY 4.0 链接）；不想署名需另购其付费标准授权。音乐本身有版权，不是公有领域。",
-      "link": "https://incompetech.com",
-      "createdAt": "2026-12-10T22:52:38.269Z"
-    },
-    {
-      "id": "res-43",
-      "title": "小米 MiSans 字体",
-      "category": "字体",
-      "detail": "小米官方字体（MiSans Global），官网免费下载，含多字重与可变字体。官方说明为全球免费商用字体，可用于任何平台与商业项目，可嵌入软件（嵌入时须在软件中注明使用了 MiSans）；可调字重、间距，但不得改变字形外观或组件，不得单独转售/再分发字体文件。",
-      "link": "https://hyperos.mi.com/font/en/faq/",
-      "createdAt": "2026-12-10T22:52:42.187Z"
-    },
-    {
-      "id": "res-44",
-      "title": "Poly Haven",
-      "category": "其他",
-      "detail": "免费 3D 素材库，提供 HDRI 环境贴图、PBR 纹理与 3D 模型，官网免费下载。全部素材为 CC0（等同公有领域）：可用于任何目的含商用，可改编、再分发甚至包含在出售的产品中，免署名（署名受欢迎但非必须）；网站 Logo 与非素材内容不在 CC0 范围内。",
-      "link": "https://polyhaven.com/hdris",
-      "createdAt": "2026-12-11T04:52:10.797Z"
-    },
-    {
-      "id": "res-45",
-      "title": "Kenney 游戏素材",
-      "category": "图标插画",
-      "detail": "免费游戏素材库，含 2D、3D、UI、音频、像素与纹理素材包，官网逐包免费下载。素材包页标注 Creative Commons CC0：可免费商用、改编与再分发，免署名；下载前仍看具体素材包页的授权标注，Kenney 标志本身不在 CC0 范围内、不要冒用。另有付费打包版只是方便合集，单包免费下载不受影响。",
-      "link": "https://kenney.nl/assets",
-      "createdAt": "2026-12-11T04:52:14.063Z"
-    },
-    {
-      "id": "res-46",
-      "title": "Rijksmuseum Collection 荷兰国立博物馆藏品",
-      "category": "图片素材",
-      "detail": "荷兰国立博物馆官方在线藏品库，艺术品高清图片与元数据免费下载。多数条目标 Public Domain 或 CC0：可自由使用含商用、免许可费，博物馆希望（非强制）注明来源；少数条目标 CC BY 4.0，须署名 Rijksmuseum；仍在版权期的作品照片不免费，逐件看版权标注。",
-      "link": "https://www.rijksmuseum.nl/en/rijksstudio",
-      "createdAt": "2026-12-11T04:52:16.193Z"
-    },
-    {
-      "id": "res-47",
-      "title": "Musopen",
-      "category": "音乐音效",
-      "detail": "非营利古典音乐库，提供录音、乐谱与教材，官网称免费向公众提供且无版权限制，适合配乐与学习。授权逐曲/逐份乐谱看页面标注（公有领域或 CC 授权居多），商用前确认该条目的具体授权与是否需署名；站内另有付费会员选项，免费范围以官网当前说明为准。",
-      "link": "https://musopen.org/",
-      "createdAt": "2026-12-11T04:52:22.657Z"
-    },
-    {
-      "id": "res-48",
-      "title": "NASA Image and Video Library",
-      "category": "视频素材",
-      "detail": "NASA 官方图片与视频库，航天照片、视频与音频免费搜索下载。NASA 自有内容在美国一般不受版权保护，可用于教育与信息用途，须注明来源为 NASA、不得暗示 NASA 背书；商用（尤其广告、周边、含可识别人物或 NASA 标志的画面）有额外限制，第三方版权素材会单独标注、须向权利人申请，逐条看说明。",
-      "link": "https://images.nasa.gov/",
-      "createdAt": "2026-12-11T04:52:26.468Z"
-    },
-    {
-      "id": "res-49",
-      "title": "Tabler Icons",
-      "category": "图标插画",
-      "detail": "开源 SVG 图标库，线条与填充两种风格，官网/GitHub 免费下载，也可通过 npm 包用于网页与各框架项目。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。",
-      "link": "https://github.com/tabler/tabler-icons",
-      "createdAt": "2026-12-11T10:52:32.986Z"
-    },
-    {
-      "id": "res-50",
-      "title": "华为 HarmonyOS Sans 鸿蒙黑体",
-      "category": "字体",
-      "detail": "华为官方无衬线字体，完整支持简繁中文及拉丁、希腊、西里尔、阿拉伯语系，官方设计文档页提供字体资源免费下载。字体包内许可为免版税授权：用字体制作的海报、Logo、宣传物料与应用可自由分发或出售（可商用）；限制：不得修改字体文件、不得单独再分发或出售字体文件，嵌入/随软件分发时须在软件中显著注明使用了 HarmonyOS Sans 并保留版权声明与许可协议，使用前以所下载字体包内协议为准。",
-      "link": "https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/font-0000001828772001",
-      "createdAt": "2026-12-11T10:52:44.902Z"
-    },
-    {
-      "id": "res-51",
-      "title": "Saylor Academy / Saylor University",
-      "category": "学习课程",
-      "detail": "非营利免费自学课程平台，商业、计算机、数学、英语、历史等方向课程免费在线学习，通过期末考试可免费拿结业证书；可选的 ACE 学分推荐考试需付监考费，不考也可全程免费学。授权：Saylor 自有课程结构与编写内容为 CC BY（可商用再利用，须署名），课程内引用的第三方教材/资源保留各自授权，逐课看其使用条款。",
-      "link": "https://www.saylor.org/Programs",
-      "createdAt": "2026-12-11T10:52:44.926Z"
-    },
-    {
-      "id": "res-52",
-      "title": "Free Music Archive",
-      "category": "音乐音效",
-      "detail": "独立音乐人开放授权音乐库，免费在线听与下载，适合视频、播客配乐。授权逐曲不同，以歌曲页标注为准：CC BY/CC BY-SA 可商用但须署名（BY-SA 改编须同协议分享），CC0 可商用免署名；带 NC 的不可商用，带 ND 的不可改作、不可配视频，旧 FMA-Limited 仅限个人下载收听。商用前用站内授权筛选器选允许商用的类型。",
-      "link": "https://freemusicarchive.org/",
-      "createdAt": "2026-12-11T10:52:44.966Z"
-    },
-    {
-      "id": "res-53",
-      "title": "ambientCG",
-      "category": "其他",
-      "detail": "免费 3D 素材库，提供 PBR 材质、纹理、HDRI、3D 模型与地形等素材，官网免费下载，适合游戏、建筑可视化与 3D 创作。全部素材为 CC0 1.0（等同公有领域）：可免费商用、改编与再分发，可包含在出售的产品中，免署名（署名受欢迎但非必须）；网站 Logo 与非素材内容不在 CC0 范围内，部分工程源文件为 Patreon 支持者权益，普通素材下载不受影响。",
-      "link": "https://ambientcg.com/",
-      "createdAt": "2026-12-11T10:52:44.994Z"
-    },
-    {
-      "id": "res-54",
-      "title": "Blender",
-      "category": "软件工具",
-      "detail": "免费开源 3D 创作软件，官网可下载 Windows/macOS/Linux 版，涵盖建模、动画、渲染、视频编辑等。GNU GPL 授权：可为任何目的免费使用含商用，可分发与修改；公开分发修改版软件须按 GPL 分享修改。用它创作的作品归创作者所有，可自由商用；Blender 标志另受商标规则约束。",
-      "link": "https://www.blender.org/download/",
-      "createdAt": "2026-12-11T16:52:33.242Z"
-    },
-    {
-      "id": "res-55",
-      "title": "OpenLearn（The Open University）",
-      "category": "学习课程",
-      "detail": "英国开放大学官方免费学习平台，社会、健康、科学、商业等方向免费课程可在线学习。课程材料按 Creative Commons 授权免费使用，但仅限非商业用途，使用时须署名 The Open University 及作者并保留品牌关联与回链；视频、照片等可能有特殊限制，标为 PROPRIETARY 的标志与部分素材不在 CC 授权内，逐课看 Acknowledgements 说明。",
-      "link": "https://www.open.edu/openlearn",
-      "createdAt": "2026-12-11T16:52:36.998Z"
-    },
-    {
-      "id": "res-56",
-      "title": "NYPL Digital Collections 纽约公共图书馆数字馆藏",
-      "category": "图片素材",
-      "detail": "纽约公共图书馆官方数字馆藏，含历史地图、照片、手稿、植物插图等，高清图片可免费下载。用筛选器选公有领域（public domain）条目：已过版权期的材料无需许可即可再利用，署名非强制（图书馆欢迎注明来源）；未标公有领域的条目可能仍受版权限制，逐件看 Rights 标注，且公版判断以美国法律为准、其他国家需自行核对。",
-      "link": "https://digitalcollections.nypl.org/",
-      "createdAt": "2026-12-11T16:52:39.842Z"
-    },
-    {
-      "id": "res-57",
-      "title": "Heroicons",
-      "category": "图标插画",
-      "detail": "Tailwind CSS 团队出品的免费 SVG 界面图标库，含 outline 与 solid 等风格，可复制 SVG 或用官方 React/Vue 包。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。不含品牌 Logo。",
-      "link": "https://github.com/tailwindlabs/heroicons",
-      "createdAt": "2026-12-11T16:52:43.080Z"
-    },
-    {
-      "id": "res-58",
-      "title": "中国哲学书电子化计划 Chinese Text Project",
-      "category": "电子书",
-      "detail": "开放获取的中国古代文献数字图书馆，先秦两汉及历代传世文献可免费在线检索阅读，免注册，有简繁体与英译对照。授权边界：古代原典多为公有领域可自由阅读研究；站内译文、注释与编排内容仍受各自版权约束，再利用须署名译者/作者并核对该页说明，禁止自动批量抓取，批量/API 用途需机构订阅。",
-      "link": "https://ctext.org/",
-      "createdAt": "2026-12-11T16:52:45.985Z"
-    },
-    {
-      "id": "res-59",
-      "title": "OBS Studio",
-      "category": "软件工具",
-      "detail": "免费开源的视频录制与直播软件，官网提供 Windows、Mac、Linux 版下载，支持场景切换、音视频混音与插件。GPL v2 或更高版本授权：可免费使用含商用（录制/直播内容可变现），可修改与再分发；公开分发修改版软件或链接 OBS 的插件须按 GPL 提供源码。用它产出的视频归创作者所有。",
-      "link": "https://obsproject.com/",
-      "createdAt": "2026-12-11T22:52:23.783Z"
-    },
-    {
-      "id": "res-60",
-      "title": "Open Yale Courses 耶鲁开放课程",
-      "category": "学习课程",
-      "detail": "耶鲁大学官方免费公开课，讲座视频、音频、文字稿与课程材料免费在线学习和下载，免注册，无学分/证书，官网已不再新增课程。多数讲座与课程材料为 CC BY-NC-SA 3.0：可免费分享与改编，但必须按官网格式署名、不得商用、改编作品须以相同或类似协议分享；讲座中第三方材料不在 CC 授权内，逐课看 Credits 说明。",
-      "link": "http://oyc.yale.edu",
-      "createdAt": "2026-12-11T22:52:26.830Z"
-    },
-    {
-      "id": "res-61",
-      "title": "DOAB 开放获取图书目录",
-      "category": "电子书",
-      "detail": "同行评审开放获取学术图书的发现目录，免费检索并跳转到出版社的开放获取版本阅读/下载，DOAB 本身不托管图书全文。站内图书均可免费阅读与分享，一般采用 Creative Commons 等开放获取授权；能否商用、是否署名、能否改编逐本看元数据中的授权标注。DOAB 元数据为 CC0，可自由再利用。",
-      "link": "https://www.doabooks.org/",
-      "createdAt": "2026-12-11T22:52:30.041Z"
-    },
-    {
-      "id": "res-62",
-      "title": "Cleveland Museum of Art Open Access 克利夫兰艺术博物馆开放获取",
-      "category": "图片素材",
-      "detail": "克利夫兰艺术博物馆官方开放获取库，公有领域艺术品的高清图片与全馆藏品元数据免费下载。开放获取图片与数据为 CC0：可免费商用、改编、再分发与做周边，免许可费、免署名；仅限标为开放获取/公有领域的条目，仍在版权期的作品图片不在此免费范围内，逐件看标注。",
-      "link": "https://www.clevelandart.org/open-access",
-      "createdAt": "2026-12-11T22:52:36.590Z"
-    },
-    {
-      "id": "res-63",
-      "title": "Feather Icons",
-      "category": "图标插画",
-      "detail": "开源线条 SVG 图标库，官网可预览、调尺寸/线宽/颜色并下载，也可通过 npm 包用于网页项目。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。不含品牌 Logo（第三方品牌图标包另有授权）。",
-      "link": "https://feathericons.com/",
-      "createdAt": "2026-12-11T22:52:39.598Z"
-    },
-    {
-      "id": "res-64",
-      "title": "Natural Earth 公有领域地图数据",
-      "category": "其他",
-      "detail": "公有领域世界地图数据集，提供 1:10m、1:50m、1:110m 三种比例尺的矢量与栅格数据（国家边界、城市、河流、道路、地形晕渲等），官网免费下载，适合制图与 GIS 可视化。授权：全部数据为公有领域，可免费商用、修改与再分发，无需许可、署名非强制（官网建议可注明 Made with Natural Earth）；边界为实际控制线并提供不同视角版本，正式出版前自行核对所需版本。",
-      "link": "https://www.naturalearthdata.com/",
-      "createdAt": "2026-12-12T04:52:05.007Z"
-    },
-    {
-      "id": "res-65",
-      "title": "Krita",
-      "category": "软件工具",
-      "detail": "免费开源数字绘画软件，官网提供 Windows、macOS、Linux 版免费下载，适合插画、漫画与概念设计。GNU GPL v3 授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的作品归创作者所有。注意 Microsoft Store、Steam 等商店版为付费支持渠道，官网直下免费。",
-      "link": "https://krita.org/en/download/",
-      "createdAt": "2026-12-12T04:52:05.049Z"
-    },
-    {
-      "id": "res-66",
-      "title": "Art Institute of Chicago Open Access 芝加哥艺术博物馆开放获取",
-      "category": "图片素材",
-      "detail": "芝加哥艺术博物馆官方开放获取图片库，公有领域作品图片可在藏品页免费下载。标有「CC0 Public Domain Designation」的图片为 CC0：可免费用于任何目的含商用，免许可费、免额外许可，博物馆希望（非强制）注明艺术家、作品名、年代与馆名；无下载按钮的作品默认仍受版权保护，不在此免费范围内，第三方权利需使用者自行核对，逐件看标注。",
-      "link": "https://www.artic.edu/open-access-images",
-      "createdAt": "2026-12-12T04:52:05.064Z"
-    },
-    {
-      "id": "res-67",
-      "title": "Phosphor Icons",
-      "category": "图标插画",
-      "detail": "开源界面图标库，同一图标有 Thin、Light、Regular、Bold、Fill、Duotone 六种字重，官网可搜索预览并下载/复制 SVG，也有 React、Vue、Web 等官方包。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发图标副本时须保留版权与 MIT 许可声明。",
-      "link": "https://phosphoricons.com/",
-      "createdAt": "2026-12-12T04:52:05.082Z"
-    },
-    {
-      "id": "res-68",
-      "title": "Prelinger Archives 影像档案（Internet Archive）",
-      "category": "视频素材",
-      "detail": "Internet Archive 上的 Prelinger 影像合集，含广告、教育、工业与业余/家庭影片，可免费在线观看与下载，适合复古画面、纪录片与视频剪辑取材。授权边界须逐条核对：只有条目页带 Creative Commons Public Domain Dedication（公有领域奉献）标注的影片才可免费无限制使用含商用、改编与再分发；并非全合集都是公有领域，无此标注的影片不要默认免费商用，应另找带标注的版本或联系 Prelinger Archives 付费授权。",
-      "link": "https://archive.org/details/prelinger",
-      "createdAt": "2026-12-12T04:53:34.040Z"
-    },
-    {
-      "id": "res-69",
-      "title": "GIMP",
-      "category": "软件工具",
-      "detail": "免费开源图像编辑软件，官网提供 Windows、macOS、Linux 版免费下载，适合照片修图、合成与平面设计。GNU GPL v3 授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的作品归创作者所有。注意苹果 App Store 上无官方包，第三方上架的与 GIMP 团队无关，认准官网下载。",
-      "link": "https://www.gimp.org/downloads/",
-      "createdAt": "2026-12-12T10:52:13.113Z"
-    },
-    {
-      "id": "res-70",
-      "title": "LibreTexts",
-      "category": "学习课程",
-      "detail": "非营利开放教育资源平台，教师编写的开放教材免费在线阅读，官网明确教材访问始终免费；ADAPT 作业、Jupyter Hub 等学生服务为可选付费，不用也可免费读教材。授权逐本/逐页不同，多为 Creative Commons（如 CC BY 可商用须署名，CC BY-NC-SA 不可商用、改编须同协议分享），再利用前看该书的 Licensing 说明与详细授权清单。",
-      "link": "https://LibreTexts.org",
-      "createdAt": "2026-12-12T10:52:16.414Z"
-    },
-    {
-      "id": "res-71",
-      "title": "National Gallery of Art Open Access 美国国家美术馆开放获取",
-      "category": "图片素材",
-      "detail": "美国国家美术馆官方开放获取图片，在藏品页可免费下载开放获取图片。官网说明：这些作品图片可免费用于任何用途，含商用与非商用，不收使用/许可/图片访问费；藏品事实数据以 CC0 发布。边界：仅限开放获取范围内的图片，非开放获取作品需另行联系其影像服务；馆方认为开放获取图片属公有领域，但不保证第三方不主张权利，使用时请勿冒用馆方标志或暗示背书。",
-      "link": "https://www.nga.gov/artworks/free-images-and-open-access",
-      "createdAt": "2026-12-12T10:52:19.228Z"
-    },
-    {
-      "id": "res-72",
-      "title": "ccMixter",
-      "category": "音乐音效",
-      "detail": "社区音乐混音站点，混音、采样与人声素材免费下载与采样分享，适合视频、播客与再创作。授权逐曲不同、每条投稿都标明所用 Creative Commons 授权：带 Noncommercial 的禁止任何商用，只允许非商用分享与采样；部分授权允许商用采样；Sampling 授权不得用于广告或推广。用前逐曲核对授权标注并按要求署名。",
-      "link": "https://ccmixter.org/",
-      "createdAt": "2026-12-12T10:52:23.199Z"
-    },
-    {
-      "id": "res-73",
-      "title": "Bootstrap Icons",
-      "category": "图标插画",
-      "detail": "Bootstrap 官方开源 SVG 图标库，提供单个 SVG、SVG sprite、图标字体与 CSS/Sass，可脱离 Bootstrap 独立用于任何项目，官网可浏览搜索并下载。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。",
-      "link": "https://icons.getbootstrap.com/docs/",
-      "createdAt": "2026-12-12T10:52:25.976Z"
-    },
-    {
-      "id": "res-74",
-      "title": "Inkscape",
-      "category": "软件工具",
-      "detail": "免费开源矢量图形编辑软件，官网提供 Windows、macOS、Linux 版免费下载，适合 Logo、图标、插画与 SVG 设计。GNU GPL v2 或更高版本授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的作品归创作者所有。认准官网下载，避免第三方改包。",
-      "link": "https://inkscape.org/release/",
-      "createdAt": "2026-12-12T16:52:11.394Z"
-    },
-    {
-      "id": "res-75",
-      "title": "The Odin Project",
-      "category": "学习课程",
-      "detail": "免费开源的全栈 Web 开发自学课程，含 Foundations、Full Stack JavaScript、Full Stack Ruby on Rails 等路径，以项目制学习为主，官网免费在线学习、无付费墙，注册仅用于记录进度。授权边界：课程内容为 CC BY-NC-SA 4.0，可免费分享与改编，但必须署名、不得商用（如拿去办收费培训须另行取得许可）、改编作品须以相同协议分享；课程引用的外部教程保留各自授权。无证书，以作品集为主。",
-      "link": "https://www.theodinproject.com/",
-      "createdAt": "2026-12-12T16:52:16.514Z"
-    },
-    {
-      "id": "res-76",
-      "title": "Europeana 欧洲文化遗产数字馆藏",
-      "category": "图片素材",
-      "detail": "欧洲博物馆、图书馆、档案馆的数字化文化遗产聚合平台，含艺术品、照片、地图、书籍、音视频等，官网免费检索浏览。授权逐条不同：全部元数据为 CC0 可自由再利用（建议注明数据来源）；数字对象只能按其页面旁的权利标注使用，用站内可再利用筛选器选 Public Domain / CC0 / CC BY 等允许商用的条目，标保留所有权利的不可自由使用；无权利标注时去数据提供方网站核对。",
-      "link": "https://www.europeana.eu",
-      "createdAt": "2026-12-12T16:52:19.176Z"
-    },
-    {
-      "id": "res-77",
-      "title": "Jamendo",
-      "category": "音乐音效",
-      "detail": "独立音乐人平台，音乐免费在线听与下载（下载通常需免费账号），适合视频、播客配乐与个人收听。授权逐曲不同，站内曲目采用 Creative Commons 授权且都含 BY（必须署名艺人并链接授权）：CC BY / CC BY-SA 可商用（BY-SA 改编须同协议分享），带 NC 的不可商用，带 ND 的不可改作/不可配视频再分发改编版；商用前逐曲核对授权标注，站内另有付费商用授权渠道。不支持 CC0。",
-      "link": "https://www.jamendo.com",
-      "createdAt": "2026-12-12T16:52:22.124Z"
-    },
-    {
-      "id": "res-78",
-      "title": "Remix Icon",
-      "category": "图标插画",
-      "detail": "中性风格系统图标库，线条与填充两种风格，官网可搜索并下载 SVG/PNG，也有网页字体与 React/Vue 包。Remix Icon License v1.0（2026 年 1 月更新）：可免费用于个人、商用与客户项目，可修改，署名受欢迎但非必须；限制：不得单独出售/打包成图标包或图标字体、不得做成竞品图标库、不得用作 Logo/商标/品牌标识（含 App 图标）；品牌图标只能用于指向对应品牌。注意旧资料写的 Apache 2.0 已过时。",
-      "link": "https://remixicon.com",
-      "createdAt": "2026-12-12T16:52:26.274Z"
-    },
-    {
-      "id": "res-79",
-      "title": "Audacity",
-      "category": "软件工具",
-      "detail": "免费开源音频录制与编辑软件，官网提供 Windows、macOS、Linux 版免费下载，适合播客、配音与音乐剪辑。GNU GPL 授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的音频归创作者所有。官网另有可选的云存储等付费服务，不用也可免费使用本体；认准官网下载，无官方 iOS/Android 版。",
-      "link": "https://www.audacityteam.org/download/",
-      "createdAt": "2026-12-12T22:52:35.304Z"
-    },
-    {
-      "id": "res-80",
-      "title": "Harvard CS50 Python 入门课程",
-      "category": "学习课程",
-      "detail": "哈佛大学官方免费公开课 CS50's Introduction to Programming with Python，非哈佛学生也可通过 OpenCourseWare 免费学习全部课程材料（讲座、作业与最终项目），提交作业反馈需免费 edX 账号；edX 认证证书为可选付费，不买也可免费学。授权 CC BY-NC-SA 4.0：可免费分享与改编，但必须署名并链接授权、不得商用、改编作品须以相同协议分享。",
-      "link": "https://cs50.harvard.edu/python/",
-      "createdAt": "2026-12-12T22:52:38.203Z"
-    },
-    {
-      "id": "res-81",
-      "title": "HathiTrust Digital Library",
-      "category": "电子书",
-      "detail": "研究型图书馆合作的数字图书馆，免费检索馆藏图书与期刊。标为 Full View 的公有领域或 CC 授权作品可免费阅读全文，公版作品可逐页下载（整本下载多限成员机构登录，非 Google 数字化条目例外）；标为 Limited（search only）的版权期内作品只能检索、不能阅读。授权逐本不同：公版作品可自由使用，CC 作品按其标注（能否商用、是否署名），可用范围还受所在地区影响。",
-      "link": "https://www.hathitrust.org/",
-      "createdAt": "2026-12-12T22:52:43.628Z"
-    },
-    {
-      "id": "res-82",
-      "title": "Material Symbols（Google 图标）",
-      "category": "图标插画",
-      "detail": "Google 官方 Material Symbols 图标库，官网可浏览并下载单个 SVG/PNG，也可下载可变字体文件或通过 Google Fonts 引用，适合网页、Android 与 iOS 界面。Apache License 2.0 授权：可免费商用、修改与再分发，页面使用无需署名（署名受欢迎但非必须）；分发副本时须保留版权与许可声明。不含第三方品牌 Logo。",
-      "link": "https://fonts.google.com/icons",
-      "createdAt": "2026-12-12T22:52:48.740Z"
-    },
-    {
-      "id": "res-83",
-      "title": "OpenStreetMap 开放地图数据",
-      "category": "其他",
-      "detail": "志愿者共建的免费世界地图，官网可免费浏览、搜索与路线规划，地图数据可免费下载用于制图与 GIS。数据为 ODbL 1.0 授权：可免费商用、复制与改编，但必须署名「© OpenStreetMap contributors」并说明数据适用 ODbL；公开分发改编后的数据库须以相同协议分享。注意官方瓦片服务器有使用政策，不可批量抓取瓦片冒充免费托管。",
-      "link": "https://www.openstreetmap.org/",
-      "createdAt": "2026-12-12T22:52:53.000Z"
-    },
-    {
-      "id": "res-84",
-      "title": "LibreOffice",
-      "category": "软件工具",
-      "detail": "免费开源办公套件，官网提供 Windows、macOS、Linux 版免费下载，含文字处理、表格、演示等组件，可读写常见 Office 文档格式。授权以 MPL 2.0 为主（部分代码另有开源协议）：可免费使用含商用，可复制、修改与再分发，分发修改版须遵守 MPL 的源码提供与声明要求。用它创作的文档归创作者所有。应用商店版可能收费，官网直下免费，认准官网。",
-      "link": "https://www.libreoffice.org/download",
-      "createdAt": "2026-12-13T04:54:25.092Z"
-    },
-    {
-      "id": "res-85",
-      "title": "Library of Congress Free to Use and Reuse 美国国会图书馆免费再利用馆藏",
-      "category": "图片素材",
-      "detail": "美国国会图书馆官方主题图片集，含历史照片、海报、地图、电影画面等，官网免费浏览下载。馆方说明这些精选内容属公有领域、无已知版权限制，或已获权利人许可公开使用，可免费用于自己的项目含商用；署名非强制（欢迎注明来源）。边界：仅限该 Free to Use and Reuse 栏目内的条目，馆内其他藏品逐条看 Rights 说明，隐私、商标等第三方权利仍需自行核对。",
-      "link": "https://www.loc.gov/free-to-use/",
-      "createdAt": "2026-12-13T04:54:55.734Z"
-    },
-    {
-      "id": "res-86",
-      "title": "Fontsource 开源字体自托管库",
-      "category": "字体",
-      "detail": "开源字体目录与自托管工具，字体打包为独立 NPM 包，可免费用于网页与应用并离线加载，含思源黑体/宋体等中文字体。授权逐款不同：多数为 SIL OFL 1.1（可免费商用、嵌入与修改，禁止单独出售字体文件，再分发须附授权全文），少数为 Apache 2.0 或 Ubuntu Font License；使用前看该字体页或包内 README 的具体授权。",
-      "link": "https://fontsource.org/",
-      "createdAt": "2026-12-13T04:54:55.754Z"
-    },
-    {
-      "id": "res-87",
-      "title": "Audionautix（Jason Shaw 免费配乐）",
-      "category": "音乐音效",
-      "detail": "作曲家 Jason Shaw 官网的免费制作音乐库，曲目可免费下载，适合视频、播客与游戏配乐。授权 CC BY 4.0：可免费商用（含变现内容）、可改编，但必须按官网格式适当署名（注明 music by audionautix.com 并链接授权）；官网要求音乐须作为其他创作成果的一部分使用，不能单独原样转售曲目。不想署名需另行联系授权。",
-      "link": "https://audionautix.com/",
-      "createdAt": "2026-12-13T04:54:55.775Z"
-    },
-    {
-      "id": "res-88",
-      "title": "Simple Icons 品牌图标库",
-      "category": "图标插画",
-      "detail": "单色品牌 SVG 图标库，官网可搜索下载，也可通过 CDN 或 NPM 包引用，适合技术栈展示、集成目录与页脚链接。项目本身以 CC0 发布，图标文件可免费商用、修改与再分发，免署名；但并非每个图标都是 CC0，少数图标另有单独授权，逐个看图标卡的 license 链接。重要边界：品牌 Logo 的商标权归各品牌所有，只能用于指代对应品牌，不得暗示合作或背书，使用前看品牌规范。",
-      "link": "https://simpleicons.org/",
-      "createdAt": "2026-12-13T04:54:55.792Z"
-    },
-    {
-      "id": "res-89",
-      "title": "VLC media player",
-      "category": "软件工具",
-      "detail": "免费开源跨平台多媒体播放器，官网提供 Windows、macOS、Linux、iOS、Android 等版本免费下载，可播放多数音视频文件、光盘与流媒体，无广告、无用户追踪。授权以 GPL v2 或更高版本为主（部分库为 LGPL，iOS 版另有 MPL 2.0）：可免费使用含商用，可研究、修改与再分发；公开分发修改版软件须按对应协议提供源码。用它播放/转码产出的内容归使用者所有。认准官网下载，避免第三方改包。",
-      "link": "https://www.videolan.org/vlc/",
-      "createdAt": "2026-12-13T10:52:08.416Z"
-    },
-    {
-      "id": "res-90",
-      "title": "Shotcut",
-      "category": "软件工具",
-      "detail": "免费开源跨平台视频编辑软件，官网提供 Windows、macOS、Linux 版免费下载，多轨时间线剪辑，无水印、无分辨率/时长付费墙。GNU GPL v3 授权：可免费使用含商用（剪辑作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的视频归创作者所有。注意 Microsoft Store 版为付费支持渠道，官网直下免费，认准官网。",
-      "link": "https://www.shotcut.org/download/",
-      "createdAt": "2026-12-13T10:52:11.060Z"
-    },
-    {
-      "id": "res-91",
-      "title": "Wikibooks 维基教科书（英文版）",
-      "category": "电子书",
-      "detail": "维基媒体基金会运营的免费开放内容教科书库，涵盖编程、语言、科学等方向，免费在线阅读，免注册。文本以 CC BY-SA 4.0 为主（多数与 GFDL 双授权）：可免费复制、修改与再分发含商用，但必须署名作者（回链原书/页面一般可满足）、改编作品须以相同协议分享并附授权说明；非文本媒体逐个看描述页授权，Wikibooks/Wikimedia 标志不在自由授权内。",
-      "link": "https://en.wikibooks.org/",
-      "createdAt": "2026-12-13T10:52:13.994Z"
-    },
-    {
-      "id": "res-92",
-      "title": "Open Doodles 手绘插画",
-      "category": "图标插画",
-      "detail": "设计师 Pablo Stanley 的免费手绘人物插画集，官网可直接下载 SVG、PNG，部分含 GIF，适合网页、演示与社交配图。授权 CC0：可免费复制、编辑、混编、分享或重绘用于任何目的含商用，免署名、免另行许可；站内跳转 Blush 编辑等第三方服务另有其条款，CC0 只覆盖插画本身。",
-      "link": "https://www.opendoodles.com/",
-      "createdAt": "2026-12-13T10:52:25.697Z"
-    },
-    {
-      "id": "res-93",
-      "title": "Font Awesome Free 图标",
-      "category": "图标插画",
-      "detail": "免费开源图标库的 Free 版，官网可下载图标包用于网页、桌面与移动应用。授权分三部分：图标（SVG/JS）为 CC BY 4.0、字体文件为 SIL OFL 1.1、代码为 MIT，均可免费商用；署名要求已内嵌在下载文件的注释中，正常使用保留注释即可，不要主动删除。边界：仅 Free 版在此范围内，Pro 图标需付费授权；品牌图标商标归各品牌所有，只能用于指代对应品牌，不得暗示背书。",
-      "link": "https://fontawesome.com/",
-      "createdAt": "2026-12-13T10:52:29.020Z"
-    },
-    {
-      "id": "res-94",
-      "title": "HandBrake",
-      "category": "软件工具",
-      "detail": "免费开源跨平台视频转码工具，官网提供 Windows、Mac、Linux 版免费下载，可把视频转成现代常用编码，无需账号或订阅，本地处理。GNU GPL v2 授权：可免费使用含商用/企业环境，可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码，第三方组件另有各自授权。用它转码产出的视频归使用者所有。认准官网下载，第三方改包可能不安全。",
-      "link": "https://handbrake.fr/",
-      "createdAt": "2026-12-13T16:52:03.236Z"
-    },
-    {
-      "id": "res-95",
-      "title": "Open Textbook Library 开放教材图书馆",
-      "category": "学习课程",
-      "detail": "明尼苏达大学开放教育网络支持的开放教材目录，汇集各作者与出版社的开放授权教材，可免费下载、打印与采用，无需额外许可或手续，每本至少提供一种便携格式（如 PDF/EPUB）。授权逐本不同：绝大多数为 Creative Commons 授权、允许编辑改编，馆方已不再新收带 CC ND（禁改作）的教材；能否商用、是否署名、改编是否同协议分享，逐本看该书标注的 CC 类型（带 NC 的不可商用）。",
-      "link": "https://open.umn.edu/opentextbooks",
-      "createdAt": "2026-12-13T16:52:05.588Z"
-    },
-    {
-      "id": "res-96",
-      "title": "Burst by Shopify 免费图库",
-      "category": "图片素材",
-      "detail": "Shopify 运营的免费高清照片库，适合网店、博客与网站配图，照片可免费下载。Burst 照片授权：可免费用于商用与非商用，可复制、修改、改编与展示，无需署名摄影师、Shopify 或 Burst（鼓励署名）；限制：不得把照片作为数字图片文件或任何形式出售，不得汇编成与 Burst 类似/竞争的服务，不得冒称照片作者。画面含商标、人物时第三方权利仍需自行核对。",
-      "link": "https://www.shopify.com/stock-photos",
-      "createdAt": "2026-12-13T16:52:07.923Z"
-    },
-    {
-      "id": "res-97",
-      "title": "Fontshare 免费字体库",
-      "category": "字体",
-      "detail": "Indian Type Foundry 的免费字体平台，提供西文字体免费下载与 API/自托管网页字体。授权逐款看标注：标 ITF Free Font License 的可免费用于个人与商用（印刷、网站、应用、广告、视频、游戏、Logo 等），无需署名，可嵌入应用与文档、自托管；限制：不得修改、子集化或格式转换字体文件，不得再分发/转售/转给外部设计师或印刷方（对方须自行从 Fontshare 下载），不得做成供第三方选用的在线字体服务。标 SIL OFL 的开源字体则按 OFL 条款（可修改再分发、附授权全文）。以西文字体为主，中文需另配。",
-      "link": "https://www.fontshare.com/",
-      "createdAt": "2026-12-13T16:52:10.895Z"
-    },
-    {
-      "id": "res-98",
-      "title": "Open Peeps 手绘人物插画",
-      "category": "图标插画",
-      "detail": "设计师 Pablo Stanley 的手绘人物插画库，身体、服装、发型、表情等部件可自由拼搭成人物，官网提供整库下载（跳转 Gumroad），适合产品插画、营销图、漫画与演示。授权 CC0（公有领域）：可免费复制、修改、混编、再分发并用于任何目的含商用，免署名、免另行许可；CC0 只放弃版权，不含商标等第三方权利。通过 Blush 等第三方服务使用时另受其条款约束，CC0 以官网整库为准。",
-      "link": "https://www.openpeeps.com/",
-      "createdAt": "2026-12-13T16:52:13.493Z"
+      "detail": "免费开源摄影工作流与 RAW 显影软件，官网提供 Linux、macOS、Windows 版免费下载，非破坏性修图并管理照片库，无需账号或订阅。GNU GPL v3 或更高版本授权：可免费使用含商用，可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它处理产出的照片归使用者所有。注意官网当前 macOS 包不支持 Intel Mac，认准官网下载，避免第三方改包。",
+      "link": "https://www.darktable.org/install/",
+      "createdAt": "2026-12-14T07:47:53.853Z"
     },
     {
       "id": "res-99",
@@ -793,12 +17,524 @@
       "createdAt": "2026-12-13T22:52:18.810Z"
     },
     {
+      "id": "res-94",
+      "title": "HandBrake",
+      "category": "软件工具",
+      "detail": "免费开源跨平台视频转码工具，官网提供 Windows、Mac、Linux 版免费下载，可把视频转成现代常用编码，无需账号或订阅，本地处理。GNU GPL v2 授权：可免费使用含商用/企业环境，可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码，第三方组件另有各自授权。用它转码产出的视频归使用者所有。认准官网下载，第三方改包可能不安全。",
+      "link": "https://handbrake.fr/",
+      "createdAt": "2026-12-13T16:52:03.236Z"
+    },
+    {
+      "id": "res-90",
+      "title": "Shotcut",
+      "category": "软件工具",
+      "detail": "免费开源跨平台视频编辑软件，官网提供 Windows、macOS、Linux 版免费下载，多轨时间线剪辑，无水印、无分辨率/时长付费墙。GNU GPL v3 授权：可免费使用含商用（剪辑作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的视频归创作者所有。注意 Microsoft Store 版为付费支持渠道，官网直下免费，认准官网。",
+      "link": "https://www.shotcut.org/download/",
+      "createdAt": "2026-12-13T10:52:11.060Z"
+    },
+    {
+      "id": "res-89",
+      "title": "VLC media player",
+      "category": "软件工具",
+      "detail": "免费开源跨平台多媒体播放器，官网提供 Windows、macOS、Linux、iOS、Android 等版本免费下载，可播放多数音视频文件、光盘与流媒体，无广告、无用户追踪。授权以 GPL v2 或更高版本为主（部分库为 LGPL，iOS 版另有 MPL 2.0）：可免费使用含商用，可研究、修改与再分发；公开分发修改版软件须按对应协议提供源码。用它播放/转码产出的内容归使用者所有。认准官网下载，避免第三方改包。",
+      "link": "https://www.videolan.org/vlc/",
+      "createdAt": "2026-12-13T10:52:08.416Z"
+    },
+    {
+      "id": "res-84",
+      "title": "LibreOffice",
+      "category": "软件工具",
+      "detail": "免费开源办公套件，官网提供 Windows、macOS、Linux 版免费下载，含文字处理、表格、演示等组件，可读写常见 Office 文档格式。授权以 MPL 2.0 为主（部分代码另有开源协议）：可免费使用含商用，可复制、修改与再分发，分发修改版须遵守 MPL 的源码提供与声明要求。用它创作的文档归创作者所有。应用商店版可能收费，官网直下免费，认准官网。",
+      "link": "https://www.libreoffice.org/download",
+      "createdAt": "2026-12-13T04:54:25.092Z"
+    },
+    {
+      "id": "res-79",
+      "title": "Audacity",
+      "category": "软件工具",
+      "detail": "免费开源音频录制与编辑软件，官网提供 Windows、macOS、Linux 版免费下载，适合播客、配音与音乐剪辑。GNU GPL 授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的音频归创作者所有。官网另有可选的云存储等付费服务，不用也可免费使用本体；认准官网下载，无官方 iOS/Android 版。",
+      "link": "https://www.audacityteam.org/download/",
+      "createdAt": "2026-12-12T22:52:35.304Z"
+    },
+    {
+      "id": "res-74",
+      "title": "Inkscape",
+      "category": "软件工具",
+      "detail": "免费开源矢量图形编辑软件，官网提供 Windows、macOS、Linux 版免费下载，适合 Logo、图标、插画与 SVG 设计。GNU GPL v2 或更高版本授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的作品归创作者所有。认准官网下载，避免第三方改包。",
+      "link": "https://inkscape.org/release/",
+      "createdAt": "2026-12-12T16:52:11.394Z"
+    },
+    {
+      "id": "res-69",
+      "title": "GIMP",
+      "category": "软件工具",
+      "detail": "免费开源图像编辑软件，官网提供 Windows、macOS、Linux 版免费下载，适合照片修图、合成与平面设计。GNU GPL v3 授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的作品归创作者所有。注意苹果 App Store 上无官方包，第三方上架的与 GIMP 团队无关，认准官网下载。",
+      "link": "https://www.gimp.org/downloads/",
+      "createdAt": "2026-12-12T10:52:13.113Z"
+    },
+    {
+      "id": "res-65",
+      "title": "Krita",
+      "category": "软件工具",
+      "detail": "免费开源数字绘画软件，官网提供 Windows、macOS、Linux 版免费下载，适合插画、漫画与概念设计。GNU GPL v3 授权：可免费使用含商用（作品可变现），可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它创作的作品归创作者所有。注意 Microsoft Store、Steam 等商店版为付费支持渠道，官网直下免费。",
+      "link": "https://krita.org/en/download/",
+      "createdAt": "2026-12-12T04:52:05.049Z"
+    },
+    {
+      "id": "res-59",
+      "title": "OBS Studio",
+      "category": "软件工具",
+      "detail": "免费开源的视频录制与直播软件，官网提供 Windows、Mac、Linux 版下载，支持场景切换、音视频混音与插件。GPL v2 或更高版本授权：可免费使用含商用（录制/直播内容可变现），可修改与再分发；公开分发修改版软件或链接 OBS 的插件须按 GPL 提供源码。用它产出的视频归创作者所有。",
+      "link": "https://obsproject.com/",
+      "createdAt": "2026-12-11T22:52:23.783Z"
+    },
+    {
+      "id": "res-54",
+      "title": "Blender",
+      "category": "软件工具",
+      "detail": "免费开源 3D 创作软件，官网可下载 Windows/macOS/Linux 版，涵盖建模、动画、渲染、视频编辑等。GNU GPL 授权：可为任何目的免费使用含商用，可分发与修改；公开分发修改版软件须按 GPL 分享修改。用它创作的作品归创作者所有，可自由商用；Blender 标志另受商标规则约束。",
+      "link": "https://www.blender.org/download/",
+      "createdAt": "2026-12-11T16:52:33.242Z"
+    },
+    {
+      "id": "res-39",
+      "title": "Flathub",
+      "category": "软件工具",
+      "detail": "Linux 应用商店（Flatpak 中央仓库），各发行版均可安装其中应用，官网免费浏览与下载。授权逐个应用不同：多数为开源免费软件，也有专有/付费应用，安装前看应用页的许可证标注；开源应用按其协议可免费使用与商用。",
+      "link": "https://flathub.org",
+      "createdAt": "2026-12-10T22:52:29.343Z"
+    },
+    {
+      "id": "res-3",
+      "title": "GitHub",
+      "category": "软件工具",
+      "detail": "全球最大开源平台，海量免费开源软件在 Releases 页直接下载；逐个项目看其开源协议。",
+      "link": "https://github.com",
+      "createdAt": "2026-12-08T04:52:46.377Z"
+    },
+    {
+      "id": "res-2",
+      "title": "PortableApps",
+      "category": "软件工具",
+      "detail": "450+ 款免费便携软件平台，免安装、免注册、无捆绑，可装进 U 盘随身用，均为免费软件。",
+      "link": "https://portableapps.com",
+      "createdAt": "2026-12-08T04:52:45.377Z"
+    },
+    {
+      "id": "res-1",
+      "title": "F-Droid",
+      "category": "软件工具",
+      "detail": "只收免费开源软件的安卓应用商店，全部应用有源码可查，无广告无追踪，免注册；国内访问官网可能需要代理。",
+      "link": "https://f-droid.org",
+      "createdAt": "2026-12-08T04:52:44.377Z"
+    },
+    {
+      "id": "res-106",
+      "title": "MDN Web Docs",
+      "category": "学习课程",
+      "detail": "Mozilla 维护的免费 Web 开发文档与学习资源，涵盖 HTML、CSS、JavaScript、Web API 与 HTTP，含浏览器兼容性表，免注册免费阅读，有中文版内容。授权边界：文档正文除另有说明外为 CC BY-SA 2.5 或更高版本，可免费复制、改编与再分发含商用，但必须署名并回链原页、改编作品须以相同协议分享；代码示例多为 CC0（早期示例为 MIT，逐页难以区分时保留来源链接更稳妥）。MDN Plus 为可选付费增值服务，不买也可免费读全部文档；Mozilla 标志与商标不在 CC 授权内。",
+      "link": "https://developer.mozilla.org/",
+      "createdAt": "2026-12-14T07:47:57.872Z"
+    },
+    {
+      "id": "res-95",
+      "title": "Open Textbook Library 开放教材图书馆",
+      "category": "学习课程",
+      "detail": "明尼苏达大学开放教育网络支持的开放教材目录，汇集各作者与出版社的开放授权教材，可免费下载、打印与采用，无需额外许可或手续，每本至少提供一种便携格式（如 PDF/EPUB）。授权逐本不同：绝大多数为 Creative Commons 授权、允许编辑改编，馆方已不再新收带 CC ND（禁改作）的教材；能否商用、是否署名、改编是否同协议分享，逐本看该书标注的 CC 类型（带 NC 的不可商用）。",
+      "link": "https://open.umn.edu/opentextbooks",
+      "createdAt": "2026-12-13T16:52:05.588Z"
+    },
+    {
+      "id": "res-80",
+      "title": "Harvard CS50 Python 入门课程",
+      "category": "学习课程",
+      "detail": "哈佛大学官方免费公开课 CS50's Introduction to Programming with Python，非哈佛学生也可通过 OpenCourseWare 免费学习全部课程材料（讲座、作业与最终项目），提交作业反馈需免费 edX 账号；edX 认证证书为可选付费，不买也可免费学。授权 CC BY-NC-SA 4.0：可免费分享与改编，但必须署名并链接授权、不得商用、改编作品须以相同协议分享。",
+      "link": "https://cs50.harvard.edu/python/",
+      "createdAt": "2026-12-12T22:52:38.203Z"
+    },
+    {
+      "id": "res-75",
+      "title": "The Odin Project",
+      "category": "学习课程",
+      "detail": "免费开源的全栈 Web 开发自学课程，含 Foundations、Full Stack JavaScript、Full Stack Ruby on Rails 等路径，以项目制学习为主，官网免费在线学习、无付费墙，注册仅用于记录进度。授权边界：课程内容为 CC BY-NC-SA 4.0，可免费分享与改编，但必须署名、不得商用（如拿去办收费培训须另行取得许可）、改编作品须以相同协议分享；课程引用的外部教程保留各自授权。无证书，以作品集为主。",
+      "link": "https://www.theodinproject.com/",
+      "createdAt": "2026-12-12T16:52:16.514Z"
+    },
+    {
+      "id": "res-70",
+      "title": "LibreTexts",
+      "category": "学习课程",
+      "detail": "非营利开放教育资源平台，教师编写的开放教材免费在线阅读，官网明确教材访问始终免费；ADAPT 作业、Jupyter Hub 等学生服务为可选付费，不用也可免费读教材。授权逐本/逐页不同，多为 Creative Commons（如 CC BY 可商用须署名，CC BY-NC-SA 不可商用、改编须同协议分享），再利用前看该书的 Licensing 说明与详细授权清单。",
+      "link": "https://LibreTexts.org",
+      "createdAt": "2026-12-12T10:52:16.414Z"
+    },
+    {
+      "id": "res-60",
+      "title": "Open Yale Courses 耶鲁开放课程",
+      "category": "学习课程",
+      "detail": "耶鲁大学官方免费公开课，讲座视频、音频、文字稿与课程材料免费在线学习和下载，免注册，无学分/证书，官网已不再新增课程。多数讲座与课程材料为 CC BY-NC-SA 3.0：可免费分享与改编，但必须按官网格式署名、不得商用、改编作品须以相同或类似协议分享；讲座中第三方材料不在 CC 授权内，逐课看 Credits 说明。",
+      "link": "http://oyc.yale.edu",
+      "createdAt": "2026-12-11T22:52:26.830Z"
+    },
+    {
+      "id": "res-55",
+      "title": "OpenLearn（The Open University）",
+      "category": "学习课程",
+      "detail": "英国开放大学官方免费学习平台，社会、健康、科学、商业等方向免费课程可在线学习。课程材料按 Creative Commons 授权免费使用，但仅限非商业用途，使用时须署名 The Open University 及作者并保留品牌关联与回链；视频、照片等可能有特殊限制，标为 PROPRIETARY 的标志与部分素材不在 CC 授权内，逐课看 Acknowledgements 说明。",
+      "link": "https://www.open.edu/openlearn",
+      "createdAt": "2026-12-11T16:52:36.998Z"
+    },
+    {
+      "id": "res-51",
+      "title": "Saylor Academy / Saylor University",
+      "category": "学习课程",
+      "detail": "非营利免费自学课程平台，商业、计算机、数学、英语、历史等方向课程免费在线学习，通过期末考试可免费拿结业证书；可选的 ACE 学分推荐考试需付监考费，不考也可全程免费学。授权：Saylor 自有课程结构与编写内容为 CC BY（可商用再利用，须署名），课程内引用的第三方教材/资源保留各自授权，逐课看其使用条款。",
+      "link": "https://www.saylor.org/Programs",
+      "createdAt": "2026-12-11T10:52:44.926Z"
+    },
+    {
+      "id": "res-40",
+      "title": "国家智慧教育公共服务平台",
+      "category": "学习课程",
+      "detail": "教育部指导的官方公共服务平台，含国家中小学、职业教育、高等教育智慧教育平台，课程教学、教师研修等资源免费在线学习，部分内容需登录。资源供个人学习使用，转载或商用须遵守平台及原资源提供方的版权说明，不得擅自用于商业用途。",
+      "link": "https://www.smartedu.cn/",
+      "createdAt": "2026-12-10T22:52:34.108Z"
+    },
+    {
+      "id": "res-34",
+      "title": "OpenStax",
+      "category": "学习课程",
+      "detail": "Rice University 非营利开放教材库，大学与高中阶段教材可免费在线阅读、下载 PDF。授权 CC BY-NC-SA 4.0：可免费使用、改编与翻译，但必须署名 OpenStax 并链接免费版、不得商用、改编作品须以相同协议分享；商用需另行申请许可。",
+      "link": "https://openstax.org",
+      "createdAt": "2026-12-10T16:52:11.970Z"
+    },
+    {
+      "id": "res-28",
+      "title": "清华大学出版社《算法不难》配书资源（网盘）",
+      "category": "学习课程",
+      "detail": "清华大学出版社在官网该书详情页公开发布的配书资源（教学PPT、示例代码等），供读者免费下载，百度网盘提取码 y3q1。来源为出版社官网（权利人自发，合法免费），只含配书资源，不含图书正文。",
+      "link": "https://pan.baidu.com/s/1XpAR_NF5eUaxuumIEUxWXA?pwd=y3q1",
+      "createdAt": "2026-12-10T05:15:23.443Z"
+    },
+    {
+      "id": "res-8",
+      "title": "Khan Academy",
+      "category": "学习课程",
+      "detail": "非营利免费学习平台，数学、科学、计算机等课程全免费无广告，适合打基础，有中文版内容。",
+      "link": "https://www.khanacademy.org",
+      "createdAt": "2026-12-08T04:52:51.377Z"
+    },
+    {
+      "id": "res-7",
+      "title": "学堂在线",
+      "category": "学习课程",
+      "detail": "清华等名校中文课程平台，大量课程免费学习，证书付费可选。",
+      "link": "https://www.xuetangx.com",
+      "createdAt": "2026-12-08T04:52:50.377Z"
+    },
+    {
+      "id": "res-6",
+      "title": "中国大学MOOC",
+      "category": "学习课程",
+      "detail": "国内名校课程平台，课程免费学习，认证证书需付费（不需要证书可全程免费）。",
+      "link": "https://www.icourse163.org",
+      "createdAt": "2026-12-08T04:52:49.377Z"
+    },
+    {
+      "id": "res-5",
+      "title": "MIT OpenCourseWare",
+      "category": "学习课程",
+      "detail": "MIT 官方免费公开课，2500+ 门课程的讲义、作业、考试与部分视频，免注册，CC BY-NC-SA 协议。",
+      "link": "https://ocw.mit.edu",
+      "createdAt": "2026-12-08T04:52:48.377Z"
+    },
+    {
+      "id": "res-4",
+      "title": "freeCodeCamp",
+      "category": "学习课程",
+      "detail": "完全免费的编程学习平台，项目制互动课程，学完可拿免费证书，全程无付费墙。",
+      "link": "https://www.freecodecamp.org",
+      "createdAt": "2026-12-08T04:52:47.377Z"
+    },
+    {
+      "id": "res-105",
+      "title": "青空文库 Aozora Bunko",
+      "category": "电子书",
+      "detail": "日本志愿者共建的免费电子图书馆，收录日本文学与非虚构作品，可在线阅读并下载文本/XHTML 等格式，免注册，界面为日文。授权逐作不同：著作权已消灭的作品可自由复制、再分发与改编，含收费使用，无需向青空文库付费或申请，馆方希望保留文件末尾的底本、输入者、校正者等书目信息；仍在著作权期的作品（作者或译者权利未消灭）仅限私人使用范围复制，超出须权利人许可，页面明示 CC 等特别许可的按其范围使用。公版判断以日本法律为准，在其他地区再利用前自行核对。",
+      "link": "https://www.aozora.gr.jp/",
+      "createdAt": "2026-12-14T07:47:57.853Z"
+    },
+    {
+      "id": "res-91",
+      "title": "Wikibooks 维基教科书（英文版）",
+      "category": "电子书",
+      "detail": "维基媒体基金会运营的免费开放内容教科书库，涵盖编程、语言、科学等方向，免费在线阅读，免注册。文本以 CC BY-SA 4.0 为主（多数与 GFDL 双授权）：可免费复制、修改与再分发含商用，但必须署名作者（回链原书/页面一般可满足）、改编作品须以相同协议分享并附授权说明；非文本媒体逐个看描述页授权，Wikibooks/Wikimedia 标志不在自由授权内。",
+      "link": "https://en.wikibooks.org/",
+      "createdAt": "2026-12-13T10:52:13.994Z"
+    },
+    {
+      "id": "res-81",
+      "title": "HathiTrust Digital Library",
+      "category": "电子书",
+      "detail": "研究型图书馆合作的数字图书馆，免费检索馆藏图书与期刊。标为 Full View 的公有领域或 CC 授权作品可免费阅读全文，公版作品可逐页下载（整本下载多限成员机构登录，非 Google 数字化条目例外）；标为 Limited（search only）的版权期内作品只能检索、不能阅读。授权逐本不同：公版作品可自由使用，CC 作品按其标注（能否商用、是否署名），可用范围还受所在地区影响。",
+      "link": "https://www.hathitrust.org/",
+      "createdAt": "2026-12-12T22:52:43.628Z"
+    },
+    {
+      "id": "res-61",
+      "title": "DOAB 开放获取图书目录",
+      "category": "电子书",
+      "detail": "同行评审开放获取学术图书的发现目录，免费检索并跳转到出版社的开放获取版本阅读/下载，DOAB 本身不托管图书全文。站内图书均可免费阅读与分享，一般采用 Creative Commons 等开放获取授权；能否商用、是否署名、能否改编逐本看元数据中的授权标注。DOAB 元数据为 CC0，可自由再利用。",
+      "link": "https://www.doabooks.org/",
+      "createdAt": "2026-12-11T22:52:30.041Z"
+    },
+    {
+      "id": "res-58",
+      "title": "中国哲学书电子化计划 Chinese Text Project",
+      "category": "电子书",
+      "detail": "开放获取的中国古代文献数字图书馆，先秦两汉及历代传世文献可免费在线检索阅读，免注册，有简繁体与英译对照。授权边界：古代原典多为公有领域可自由阅读研究；站内译文、注释与编排内容仍受各自版权约束，再利用须署名译者/作者并核对该页说明，禁止自动批量抓取，批量/API 用途需机构订阅。",
+      "link": "https://ctext.org/",
+      "createdAt": "2026-12-11T16:52:45.985Z"
+    },
+    {
+      "id": "res-38",
+      "title": "散佚海外的珍稀中医古籍427种（网盘）",
+      "category": "电子书",
+      "detail": "海外图书馆藏中医古籍公开影像合集，涵盖医经、伤寒温病、诊法、针灸、本草、医方等类，原帖目录所列多为宋元明清刻本/抄本，作品已进入公有领域；资料来源为海外各大图书馆的古籍公开影像，整理者为守村人古籍。百度网盘提取码 8888，分享页已核实可访问；另有夸克网盘 https://pan.quark.cn/s/9b42599e5501。体积较大，仅供个人学习研究，具体影像的馆藏使用条件以原馆说明为准。",
+      "link": "https://pan.baidu.com/s/1rjCvLby-cyeJGtNQSpfEzg?pwd=8888",
+      "createdAt": "2026-12-10T16:52:40.541Z"
+    },
+    {
+      "id": "res-36",
+      "title": "LibriVox",
+      "category": "电子书",
+      "detail": "志愿者朗读的公有领域有声书库，免费在线听与下载，免注册、无订阅。录音在美国为公有领域，可自由使用；官网提醒非美国用户下载前自行核对本国版权状态。",
+      "link": "https://librivox.org/",
+      "createdAt": "2026-12-10T16:52:15.054Z"
+    },
+    {
+      "id": "res-30",
+      "title": "维基文库 Wikisource",
+      "category": "电子书",
+      "detail": "维基媒体基金会运营的自由图书馆中文版，收录公有领域或自由授权的典籍、史书、小说、诗歌等文本，免费在线阅读，免注册。作品本身多为公版可自由使用；站内录入与注释内容为 CC BY-SA，再利用时需署名且衍生作品以相同协议分享，逐篇看版权说明。",
+      "link": "https://zh.wikisource.org",
+      "createdAt": "2026-12-10T10:52:19.992Z"
+    },
+    {
+      "id": "res-27",
+      "title": "《默记》六版本古籍PDF合集（网盘）",
+      "category": "电子书",
+      "detail": "南宋王铚笔记，收录明嘉靖刊本、清道光活字印本、知不足斋丛书本等 6 个版本扫描 PDF，约 121MB。作者卒于 12 世纪，作品已进入公有领域，可自由阅读研究。百度网盘提取码 et63；另有夸克网盘 https://pan.quark.cn/s/8b87f37514fd 提取码 9rju。来源：13号仓库公版古籍分享页，页面标注入库时实测可用；仅供个人学习研究。",
+      "link": "https://pan.baidu.com/s/1i4aTY3IhzIDm0BkC_MHGLg?pwd=et63",
+      "createdAt": "2026-12-10T05:15:23.420Z"
+    },
+    {
+      "id": "res-26",
+      "title": "《历代名画记》多版本PDF合集（网盘）",
+      "category": "电子书",
+      "detail": "唐代张彦远画史名著，收录汲古阁津逮秘书本、明郧阳原刊本、丛书集成初编本等 7 个版本 PDF，约 426.7MB。作者为唐代人，作品已进入公有领域，可自由阅读研究。百度网盘提取码 ne6z；另有夸克网盘 https://pan.quark.cn/s/ad15d8ee51cd 提取码 e7v9。来源：13号仓库公版古籍分享页，页面标注入库时实测可用；仅供个人学习研究。",
+      "link": "https://pan.baidu.com/s/1bMObzIF3o-4qBDEVGNGKEA?pwd=ne6z",
+      "createdAt": "2026-12-10T05:15:23.354Z"
+    },
+    {
+      "id": "res-12",
+      "title": "书格",
+      "category": "电子书",
+      "detail": "中文公版古籍善本数字图书馆，高清彩色影像 PDF 免费下载，无水印不加密，免注册；文件较大，适合大屏看书影。",
+      "link": "https://www.shuge.org",
+      "createdAt": "2026-12-08T04:52:55.377Z"
+    },
+    {
+      "id": "res-11",
+      "title": "Open Library",
+      "category": "电子书",
+      "detail": "互联网档案馆的开放图书馆，300 万+ 图书可在线借阅（含部分版权期内图书，限时借阅到期归还），免费注册账号。",
+      "link": "https://openlibrary.org",
+      "createdAt": "2026-12-08T04:52:54.377Z"
+    },
+    {
+      "id": "res-10",
+      "title": "Standard Ebooks",
+      "category": "电子书",
+      "detail": "把公版书重新精校排版的公益项目，约 1300+ 本，排版接近付费版，EPUB/AZW3/KEPUB 免费下载，免注册。",
+      "link": "https://standardebooks.org",
+      "createdAt": "2026-12-08T04:52:53.377Z"
+    },
+    {
+      "id": "res-9",
+      "title": "Project Gutenberg",
+      "category": "电子书",
+      "detail": "最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。",
+      "link": "https://www.gutenberg.org",
+      "createdAt": "2026-12-08T04:52:52.377Z"
+    },
+    {
       "id": "res-100",
       "title": "StockSnap 免费图库",
       "category": "图片素材",
       "detail": "免费高清照片库，官网照片可免费下载，适合网站、博客与商业项目配图。官网说明站内每张图片均采用 Creative Commons CC0 授权：可免费复制、修改、发布与再分发，含商用，无需付费、无需许可、无需署名（鼓励署名）。限制：不得暗示照片作者或画面人物/产品为你的品牌背书；画面含商标、肖像等第三方权利仍需自行核对，站内若发现权利问题可联系站方。",
       "link": "https://stocksnap.io/",
       "createdAt": "2026-12-13T22:52:21.887Z"
+    },
+    {
+      "id": "res-96",
+      "title": "Burst by Shopify 免费图库",
+      "category": "图片素材",
+      "detail": "Shopify 运营的免费高清照片库，适合网店、博客与网站配图，照片可免费下载。Burst 照片授权：可免费用于商用与非商用，可复制、修改、改编与展示，无需署名摄影师、Shopify 或 Burst（鼓励署名）；限制：不得把照片作为数字图片文件或任何形式出售，不得汇编成与 Burst 类似/竞争的服务，不得冒称照片作者。画面含商标、人物时第三方权利仍需自行核对。",
+      "link": "https://www.shopify.com/stock-photos",
+      "createdAt": "2026-12-13T16:52:07.923Z"
+    },
+    {
+      "id": "res-85",
+      "title": "Library of Congress Free to Use and Reuse 美国国会图书馆免费再利用馆藏",
+      "category": "图片素材",
+      "detail": "美国国会图书馆官方主题图片集，含历史照片、海报、地图、电影画面等，官网免费浏览下载。馆方说明这些精选内容属公有领域、无已知版权限制，或已获权利人许可公开使用，可免费用于自己的项目含商用；署名非强制（欢迎注明来源）。边界：仅限该 Free to Use and Reuse 栏目内的条目，馆内其他藏品逐条看 Rights 说明，隐私、商标等第三方权利仍需自行核对。",
+      "link": "https://www.loc.gov/free-to-use/",
+      "createdAt": "2026-12-13T04:54:55.734Z"
+    },
+    {
+      "id": "res-76",
+      "title": "Europeana 欧洲文化遗产数字馆藏",
+      "category": "图片素材",
+      "detail": "欧洲博物馆、图书馆、档案馆的数字化文化遗产聚合平台，含艺术品、照片、地图、书籍、音视频等，官网免费检索浏览。授权逐条不同：全部元数据为 CC0 可自由再利用（建议注明数据来源）；数字对象只能按其页面旁的权利标注使用，用站内可再利用筛选器选 Public Domain / CC0 / CC BY 等允许商用的条目，标保留所有权利的不可自由使用；无权利标注时去数据提供方网站核对。",
+      "link": "https://www.europeana.eu",
+      "createdAt": "2026-12-12T16:52:19.176Z"
+    },
+    {
+      "id": "res-71",
+      "title": "National Gallery of Art Open Access 美国国家美术馆开放获取",
+      "category": "图片素材",
+      "detail": "美国国家美术馆官方开放获取图片，在藏品页可免费下载开放获取图片。官网说明：这些作品图片可免费用于任何用途，含商用与非商用，不收使用/许可/图片访问费；藏品事实数据以 CC0 发布。边界：仅限开放获取范围内的图片，非开放获取作品需另行联系其影像服务；馆方认为开放获取图片属公有领域，但不保证第三方不主张权利，使用时请勿冒用馆方标志或暗示背书。",
+      "link": "https://www.nga.gov/artworks/free-images-and-open-access",
+      "createdAt": "2026-12-12T10:52:19.228Z"
+    },
+    {
+      "id": "res-66",
+      "title": "Art Institute of Chicago Open Access 芝加哥艺术博物馆开放获取",
+      "category": "图片素材",
+      "detail": "芝加哥艺术博物馆官方开放获取图片库，公有领域作品图片可在藏品页免费下载。标有「CC0 Public Domain Designation」的图片为 CC0：可免费用于任何目的含商用，免许可费、免额外许可，博物馆希望（非强制）注明艺术家、作品名、年代与馆名；无下载按钮的作品默认仍受版权保护，不在此免费范围内，第三方权利需使用者自行核对，逐件看标注。",
+      "link": "https://www.artic.edu/open-access-images",
+      "createdAt": "2026-12-12T04:52:05.064Z"
+    },
+    {
+      "id": "res-62",
+      "title": "Cleveland Museum of Art Open Access 克利夫兰艺术博物馆开放获取",
+      "category": "图片素材",
+      "detail": "克利夫兰艺术博物馆官方开放获取库，公有领域艺术品的高清图片与全馆藏品元数据免费下载。开放获取图片与数据为 CC0：可免费商用、改编、再分发与做周边，免许可费、免署名；仅限标为开放获取/公有领域的条目，仍在版权期的作品图片不在此免费范围内，逐件看标注。",
+      "link": "https://www.clevelandart.org/open-access",
+      "createdAt": "2026-12-11T22:52:36.590Z"
+    },
+    {
+      "id": "res-56",
+      "title": "NYPL Digital Collections 纽约公共图书馆数字馆藏",
+      "category": "图片素材",
+      "detail": "纽约公共图书馆官方数字馆藏，含历史地图、照片、手稿、植物插图等，高清图片可免费下载。用筛选器选公有领域（public domain）条目：已过版权期的材料无需许可即可再利用，署名非强制（图书馆欢迎注明来源）；未标公有领域的条目可能仍受版权限制，逐件看 Rights 标注，且公版判断以美国法律为准、其他国家需自行核对。",
+      "link": "https://digitalcollections.nypl.org/",
+      "createdAt": "2026-12-11T16:52:39.842Z"
+    },
+    {
+      "id": "res-46",
+      "title": "Rijksmuseum Collection 荷兰国立博物馆藏品",
+      "category": "图片素材",
+      "detail": "荷兰国立博物馆官方在线藏品库，艺术品高清图片与元数据免费下载。多数条目标 Public Domain 或 CC0：可自由使用含商用、免许可费，博物馆希望（非强制）注明来源；少数条目标 CC BY 4.0，须署名 Rijksmuseum；仍在版权期的作品照片不免费，逐件看版权标注。",
+      "link": "https://www.rijksmuseum.nl/en/rijksstudio",
+      "createdAt": "2026-12-11T04:52:16.193Z"
+    },
+    {
+      "id": "res-41",
+      "title": "The Met Open Access 大都会艺术博物馆开放获取",
+      "category": "图片素材",
+      "detail": "大都会艺术博物馆官方开放获取库，公有领域艺术品图片与藏品数据免费下载。标有 Open Access（OA）图标的图片为 CC0：可免费商用、改编与再分发，免署名、免许可费；未标 OA 的作品可能仍受版权或其它限制，不在此免费范围内，逐件看标注。",
+      "link": "https://www.metmuseum.org/hubs/open-access",
+      "createdAt": "2026-12-10T22:52:36.087Z"
+    },
+    {
+      "id": "res-35",
+      "title": "Wikimedia Commons 维基共享资源",
+      "category": "图片素材",
+      "detail": "维基媒体的自由媒体库，图片、音频、视频等文件免费下载。站内只收公有领域或自由授权内容，常见为 CC0、CC BY、CC BY-SA，不收带 NC（非商用）或 ND（禁改作）限制的 CC 内容；逐个文件看描述页授权：CC BY/CC BY-SA 可商用但须署名并链接授权，CC BY-SA 改编须同协议分享，公版/CC0 一般免署名。",
+      "link": "https://commons.wikimedia.org",
+      "createdAt": "2026-12-10T16:52:13.694Z"
+    },
+    {
+      "id": "res-29",
+      "title": "Openverse",
+      "category": "图片素材",
+      "detail": "WordPress 社区维护的开放授权媒体搜索引擎，可搜图片与音频；全部内容为 Creative Commons 授权或公有领域。授权逐条不同：商用前用筛选器选 CC0 或 CC BY 等允许商用的类型，CC BY 需署名，带 NC 的不可商用、带 ND 的不可改作。",
+      "link": "https://openverse.org",
+      "createdAt": "2026-12-10T10:52:15.343Z"
+    },
+    {
+      "id": "res-15",
+      "title": "Pixabay",
+      "category": "图片素材",
+      "detail": "一站式素材站，照片/插画/矢量/视频/音乐共 400 万+，Pixabay Content License：免费商用、免署名；画面含可识别商标时不可商用。",
+      "link": "https://pixabay.com",
+      "createdAt": "2026-12-08T04:52:58.377Z"
+    },
+    {
+      "id": "res-14",
+      "title": "Pexels",
+      "category": "图片素材",
+      "detail": "照片与视频素材，Pexels License：免费商用、免署名，支持中文搜索；不能原样转售未改动素材，不能暗示图中人物为产品代言。",
+      "link": "https://www.pexels.com",
+      "createdAt": "2026-12-08T04:52:57.377Z"
+    },
+    {
+      "id": "res-13",
+      "title": "Unsplash",
+      "category": "图片素材",
+      "detail": "高质量照片库，Unsplash License：免费商用、免署名；不能原样转售照片、不能拿去做竞品图库；站内 Unsplash+ 是付费区，别混。",
+      "link": "https://unsplash.com",
+      "createdAt": "2026-12-08T04:52:56.377Z"
+    },
+    {
+      "id": "res-107",
+      "title": "Dareful 免费视频素材",
+      "category": "视频素材",
+      "detail": "免费 HD/4K 视频素材库，以自然风光、航拍、海岸与延时片段为主，官网可免费下载，适合网站背景与视频剪辑取材。授权 CC BY 4.0：可免费用于个人与商业项目，可复制与改编，但必须署名 Dareful 并回链官网、附授权链接，改编时说明改动；官网建议署名格式为「Video courtesy of Dareful」并链接回站。下载前仍以单个片段页标注为准。",
+      "link": "https://dareful.com/",
+      "createdAt": "2026-12-14T07:48:00.712Z"
+    },
+    {
+      "id": "res-68",
+      "title": "Prelinger Archives 影像档案（Internet Archive）",
+      "category": "视频素材",
+      "detail": "Internet Archive 上的 Prelinger 影像合集，含广告、教育、工业与业余/家庭影片，可免费在线观看与下载，适合复古画面、纪录片与视频剪辑取材。授权边界须逐条核对：只有条目页带 Creative Commons Public Domain Dedication（公有领域奉献）标注的影片才可免费无限制使用含商用、改编与再分发；并非全合集都是公有领域，无此标注的影片不要默认免费商用，应另找带标注的版本或联系 Prelinger Archives 付费授权。",
+      "link": "https://archive.org/details/prelinger",
+      "createdAt": "2026-12-12T04:53:34.040Z"
+    },
+    {
+      "id": "res-48",
+      "title": "NASA Image and Video Library",
+      "category": "视频素材",
+      "detail": "NASA 官方图片与视频库，航天照片、视频与音频免费搜索下载。NASA 自有内容在美国一般不受版权保护，可用于教育与信息用途，须注明来源为 NASA、不得暗示 NASA 背书；商用（尤其广告、周边、含可识别人物或 NASA 标志的画面）有额外限制，第三方版权素材会单独标注、须向权利人申请，逐条看说明。",
+      "link": "https://images.nasa.gov/",
+      "createdAt": "2026-12-11T04:52:26.468Z"
+    },
+    {
+      "id": "res-17",
+      "title": "Mixkit",
+      "category": "视频素材",
+      "detail": "免费视频、音乐、音效与剪辑模板，只选标注 Free 的素材可商用、免署名；标注 Restricted 的仅限个人使用。",
+      "link": "https://mixkit.co",
+      "createdAt": "2026-12-08T04:53:00.377Z"
+    },
+    {
+      "id": "res-16",
+      "title": "Coverr",
+      "category": "视频素材",
+      "detail": "免费视频素材站，Coverr License：免费商用、免署名，免登录可下载，主打网站背景与氛围感片段。",
+      "link": "https://coverr.co",
+      "createdAt": "2026-12-08T04:52:59.377Z"
+    },
+    {
+      "id": "res-108",
+      "title": "Scott Buckley 免费配乐",
+      "category": "音乐音效",
+      "detail": "作曲家 Scott Buckley 官网的 Creative Commons 音乐库，曲目可免费下载，适合视频、播客与游戏配乐。授权 CC BY 4.0：可免费用于任何项目含商用与变现内容，可改编，但必须按官网格式署名（曲名 + by Scott Buckley - released under CC-BY 4.0 + 官网地址）；用在 YouTube 视频时署名必须放在视频描述里，否则可能收到版权 claim。不想署名需另行购买其授权。逐曲以歌曲页标注为准。",
+      "link": "https://www.scottbuckley.com.au/",
+      "createdAt": "2026-12-14T07:48:00.728Z"
     },
     {
       "id": "res-101",
@@ -809,6 +545,142 @@
       "createdAt": "2026-12-13T22:52:25.309Z"
     },
     {
+      "id": "res-87",
+      "title": "Audionautix（Jason Shaw 免费配乐）",
+      "category": "音乐音效",
+      "detail": "作曲家 Jason Shaw 官网的免费制作音乐库，曲目可免费下载，适合视频、播客与游戏配乐。授权 CC BY 4.0：可免费商用（含变现内容）、可改编，但必须按官网格式适当署名（注明 music by audionautix.com 并链接授权）；官网要求音乐须作为其他创作成果的一部分使用，不能单独原样转售曲目。不想署名需另行联系授权。",
+      "link": "https://audionautix.com/",
+      "createdAt": "2026-12-13T04:54:55.775Z"
+    },
+    {
+      "id": "res-77",
+      "title": "Jamendo",
+      "category": "音乐音效",
+      "detail": "独立音乐人平台，音乐免费在线听与下载（下载通常需免费账号），适合视频、播客配乐与个人收听。授权逐曲不同，站内曲目采用 Creative Commons 授权且都含 BY（必须署名艺人并链接授权）：CC BY / CC BY-SA 可商用（BY-SA 改编须同协议分享），带 NC 的不可商用，带 ND 的不可改作/不可配视频再分发改编版；商用前逐曲核对授权标注，站内另有付费商用授权渠道。不支持 CC0。",
+      "link": "https://www.jamendo.com",
+      "createdAt": "2026-12-12T16:52:22.124Z"
+    },
+    {
+      "id": "res-72",
+      "title": "ccMixter",
+      "category": "音乐音效",
+      "detail": "社区音乐混音站点，混音、采样与人声素材免费下载与采样分享，适合视频、播客与再创作。授权逐曲不同、每条投稿都标明所用 Creative Commons 授权：带 Noncommercial 的禁止任何商用，只允许非商用分享与采样；部分授权允许商用采样；Sampling 授权不得用于广告或推广。用前逐曲核对授权标注并按要求署名。",
+      "link": "https://ccmixter.org/",
+      "createdAt": "2026-12-12T10:52:23.199Z"
+    },
+    {
+      "id": "res-52",
+      "title": "Free Music Archive",
+      "category": "音乐音效",
+      "detail": "独立音乐人开放授权音乐库，免费在线听与下载，适合视频、播客配乐。授权逐曲不同，以歌曲页标注为准：CC BY/CC BY-SA 可商用但须署名（BY-SA 改编须同协议分享），CC0 可商用免署名；带 NC 的不可商用，带 ND 的不可改作、不可配视频，旧 FMA-Limited 仅限个人下载收听。商用前用站内授权筛选器选允许商用的类型。",
+      "link": "https://freemusicarchive.org/",
+      "createdAt": "2026-12-11T10:52:44.966Z"
+    },
+    {
+      "id": "res-47",
+      "title": "Musopen",
+      "category": "音乐音效",
+      "detail": "非营利古典音乐库，提供录音、乐谱与教材，官网称免费向公众提供且无版权限制，适合配乐与学习。授权逐曲/逐份乐谱看页面标注（公有领域或 CC 授权居多），商用前确认该条目的具体授权与是否需署名；站内另有付费会员选项，免费范围以官网当前说明为准。",
+      "link": "https://musopen.org/",
+      "createdAt": "2026-12-11T04:52:22.657Z"
+    },
+    {
+      "id": "res-42",
+      "title": "Incompetech（Kevin MacLeod 免费配乐）",
+      "category": "音乐音效",
+      "detail": "作曲家 Kevin MacLeod 官网的免版税配乐库，适合视频、播客与游戏配乐。免费使用走 CC BY 4.0：可商用（含变现视频）、可改编，但必须按站内格式署名（曲名 + Kevin MacLeod (incompetech.com) + CC BY 4.0 链接）；不想署名需另购其付费标准授权。音乐本身有版权，不是公有领域。",
+      "link": "https://incompetech.com",
+      "createdAt": "2026-12-10T22:52:38.269Z"
+    },
+    {
+      "id": "res-19",
+      "title": "Freesound",
+      "category": "音乐音效",
+      "detail": "海量用户上传音效样本，逐条授权不同：选 CC0 或 CC BY（需署名）的可商用，避开 CC BY-NC 的商用场景。",
+      "link": "https://freesound.org",
+      "createdAt": "2026-12-08T04:53:02.377Z"
+    },
+    {
+      "id": "res-18",
+      "title": "Pixabay Music",
+      "category": "音乐音效",
+      "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
+      "link": "https://pixabay.com/music",
+      "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-97",
+      "title": "Fontshare 免费字体库",
+      "category": "字体",
+      "detail": "Indian Type Foundry 的免费字体平台，提供西文字体免费下载与 API/自托管网页字体。授权逐款看标注：标 ITF Free Font License 的可免费用于个人与商用（印刷、网站、应用、广告、视频、游戏、Logo 等），无需署名，可嵌入应用与文档、自托管；限制：不得修改、子集化或格式转换字体文件，不得再分发/转售/转给外部设计师或印刷方（对方须自行从 Fontshare 下载），不得做成供第三方选用的在线字体服务。标 SIL OFL 的开源字体则按 OFL 条款（可修改再分发、附授权全文）。以西文字体为主，中文需另配。",
+      "link": "https://www.fontshare.com/",
+      "createdAt": "2026-12-13T16:52:10.895Z"
+    },
+    {
+      "id": "res-86",
+      "title": "Fontsource 开源字体自托管库",
+      "category": "字体",
+      "detail": "开源字体目录与自托管工具，字体打包为独立 NPM 包，可免费用于网页与应用并离线加载，含思源黑体/宋体等中文字体。授权逐款不同：多数为 SIL OFL 1.1（可免费商用、嵌入与修改，禁止单独出售字体文件，再分发须附授权全文），少数为 Apache 2.0 或 Ubuntu Font License；使用前看该字体页或包内 README 的具体授权。",
+      "link": "https://fontsource.org/",
+      "createdAt": "2026-12-13T04:54:55.754Z"
+    },
+    {
+      "id": "res-50",
+      "title": "华为 HarmonyOS Sans 鸿蒙黑体",
+      "category": "字体",
+      "detail": "华为官方无衬线字体，完整支持简繁中文及拉丁、希腊、西里尔、阿拉伯语系，官方设计文档页提供字体资源免费下载。字体包内许可为免版税授权：用字体制作的海报、Logo、宣传物料与应用可自由分发或出售（可商用）；限制：不得修改字体文件、不得单独再分发或出售字体文件，嵌入/随软件分发时须在软件中显著注明使用了 HarmonyOS Sans 并保留版权声明与许可协议，使用前以所下载字体包内协议为准。",
+      "link": "https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/font-0000001828772001",
+      "createdAt": "2026-12-11T10:52:44.902Z"
+    },
+    {
+      "id": "res-43",
+      "title": "小米 MiSans 字体",
+      "category": "字体",
+      "detail": "小米官方字体（MiSans Global），官网免费下载，含多字重与可变字体。官方说明为全球免费商用字体，可用于任何平台与商业项目，可嵌入软件（嵌入时须在软件中注明使用了 MiSans）；可调字重、间距，但不得改变字形外观或组件，不得单独转售/再分发字体文件。",
+      "link": "https://hyperos.mi.com/font/en/faq/",
+      "createdAt": "2026-12-10T22:52:42.187Z"
+    },
+    {
+      "id": "res-37",
+      "title": "得意黑 Smiley Sans",
+      "category": "字体",
+      "detail": "atelierAnchor 出品的开源中文窄斜黑体，适合标题、海报与视频封面，官网提供下载并链接 GitHub 仓库。SIL OFL 1.1 授权：可免费商用、可嵌入与修改，成品图文中无需署名；禁止单独出售字体文件，再分发字体文件须附 OFL 授权全文，衍生字体须同守 OFL 且不得使用保留名称「得意黑/Smiley」。",
+      "link": "https://atelier-anchor.com/typefaces/smiley-sans",
+      "createdAt": "2026-12-10T16:52:16.362Z"
+    },
+    {
+      "id": "res-31",
+      "title": "霞鹜文楷 LXGW WenKai",
+      "category": "字体",
+      "detail": "开源中文字体（仿宋与楷体风格，简繁日韩多字重），在 GitHub Releases 免费下载 TTF。SIL OFL 1.1 授权：个人与企业均可免费商用、可嵌入软件或 APP、可修改制作衍生字体（衍生须同守 OFL 且不得使用保留名称「霞鹜/LXGW」）；禁止单独出售字体文件，再分发需附 OFL.txt 全文。",
+      "link": "https://github.com/lxgw/LxgwWenKai",
+      "createdAt": "2026-12-10T10:52:20.008Z"
+    },
+    {
+      "id": "res-22",
+      "title": "站酷字体",
+      "category": "字体",
+      "detail": "站酷公益字体合集页：快乐体、高端黑、庆科黄油体、文艺体等免费商用（含商用授权声明）；注意站酷部分新款字体需另行授权，下载前逐款看授权说明。",
+      "link": "https://www.zcool.com.cn/special/zcoolfonts/",
+      "createdAt": "2026-12-08T04:53:05.377Z"
+    },
+    {
+      "id": "res-21",
+      "title": "阿里巴巴普惠体",
+      "category": "字体",
+      "detail": "阿里官方中文字体，全球永久免费正版商用，7 档字重；边界：不可修改字形、不可用于商标注册、不可转售字体文件。",
+      "link": "https://www.alibabafonts.com",
+      "createdAt": "2026-12-08T04:53:04.377Z"
+    },
+    {
+      "id": "res-20",
+      "title": "Google Fonts",
+      "category": "字体",
+      "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
+      "link": "https://fonts.google.com",
+      "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
       "id": "res-102",
       "title": "SVG Repo 图标矢量库",
       "category": "图标插画",
@@ -817,12 +689,180 @@
       "createdAt": "2026-12-13T22:52:33.217Z"
     },
     {
+      "id": "res-98",
+      "title": "Open Peeps 手绘人物插画",
+      "category": "图标插画",
+      "detail": "设计师 Pablo Stanley 的手绘人物插画库，身体、服装、发型、表情等部件可自由拼搭成人物，官网提供整库下载（跳转 Gumroad），适合产品插画、营销图、漫画与演示。授权 CC0（公有领域）：可免费复制、修改、混编、再分发并用于任何目的含商用，免署名、免另行许可；CC0 只放弃版权，不含商标等第三方权利。通过 Blush 等第三方服务使用时另受其条款约束，CC0 以官网整库为准。",
+      "link": "https://www.openpeeps.com/",
+      "createdAt": "2026-12-13T16:52:13.493Z"
+    },
+    {
+      "id": "res-93",
+      "title": "Font Awesome Free 图标",
+      "category": "图标插画",
+      "detail": "免费开源图标库的 Free 版，官网可下载图标包用于网页、桌面与移动应用。授权分三部分：图标（SVG/JS）为 CC BY 4.0、字体文件为 SIL OFL 1.1、代码为 MIT，均可免费商用；署名要求已内嵌在下载文件的注释中，正常使用保留注释即可，不要主动删除。边界：仅 Free 版在此范围内，Pro 图标需付费授权；品牌图标商标归各品牌所有，只能用于指代对应品牌，不得暗示背书。",
+      "link": "https://fontawesome.com/",
+      "createdAt": "2026-12-13T10:52:29.020Z"
+    },
+    {
+      "id": "res-92",
+      "title": "Open Doodles 手绘插画",
+      "category": "图标插画",
+      "detail": "设计师 Pablo Stanley 的免费手绘人物插画集，官网可直接下载 SVG、PNG，部分含 GIF，适合网页、演示与社交配图。授权 CC0：可免费复制、编辑、混编、分享或重绘用于任何目的含商用，免署名、免另行许可；站内跳转 Blush 编辑等第三方服务另有其条款，CC0 只覆盖插画本身。",
+      "link": "https://www.opendoodles.com/",
+      "createdAt": "2026-12-13T10:52:25.697Z"
+    },
+    {
+      "id": "res-88",
+      "title": "Simple Icons 品牌图标库",
+      "category": "图标插画",
+      "detail": "单色品牌 SVG 图标库，官网可搜索下载，也可通过 CDN 或 NPM 包引用，适合技术栈展示、集成目录与页脚链接。项目本身以 CC0 发布，图标文件可免费商用、修改与再分发，免署名；但并非每个图标都是 CC0，少数图标另有单独授权，逐个看图标卡的 license 链接。重要边界：品牌 Logo 的商标权归各品牌所有，只能用于指代对应品牌，不得暗示合作或背书，使用前看品牌规范。",
+      "link": "https://simpleicons.org/",
+      "createdAt": "2026-12-13T04:54:55.792Z"
+    },
+    {
+      "id": "res-82",
+      "title": "Material Symbols（Google 图标）",
+      "category": "图标插画",
+      "detail": "Google 官方 Material Symbols 图标库，官网可浏览并下载单个 SVG/PNG，也可下载可变字体文件或通过 Google Fonts 引用，适合网页、Android 与 iOS 界面。Apache License 2.0 授权：可免费商用、修改与再分发，页面使用无需署名（署名受欢迎但非必须）；分发副本时须保留版权与许可声明。不含第三方品牌 Logo。",
+      "link": "https://fonts.google.com/icons",
+      "createdAt": "2026-12-12T22:52:48.740Z"
+    },
+    {
+      "id": "res-78",
+      "title": "Remix Icon",
+      "category": "图标插画",
+      "detail": "中性风格系统图标库，线条与填充两种风格，官网可搜索并下载 SVG/PNG，也有网页字体与 React/Vue 包。Remix Icon License v1.0（2026 年 1 月更新）：可免费用于个人、商用与客户项目，可修改，署名受欢迎但非必须；限制：不得单独出售/打包成图标包或图标字体、不得做成竞品图标库、不得用作 Logo/商标/品牌标识（含 App 图标）；品牌图标只能用于指向对应品牌。注意旧资料写的 Apache 2.0 已过时。",
+      "link": "https://remixicon.com",
+      "createdAt": "2026-12-12T16:52:26.274Z"
+    },
+    {
+      "id": "res-73",
+      "title": "Bootstrap Icons",
+      "category": "图标插画",
+      "detail": "Bootstrap 官方开源 SVG 图标库，提供单个 SVG、SVG sprite、图标字体与 CSS/Sass，可脱离 Bootstrap 独立用于任何项目，官网可浏览搜索并下载。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。",
+      "link": "https://icons.getbootstrap.com/docs/",
+      "createdAt": "2026-12-12T10:52:25.976Z"
+    },
+    {
+      "id": "res-67",
+      "title": "Phosphor Icons",
+      "category": "图标插画",
+      "detail": "开源界面图标库，同一图标有 Thin、Light、Regular、Bold、Fill、Duotone 六种字重，官网可搜索预览并下载/复制 SVG，也有 React、Vue、Web 等官方包。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发图标副本时须保留版权与 MIT 许可声明。",
+      "link": "https://phosphoricons.com/",
+      "createdAt": "2026-12-12T04:52:05.082Z"
+    },
+    {
+      "id": "res-63",
+      "title": "Feather Icons",
+      "category": "图标插画",
+      "detail": "开源线条 SVG 图标库，官网可预览、调尺寸/线宽/颜色并下载，也可通过 npm 包用于网页项目。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。不含品牌 Logo（第三方品牌图标包另有授权）。",
+      "link": "https://feathericons.com/",
+      "createdAt": "2026-12-11T22:52:39.598Z"
+    },
+    {
+      "id": "res-57",
+      "title": "Heroicons",
+      "category": "图标插画",
+      "detail": "Tailwind CSS 团队出品的免费 SVG 界面图标库，含 outline 与 solid 等风格，可复制 SVG 或用官方 React/Vue 包。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。不含品牌 Logo。",
+      "link": "https://github.com/tailwindlabs/heroicons",
+      "createdAt": "2026-12-11T16:52:43.080Z"
+    },
+    {
+      "id": "res-49",
+      "title": "Tabler Icons",
+      "category": "图标插画",
+      "detail": "开源 SVG 图标库，线条与填充两种风格，官网/GitHub 免费下载，也可通过 npm 包用于网页与各框架项目。MIT 授权：可免费商用、修改与再分发，页面使用无需署名；分发副本时须保留版权与 MIT 许可声明。",
+      "link": "https://github.com/tabler/tabler-icons",
+      "createdAt": "2026-12-11T10:52:32.986Z"
+    },
+    {
+      "id": "res-45",
+      "title": "Kenney 游戏素材",
+      "category": "图标插画",
+      "detail": "免费游戏素材库，含 2D、3D、UI、音频、像素与纹理素材包，官网逐包免费下载。素材包页标注 Creative Commons CC0：可免费商用、改编与再分发，免署名；下载前仍看具体素材包页的授权标注，Kenney 标志本身不在 CC0 范围内、不要冒用。另有付费打包版只是方便合集，单包免费下载不受影响。",
+      "link": "https://kenney.nl/assets",
+      "createdAt": "2026-12-11T04:52:14.063Z"
+    },
+    {
+      "id": "res-32",
+      "title": "Lucide",
+      "category": "图标插画",
+      "detail": "社区维护的开源线条图标库，SVG 格式，可调颜色、尺寸与线宽，有各主流框架的官方包。ISC 授权（源自 Feather 的图标为 MIT）：可免费商用、修改与再分发，无需页面署名，但分发副本时需保留版权与许可声明；不含品牌 Logo。",
+      "link": "https://lucide.dev",
+      "createdAt": "2026-12-10T10:52:20.022Z"
+    },
+    {
+      "id": "res-25",
+      "title": "Flaticon",
+      "category": "图标插画",
+      "detail": "海量图标库，免费版下载需署名（attribution），不署名要开 Premium；下载时看清每个图标的授权标注。",
+      "link": "https://www.flaticon.com",
+      "createdAt": "2026-12-08T04:53:08.377Z"
+    },
+    {
+      "id": "res-24",
+      "title": "unDraw",
+      "category": "图标插画",
+      "detail": "免费开源风格插画库，可在线改配色下载 SVG，unDraw 协议：免费商用、免署名。",
+      "link": "https://undraw.co",
+      "createdAt": "2026-12-08T04:53:07.377Z"
+    },
+    {
+      "id": "res-23",
+      "title": "Iconify",
+      "category": "图标插画",
+      "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
+      "link": "https://iconify.design",
+      "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
       "id": "res-103",
       "title": "World Bank Data Catalog 世界银行数据目录",
       "category": "其他",
       "detail": "世界银行官方开放数据目录，汇集世界银行及合作机构的发展、经济、教育、健康、气候等数据集，可免费检索与下载。世界银行自产数据集默认采用 CC BY 4.0：可免费复制、修改与分发含商用，但必须适当署名并说明改动（含翻译）；部分数据集为 ODbL（须署名、再分发须同协议并用开放格式）、微观数据研究授权（仅限统计科研、不得转售/再分发、须引用来源）或第三方自定义授权，逐个数据集看其授权标注，不要默认全部可商用。",
       "link": "https://datacatalog.worldbank.org/collections",
       "createdAt": "2026-12-13T22:52:36.843Z"
+    },
+    {
+      "id": "res-83",
+      "title": "OpenStreetMap 开放地图数据",
+      "category": "其他",
+      "detail": "志愿者共建的免费世界地图，官网可免费浏览、搜索与路线规划，地图数据可免费下载用于制图与 GIS。数据为 ODbL 1.0 授权：可免费商用、复制与改编，但必须署名「© OpenStreetMap contributors」并说明数据适用 ODbL；公开分发改编后的数据库须以相同协议分享。注意官方瓦片服务器有使用政策，不可批量抓取瓦片冒充免费托管。",
+      "link": "https://www.openstreetmap.org/",
+      "createdAt": "2026-12-12T22:52:53.000Z"
+    },
+    {
+      "id": "res-64",
+      "title": "Natural Earth 公有领域地图数据",
+      "category": "其他",
+      "detail": "公有领域世界地图数据集，提供 1:10m、1:50m、1:110m 三种比例尺的矢量与栅格数据（国家边界、城市、河流、道路、地形晕渲等），官网免费下载，适合制图与 GIS 可视化。授权：全部数据为公有领域，可免费商用、修改与再分发，无需许可、署名非强制（官网建议可注明 Made with Natural Earth）；边界为实际控制线并提供不同视角版本，正式出版前自行核对所需版本。",
+      "link": "https://www.naturalearthdata.com/",
+      "createdAt": "2026-12-12T04:52:05.007Z"
+    },
+    {
+      "id": "res-53",
+      "title": "ambientCG",
+      "category": "其他",
+      "detail": "免费 3D 素材库，提供 PBR 材质、纹理、HDRI、3D 模型与地形等素材，官网免费下载，适合游戏、建筑可视化与 3D 创作。全部素材为 CC0 1.0（等同公有领域）：可免费商用、改编与再分发，可包含在出售的产品中，免署名（署名受欢迎但非必须）；网站 Logo 与非素材内容不在 CC0 范围内，部分工程源文件为 Patreon 支持者权益，普通素材下载不受影响。",
+      "link": "https://ambientcg.com/",
+      "createdAt": "2026-12-11T10:52:44.994Z"
+    },
+    {
+      "id": "res-44",
+      "title": "Poly Haven",
+      "category": "其他",
+      "detail": "免费 3D 素材库，提供 HDRI 环境贴图、PBR 纹理与 3D 模型，官网免费下载。全部素材为 CC0（等同公有领域）：可用于任何目的含商用，可改编、再分发甚至包含在出售的产品中，免署名（署名受欢迎但非必须）；网站 Logo 与非素材内容不在 CC0 范围内。",
+      "link": "https://polyhaven.com/hdris",
+      "createdAt": "2026-12-11T04:52:10.797Z"
+    },
+    {
+      "id": "res-33",
+      "title": "Smithsonian Open Access",
+      "category": "其他",
+      "detail": "史密森尼学会官方开放获取库，可免费下载、分享、再利用其博物馆与研究机构的 2D/3D 数字藏品图片与数据。标 CC0 的条目已放弃版权限制，可商用、免署名、免许可费；未标 CC0 的条目有使用条件，第三方权利（如商标、肖像）仍可能受限，逐条看标注。",
+      "link": "https://www.si.edu/openaccess",
+      "createdAt": "2026-12-10T10:52:20.036Z"
     }
   ]
 }

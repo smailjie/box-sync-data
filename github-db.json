@@ -110,6 +110,16 @@
     },
     {
       "category": "星星最多",
+      "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
+      "growth": "",
+      "language": "Shell",
+      "link": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock/skills",
+      "stars": 346626,
+      "createdAt": "2026-11-22T22:48:52.842Z"
+    },
+    {
+      "category": "星星最多",
       "description": "免费开源网络服务与 Web 应用的自托管清单，覆盖上百类服务，可部署在自己的服务器上。",
       "growth": "",
       "language": "",
@@ -117,16 +127,6 @@
       "repo": "awesome-selfhosted/awesome-selfhosted",
       "stars": 343582,
       "createdAt": "2026-11-22T22:48:52.876Z"
-    },
-    {
-      "category": "星星最多",
-      "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
-      "growth": "今日 +694",
-      "language": "Shell",
-      "link": "https://github.com/mattpocock/skills",
-      "repo": "mattpocock/skills",
-      "stars": 340732,
-      "createdAt": "2026-11-22T22:48:52.842Z"
     },
     {
       "category": "星星最多",
@@ -165,7 +165,7 @@
       "language": "JavaScript",
       "link": "https://github.com/affaan-m/ECC",
       "repo": "affaan-m/ECC",
-      "stars": 317270,
+      "stars": 322567,
       "createdAt": "2026-11-22T22:48:52.925Z"
     },
     {
@@ -2259,6 +2259,26 @@
       "createdAt": "2026-11-30T01:49:18.242Z"
     },
     {
+      "category": "最热门",
+      "description": "面向高合规团队和个人电脑的私有 AI Agent 开源 Python 框架，可完全离线运行。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/MervinPraison/PraisonAI",
+      "repo": "MervinPraison/PraisonAI",
+      "stars": 10418,
+      "createdAt": "2026-12-14T07:47:42.077Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "面向高合规团队和个人电脑的私有 AI Agent 开源 Python 框架，可完全离线运行。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/MervinPraison/PraisonAI",
+      "repo": "MervinPraison/PraisonAI",
+      "stars": 10418,
+      "createdAt": "2026-12-11T13:48:21.838Z"
+    },
+    {
       "category": "AI项目",
       "description": "开源 AI 视频 Agent：把任意编程 Agent 变成视频 Agent，带编辑器可手动修改成片。",
       "growth": "",
@@ -2297,16 +2317,6 @@
       "repo": "larpcity/larp",
       "stars": 10047,
       "createdAt": "2026-12-08T07:49:27.826Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "面向高合规团队和个人电脑的私有 AI Agent 开源 Python 框架，可完全离线运行。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/MervinPraison/PraisonAI",
-      "repo": "MervinPraison/PraisonAI",
-      "stars": 9950,
-      "createdAt": "2026-12-11T13:48:21.838Z"
     },
     {
       "category": "AI项目",
@@ -2397,6 +2407,26 @@
       "repo": "huami1314/GestaltX",
       "stars": 8913,
       "createdAt": "2026-11-25T01:49:49.614Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "本地一体 AI 工作室：聊天、图片视频生成、编程 Agent 全在本机运行，无需 Docker、终端或云端。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "stars": 8773,
+      "createdAt": "2026-12-14T07:47:42.042Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "本地一体 AI 工作室：聊天、图片视频生成、编程 Agent 全在本机运行，无需 Docker、终端或云端。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "stars": 8773,
+      "createdAt": "2026-12-09T13:49:05.765Z"
     },
     {
       "category": "新项目",
@@ -2577,16 +2607,6 @@
       "repo": "weave-os/router",
       "stars": 5880,
       "createdAt": "2026-12-11T13:48:29.392Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "本地一体 AI 工作室：聊天、图片视频生成、编程 Agent 全在本机运行，无需 Docker、终端或云端。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "repo": "PurpleDoubleD/locally-uncensored",
-      "stars": 5848,
-      "createdAt": "2026-12-09T13:49:05.765Z"
     },
     {
       "category": "涨星最快",

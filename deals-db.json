@@ -1219,6 +1219,20 @@
       "createdAt": "2026-12-12T02:44:38.605Z"
     },
     {
+      "id": "deal-470",
+      "title": "Apple Music 新订阅免费 3 个月：个人/家庭计划，至 2027 年 1 月 6 日",
+      "platform": "Apple Music",
+      "category": "会员订阅",
+      "content": "活动时间：2026 年 12 月 7 日至 2027 年 1 月 6 日。Apple Music 节日活动：符合条件的新订阅用户免费 3 个月，个人计划与家庭计划均可，覆盖 52 个市场。领取方式：在 iPhone、iPad、Mac 或 Apple Vision Pro 上打开 Apple Music，按提示开通免费试用（非上述设备兑换的新用户只有 1 个月免费）。注意：仅限新订阅用户；试用结束自动按标准价续费（来源页标个人 $11.99/月、家庭 $19.99/月），不想续费记得提前取消；所在地区是否在 52 个市场内以 Apple Music 页面实际显示为准。来源：RouteNote 2026-12-09 报道核验（引活动条款），2026-12-14 核验。",
+      "priceNote": "",
+      "link": "https://routenote.com/blog/how-to-get-apple-music-for-free-for-3-months/",
+      "expiresAt": "2027-01-06T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T08:44:57.928Z"
+    },
+    {
       "id": "deal-330",
       "title": "CLIP STUDIO PAINT EX 再次免费体验：过期用户也能免费用全部功能，至 2027 年 1 月 6 日",
       "platform": "CLIP STUDIO",
@@ -1455,6 +1469,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-471",
+      "title": "itch.io 免费游戏 Dual Chroma: Academy Carols：原价 $2.00，0 元领永久保留",
+      "platform": "itch.io",
+      "category": "免费领取",
+      "content": "活动时间：即日起可领，截止时间未注明，先到先得。PC 游戏 Dual Chroma: Academy Carols 在 itch.io 限时免费，原价 $2.00，DRM-Free，0 元领取后永久保留。领取方式：进 itch.io 游戏页面 0 元领取/下载，登录账号可加入游戏库。注意：以 itch.io 页面实时状态为准，过期恢复原价。来源：FreeGG 2026-12-13 免费游戏汇总核验，2026-12-14 核验。",
+      "priceNote": "",
+      "link": "https://freegg.gg/free-games/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T08:45:00.061Z"
+    },
+    {
+      "id": "deal-469",
+      "title": "IObit Driver Booster 14 PRO 免费 6 个月授权：原价 $39.95/年，Windows 驱动更新",
+      "platform": "WinningPC / IObit",
+      "category": "软件工具",
+      "content": "活动时间：即日起可领，截止时间未注明，先到先得（共享授权码各自带固定到期日，来源页称介于 2026 年 12 月 16 日至 2027 年 6 月 1 日，注册时挑到期最晚的）。IObit Driver Booster 14 PRO 免费 6 个月授权，原价 $39.95（1 年/1 台），解锁 2300 万+ 驱动库、高速/定时自动更新、游戏加速与 DLL 修复；支持 Windows 7-11（含 ARM64），个人非商业使用。领取方式：在 WinningPC 活动页点 Reveal claim link 显示共享授权码与官方安装包，安装后点 Enter Code 填码 Register Now。注意：免绑卡、到期自动回落免费版不扣费；不含技术支持。来源：WinningPC 2026-12-13 核验页，2026-12-14 核验。",
+      "priceNote": "",
+      "link": "https://winningpc.com/iobit-driver-booster-pro-coupon-code-review/comment-page-2/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T08:44:53.474Z"
+    },
+    {
+      "id": "deal-468",
+      "title": "ModelBest MiniCPM-V-4.7 API 限免：1B/35B-A3B 视觉模型 0 credits，256K 上下文",
+      "platform": "ModelBest",
+      "category": "AI订阅",
+      "content": "活动时间：限时免费，截止时间未注明，先到先得（平台称模型/价格变更提前一周通知）。MiniCPM-V-4.7-1B 与 MiniCPM-V-4.7-35B-A3B 两个视觉模型在 ModelBest API 平台限免，输入输出均为 0 credits；支持图片/视频理解、256K 上下文、思考模式、函数调用，OpenAI 兼容接口。领取方式：国际站用邮箱/Google/GitHub 注册（免手机号），控制台创建 API Key，base_url 设 https://api.modelbest.ai/v1，模型填 MiniCPM-V-4.7-1B 或 MiniCPM-V-4.7-35B-A3B；国内站需大陆手机号，base_url 为 https://api.modelbest.cn/v1。注意：仅这两款免费，平台其他模型照常扣 credits；免费档有速率限制。来源：AI Promo Now 汇总核验及 ModelBest 官方模型页价格表（Free for a limited time），2026-12-14 核验。",
+      "priceNote": "",
+      "link": "https://www.aipromonow.com/en/promos/modelbest-minicpm-v-4-7-free-api",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T08:44:50.460Z"
+    },
+    {
+      "id": "deal-467",
+      "title": "MOSS API 限免：MOSS-Live-1.1 实时音视频 0 元调用，另 MOSS-VL 视觉模型免费",
+      "platform": "MOSS API",
+      "category": "AI订阅",
+      "content": "活动时间：限时免费，截止时间未注明，先到先得。MOSS-Live-1.1 实时音视频对话模型限免：语音通话原价 ¥0.25/分钟、视频 ¥0.40/分钟、语音待机 ¥0.05/分钟、视频待机 ¥0.08/分钟、会话内联网搜索 ¥0.02/次，免费期全部按 ¥0 计费、不预扣额度；同平台 MOSS-VL-1.0 与 MOSS-VL-Realtime-1.0 视觉模型亦限时免费，每次请求 0 Credits。领取方式：在 platform.moss.cn 注册（大陆手机号，或邮箱/Google 登录）创建 API Key，Live 模型走 WebSocket 端点 /v1/realtime（model=moss-live-1.1）。注意：每用户最多 3 条并发连接、单连接最长 60 分钟；容量满时可能开不了会话；输入输出可能用于训练，敏感对话慎用；免费期结束可能恢复原价。来源：BrickSub 2026-12-10 核验（引 MOSS 官方定价页）及 AI Promo Now 2026-12-14 在线列表复核。",
+      "priceNote": "",
+      "link": "https://bricksub.com/en/d/moss-live-1-1-free/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T08:44:46.865Z"
     },
     {
       "id": "deal-466",
