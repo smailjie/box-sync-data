@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-113",
+      "title": "KeePassXC 密码管理器",
+      "category": "软件工具",
+      "detail": "免费开源跨平台密码管理器，官网提供 Windows、macOS、Linux 版免费下载，密码存放在本地加密文件里，无账号、无云服务、无广告与追踪、无订阅。官网称源码以 GPLv3 授权开放：可免费使用含商用，可查看、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它保管的密码数据归使用者所有，同步需自行安排加密文件的存放。无官方手机版，认准官网下载，避免第三方改包。",
+      "link": "https://keepassxc.org/",
+      "createdAt": "2026-12-14T10:53:04.763Z"
+    },
+    {
       "id": "res-104",
       "title": "darktable RAW 照片处理",
       "category": "软件工具",
@@ -489,6 +497,14 @@
       "createdAt": "2026-12-08T04:52:56.377Z"
     },
     {
+      "id": "res-109",
+      "title": "Vecteezy 免费视频素材",
+      "category": "视频素材",
+      "detail": "综合素材站，含免费与 Pro 付费视频，下载前认准标 Free License 的素材。免费授权：可用于个人及部分商业小项目，必须署名作者；数字项目可在线使用，视频/影视制作预算上限 1000 美元，印刷上限 50 份，不得用于转售产品；每次下载只对应一个设计项目，换项目需重新下载授权；不得把素材原文件单独转售、再分发或供他人提取。标 Editorial Use Only 的只能用于新闻纪实类用途，禁止商业/宣传使用。无法署名时需升级付费授权。",
+      "link": "https://www.vecteezy.com",
+      "createdAt": "2026-12-14T10:52:44.759Z"
+    },
+    {
       "id": "res-107",
       "title": "Dareful 免费视频素材",
       "category": "视频素材",
@@ -527,6 +543,14 @@
       "detail": "免费视频素材站，Coverr License：免费商用、免署名，免登录可下载，主打网站背景与氛围感片段。",
       "link": "https://coverr.co",
       "createdAt": "2026-12-08T04:52:59.377Z"
+    },
+    {
+      "id": "res-111",
+      "title": "Bensound 免费配乐",
+      "category": "音乐音效",
+      "detail": "配乐站，站内 Free Music 分区的曲目可按免费署名授权下载，其余曲目需付费授权。免费范围：可用于免费观看的在线视频/直播（含 YouTube 变现视频），或不产生收入的教育类戏剧与影片；必须署名——在线视频要把下载时给出的署名文本原样放进视频简介，且每段署名文本只对应一个视频，同一首歌用在新视频要重新下载获取新文本，多首歌逐首署名。广告、播客、客户项目、游戏/App 等不在免费范围内，需买付费授权；不得用其音乐做歌曲或混音再创作。",
+      "link": "https://www.bensound.com",
+      "createdAt": "2026-12-14T10:52:54.573Z"
     },
     {
       "id": "res-108",
@@ -607,6 +631,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-110",
+      "title": "思源黑体 Source Han Sans",
+      "category": "字体",
+      "detail": "Adobe 与 Google 合作的开源泛 CJK 黑体，覆盖简体、繁体中文及日韩文字，官方 GitHub 的 release 分支可免费下载 OTF/OTC 等字体包。SIL Open Font License 1.1 授权：可免费使用含商用（海报、视频、Logo、印刷、网页与 App 嵌入均可），使用时无需署名或通知作者；不得单独出售字体文件本身（可随软件/产品打包）；修改发布的衍生字体须继续采用 OFL 且不得使用 Source Han、思源等保留名称。认准官方仓库下载。",
+      "link": "https://github.com/adobe-fonts/source-han-sans/tree/release",
+      "createdAt": "2026-12-14T10:52:50.315Z"
     },
     {
       "id": "res-97",
@@ -815,6 +847,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-112",
+      "title": "Wikidata 维基数据",
+      "category": "其他",
+      "detail": "维基媒体基金会的结构化开放知识库，人与机器都可读取，可免费查询、通过 API 与 SPARQL 查询服务取数，也可整库下载。授权：结构化数据（主、属性、词位等命名空间）以 CC0 释出到公有领域，可自由复制、修改、再分发并用于商业用途，无需署名（注明来源是礼貌而非义务）；站内其他命名空间的文本则为 CC BY-SA 4.0，复用需署名且相同方式共享。数据为社区协作编辑，使用前建议核对来源与准确性。",
+      "link": "https://www.wikidata.org",
+      "createdAt": "2026-12-14T10:53:00.611Z"
     },
     {
       "id": "res-103",

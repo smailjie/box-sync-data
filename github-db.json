@@ -539,6 +539,16 @@
       "createdAt": "2026-11-23T07:49:26.160Z"
     },
     {
+      "category": "最热门",
+      "description": "通过 USB 或 TCP/IP 投屏并用电脑键鼠控制安卓设备，无需 root。",
+      "growth": "",
+      "language": "C",
+      "link": "https://github.com/Genymobile/scrcpy",
+      "repo": "Genymobile/scrcpy",
+      "stars": 157515,
+      "createdAt": "2026-12-14T13:47:45.065Z"
+    },
+    {
       "category": "AI项目",
       "description": "GitHub 官方的规格驱动开发工具包，给 AI 编程助手提供结构化流程、模板与命令，先写规格再生成代码，也可用于修 bug 与评估想法。",
       "growth": "",
@@ -879,6 +889,16 @@
       "createdAt": "2026-11-21T16:50:37.298Z"
     },
     {
+      "category": "AI项目",
+      "description": "OpenAI API 的示例代码与使用指南合集，多数示例为 Python。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/openai/openai-cookbook",
+      "repo": "openai/openai-cookbook",
+      "stars": 77965,
+      "createdAt": "2026-12-14T13:47:40.797Z"
+    },
+    {
       "category": "新项目",
       "description": "高性价比人生指南：长寿防病、急救、省钱理财、法律红线、医保社保等，每条写明成本、收益、证据等级和原始出处。",
       "growth": "",
@@ -1199,6 +1219,16 @@
       "createdAt": "2026-11-29T07:49:02.813Z"
     },
     {
+      "category": "最热门",
+      "description": "基于 Qt 与 libtorrent 的 BitTorrent 下载客户端，跨平台。",
+      "growth": "",
+      "language": "C++",
+      "link": "https://github.com/qbittorrent/qBittorrent",
+      "repo": "qbittorrent/qBittorrent",
+      "stars": 42496,
+      "createdAt": "2026-12-14T13:47:39.432Z"
+    },
+    {
       "category": "AI项目",
       "description": "500 多个 AI Agent 项目与行业用例合集，覆盖 LangGraph、CrewAI 等主流框架并附可运行代码。",
       "growth": "",
@@ -1477,6 +1507,16 @@
       "repo": "goharbor/harbor",
       "stars": 29980,
       "createdAt": "2026-12-08T19:47:53.813Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "Codex 的 Agent 技能目录，收录可发现、安装和分发的技能包。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/openai/skills",
+      "repo": "openai/skills",
+      "stars": 29676,
+      "createdAt": "2026-12-14T13:47:35.679Z"
     },
     {
       "category": "最热门",
@@ -2107,6 +2147,16 @@
       "repo": "GoogleChrome/modern-web-guidance-src",
       "stars": 12415,
       "createdAt": "2026-11-21T16:50:37.312Z"
+    },
+    {
+      "category": "最热门",
+      "description": "用 Rust 从零重写的 Minecraft 26.3，可玩现有存档与服务器。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/horizon-rust/horizon",
+      "repo": "horizon-rust/horizon",
+      "stars": 12342,
+      "createdAt": "2026-12-14T13:47:33.631Z"
     },
     {
       "category": "新项目",

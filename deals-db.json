@@ -267,6 +267,20 @@
       "createdAt": "2026-12-06T14:45:57.428Z"
     },
     {
+      "id": "deal-474",
+      "title": "Silver Palace 上线礼包：兑换码领 1600 水晶+30 抽资源，至 12 月 21 日",
+      "platform": "Silver Palace",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 14 日上线，兑换码至 2026 年 12 月 21 日 15:59 英国时间（北京时间 12 月 21 日 23:59）过期。免费游戏 Silver Palace（PC/PS5/iOS/安卓）上线礼：预注册奖励含四星角色 Cordelia、80,000 Ounces、20 张抽卡道具；兑换码 SILVERPALACE1214 再领 1,600 Reactor Crystals（约 10 抽）、30,000 Ounces 及升级材料，合计约 30 抽资源。领取方式：建角后在游戏邮箱领预注册奖；到官网兑换码页输入 SILVERPALACE1214，再回游戏邮箱领取。注意：兑换码每角色限兑一次，兑后 30 天内须从邮箱领取；含内购，PS5 无需 PS Plus。来源：GamingBible 2026-12-14 报道核验。",
+      "priceNote": "",
+      "link": "https://www.gamingbible.com/news/platform/playstation/ps5-free-rpg-silver-palace-free-launch-rewards-269836-20261214",
+      "expiresAt": "2026-12-21T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T14:44:37.790Z"
+    },
+    {
       "id": "deal-209",
       "title": "Epic 免费游戏 TerraScape：原价 $16.99，0 元领永久保留，至 12 月 21 日",
       "platform": "Epic Games Store",
@@ -1469,6 +1483,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-476",
+      "title": "Requesty 免费档：每天 200 次 AI 请求，免绑支付方式",
+      "platform": "Requesty",
+      "category": "AI订阅",
+      "content": "活动时间：长期免费档，来源页未注明截止日期，截止时间未注明，先到先得。Requesty 不绑支付方式即可每天免费 200 次请求（条款 §4.6），免绑卡。领取方式：注册 Requesty 账号后接入使用，不添加支付方式即走免费额度。注意：免费模型与具体限速以账号内实时显示为准；商用为有条件允许，商用前看条款。来源：FreeLLM Guide 免绑卡清单 2026-12-14 核查核验。",
+      "priceNote": "",
+      "link": "https://freellm-guide.sweetai.work/collections/no-credit-card/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T14:44:44.299Z"
+    },
+    {
+      "id": "deal-475",
+      "title": "闪电十一人 英雄们的胜利之路免费试玩：故事前 3 章，存档可继承",
+      "platform": "LEVEL-5 / Steam 等",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 14 日推出免费试玩版，未注明截止日期，截止时间未注明，先到先得；可不限时间体验。内容：故事模式首 3 章、编年史模式首场对帝国学园、BB 球场 4 支球队，附试玩特典道具，存档可继承至正式版，支持繁体中文。领取方式：在 Nintendo Switch 2/Switch/PS5/PS4/Steam 商店下载免费试玩版（Xbox Series X|S 版延期，日期未公布）。注意：继续第 4 章起需购买正式版（香港普通版 HK$429）。官方试玩页：https://www.inazuma.jp/victory-road/trial/ 。来源：GameApps.hk 2026-12-14 报道核验。",
+      "priceNote": "",
+      "link": "https://www.gameapps.hk/news/72029/inazuma-eleven-victory-road-free-demo/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T14:44:41.923Z"
+    },
+    {
+      "id": "deal-473",
+      "title": "Modal Starter 免费档：每月 $30 计算额度，1TiB 流量",
+      "platform": "Modal",
+      "category": "免费云",
+      "content": "活动时间：官方定价页未注明截止日期，截止时间未注明，先到先得。Starter 计划 $0/月，每月含 $30 免费计算额度（GPU/CPU/内存按秒计费抵扣）、3 个工作区席位、250 容器+10 GPU 并发、1TiB/月免费出站流量。领取方式：在 Modal 注册开通 Starter 即可。注意：超额部分按量付费，可设工作区预算封顶；$30 额度只抵计算，不含 Model APIs，Token 从第一次请求起计费。来源：Modal 官方定价页，2026-12-14 核验。",
+      "priceNote": "",
+      "link": "https://modal.com/pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T14:44:35.111Z"
+    },
+    {
+      "id": "deal-472",
+      "title": "AceCloud 新用户送 ₹20,000 云额度：约 $200，30 天有效免绑卡",
+      "platform": "AceCloud",
+      "category": "云服务",
+      "content": "活动时间：官方 FAQ 未注明截止日期，截止时间未注明，先到先得；额度自领取起 30 天有效。新用户送 ₹20,000 免费额度（国际账号约 $200），可用于 GPU 实例、计算、存储、Kubernetes、数据库等全部产品。领取方式：在 acecloud.ai 用邮箱注册并验证后领取。注意：免绑卡领取；免费额度不可退款，30 天窗口结束即过期；停机实例仍可能产生存储/保留 IP 费用，不用请终止实例并删除卷。来源：AceCloud 官方 FAQ，2026-12-14 核验。",
+      "priceNote": "",
+      "link": "https://acecloud.ai/faqs/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T14:44:31.941Z"
     },
     {
       "id": "deal-471",
