@@ -15,7 +15,7 @@
       "language": "Markdown",
       "link": "https://github.com/codecrafters-io/build-your-own-x",
       "repo": "codecrafters-io/build-your-own-x",
-      "stars": 567625,
+      "stars": 569226,
       "createdAt": "2026-11-22T04:48:52.143Z"
     },
     {
@@ -25,7 +25,7 @@
       "language": "",
       "link": "https://github.com/sindresorhus/awesome",
       "repo": "sindresorhus/awesome",
-      "stars": 548103,
+      "stars": 552797,
       "createdAt": "2026-11-22T07:48:43.280Z"
     },
     {
@@ -45,7 +45,7 @@
       "language": "TypeScript",
       "link": "https://github.com/morluto/rea",
       "repo": "morluto/rea",
-      "stars": 495374,
+      "stars": 499583,
       "createdAt": "2026-11-22T04:48:52.186Z"
     },
     {
@@ -557,6 +557,16 @@
       "repo": "github/spec-kit",
       "stars": 152781,
       "createdAt": "2026-11-29T07:49:02.791Z"
+    },
+    {
+      "category": "最热门",
+      "description": "100 多个免费开源的 AI Agent、Agent 技能与 RAG 应用合集，可直接克隆运行。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "stars": 148104,
+      "createdAt": "2026-12-15T01:48:21.718Z"
     },
     {
       "category": "涨星最快",
@@ -1250,6 +1260,16 @@
     },
     {
       "category": "AI项目",
+      "description": "无向量数据库的推理式 RAG 文档索引，用树状结构索引让大模型推理检索长文档。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/VectifyAI/PageIndex",
+      "repo": "VectifyAI/PageIndex",
+      "stars": 41304,
+      "createdAt": "2026-12-15T01:48:21.747Z"
+    },
+    {
+      "category": "AI项目",
       "description": "500 多个 AI Agent 项目与行业用例合集，覆盖 LangGraph、CrewAI 等主流框架并附可运行代码。",
       "growth": "",
       "language": "",
@@ -1429,6 +1449,16 @@
       "createdAt": "2026-12-04T13:48:23.727Z"
     },
     {
+      "category": "AI项目",
+      "description": "百度开源的 OCR 文档解析项目，主打一次性长程（long-horizon）文档解析。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/baidu/Unlimited-OCR",
+      "repo": "baidu/Unlimited-OCR",
+      "stars": 33606,
+      "createdAt": "2026-12-15T01:48:21.699Z"
+    },
+    {
       "category": "涨星最快",
       "description": "把任意网站变成命令行工具，并让 AI 智能体操作已登录的 Chrome，内置 170+ 站点适配器。",
       "growth": "",
@@ -1557,6 +1587,16 @@
       "repo": "grafana/loki",
       "stars": 29535,
       "createdAt": "2026-12-09T01:47:56.825Z"
+    },
+    {
+      "category": "最热门",
+      "description": "用深度神经网络分离歌曲人声与伴奏的图形界面工具，在本地电脑运行。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "repo": "Anjok07/ultimatevocalremovergui",
+      "stars": 27915,
+      "createdAt": "2026-12-15T01:48:21.768Z"
     },
     {
       "category": "新项目",
@@ -1907,6 +1947,16 @@
       "repo": "tangency-labs/solidcraft",
       "stars": 18429,
       "createdAt": "2026-11-25T04:51:57.930Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "支持 600 多种语言的高质量声音克隆语音合成（TTS）项目。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/k2-fsa/OmniVoice",
+      "repo": "k2-fsa/OmniVoice",
+      "stars": 18422,
+      "createdAt": "2026-12-15T01:48:15.876Z"
     },
     {
       "category": "涨星最快",

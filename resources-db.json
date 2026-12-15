@@ -1,6 +1,22 @@
 {
   "resources": [
     {
+      "id": "res-120",
+      "title": "FreeCAD 参数化 3D 建模",
+      "category": "软件工具",
+      "detail": "免费开源参数化 3D CAD 建模软件，官网下载页提供 Windows、macOS、GNU/Linux 版，适合机械零件、3D 打印与工程设计，无需账号或订阅。官网称其为 LGPL-2.0-or-later 授权的自由开源软件：可免费使用含商用，可研究、修改与再分发；分发修改版软件须遵守 LGPL 的源码与声明要求。用它创作的模型文件归创作者所有。认准官网下载，避免第三方改包。",
+      "link": "https://www.freecad.org/download/",
+      "createdAt": "2026-12-14T22:52:26.805Z"
+    },
+    {
+      "id": "res-119",
+      "title": "Joplin 开源笔记",
+      "category": "软件工具",
+      "detail": "免费开源笔记与待办应用，官网提供 Windows、macOS、Linux、Android、iOS 及终端版，支持 Markdown、笔记本/标签、网页剪藏与端到端加密；可免费同步到 Dropbox、OneDrive、Nextcloud、WebDAV、S3 或本地文件系统。主应用为 AGPL-3.0-or-later 授权：可免费使用含商用，可研究、修改与再分发，公开分发修改版或以网络服务形式提供修改版时须按 AGPL 提供对应源码。注意 Joplin Server 自托管同步服务是单独的个人使用授权、非开源，商业自托管需另行授权；Joplin Cloud 为可选付费托管同步，不用也可免费使用本体。笔记数据归使用者所有。",
+      "link": "https://joplinapp.org/",
+      "createdAt": "2026-12-14T22:52:24.335Z"
+    },
+    {
       "id": "res-117",
       "title": "Syncthing 文件同步",
       "category": "软件工具",
@@ -385,6 +401,14 @@
       "createdAt": "2026-12-08T04:52:52.377Z"
     },
     {
+      "id": "res-121",
+      "title": "Rawpixel 公有领域图片",
+      "category": "图片素材",
+      "detail": "Rawpixel 的 Public Domain（公有领域）图片专区，含历史绘画、插画等高清素材。授权边界必须逐张看标签：只有标为 Public Domain 的素材按 CC0 使用，可免费用于个人与商业用途、署名非强制；站内其他 Free 素材在免费会员下仅限个人使用，商业使用需付费商业授权，Editorial Use Only 等标签另有限制。官网声明公有领域素材的合法使用由使用者自行核查（不同法域结论可能不同），商用前请确认单张标签与来源。",
+      "link": "https://www.rawpixel.com/public-domain-resources?page=1&path=3&sort=curated",
+      "createdAt": "2026-12-14T22:52:29.816Z"
+    },
+    {
       "id": "res-100",
       "title": "StockSnap 免费图库",
       "category": "图片素材",
@@ -745,6 +769,14 @@
       "createdAt": "2026-12-08T04:53:03.377Z"
     },
     {
+      "id": "res-122",
+      "title": "Game-icons.net 游戏图标",
+      "category": "图标插画",
+      "detail": "免费游戏图标库，官网提供 SVG/PNG 下载，可在线改颜色、旋转与加徽标，适合游戏、桌游与应用界面。官网 About 页称图标按 Creative Commons 3.0 BY（CC BY 3.0）提供：可免费使用含商用、可修改，但必须署名原作者，官网建议写法为「Icons made by {作者}. Available on https://game-icons.net」；个别作者的图标可能另有标注，使用前以单张图标页为准。",
+      "link": "https://game-icons.net",
+      "createdAt": "2026-12-14T22:52:33.184Z"
+    },
+    {
       "id": "res-102",
       "title": "SVG Repo 图标矢量库",
       "category": "图标插画",
@@ -879,6 +911,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-123",
+      "title": "Open Food Facts 开放食品数据库",
+      "category": "其他",
+      "detail": "全球志愿者共建的开放食品产品数据库，可查成分、过敏原、营养等标签信息，并提供数据导出与 API。授权：数据库按 Open Database License（ODbL）提供、库内单项内容按 Database Contents License、产品图片按 CC BY-SA；可免费再利用含商用，但须署名，公开分发衍生数据库须按 ODbL 相同条件开放，图片再利用须署名并相同方式共享。注意数据由志愿者录入、可能有误，官网条款称仅供参考、不得用于医疗用途；包装图中的商标/美术元素可能另有权利。",
+      "link": "https://world.openfoodfacts.org/",
+      "createdAt": "2026-12-14T22:52:36.421Z"
     },
     {
       "id": "res-118",
