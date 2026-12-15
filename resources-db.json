@@ -1,6 +1,22 @@
 {
   "resources": [
     {
+      "id": "res-138",
+      "title": "Kdenlive 视频编辑",
+      "category": "软件工具",
+      "detail": "免费开源非线性视频编辑软件（KDE 项目），官网下载页提供 Windows、macOS 版及 Linux Flatpak/AppImage，无需账号或订阅、无水印。GPL 授权（官方称 GPL licensed，代码库已更新为 GPLv3）：可免费使用含商用，可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它剪辑产出的视频归创作者所有。认准官网下载，避免第三方改包。",
+      "link": "https://kdenlive.org/en/download/",
+      "createdAt": "2026-12-15T16:52:37.834Z"
+    },
+    {
+      "id": "res-134",
+      "title": "Godot Engine 游戏引擎",
+      "category": "软件工具",
+      "detail": "免费开源 2D/3D 游戏引擎，官网提供各平台编辑器免费下载，无需账号、无版税。MIT 授权：可免费用于任何目的含商用，可研究、修改与再分发（含以专有授权分发衍生版）；再分发引擎时须附带其版权声明与授权文本。用它创作的游戏内容归创作者所有，可自行决定授权。认准官网下载，避免第三方改包。",
+      "link": "https://godotengine.org/download",
+      "createdAt": "2026-12-15T16:52:31.745Z"
+    },
+    {
       "id": "res-129",
       "title": "calibre 电子书管理",
       "category": "软件工具",
@@ -729,6 +745,14 @@
       "createdAt": "2026-12-08T04:53:01.377Z"
     },
     {
+      "id": "res-136",
+      "title": "JetBrains Mono 开源等宽字体",
+      "category": "字体",
+      "detail": "JetBrains 官方免费开源等宽编程字体，官网可免费下载字体包安装到任意编辑器，也可用于海报、Logo、网站与应用。SIL Open Font License 1.1 授权：商用与非商用均可免费使用，无需署名（官方表示署名更受欢迎）；字体本身不得单独出售，基于它设计新字体时须注明源自 JetBrains Mono，修改版再分发须遵守 OFL。注意它不含中文字形，中文需另配字体。",
+      "link": "https://www.jetbrains.com/lp/mono/",
+      "createdAt": "2026-12-15T16:52:37.782Z"
+    },
+    {
       "id": "res-131",
       "title": "Inter 开源字体",
       "category": "字体",
@@ -823,6 +847,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-137",
+      "title": "Iconoir 开源图标库",
+      "category": "图标插画",
+      "detail": "免费开源 SVG 图标库，官网可逐个复制/下载 SVG 或 PNG，也有 React、Vue、Flutter、CSS 等官方包；无付费版、无需注册。MIT 授权：可用于个人与商业项目、应用、网站和产品，无需署名；若再分发图标库本身，须保留 MIT 授权声明。认准官网 iconoir.com 下载，其他同名域名与项目无关。",
+      "link": "https://iconoir.com/docs/faq",
+      "createdAt": "2026-12-15T16:52:37.805Z"
     },
     {
       "id": "res-133",
@@ -983,6 +1015,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-135",
+      "title": "OpenGameArt 开放游戏素材库",
+      "category": "其他",
+      "detail": "社区贡献的免费游戏素材库，含 2D/3D 美术、纹理、音乐与音效，免费下载、无订阅。授权按素材逐条不同，只接受开放授权：CC0 可商用且无需署名；CC BY / OGA-BY 可商用但必须署名并注明修改（CC BY 另有 DRM 平台限制，OGA-BY 无此限制）；CC BY-SA 衍生作品须以相同授权发布；GPL 素材适合 GPL 项目，闭源商用前须自行确认兼容性。用前务必看每个素材页的授权与署名说明。",
+      "link": "https://opengameart.org/content/faq",
+      "createdAt": "2026-12-15T16:52:37.731Z"
     },
     {
       "id": "res-125",
