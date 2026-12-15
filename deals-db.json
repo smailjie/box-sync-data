@@ -1317,6 +1317,34 @@
       "createdAt": "2026-11-21T22:49:26.282Z"
     },
     {
+      "id": "deal-492",
+      "title": "CLIP STUDIO 登录奖励：登满 20 次共领 740 CLIPPY，至 2027 年 1 月 25 日",
+      "platform": "CLIP STUDIO",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 15 日 09:00 至 2027 年 1 月 25 日 13:59（GMT+8）。活动对象为已持有 CLIP STUDIO 账号的用户（未持有可免费注册）。每天登录一次领 15 CLIPPY，最多领 20 次，第 5、10、15、20 次自动加码，完整登录 20 次共得 740 CLIPPY，可用于购买素材；多设备登录每账号每天仅限领一次。领取方式：更新 CLIP STUDIO 或 CLIP STUDIO PAINT 至适用最新版，在主页面点「登录奖励」并登录账号。注意：CLIPPY 有效期以官方说明为准，年费/月费方案用户即使过期也会自动展延。来源：CLIP STUDIO 官方公告，2026-12-15 核验。",
+      "priceNote": "",
+      "link": "https://www.clipstudio.net/tc/news/202612/15_01/",
+      "expiresAt": "2027-01-25T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T14:44:43.158Z"
+    },
+    {
+      "id": "deal-489",
+      "title": "Sakana Code 上线送 $10 额度：前 5000 名，至 2027 年 1 月 31 日",
+      "platform": "Sakana AI",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 15 日至 2027 年 1 月 31 日 23:59（日本时间，北京时间 22:59），前 5000 个账号，满额提前结束。Sakana AI 开源编程智能体 Sakana Code（Mac 桌面端、Mac/Linux 命令行，暂无 Windows 版，默认模型 Fugu Max v2）上线福利：在 Sakana Code 内登录 Sakana 接口平台账号，符合条件的账号得 10 美元上线额度，新老账号均可、每账号一次，发放后 1 个月内有效。领取方式：安装 Sakana Code 后在应用内登录账号领取。注意：应用与命令行本身免费，模型按量计费，额度用完继续调用会扣费，先确认余额；资格由 Sakana AI 判定、标准未公布；绑卡要求官方页未写；需海外账号，中国大陆可达性未核实。来源：火花工坊 2026-12-15 核验（官方页已核实）。",
+      "priceNote": "",
+      "link": "https://huohuahub.com/posts/1dddb22a-5a8c-4d4d-80c5-01bcf248ad84",
+      "expiresAt": "2027-01-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T14:44:33.734Z"
+    },
+    {
       "id": "deal-145",
       "title": "Advanced SystemCare 20 Pro 免费授权码：原价 $29.99/年，Pro 至 2027 年 2 月 11 日",
       "platform": "IObit",
@@ -1385,6 +1413,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-493",
+      "title": "SoftOrbits USB Drive Encryption 免费终身授权：原价 $29.99，Windows U盘加密",
+      "platform": "WinningPC / SoftOrbits",
+      "category": "软件工具",
+      "content": "活动时间：官方未公布固定结束日，WinningPC 建议在 2026 年 12 月 25 日前领取并激活，截止时间未注明，先到先得。SoftOrbits USB Drive Encryption v3.5 免费终身个人授权，原价 $29.99，Windows 7/8/8.1/10/11（32/64 位），AES-256-GCM + Argon2id 加密 U 盘、无需格式化，盘内自带 2.2 MB 便携解密器，在其他 Windows 电脑无需管理员权限即可打开。领取方式：在 WinningPC 活动页进入 SoftOrbits 官方领码页，填邮箱并点确认链接收注册码，安装后在 License 页填邮箱和注册码激活。注意：个人非商业使用，不含免费大版本升级和优先支持；仅 Windows，Mac/Linux 打不开加密盘；密码与恢复密钥都丢失将无法解密。来源：WinningPC 2026-12-15 核验页。",
+      "priceNote": "",
+      "link": "https://winningpc.com/softorbits-usb-drive-encryption-giveaway-license-key/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T14:44:46.772Z"
+    },
+    {
+      "id": "deal-491",
+      "title": "Freebuff 免费 AI：广告支持编程 Agent/聊天/建站，免订阅免绑卡",
+      "platform": "Freebuff",
+      "category": "AI订阅",
+      "content": "活动时间：常设免费方案，官方未写截止日，截止时间未注明，先到先得。Freebuff 官方 /free 页写明由广告买单，免费使用 AI 编程 Agent、Buffy 个人助理、聊天、文档表格幻灯片与建站工具，官方称 Free and unlimited，无需订阅、信用卡或 API Key。领取方式：在 freebuff.com 网页、桌面端（macOS 13+/Windows/Linux）、手机端（iPhone/Android）或终端使用，用 Google、GitHub 或邮箱登录。注意：免费方案由广告支持（输入框上方 Ad 横幅与赞助卡片）；更大每日池与月度奖励需另购付费计划，不领付费档不影响免费使用。来源：赛博鸡蛋 2026-12-15 核验。",
+      "priceNote": "",
+      "link": "https://saibodan.com/episodes/deals-2026-12-15",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T14:44:40.540Z"
+    },
+    {
+      "id": "deal-490",
+      "title": "ZAI 国际版 GLM Coding Plan 体验卡第三轮：7 天 2000 credits，每日限量",
+      "platform": "ZAI 国际版",
+      "category": "AI订阅",
+      "content": "活动时间：第三轮自 2026 年 12 月 15 日起连续 5 个工作日每日发放，官方未公布每轮具体时刻与总量，当天名额领完即止，截止时间未注明，先到先得。ZAI 国际版 GLM Coding Plan 免费体验卡：2000 trial credits，领取后 7 天有效、未用自动过期；仅限首次使用 GLM Coding Plan 的用户、每账号一张；只适用于支持的 Coding Plan 工具与模型（ZCode、Claude Code、Codex、Cursor 等），不能用于标准接口调用。领取方式：在 ZAI 国际版官方领取页领取。注意：与国内智谱体验卡不是同一产品；领取页未写绑卡要求，但有用户称被要求填卡或账单地址，以领取页实际流程为准，如出现绑卡或订阅务必确认到期是否自动扣费；需海外账号，中国大陆可达性未核实。来源：火花工坊 2026-12-15 核验（官方领取页已核实）。",
+      "priceNote": "",
+      "link": "https://huohuahub.com/posts/1dddb22a-5a8c-4d4d-80c5-01bcf248ad84",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T14:44:37.270Z"
     },
     {
       "id": "deal-488",

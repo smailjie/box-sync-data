@@ -109,13 +109,23 @@
       "createdAt": "2026-11-22T10:47:51.320Z"
     },
     {
+      "category": "最热门",
+      "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
+      "growth": "",
+      "language": "Shell",
+      "link": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock/skills",
+      "stars": 347802,
+      "createdAt": "2026-12-15T13:48:11.199Z"
+    },
+    {
       "category": "星星最多",
       "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
       "growth": "",
       "language": "Shell",
       "link": "https://github.com/mattpocock/skills",
       "repo": "mattpocock/skills",
-      "stars": 346626,
+      "stars": 347802,
       "createdAt": "2026-11-22T22:48:52.842Z"
     },
     {
@@ -139,13 +149,23 @@
       "createdAt": "2026-11-22T22:48:52.955Z"
     },
     {
+      "category": "最热门",
+      "description": "给编程 Agent 的开发方法论与技能框架，从头脑风暴、设计、TDD 到子代理开发，规范 Agent 的完整开发流程。",
+      "growth": "",
+      "language": "Shell",
+      "link": "https://github.com/obra/superpowers",
+      "repo": "obra/superpowers",
+      "stars": 338200,
+      "createdAt": "2026-12-15T13:48:15.401Z"
+    },
+    {
       "category": "星星最多",
       "description": "给编程 Agent 的开发方法论与技能框架，从头脑风暴、设计、TDD 到子代理开发，规范 Agent 的完整开发流程。",
       "growth": "",
       "language": "Shell",
       "link": "https://github.com/obra/superpowers",
       "repo": "obra/superpowers",
-      "stars": 336559,
+      "stars": 338200,
       "createdAt": "2026-12-12T07:48:13.040Z"
     },
     {
@@ -155,7 +175,7 @@
       "language": "Shell",
       "link": "https://github.com/obra/superpowers",
       "repo": "obra/superpowers",
-      "stars": 336559,
+      "stars": 338200,
       "createdAt": "2026-11-21T14:27:48.935Z"
     },
     {
@@ -299,6 +319,46 @@
       "createdAt": "2026-11-21T14:27:48.911Z"
     },
     {
+      "category": "涨星最快",
+      "description": "让 AI Agent 像最“懒”的资深开发一样思考：只写真正必要的代码，最好的代码是根本不用写的代码。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "stars": 213588,
+      "createdAt": "2026-12-15T13:48:17.940Z"
+    },
+    {
+      "category": "最热门",
+      "description": "让 AI Agent 像最“懒”的资深开发一样思考：只写真正必要的代码，最好的代码是根本不用写的代码。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "stars": 213588,
+      "createdAt": "2026-12-13T01:50:55.542Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "让 AI Agent 像最“懒”的资深开发一样思考：最好的代码是根本不用写的代码。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "stars": 213588,
+      "createdAt": "2026-12-12T19:50:03.627Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "让 AI Agent 像最“懒”的资深开发一样思考：只写真正必要的代码，少写代码、少花钱，还自带评审与审计命令。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "stars": 213588,
+      "createdAt": "2026-11-25T10:48:31.576Z"
+    },
+    {
       "category": "星星最多",
       "description": "功能丰富的命令行音视频下载器，支持数千个网站，是 youtube-dl 的活跃分支。",
       "growth": "",
@@ -347,36 +407,6 @@
       "repo": "DigitalPlatDev/FreeDomain",
       "stars": 210783,
       "createdAt": "2026-12-11T07:49:06.963Z"
-    },
-    {
-      "category": "最热门",
-      "description": "让 AI Agent 像最“懒”的资深开发一样思考：只写真正必要的代码，最好的代码是根本不用写的代码。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/DietrichGebert/ponytail",
-      "repo": "DietrichGebert/ponytail",
-      "stars": 210661,
-      "createdAt": "2026-12-13T01:50:55.542Z"
-    },
-    {
-      "category": "星星最多",
-      "description": "让 AI Agent 像最“懒”的资深开发一样思考：最好的代码是根本不用写的代码。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/DietrichGebert/ponytail",
-      "repo": "DietrichGebert/ponytail",
-      "stars": 210661,
-      "createdAt": "2026-12-12T19:50:03.627Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "让 AI Agent 像最“懒”的资深开发一样思考：只写真正必要的代码，少写代码、少花钱，还自带评审与审计命令。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/DietrichGebert/ponytail",
-      "repo": "DietrichGebert/ponytail",
-      "stars": 210661,
-      "createdAt": "2026-11-25T10:48:31.576Z"
     },
     {
       "category": "星星最多",
@@ -2569,6 +2599,16 @@
       "createdAt": "2026-12-04T01:52:07.422Z"
     },
     {
+      "category": "最热门",
+      "description": "OpenAI 官方精选的 Codex 插件示例合集，每个插件含清单文件及可选的技能、应用与 MCP 配置。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/openai/plugins",
+      "repo": "openai/plugins",
+      "stars": 8922,
+      "createdAt": "2026-12-15T13:48:06.687Z"
+    },
+    {
       "category": "新项目",
       "description": "iOS 27.x 的 MobileGestalt 编辑器，可改地区码、设备能力预设，支持备份与还原。",
       "growth": "",
@@ -3207,6 +3247,16 @@
       "repo": "forcedotcom/sf-skills",
       "stars": 1629,
       "createdAt": "2026-12-10T13:47:41.668Z"
+    },
+    {
+      "category": "最热门",
+      "description": "用 Rust 写的原生 Microsoft Teams 聊天客户端，主打快速，支持 Windows、Linux 和 macOS。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/danieldaeschle/rusty-teams",
+      "repo": "danieldaeschle/rusty-teams",
+      "stars": 1509,
+      "createdAt": "2026-12-15T13:48:04.864Z"
     },
     {
       "category": "涨星最快",

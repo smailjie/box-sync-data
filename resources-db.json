@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-129",
+      "title": "calibre 电子书管理",
+      "category": "软件工具",
+      "detail": "免费开源电子书管理软件，官网提供 Windows、macOS、Linux 及 Portable 版免费下载，可管理书库、转换电子书格式、编辑元数据并同步到阅读设备。官网称其完全免费且开源，GNU GPL v3 授权：可免费使用含商用，可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它转换产出的文件可自由使用。注意它只是管理工具，不提供书籍内容，认准官网下载，避免第三方改包。",
+      "link": "https://calibre-ebook.com/download",
+      "createdAt": "2026-12-15T10:52:56.762Z"
+    },
+    {
       "id": "res-124",
       "title": "Zotero 文献管理",
       "category": "软件工具",
@@ -303,6 +311,14 @@
       "detail": "完全免费的编程学习平台，项目制互动课程，学完可拿免费证书，全程无付费墙。",
       "link": "https://www.freecodecamp.org",
       "createdAt": "2026-12-08T04:52:47.377Z"
+    },
+    {
+      "id": "res-132",
+      "title": "Biodiversity Heritage Library 生物多样性遗产图书馆",
+      "category": "电子书",
+      "detail": "全球自然史、植物学与动物学文献的开放获取数字图书馆，可免费在线阅读并下载整书、单篇或单页，含大量历史图版插图。授权按每卷的 Copyright Status 区分：标为公有领域的作品可自由再利用含商用，官方建议署名 BHL 与提供数字化的馆藏机构；经权利人许可上线的在版权期内作品通常为 CC BY-NC-SA 4.0，只能非商用、须署名且相同方式共享，商用需联系权利人。美国公有领域判断与使用地法律可能不同，使用前务必查看该卷的版权状态字段。",
+      "link": "https://www.biodiversitylibrary.org",
+      "createdAt": "2026-12-15T10:53:14.437Z"
     },
     {
       "id": "res-105",
@@ -609,6 +625,14 @@
       "createdAt": "2026-12-08T04:52:59.377Z"
     },
     {
+      "id": "res-130",
+      "title": "YouTube Audio Library 音频库",
+      "category": "音乐音效",
+      "detail": "YouTube Studio 内置的免费免版税配乐与音效库，登录 YouTube 账号后在 Studio 的 Audio Library 中试听并下载 MP3，用于自己的视频。官方说明称库内音乐与音效为版权安全、不会被 Content ID 权利方索赔，加入 YouTube 合作伙伴计划后可用于变现视频。授权分两类：标准 YouTube Audio Library 授权无需署名；标为 Creative Commons 的曲目必须在视频简介中按其提供的文本署名作者。下载前看清每首的 Licence type，并留意官方对站外使用的提示。",
+      "link": "https://support.google.com/youtube/answer/3376882?hl=en-IN",
+      "createdAt": "2026-12-15T10:53:02.902Z"
+    },
+    {
       "id": "res-115",
       "title": "ZapSplat 免费音效与配乐",
       "category": "音乐音效",
@@ -705,6 +729,14 @@
       "createdAt": "2026-12-08T04:53:01.377Z"
     },
     {
+      "id": "res-131",
+      "title": "Inter 开源字体",
+      "category": "字体",
+      "detail": "为屏幕阅读设计的免费开源无衬线字体，官网提供可变字体与多字重版本，适合网页、App 界面与文档排版。SIL Open Font License 1.1 授权：可免费使用含商用（可随产品或服务捆绑），可研究、修改与再分发；不得单独出售字体本身或其衍生字体，修改版须遵守 OFL 关于保留字体名与随附授权文本等要求。认准官网或官方仓库下载。",
+      "link": "https://rsms.me/inter/",
+      "createdAt": "2026-12-15T10:53:08.925Z"
+    },
+    {
       "id": "res-116",
       "title": "Huninn 粉圆开源圆体",
       "category": "字体",
@@ -791,6 +823,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-133",
+      "title": "Octicons GitHub 图标库",
+      "category": "图标插画",
+      "detail": "GitHub 官方 Primer 设计系统的 SVG 图标库，提供多种尺寸规格及 React、Rails 等官方包，适合网页与 App 界面。MIT 授权：可免费使用含商用，可修改与再分发，复制分发时须保留版权与授权声明；无需署名。注意 GitHub 标志类图标另受 GitHub 商标与 Logo 使用规范约束，只能按其规范指代 GitHub，不能当作自有品牌标识。",
+      "link": "https://primer.style/octicons/code/",
+      "createdAt": "2026-12-15T10:53:19.644Z"
     },
     {
       "id": "res-128",
