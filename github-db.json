@@ -1589,6 +1589,16 @@
       "createdAt": "2026-12-09T01:47:56.825Z"
     },
     {
+      "category": "AI项目",
+      "description": "用 AI 设计实体产品的插件，让 Agent 生成可制造的 3D CAD 模型（STEP/STL 等格式）并做制造检查。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/earthtojake/text-to-cad",
+      "repo": "earthtojake/text-to-cad",
+      "stars": 28791,
+      "createdAt": "2026-12-15T07:48:59.414Z"
+    },
+    {
       "category": "最热门",
       "description": "用深度神经网络分离歌曲人声与伴奏的图形界面工具，在本地电脑运行。",
       "growth": "",
@@ -1959,6 +1969,16 @@
       "createdAt": "2026-12-15T01:48:15.876Z"
     },
     {
+      "category": "最热门",
+      "description": "跨平台 Xcode 替代工具，可在 Linux、Windows、macOS 上用 SwiftPM 构建和部署 iOS 应用。",
+      "growth": "",
+      "language": "Swift",
+      "link": "https://github.com/xtool-org/xtool",
+      "repo": "xtool-org/xtool",
+      "stars": 18358,
+      "createdAt": "2026-12-11T13:48:32.512Z"
+    },
+    {
       "category": "涨星最快",
       "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑大模型。",
       "growth": "",
@@ -1987,16 +2007,6 @@
       "repo": "Tracer-Cloud/opensre",
       "stars": 17624,
       "createdAt": "2026-11-22T01:48:44.418Z"
-    },
-    {
-      "category": "最热门",
-      "description": "跨平台 Xcode 替代工具，可在 Linux、Windows、macOS 上用 SwiftPM 构建和部署 iOS 应用。",
-      "growth": "",
-      "language": "Swift",
-      "link": "https://github.com/xtool-org/xtool",
-      "repo": "xtool-org/xtool",
-      "stars": 17227,
-      "createdAt": "2026-12-11T13:48:32.512Z"
     },
     {
       "category": "新项目",
@@ -2459,6 +2469,16 @@
       "createdAt": "2026-11-27T19:55:25.316Z"
     },
     {
+      "category": "AI项目",
+      "description": "11 个运营 YouTube 频道的 Claude 技能，覆盖脚本钩子、标题封面、留存分析、Shorts 切片与选题热度。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "stars": 10120,
+      "createdAt": "2026-12-15T07:49:03.619Z"
+    },
+    {
       "category": "新项目",
       "description": "Xbox Series 到 Windows 的 D3D12 兼容层，让 Xbox 游戏能在 Windows 上运行。",
       "growth": "",
@@ -2527,6 +2547,16 @@
       "repo": "zeux/meshoptimizer",
       "stars": 9321,
       "createdAt": "2026-12-09T01:47:56.859Z"
+    },
+    {
+      "category": "新项目",
+      "description": "微软的编程 Agent 成本控制插件，从历史会话学习仓库经验、剪除闲置工具并拦截失败循环，降低运行费用。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/microsoft/TokenEconomizer",
+      "repo": "microsoft/TokenEconomizer",
+      "stars": 9223,
+      "createdAt": "2026-12-15T07:49:06.794Z"
     },
     {
       "category": "AI项目",
@@ -2620,6 +2650,16 @@
     },
     {
       "category": "AI项目",
+      "description": "为 Cursor、Claude Code、Kiro 与 Codex 提供 94 个 Blender 专业技能，经 MCP 驱动从建模到引擎导出的生产流程。",
+      "growth": "本月 +4896",
+      "language": "TypeScript",
+      "link": "https://github.com/arjun988/blender-skills",
+      "repo": "arjun988/blender-skills",
+      "stars": 7912,
+      "createdAt": "2026-12-10T19:47:53.502Z"
+    },
+    {
+      "category": "AI项目",
       "description": "在 Apple 芯片 Mac 上用 MLX 运行、微调大语言模型的 Python 库，支持量化和 Hugging Face 模型。",
       "growth": "",
       "language": "Python",
@@ -2647,16 +2687,6 @@
       "repo": "4lwayz/portwatch-vi",
       "stars": 6899,
       "createdAt": "2026-11-28T07:49:42.420Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "为 Cursor、Claude Code、Kiro 与 Codex 提供 94 个 Blender 专业技能，经 MCP 驱动从建模到引擎导出的生产流程。",
-      "growth": "本月 +4330",
-      "language": "TypeScript",
-      "link": "https://github.com/arjun988/blender-skills",
-      "repo": "arjun988/blender-skills",
-      "stars": 6894,
-      "createdAt": "2026-12-10T19:47:53.502Z"
     },
     {
       "category": "涨星最快",
@@ -2727,6 +2757,16 @@
       "repo": "ersinkoc/phonebox",
       "stars": 6143,
       "createdAt": "2026-11-25T07:49:49.589Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "把 Blender 5.3 专业工作流做成 Agent 技能，覆盖建模、UV、PBR、烘焙、绑定、动画、导出与质检。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/EL4CTEO/blender-skills",
+      "repo": "EL4CTEO/blender-skills",
+      "stars": 6119,
+      "createdAt": "2026-12-15T07:49:11.972Z"
     },
     {
       "category": "新项目",

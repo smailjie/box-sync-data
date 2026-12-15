@@ -1387,6 +1387,62 @@
       "createdAt": "2026-11-24T02:46:26.907Z"
     },
     {
+      "id": "deal-488",
+      "title": "Steam 游戏 s&box 转永久免费：原价 $9.99，12 月 15 日起免费玩",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：2026 年 12 月 15 日起永久免费，无领取截止，截止时间未注明，先到先得。Facepunch 的 Garry's Mod 续作 s&box 今年早些时候以 $9.99 上线，12 月 15 日起转为永久免费游玩。领取方式：登录 Steam 账号进游戏页安装即可，无需抢领。注意：这是永久转免费，不是限时入库；已购买玩家据报道可获专属奖励；以 Steam 商店页实时状态为准。来源：VetTV Studios 2026-12-12 汇总（引 Polygon 12 月 11-17 日免费游戏盘点），2026-12-15 核验。",
+      "priceNote": "",
+      "link": "https://news.vettvstudios.com/posts/weekend-freebies-december-12-17-deadlines/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T08:45:16.710Z"
+    },
+    {
+      "id": "deal-487",
+      "title": "AMD AI 开发者计划：申请 $100 Instinct Developer Cloud 云额度",
+      "platform": "AMD AI 开发者计划",
+      "category": "免费云",
+      "content": "活动时间：长期申请制，官方页未公布申请截止，截止时间未注明，先到先得。加入免费的 AMD AI 开发者计划后，可申请入门云额度三选一：AMD Instinct Developer Cloud、Fireworks AI 托管端点或 Token Lab 接口；Developer Cloud 为 $100 赠送额度，约 50 小时 Instinct MI300X，激活后 30 天过期。领取方式：加入计划后填申请表，选一项，经 AMD 审核后邮件发激活说明。注意：须审核发放，不是注册自动到账；无有效付款方式时额度过期后云主机将被销毁、数据不保留，重要数据先备份；绑卡要求官方页未写明，以申请与激活邮件为准；需海外账号，中国大陆可达性未核实。来源：火花工坊 2026-12-14 汇总（标注官方页已核实），2026-12-15 核验。",
+      "priceNote": "",
+      "link": "https://huohuahub.com/posts/d0c5d528-8456-44d1-bcb4-a54922e5917d",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T08:45:16.695Z"
+    },
+    {
+      "id": "deal-486",
+      "title": "OpenRouter 新增 GLM-5.3 免费模型：glm-5.3:free 输入输出 $0",
+      "platform": "OpenRouter",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 15 日实测新增，截止时间未注明，先到先得。OpenRouter :free 免费模型由 11 个增至 13 个，新增 z-ai/glm-5.3:free 与 ~z-ai/glm-latest:free，实时列表计价均为 $0。领取方式：注册 OpenRouter 账号创建 API Key，调用上述模型 ID。注意：免费模型限速与可用性以 OpenRouter 实时列表为准，可能随时下线；统一 API 中转，禁发敏感内容。来源：free-ai-tokens 追踪表 2026-12-15 实测更新，2026-12-15 核验。",
+      "priceNote": "",
+      "link": "https://github.com/289847729/free-ai-tokens",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T08:45:10.635Z"
+    },
+    {
+      "id": "deal-485",
+      "title": "Vercel AI Gateway 免费档：每团队每月 $5 免费额度，需绑支付方式",
+      "platform": "Vercel AI Gateway",
+      "category": "AI订阅",
+      "content": "活动时间：长期免费档，截止时间未注明，先到先得。每 Vercel 团队每月 $5 Free Credit，仅限 free-tier eligible 模型，限速低于付费档；OpenAI 兼容接口 https://ai-gateway.vercel.sh/v1。领取方式：注册 Vercel 账号建团队，创建 AI Gateway API Key 后调用合资格模型。注意：第三方 2026-12-14 核实称须先绑有效支付方式才能用免费额度（否则报 403 customer_verification_required，官方口径未核实）；一旦购买 Credits，月度免费额度结束；统一 API 中转，禁发敏感内容。来源：free-ai-tokens 追踪表 2026-12-15 更新（标注官方页面已核实）及 awesome-free-ai-coding 2026-12-14 核验页，2026-12-15 核验。",
+      "priceNote": "",
+      "link": "https://mvalentsev.github.io/awesome-free-ai-coding/providers/vercel-ai-gateway/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T08:45:10.616Z"
+    },
+    {
       "id": "deal-482",
       "title": "Steam 免费 DLC：《垂死之光》Hellraid + 《垂死之光：兽》内容包 0 元入库",
       "platform": "Steam",
@@ -4843,6 +4899,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-484",
+      "title": "扣子 Coze 每日登录积分翻倍：每天领 120 积分，至 12 月 15 日 24:00",
+      "platform": "字节扣子 Coze",
+      "category": "AI订阅",
+      "content": "活动时间：即日起至 2026 年 12 月 15 日 24:00（北京时间）。扣子品牌升级期间，个人版（含免费版）每日登录积分限时翻倍，每天登录可领 120 积分，每账号每天限领 1 次。领取方式：登录扣子账号领取当日登录积分。注意：积分体系随品牌升级对齐调整，实际到账以控制台展示为准；今晚 24:00 截止。来源：火花工坊 2026-12-14 汇总（标注官方文档已核实），2026-12-15 核验。",
+      "priceNote": "",
+      "link": "https://huohuahub.com/posts/d0c5d528-8456-44d1-bcb4-a54922e5917d",
+      "expiresAt": "2026-12-15T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T08:45:05.570Z"
     },
     {
       "id": "deal-483",

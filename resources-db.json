@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-124",
+      "title": "Zotero 文献管理",
+      "category": "软件工具",
+      "detail": "免费开源文献与研究资料管理软件，官网下载页提供 Windows、macOS、Linux 及 iOS、Android 版和浏览器 Connector，可收集、整理、标注 PDF 等资料并生成引用。源码以 AGPLv3 授权：可免费使用含商用，可研究、修改与再分发；公开分发修改版或以网络服务形式提供修改版时须按 AGPL 提供对应源码，Zotero 名称为其注册商标。本地使用无需付费；官方 Zotero Storage 云同步超出免费额度后为可选付费，也可自行用 WebDAV 同步文件。认准官网下载，避免第三方改包。",
+      "link": "https://www.zotero.org/download/",
+      "createdAt": "2026-12-15T04:52:07.768Z"
+    },
+    {
       "id": "res-120",
       "title": "FreeCAD 参数化 3D 建模",
       "category": "软件工具",
@@ -159,6 +167,14 @@
       "detail": "只收免费开源软件的安卓应用商店，全部应用有源码可查，无广告无追踪，免注册；国内访问官网可能需要代理。",
       "link": "https://f-droid.org",
       "createdAt": "2026-12-08T04:52:44.377Z"
+    },
+    {
+      "id": "res-126",
+      "title": "CK-12 FlexBooks 免费教材",
+      "category": "学习课程",
+      "detail": "非营利 CK-12 Foundation 的免费在线可定制数字教材 FlexBooks，涵盖数学、科学、社会等 K-12 学科，含课文、互动模拟、视频与自适应练习，在线免费使用。除另有标注外，CK-12 内容按 Creative Commons 署名-非商业性使用 3.0（CC BY-NC 3.0）授权：可免费分享与改编，但必须按要求署名 CK-12 并标明许可条款，不得用于商业目的或暗示其背书；站内第三方材料另按其各自条款。",
+      "link": "https://www.ck12.org/pages/flexbooks-student-overview/#math",
+      "createdAt": "2026-12-15T04:52:17.952Z"
     },
     {
       "id": "res-106",
@@ -399,6 +415,14 @@
       "detail": "最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。",
       "link": "https://www.gutenberg.org",
       "createdAt": "2026-12-08T04:52:52.377Z"
+    },
+    {
+      "id": "res-127",
+      "title": "Kaboompics 免费图库",
+      "category": "图片素材",
+      "detail": "摄影师 Karolina Grabowska 一人拍摄的免费图库，官网授权页说明分两种许可：Standard License 照片可免费下载、修改并用于个人与商业项目（网站、社媒、包装、广告、印刷等），无需署名（欢迎署名）；不得把未修改原图作为图库图片、数字下载或印刷品单独转售/再分发，不得建竞品图库，不得用于 AI 训练、生物识别等。标为 Editorial Use Only 的照片含未清权的商标/人物/建筑等，只能用于非商业编辑用途（如博客、新闻），不得用于广告、包装、品牌营销。图中商标等第三方权利不随授权转移，商用前需自行核对。",
+      "link": "https://kaboompics.com/page/license-and-faq",
+      "createdAt": "2026-12-15T04:52:17.970Z"
     },
     {
       "id": "res-121",
@@ -769,6 +793,14 @@
       "createdAt": "2026-12-08T04:53:03.377Z"
     },
     {
+      "id": "res-128",
+      "title": "Openclipart 公有领域剪贴画",
+      "category": "图标插画",
+      "detail": "社区共建的免费矢量剪贴画库，官网可浏览搜索并下载 SVG 图形，适合图标、插画与教学配图。站内作品由作者以 Creative Commons Zero 1.0（CC0）释出到公有领域：可免费用于任何目的含商用与制成品，可修改与再分发，无需署名。注意 CC0 只覆盖图画本身，不覆盖图中可能出现的品牌/商标权利；用户上传内容使用前建议核对该图页面。",
+      "link": "https://openclipart.org/",
+      "createdAt": "2026-12-15T04:52:17.986Z"
+    },
+    {
       "id": "res-122",
       "title": "Game-icons.net 游戏图标",
       "category": "图标插画",
@@ -911,6 +943,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-125",
+      "title": "Our World in Data 开放数据与图表",
+      "category": "其他",
+      "detail": "牛津大学研究者与非营利组织 Global Change Data Lab 合作的开放数据站，免费提供全球议题的数据、交互图表与文章，可下载 PNG/SVG 或嵌入网页。Our World in Data 自制图表、数据与文章按 Creative Commons 署名（CC BY）授权：可免费使用、复制、分发与改编含商用，但必须署名并链接回原文，转载文章还须按官网 FAQ 写明原作者与转载声明，不得暗示背书。第三方提供的数据与图表受其原提供方条款约束，再利用前须逐项核对并同时署名原提供方；其 Grapher 可视化软件源码仅供查看学习，未经许可不得复用。",
+      "link": "https://ourworldindata.org/faqs",
+      "createdAt": "2026-12-15T04:52:17.925Z"
     },
     {
       "id": "res-123",
