@@ -393,6 +393,20 @@
       "createdAt": "2026-12-06T08:45:43.158Z"
     },
     {
+      "id": "deal-507",
+      "title": "Replit Pro 免费 2 个月：新用户用工作邮箱注册，免绑卡，至 12 月 31 日",
+      "platform": "Replit",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 10 日至 12 月 31 日 23:59 PST（北京时间 2027 年 1 月 1 日 15:59）。活动期内用符合资格的公司域名工作邮箱新注册并验证邮箱，免费得 2 个月 Replit Pro，自验证时起算，无需绑卡，每人限 1 次。Pro 含最多 15 名 builders、最多 10 个并行 Agent 任务、多种 Agent 模式及可结转下月的 Workspace 共享额度。领取方式：进 Replit 官方活动页点 Claim two free months，用工作邮箱注册并验证。注意：个人邮箱不符合资格；已绑定现有订阅的邮箱不符合资格；哪些公司域名算符合资格由 Replit 判定；须遵守雇主邮箱使用政策；不可转让、无现金价值，滥用可被收回。来源：Replit 官方活动页，2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://replit.com/holiday-promo-2026",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T14:45:09.409Z"
+    },
+    {
       "id": "deal-503",
       "title": "Epic 免费游戏 Bunnyhop：原价 $4.99，0 元领永久保留，至 12 月 31 日",
       "platform": "Epic Games Store",
@@ -1469,6 +1483,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-511",
+      "title": "Tidium 内购限免：Lifetime 终身版原价 $9.99 现 0 元领，需海外 Apple ID",
+      "platform": "App Store / Tidium",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月 13 日起内购限免，2026 年 12 月 16 日核验仍生效，截止时间未注明，先到先得，随时可能恢复原价。照片与文件整理 App Tidium（iPhone/iPad/Mac，端侧分析不上传照片）的内购项「Tidium Lifetime」原价 $9.99（约 ¥72），现 0 元领取。领取方式：先在 App Store 下载 Tidium，再进 App 内购买入口，找到 Tidium Lifetime，价格显示 0 元/免费时确认购买即入账（需 Apple ID 验证，不扣费）。注意：国区未上架，需海外 Apple ID；内购限免不等于 App 本体收费与否，领取后恢复原价通常仍保留在已购项目；进商店仍显示原价说明限免已结束。来源：苹果限免站 2026-12-16 价格校验页，2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://zw.applecompare.com/free/app/6788663430",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T14:45:31.134Z"
+    },
+    {
+      "id": "deal-510",
+      "title": "OpenArt 新账号送 40 免费额度：免绑卡约生成 40 张图，7 天内用",
+      "platform": "OpenArt",
+      "category": "AI订阅",
+      "content": "活动时间：常设新用户试用，截止时间未注明，先到先得。新账号一次性得 40 免费额度，无需绑卡，约可生成 40 张图片，试用期 7 天；不含视频生成（0 个视频），不是付费套餐的免费试用，付费套餐 Starter $14/月起。领取方式：注册 OpenArt 新账号，额度自动到账后在站内生成图片。注意：额度一次性发放、不每日/每月刷新，用完需付费；试用产出可能带水印、仅限非商用；没绑卡所以试用结束不会自动扣费。来源：Aliteq 2026-12-16 核验（引 OpenArt 官方促销页与定价页，2026-12-16 读取），2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://aliteq.com/openart-free-trial",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T14:45:25.843Z"
+    },
+    {
+      "id": "deal-509",
+      "title": "Temporal Cloud 每月送 $5 用量额度：新账号另得 $150/90 天，长期有效",
+      "platform": "Temporal Cloud",
+      "category": "云服务",
+      "content": "活动时间：2026 年 12 月 15 日起长期实行，官方称不是限时促销，截止时间未注明，先到先得。Paygo 账号（Developer support）每月自动得 $5 用量额度，约合 100,000 Actions，另有 $5 Developer support 费用额度（用量约 $50/月内可覆盖支持费）；用量在额度内当月账单为 $0。新账号另得 $150 额度，90 天内可用，之后每月 $5 额度自动续上。领取方式：注册 Temporal Cloud 账号即可，无需手动领取或开通，额度每月初自动到账抵扣。注意：每月额度不结转、每月重置；超出部分按 Paygo 标准价计费（$50/百万 Actions，另加存储费），不会停服；无月度基础费。来源：Temporal 官方博客 2026-12-15 发布，2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://temporal.io/blog/temporal-cloud-monthly-usage-credit",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T14:45:20.941Z"
+    },
+    {
+      "id": "deal-508",
+      "title": "Google AI Studio 免费托管扩至 10 个应用：Cloud Run 免绑账单，Starter Tier",
+      "platform": "Google AI Studio",
+      "category": "免费云",
+      "content": "活动时间：2026 年 12 月 15 日起，截止时间未注明，先到先得。符合资格的 Google Cloud Starter Tier 账号可从 Google AI Studio 免费发布并保持最多 10 个应用在 Cloud Run 上线（此前为 2 个），无需绑定账单账号；同时新增 Cloud Firestore 数据库查看器和已发布应用的内置分析（24 小时/7 天/14 天/30 天）。领取方式：用符合资格的个人 Google 账号进 AI Studio 的 Build 工作区建应用并发布。注意：Google Workspace 账号（含免费版、教育版、非营利版）不符合资格；有现行或历史付费 Google Cloud 账单账号、或账号活跃历史不足的也不符合资格，客服无法破例；免费应用只在单个 Cloud Run 区域运行，满 10 个须先下线一个；用量达免费额度上限会暂停至额度重置或升级，不会产生意外账单。来源：OpenTools 2026-12-16 报道（引 Google 官方博客与 AI Studio 发布指南），2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://opentools.ai/news/google-ai-studio-publish-10-free-apps-cloud-run-firestore-analytics",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T14:45:13.625Z"
     },
     {
       "id": "deal-506",

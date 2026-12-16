@@ -1,6 +1,22 @@
 {
   "resources": [
     {
+      "id": "res-153",
+      "title": "draw.io（diagrams.net）流程图工具",
+      "category": "软件工具",
+      "detail": "免费流程图与图表编辑工具，可在浏览器在线使用（app.diagrams.net，无需账号），也可装桌面版，画流程图、UML、网络与云架构图，文件存放在用户自选位置。编辑器源码为 Apache License 2.0：可免费使用含商用，可研究、修改与再分发，须保留授权与版权声明；用它创作的图表归创作者所有。注意图标集、模具库与模板另有单独条款，桌面版与 Atlassian 等集成版授权与在线版不完全相同，商用集成前先看对应条款。",
+      "link": "https://www.drawio.com/docs/features/",
+      "createdAt": "2026-12-16T10:53:39.318Z"
+    },
+    {
+      "id": "res-152",
+      "title": "QElectroTech 电气图纸软件",
+      "category": "软件工具",
+      "detail": "免费开源电气图纸绘制软件，官网提供 Windows、macOS、Linux 版，可画工业电气、光伏、暖通、液压气动等图纸并导出 PDF/SVG/DXF。GNU GPL v2 或更高版本授权：可免费用于任何用途含专业与商业工作，可研究、修改与再分发，公开分发修改版软件须按 GPL 提供源码；官网称用它创作的图纸归创作者所有，内置符号库可无条件用于图纸并自选图纸授权。认准官网下载，避免第三方改包。",
+      "link": "https://qelectrotech.org/",
+      "createdAt": "2026-12-16T10:53:32.510Z"
+    },
+    {
       "id": "res-144",
       "title": "Mozilla Thunderbird 邮件客户端",
       "category": "软件工具",
@@ -623,6 +639,30 @@
       "detail": "高质量照片库，Unsplash License：免费商用、免署名；不能原样转售照片、不能拿去做竞品图库；站内 Unsplash+ 是付费区，别混。",
       "link": "https://unsplash.com",
       "createdAt": "2026-12-08T04:52:56.377Z"
+    },
+    {
+      "id": "res-151",
+      "title": "Open Beelden / Open Images 开放影像库",
+      "category": "视频素材",
+      "detail": "荷兰声音与影像研究所管理的开放影像平台，汇集荷兰档案机构的历史影片等视听资料，可公开浏览并按条目下载再利用。授权边界：除站方与合作方标志商标外，站内材料均以 Creative Commons 授权提供，但每条视听内容单独标注具体 CC 条款，须逐条核对：CC BY 须署名，CC BY-SA 衍生作品须同授权，含 NC 的不得商用，公版标记的则无版权限制；不能只看站名就默认全部可商用。",
+      "link": "https://www.openbeelden.nl",
+      "createdAt": "2026-12-16T10:53:25.991Z"
+    },
+    {
+      "id": "res-150",
+      "title": "DVIDS 美军视觉信息库",
+      "category": "视频素材",
+      "detail": "美国国防部视觉信息分发服务（DVIDS）官方媒体库，提供军队新闻视频、照片与音频，可公开检索下载。授权边界：一般而言，美国政府雇员履职创作的视觉信息在美国不受版权保护，可免费使用含商业用途，但须展示非背书声明（大意：出现该视觉信息不代表国防部背书），商业广告还被要求遮蔽可辨识的军事标志；不得暗示对任何个人、企业、产品、服务或政治候选人的背书，军种名称、徽章等商标未经书面许可不得用于商业。个别非政府方内容可能另有版权，下载前逐条看该条目的权利标注并保留作者/单位署名。",
+      "link": "https://www.dvidshub.net/about/copyright",
+      "createdAt": "2026-12-16T10:53:13.463Z"
+    },
+    {
+      "id": "res-149",
+      "title": "Vidsplay 免费视频素材",
+      "category": "视频素材",
+      "detail": "免费高清免版税视频素材站，官网可直接浏览下载自然、城市、背景纹理等片段，无需订阅。授权边界：官网素材页称全部素材可免费用于个人或商业用途，但必须署名（按其条款在网站、片尾字幕或视频简介放可见的 Vidsplay.com  credit 链接）；不得原样转售、出租、再授权或再分发片段，使用时须编辑加工、加入实质价值，版权仍归 Vidsplay。页面混有 Shutterstock 付费推广素材，下载时认准 Vidsplay 自有免费片段。",
+      "link": "https://www.vidsplay.com/",
+      "createdAt": "2026-12-16T10:53:05.946Z"
     },
     {
       "id": "res-114",

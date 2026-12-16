@@ -1120,6 +1120,16 @@
     },
     {
       "category": "最热门",
+      "description": "Claude Code 最佳实践合集，从 vibe coding 到 agentic engineering，涵盖子代理、命令、技能与工作流。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "stars": 70786,
+      "createdAt": "2026-12-16T13:49:28.031Z"
+    },
+    {
+      "category": "最热门",
       "description": "真正独立的网页浏览器，自研基于 Web 标准的渲染引擎，目前处于 alpha 阶段。",
       "growth": "",
       "language": "",
@@ -1427,6 +1437,16 @@
       "repo": "ccch1mneyyy/dsh-Go",
       "stars": 40494,
       "createdAt": "2026-11-22T16:52:21.507Z"
+    },
+    {
+      "category": "最热门",
+      "description": "综合安全扫描器，扫描容器、Kubernetes、代码仓库与云环境中的漏洞、错误配置、密钥和 SBOM。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/aquasecurity/trivy",
+      "repo": "aquasecurity/trivy",
+      "stars": 40333,
+      "createdAt": "2026-12-16T13:49:34.364Z"
     },
     {
       "category": "最热门",
@@ -2549,6 +2569,16 @@
       "createdAt": "2026-11-27T19:55:25.367Z"
     },
     {
+      "category": "AI项目",
+      "description": "生产级 Agentic RAG 课程，带学员构建 arXiv 论文策展研究助手，覆盖混合检索、LangGraph 与生产监控。",
+      "growth": "今日 +170",
+      "language": "Python",
+      "link": "https://github.com/jamwithai/production-agentic-rag-course",
+      "repo": "jamwithai/production-agentic-rag-course",
+      "stars": 10721,
+      "createdAt": "2026-12-16T13:49:34.435Z"
+    },
+    {
       "category": "最热门",
       "description": "避免 App Store 与 Google Play 应用被拒的开源手册与提交前检查工具，整理 117 种被拒模式与修复方法，附 AI 编程助手技能。",
       "growth": "今日 +396",
@@ -3209,6 +3239,16 @@
       "createdAt": "2026-11-28T07:49:42.405Z"
     },
     {
+      "category": "AI项目",
+      "description": "社区维护的 vLLM 华为昇腾硬件插件，让大模型在昇腾 NPU 上运行推理。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/vllm-project/vllm-ascend",
+      "repo": "vllm-project/vllm-ascend",
+      "stars": 3308,
+      "createdAt": "2026-12-16T13:49:34.412Z"
+    },
+    {
       "category": "新项目",
       "description": "仅 1.2MB 的纯 Rust 重写版无头 Blender，面向 AI Agent 的 3D 建模引擎，带命令行与 MCP 服务。",
       "growth": "",
@@ -3377,6 +3417,16 @@
       "repo": "luka0x12/Lyra",
       "stars": 1843,
       "createdAt": "2026-12-08T07:49:27.805Z"
+    },
+    {
+      "category": "新项目",
+      "description": "开源 C# 与 .NET IDE，基于 Avalonia 跨 Windows、macOS、Linux，带调试器、Hot Reload、CPU/内存剖析与 XAML 工具。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/Zaneris/passenger",
+      "repo": "Zaneris/passenger",
+      "stars": 1711,
+      "createdAt": "2026-12-16T13:49:34.393Z"
     },
     {
       "category": "新项目",
