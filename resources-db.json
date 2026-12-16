@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-139",
+      "title": "QGIS 地理信息系统",
+      "category": "软件工具",
+      "detail": "免费开源桌面地理信息系统（GIS），官网下载页提供各系统版本，可做地图制图、空间数据管理与矢量/栅格分析，官网称从 QGIS.org 下载始终免费。GNU GPL v2 或更高版本授权：可免费使用含商用，可研究、修改与再分发；公开分发修改版软件须按 GPL 提供源码。用它制作的地图与分析成果归使用者所有。认准官网下载，避免第三方改包。",
+      "link": "https://www.qgis.org/download/",
+      "createdAt": "2026-12-15T22:52:35.970Z"
+    },
+    {
       "id": "res-138",
       "title": "Kdenlive 视频编辑",
       "category": "软件工具",
@@ -193,6 +201,14 @@
       "createdAt": "2026-12-08T04:52:44.377Z"
     },
     {
+      "id": "res-140",
+      "title": "Exercism 编程练习",
+      "category": "学习课程",
+      "detail": "非营利开源编程练习平台，按语言轨道做练习并可获得志愿者导师反馈，核心服务免费（捐赠者另有 Insiders 附加权益，不捐也能学）。授权边界：平台练习题主要以 MIT 授权开放，可按该授权复用（含商用，须保留版权与授权声明）；用户提交的解法与导师反馈以 CC BY-NC-SA 发布，他人复用须署名、不得商用且须同方式共享。无明确授权声明的资源不要默认可自由复用，先查其 GitHub 仓库。",
+      "link": "https://exercism.org",
+      "createdAt": "2026-12-15T22:52:40.594Z"
+    },
+    {
       "id": "res-126",
       "title": "CK-12 FlexBooks 免费教材",
       "category": "学习课程",
@@ -329,6 +345,14 @@
       "createdAt": "2026-12-08T04:52:47.377Z"
     },
     {
+      "id": "res-141",
+      "title": "Faded Page 加拿大公版电子书",
+      "category": "电子书",
+      "detail": "志愿者运营的免费电子书库，依加拿大版权法收录作者去世至少 70 年的公有领域作品（多由 Distributed Proofreaders Canada 校对制作），可免费下载阅读。授权边界：作品在加拿大为公有领域，但其他国家版权状态可能不同，下载/再分发前须自行核对本国法律；站方电子书声明称如要改动内容（除适配阅读设备外）或作商业使用，应先联系站方管理员。",
+      "link": "https://www.fadedpage.com",
+      "createdAt": "2026-12-15T22:52:44.344Z"
+    },
+    {
       "id": "res-132",
       "title": "Biodiversity Heritage Library 生物多样性遗产图书馆",
       "category": "电子书",
@@ -447,6 +471,14 @@
       "detail": "最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。",
       "link": "https://www.gutenberg.org",
       "createdAt": "2026-12-08T04:52:52.377Z"
+    },
+    {
+      "id": "res-142",
+      "title": "Gratisography 免费图库",
+      "category": "图片素材",
+      "detail": "风格搞怪独特的高清免费图片与矢量图库，官网授权页（Free Gratisography Photo License）允许个人与商业项目免费使用，可修改并用于广告、印刷、网站及周边商品（图片本身不能就是商品），授权文本未要求署名（站方鼓励回链致谢）。限制：不得把图片再分发到其他素材站/应用或转给他人使用，不得冒称自有或暗示背书，不得用于色情、仇恨、诽谤等不当用途；个别图片可能涉及商标、肖像或隐私等其他权利，商用前建议自行核查。",
+      "link": "https://gratisography.com/",
+      "createdAt": "2026-12-15T22:52:51.845Z"
     },
     {
       "id": "res-127",
@@ -743,6 +775,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-143",
+      "title": "IBM Plex 开源字体家族",
+      "category": "字体",
+      "detail": "IBM 官方开源字体家族，含 Sans、Serif、Mono、Sans Condensed 等，从官方 GitHub 仓库的 Releases 页免费下载安装包，也可经 npm 包用于网页。SIL Open Font License 1.1 授权：可免费使用含商用，可嵌入、修改与再分发（含随产品分发），无需署名；但不得单独出售字体文件本身，修改版不得使用保留字体名「Plex」，再分发须附带授权文本与版权声明。",
+      "link": "https://github.com/IBM/plex",
+      "createdAt": "2026-12-15T22:52:56.908Z"
     },
     {
       "id": "res-136",

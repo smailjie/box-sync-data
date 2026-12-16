@@ -571,11 +571,11 @@
     {
       "category": "涨星最快",
       "description": "用自己的 Claude Code、Codex、Grok 等订阅跑一队机器人，支持桌面、手机与远程运行时。",
-      "growth": "",
+      "growth": "本周 +19879",
       "language": "TypeScript",
       "link": "https://github.com/stablyai/orca",
       "repo": "stablyai/orca",
-      "stars": 177548,
+      "stars": 186163,
       "createdAt": "2026-12-12T19:50:03.611Z"
     },
     {
@@ -721,11 +721,11 @@
     {
       "category": "涨星最快",
       "description": "让 AI 智能体把想法、计划或代码库变成可交互图表与一页纸答案的 Agent 技能，支持 10 种图表类型与架构诊断。",
-      "growth": "",
+      "growth": "本周 +4680",
       "language": "JavaScript",
       "link": "https://github.com/tt-a1i/archify",
       "repo": "tt-a1i/archify",
-      "stars": 109532,
+      "stars": 110988,
       "createdAt": "2026-12-13T19:48:57.736Z"
     },
     {
@@ -741,11 +741,11 @@
     {
       "category": "最热门",
       "description": "开源 AI 视频编辑器：写 HTML 就能渲染成 MP4，可编辑自有素材，也能让 Claude Code、Codex 等 Agent 生成、重制视频。",
-      "growth": "",
+      "growth": "今日 +3193",
       "language": "",
       "link": "https://github.com/heygen-com/hyperframes",
       "repo": "heygen-com/hyperframes",
-      "stars": 103770,
+      "stars": 106828,
       "createdAt": "2026-12-14T19:49:00.493Z"
     },
     {
@@ -1039,6 +1039,16 @@
       "createdAt": "2026-11-21T14:27:48.971Z"
     },
     {
+      "category": "涨星最快",
+      "description": "会学习的 Agent 记忆系统，让智能体随使用不断学习而非只回忆对话历史。",
+      "growth": "本周 +8856",
+      "language": "Python",
+      "link": "https://github.com/hindsightai/hindsight",
+      "repo": "hindsightai/hindsight",
+      "stars": 73711,
+      "createdAt": "2026-12-13T19:49:02.731Z"
+    },
+    {
       "category": "AI项目",
       "description": "开源编程 Agent 控制台，在一处统一操控 Claude Code、Codex、Cursor 等多个编程助手，支持桌面、网页与手机远程操作。",
       "growth": "",
@@ -1047,16 +1057,6 @@
       "repo": "pingdotgg/t3code",
       "stars": 72795,
       "createdAt": "2026-11-23T07:49:26.229Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "会学习的 Agent 记忆系统，让智能体随使用不断学习而非只回忆对话历史。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/hindsightai/hindsight",
-      "repo": "hindsightai/hindsight",
-      "stars": 72515,
-      "createdAt": "2026-12-13T19:49:02.731Z"
     },
     {
       "category": "AI项目",
@@ -1099,6 +1099,16 @@
       "createdAt": "2026-12-08T13:48:43.416Z"
     },
     {
+      "category": "涨星最快",
+      "description": "在消费级硬件上一键运行大型 AI 模型的推理引擎，支持 Intel、AMD、Nvidia 与 Apple 硬件，覆盖 Windows/Linux/Mac。",
+      "growth": "本周 +6857",
+      "language": "C++",
+      "link": "https://github.com/Niko1221/Strata",
+      "repo": "Niko1221/Strata",
+      "stars": 64274,
+      "createdAt": "2026-12-13T07:48:59.902Z"
+    },
+    {
       "category": "新项目",
       "description": "通过 Wi-Fi 精简安卓电视或 Google TV，获得类似 Apple TV 的清爽主页。",
       "growth": "",
@@ -1117,16 +1127,6 @@
       "repo": "jamiepine/voicebox",
       "stars": 62630,
       "createdAt": "2026-12-11T19:48:43.741Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "在消费级硬件上一键运行大型 AI 模型的推理引擎，支持 Intel、AMD、Nvidia 与 Apple 硬件，覆盖 Windows/Linux/Mac。",
-      "growth": "",
-      "language": "C++",
-      "link": "https://github.com/Niko1221/Strata",
-      "repo": "Niko1221/Strata",
-      "stars": 61860,
-      "createdAt": "2026-12-13T07:48:59.902Z"
     },
     {
       "category": "新项目",
@@ -1339,6 +1339,26 @@
       "createdAt": "2026-12-15T01:48:21.747Z"
     },
     {
+      "category": "涨星最快",
+      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，支持 Claude Code、Codex 等多种 Agent。",
+      "growth": "本周 +5826",
+      "language": "JavaScript",
+      "link": "https://github.com/mksglu/context-mode",
+      "repo": "mksglu/context-mode",
+      "stars": 41218,
+      "createdAt": "2026-12-14T01:48:14.529Z"
+    },
+    {
+      "category": "最热门",
+      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，上下文占用可减少 99%，支持 Claude Code 等 11 种 Agent。",
+      "growth": "今日 +968",
+      "language": "JavaScript",
+      "link": "https://github.com/mksglu/context-mode",
+      "repo": "mksglu/context-mode",
+      "stars": 41218,
+      "createdAt": "2026-12-09T13:49:05.730Z"
+    },
+    {
       "category": "AI项目",
       "description": "500 多个 AI Agent 项目与行业用例合集，覆盖 LangGraph、CrewAI 等主流框架并附可运行代码。",
       "growth": "",
@@ -1377,26 +1397,6 @@
       "repo": "AlexsJones/llmfit",
       "stars": 40221,
       "createdAt": "2026-12-13T13:48:15.550Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，支持 Claude Code、Codex 等多种 Agent。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/mksglu/context-mode",
-      "repo": "mksglu/context-mode",
-      "stars": 39132,
-      "createdAt": "2026-12-14T01:48:14.529Z"
-    },
-    {
-      "category": "最热门",
-      "description": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，本地沙箱加 SQLite 检索，上下文占用可减少 99%，支持 Claude Code 等 11 种 Agent。",
-      "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/mksglu/context-mode",
-      "repo": "mksglu/context-mode",
-      "stars": 39132,
-      "createdAt": "2026-12-09T13:49:05.730Z"
     },
     {
       "category": "最热门",
@@ -1589,6 +1589,16 @@
       "createdAt": "2026-11-24T04:49:17.626Z"
     },
     {
+      "category": "新项目",
+      "description": "Agent 技能：为真实机器与复杂系统生成精细的交互式等距插图，可输出 SVG 并带可选 WebGL 着色器与 3D 效果。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/wheresryan22/anatomy",
+      "repo": "wheresryan22/anatomy",
+      "stars": 31577,
+      "createdAt": "2026-12-16T01:53:08.886Z"
+    },
+    {
       "category": "AI项目",
       "description": "通义开源的终端 AI 编程 Agent，支持多模型、多协议，可在终端、编辑器、桌面与聊天软件中使用。",
       "growth": "",
@@ -1617,6 +1627,16 @@
       "repo": "wheresryan22/anatomy",
       "stars": 30561,
       "createdAt": "2026-11-23T01:48:59.340Z"
+    },
+    {
+      "category": "新项目",
+      "description": "Claude 技能：把一眼 AI 味的 vibecoding 界面改造成有设计感的界面。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/heydamir/unslop",
+      "repo": "heydamir/unslop",
+      "stars": 30545,
+      "createdAt": "2026-12-16T01:53:08.854Z"
     },
     {
       "category": "最热门",
@@ -1757,6 +1777,16 @@
       "repo": "jundot/omlx",
       "stars": 25609,
       "createdAt": "2026-12-05T13:49:28.126Z"
+    },
+    {
+      "category": "新项目",
+      "description": "DeepSeek 的自主 Agent 系统研究原型，探索更自主的 Agent 形态。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "stars": 25532,
+      "createdAt": "2026-12-16T01:53:08.833Z"
     },
     {
       "category": "AI项目",
@@ -1929,6 +1959,16 @@
       "createdAt": "2026-11-21T22:48:55.366Z"
     },
     {
+      "category": "新项目",
+      "description": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/Ray-lea/Argus",
+      "repo": "Ray-lea/Argus",
+      "stars": 21504,
+      "createdAt": "2026-12-16T01:53:08.814Z"
+    },
+    {
       "category": "最热门",
       "description": "巴西免费大学的计算机科学自学路径，按学期组织免费在线课程与书单。",
       "growth": "今日 +59",
@@ -1957,6 +1997,16 @@
       "repo": "anefzaoui/misterdownloadmanager",
       "stars": 20922,
       "createdAt": "2026-11-25T04:52:02.137Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑大模型。",
+      "growth": "本周 +7804",
+      "language": "Rust",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "repo": "magnitudedev/magnitude",
+      "stars": 20563,
+      "createdAt": "2026-12-12T07:48:19.128Z"
     },
     {
       "category": "AI项目",
@@ -2049,16 +2099,6 @@
       "createdAt": "2026-12-11T13:48:32.512Z"
     },
     {
-      "category": "涨星最快",
-      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑大模型。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "repo": "magnitudedev/magnitude",
-      "stars": 17801,
-      "createdAt": "2026-12-12T07:48:19.128Z"
-    },
-    {
       "category": "AI项目",
       "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通电脑也能跑大模型。",
       "growth": "本周 +6347",
@@ -2127,6 +2167,26 @@
       "repo": "backnotprop/plannotator",
       "stars": 16212,
       "createdAt": "2026-11-21T14:27:48.956Z"
+    },
+    {
+      "category": "最热门",
+      "description": "面向红队的自主黑客 Agent，可自动开展红队攻防行动。",
+      "growth": "今日 +1685",
+      "language": "Python",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 16148,
+      "createdAt": "2026-12-16T01:52:59.608Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "自主红队黑客 Agent，自动执行侦察、利用、提权与横向移动等真实攻击链，像真实攻击者一样工作。",
+      "growth": "本周 +5745",
+      "language": "Python",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 16148,
+      "createdAt": "2026-12-13T01:50:46.029Z"
     },
     {
       "category": "AI项目",
@@ -2239,6 +2299,16 @@
       "createdAt": "2026-11-27T07:50:36.368Z"
     },
     {
+      "category": "最热门",
+      "description": "用 Rust 从零重写的 Minecraft 26.3，可玩现有存档与服务器。",
+      "growth": "今日 +1216",
+      "language": "Rust",
+      "link": "https://github.com/horizon-rust/horizon",
+      "repo": "horizon-rust/horizon",
+      "stars": 14033,
+      "createdAt": "2026-12-14T13:47:33.631Z"
+    },
+    {
       "category": "新项目",
       "description": "让 Xbox 版《GTA 6》在 Windows 上原生运行的兼容层，需自备游戏副本，目前可进菜单、加载世界但尚不能正常游玩。",
       "growth": "",
@@ -2309,16 +2379,6 @@
       "createdAt": "2026-11-21T16:50:37.312Z"
     },
     {
-      "category": "最热门",
-      "description": "用 Rust 从零重写的 Minecraft 26.3，可玩现有存档与服务器。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/horizon-rust/horizon",
-      "repo": "horizon-rust/horizon",
-      "stars": 12342,
-      "createdAt": "2026-12-14T13:47:33.631Z"
-    },
-    {
       "category": "新项目",
       "description": "用纯 Rust 从零编写的开源矢量绘图工具，支持桌面与网页运行，可让 AI Agent 通过 MCP 直接绘图。",
       "growth": "",
@@ -2377,16 +2437,6 @@
       "repo": "KKKKhazix/AIHOT",
       "stars": 11573,
       "createdAt": "2026-11-30T01:49:18.201Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "自主红队黑客 Agent，自动执行侦察、利用、提权与横向移动等真实攻击链，像真实攻击者一样工作。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "repo": "BitterSecurity/Decepticon",
-      "stars": 11292,
-      "createdAt": "2026-12-13T01:50:46.029Z"
     },
     {
       "category": "AI项目",
@@ -2750,6 +2800,16 @@
     },
     {
       "category": "涨星最快",
+      "description": "专为 NVIDIA Blackwell 显卡优化的本地大模型推理引擎，兼容 OpenAI 与 Anthropic API，装不进显存的部分可放系统内存。",
+      "growth": "本周 +2937",
+      "language": "C++",
+      "link": "https://github.com/jesdga95/basalt",
+      "repo": "jesdga95/basalt",
+      "stars": 7430,
+      "createdAt": "2026-12-13T01:50:42.913Z"
+    },
+    {
+      "category": "涨星最快",
       "description": "用 Rust 编写的 WiFi 安全审计软件，用于检测无线网络安全问题。",
       "growth": "本周 +294",
       "language": "Rust",
@@ -2787,16 +2847,6 @@
       "repo": "KKKKhazix/agent-autoloop",
       "stars": 6525,
       "createdAt": "2026-11-25T07:49:49.603Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "专为 NVIDIA Blackwell 显卡优化的本地大模型推理引擎，兼容 OpenAI 与 Anthropic API，装不进显存的部分可放系统内存。",
-      "growth": "",
-      "language": "C++",
-      "link": "https://github.com/jesdga95/basalt",
-      "repo": "jesdga95/basalt",
-      "stars": 6466,
-      "createdAt": "2026-12-13T01:50:42.913Z"
     },
     {
       "category": "AI项目",
@@ -3259,6 +3309,16 @@
       "createdAt": "2026-12-03T13:53:04.285Z"
     },
     {
+      "category": "最热门",
+      "description": "用 Rust 写的原生 Microsoft Teams 聊天客户端，主打快速，支持 Windows、Linux 和 macOS。",
+      "growth": "今日 +621",
+      "language": "Rust",
+      "link": "https://github.com/danieldaeschle/rusty-teams",
+      "repo": "danieldaeschle/rusty-teams",
+      "stars": 1901,
+      "createdAt": "2026-12-15T13:48:04.864Z"
+    },
+    {
       "category": "新项目",
       "description": "仅用一张 RTX 3060 Ti 从零训练的 3.26 亿参数解码器 Transformer，含预训练、微调与推理全流程。",
       "growth": "",
@@ -3297,16 +3357,6 @@
       "repo": "forcedotcom/sf-skills",
       "stars": 1629,
       "createdAt": "2026-12-10T13:47:41.668Z"
-    },
-    {
-      "category": "最热门",
-      "description": "用 Rust 写的原生 Microsoft Teams 聊天客户端，主打快速，支持 Windows、Linux 和 macOS。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/danieldaeschle/rusty-teams",
-      "repo": "danieldaeschle/rusty-teams",
-      "stars": 1509,
-      "createdAt": "2026-12-15T13:48:04.864Z"
     },
     {
       "category": "涨星最快",

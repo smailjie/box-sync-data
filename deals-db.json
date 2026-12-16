@@ -1,48 +1,6 @@
 {
   "deals": [
     {
-      "id": "deal-498",
-      "title": "itch.io 免费游戏 BlindRun：0 元领永久保留，至 12 月 16 日晚",
-      "platform": "itch.io",
-      "category": "免费领取",
-      "content": "活动时间：即日起至 2026 年 12 月 16 日 18:29 UTC（北京时间 12 月 17 日 02:29）。Windows 平台跳跃游戏 BlindRun 完整版限时免费领取，领取后保留在 itch.io 游戏库；玩法是先用 5 秒记住陷阱位置再闯关，共 92 个检查点。领取方式：登录 itch.io 账号，进游戏售卖页点 Download or claim 领取。注意：浏览器试玩版与完整版是分开的，只玩试玩版不算入库；不是 Steam Key。来源：EverGet 2026-12-15 整理，2026-12-16 核验。",
-      "priceNote": "",
-      "link": "https://everget.net/en/posts/blindrun-is-free-to-claim-you-get-five-seconds-to-memorize-the-traps/?threads=ru",
-      "expiresAt": "2026-12-16T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-15T20:45:35.662Z"
-    },
-    {
-      "id": "deal-407",
-      "title": "TRAE MiniMax-M4 新用户限免返场：新注册免费使用，至 12 月 16 日",
-      "platform": "TRAE",
-      "category": "AI订阅",
-      "content": "活动时间：2026 年 12 月 9 日 00:00 至 12 月 16 日 23:59。活动期内新注册 TRAE 中国版账号的用户，登录 TRAE 中国版桌面端，即可限时免费使用 MiniMax-M4 模型，可用于写代码、做视频、搭 3D 模型、开发游戏和网页。领取方式：新注册账号后登录桌面端，在模型列表选 MiniMax-M4。注意：仅限活动期内新注册用户，老用户不参与（官方帖评论区多位老用户确认）；每日额度上限官方未公布，以客户端实时状态为准。来源：TRAE 官方中文社区公告帖 2026-12-08，2026-12-11 核验。",
-      "priceNote": "",
-      "link": "https://forum.trae.cn/t/topic/610660",
-      "expiresAt": "2026-12-16T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-10T20:44:36.159Z"
-    },
-    {
-      "id": "deal-185",
-      "title": "packet.ai Token Factory：全站推理 API 免费至 12 月 16 日，免绑卡",
-      "platform": "packet.ai",
-      "category": "AI订阅",
-      "content": "活动时间：即日起至2026年12月16日。packet.ai 的 Token Factory 推理 API 全站 Token（输入+输出）0 元免费，新老账号都可。可用模型：DeepSeek-V4.1-Flash-NVFP4（131K 上下文）、MiniMax-M3.1-Flash（131K）、Qwen2.5-1.5B-Instruct（33K），OpenAI 兼容接口，base_url 换成 https://api.packet.ai/v1 即可。领取方式：packet.ai 注册账号（邮箱或 Google 登录），手机号收一条短信验证码验证，创建 API Key 后接入。注意：不用绑卡、不充值不会扣费；12 月 16 日后按量计费（DeepSeek-V4.1-Flash 输入 $0.23/百万、输出 $0.85/百万），到期前如不再用请停用 Key。来源：packet.ai 官方活动页，2026-11-29 核验。",
-      "priceNote": "",
-      "link": "https://packet.ai/token-factory-free",
-      "expiresAt": "2026-12-16T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-11-28T20:46:21.778Z"
-    },
-    {
       "id": "deal-494",
       "title": "Steam 免费试玩《欧陆风云5》：原价 $59.99，免费玩至 12 月 17 日",
       "platform": "Steam",
@@ -365,6 +323,20 @@
       "createdAt": "2026-12-02T02:48:09.975Z"
     },
     {
+      "id": "deal-500",
+      "title": "天翼云电脑免费领 1 个月：4C8G/50M/120G 标准版+2500 万 tokens，至 12 月 30 日",
+      "platform": "天翼云电脑",
+      "category": "免费云",
+      "content": "活动时间：2026 年 12 月 2 日 10:00 至 12 月 30 日 24:00。天翼云电脑手机号免费领 1 个月标准版 AI 云电脑：4C8G、50M 带宽、120G 硬盘，另送 2500 万 tokens。领取方式：在微信小程序「天翼AI云电脑」用手机号登录（账号密码登录领不了，提示需实名领取），在首页活动处领取；下载天翼云电脑软件使用，只用 tokens 也可网页登录 token 中心生成 key。注意：账号下没有云电脑才有 1 个月云电脑和 2500 万 tokens；需实名；免费版个人用户容易休眠；到期续订价以页面为准（有用户反馈显示 32.55 元/月）。来源：LINUX DO 2026-12-11 福利帖，2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://linux.do/t/topic/3343495",
+      "expiresAt": "2026-12-30T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T02:44:35.964Z"
+    },
+    {
       "id": "deal-462",
       "title": "天翼AI云电脑免费1个月：4核8G/120G/50M+2500万Tokens，至12月30日",
       "platform": "天翼AI云电脑",
@@ -419,6 +391,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-503",
+      "title": "Epic 免费游戏 Bunnyhop：原价 $4.99，0 元领永久保留，至 12 月 31 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日（来源页标注 12 月 31 日 17:00 ET，即北京时间 2027 年 1 月 1 日 06:00）。独立小游戏 Bunnyhop 在 Epic Games Store 限时 0 元，原价 $4.99，领取后永久保留。领取方式：登录 Epic Games Store 账号，在商店搜索 Bunnyhop 进游戏页面 0 元领取入库，确认价格显示为 0。注意：只需免费 Epic 账号，无订阅门槛；以 Epic 商店页实时显示为准。来源：DealHurryUp 2026-12-15 免费游戏汇总（引 Epic 官方促销数据），2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://dealhurryup.com/deal-news/1353/6-free-pc-games-this-week-3-on-epic-and-3-leaving-prime-gaming-today.html",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T02:44:46.543Z"
     },
     {
       "id": "deal-452",
@@ -1135,6 +1121,20 @@
       "createdAt": "2026-12-05T02:47:13.080Z"
     },
     {
+      "id": "deal-499",
+      "title": "Epic 免费游戏 Courier of the Dead：原价 $6.99，0 元领永久保留，至 1 月 3 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2027 年 1 月 3 日 23:59（来源页标注，时区未注明）。心理冒险游戏 Courier of the Dead 在 Epic Games Store 限时免费，原价 $6.99，领取后永久保留。领取方式：登录 Epic Games Store 账号进游戏页面 0 元领取入库。注意：以 Epic 商店页实时显示为准；仅 PC 版。来源：02imba 引 GamerPower 2026-12-16 报道，2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://02imba.pt/blog/gratis-courier-of-the-dead-hcpc?ler=en&lang=en",
+      "expiresAt": "2027-01-03T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T02:44:30.575Z"
+    },
+    {
       "id": "deal-435",
       "title": "BinaryMark Password Generator 免费 1 年授权：原价 $25.88，至 2027 年 1 月 4 日前安装",
       "platform": "WinningPC / BinaryMark",
@@ -1303,6 +1303,20 @@
       "createdAt": "2026-12-03T14:46:51.717Z"
     },
     {
+      "id": "deal-502",
+      "title": "PopVPN Premium 免费 6 个月：5 台设备免绑卡，至 2027 年 1 月 14 日前领",
+      "platform": "WinningPC / PopVPN",
+      "category": "会员订阅",
+      "content": "活动时间：2026 年 12 月 14 日起，须在 2027 年 1 月 14 日前领取。PopVPN Premium 免费领 6 个月（180 天），原价 $29.99/年或 $4.99/月，支持 5 台设备（Android、iOS、macOS 14+、Windows 10/11），免绑卡、不自动续费。领取方式：在 WinningPC 活动页点 Reveal 打开官方兑换页（兑换码自动预填），用邮箱注册或登录账号兑换，再在各设备装 App 登录。注意：新老账号每号限兑 1 次；到期后降回免费移动版，桌面端停用；该服务较新、暂无第三方审计，敏感流量慎用。来源：WinningPC 2026-12-14 核验页，2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://winningpc.com/popvpn-premium-giveaway-free-subscription/",
+      "expiresAt": "2027-01-14T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T02:44:43.687Z"
+    },
+    {
       "id": "deal-455",
       "title": "Amazon Prime 会员免费领 ABRISS（Epic版）：原价1700日元，至2027年1月14日",
       "platform": "Amazon Prime / Epic",
@@ -1455,6 +1469,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-501",
+      "title": "Hushtype Pro 免费 6 个月：500 个兑换码，离线语音打字，原价 $6.99/月",
+      "platform": "WinningPC / Hushtype",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月 15 日起，截止时间未注明，先到先得（共 500 个一次性兑换码，领完为止）。Hushtype Pro 免费领 6 个月：离线 Whisper 语音打字与会议纪要工具，原价 $6.99/月或 $59.99/年，Pro 解锁无限听写、Whisper Large v3 Turbo 100 种语言、本地会议纪要。领取方式：在 WinningPC 活动页填邮箱收 Microsoft Store 兑换码，兑换后启动 Hushtype 即可，6 个月从兑换日起算，同一 Microsoft 账号的 Windows 电脑通用。注意：仅 Windows 10/11 x64；到期自动降回免费版，不自动扣费；无独显可用 CPU（建议 8GB 内存）。来源：WinningPC 2026-12-15 核验页，2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://winningpc.com/hushtype-pro-giveaway-free-license-code/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T02:44:41.240Z"
     },
     {
       "id": "deal-497",
@@ -5039,6 +5067,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-498",
+      "title": "itch.io 免费游戏 BlindRun：0 元领永久保留，至 12 月 16 日晚",
+      "platform": "itch.io",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 16 日 18:29 UTC（北京时间 12 月 17 日 02:29）。Windows 平台跳跃游戏 BlindRun 完整版限时免费领取，领取后保留在 itch.io 游戏库；玩法是先用 5 秒记住陷阱位置再闯关，共 92 个检查点。领取方式：登录 itch.io 账号，进游戏售卖页点 Download or claim 领取。注意：浏览器试玩版与完整版是分开的，只玩试玩版不算入库；不是 Steam Key。来源：EverGet 2026-12-15 整理，2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://everget.net/en/posts/blindrun-is-free-to-claim-you-get-five-seconds-to-memorize-the-traps/?threads=ru",
+      "expiresAt": "2026-12-16T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T20:45:35.662Z"
+    },
+    {
+      "id": "deal-407",
+      "title": "TRAE MiniMax-M4 新用户限免返场：新注册免费使用，至 12 月 16 日",
+      "platform": "TRAE",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 9 日 00:00 至 12 月 16 日 23:59。活动期内新注册 TRAE 中国版账号的用户，登录 TRAE 中国版桌面端，即可限时免费使用 MiniMax-M4 模型，可用于写代码、做视频、搭 3D 模型、开发游戏和网页。领取方式：新注册账号后登录桌面端，在模型列表选 MiniMax-M4。注意：仅限活动期内新注册用户，老用户不参与（官方帖评论区多位老用户确认）；每日额度上限官方未公布，以客户端实时状态为准。来源：TRAE 官方中文社区公告帖 2026-12-08，2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://forum.trae.cn/t/topic/610660",
+      "expiresAt": "2026-12-16T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T20:44:36.159Z"
+    },
+    {
+      "id": "deal-185",
+      "title": "packet.ai Token Factory：全站推理 API 免费至 12 月 16 日，免绑卡",
+      "platform": "packet.ai",
+      "category": "AI订阅",
+      "content": "活动时间：即日起至2026年12月16日。packet.ai 的 Token Factory 推理 API 全站 Token（输入+输出）0 元免费，新老账号都可。可用模型：DeepSeek-V4.1-Flash-NVFP4（131K 上下文）、MiniMax-M3.1-Flash（131K）、Qwen2.5-1.5B-Instruct（33K），OpenAI 兼容接口，base_url 换成 https://api.packet.ai/v1 即可。领取方式：packet.ai 注册账号（邮箱或 Google 登录），手机号收一条短信验证码验证，创建 API Key 后接入。注意：不用绑卡、不充值不会扣费；12 月 16 日后按量计费（DeepSeek-V4.1-Flash 输入 $0.23/百万、输出 $0.85/百万），到期前如不再用请停用 Key。来源：packet.ai 官方活动页，2026-11-29 核验。",
+      "priceNote": "",
+      "link": "https://packet.ai/token-factory-free",
+      "expiresAt": "2026-12-16T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-11-28T20:46:21.778Z"
     },
     {
       "id": "deal-484",
