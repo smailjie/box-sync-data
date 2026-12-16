@@ -569,6 +569,26 @@
       "createdAt": "2026-12-11T07:49:31.280Z"
     },
     {
+      "category": "星星最多",
+      "description": "Python 100 天从新手到大师的中文教程，覆盖语言基础、Web 开发、数据分析与机器学习。",
+      "growth": "",
+      "language": "Jupyter Notebook",
+      "link": "https://github.com/jackfrued/Python-100-Days",
+      "repo": "jackfrued/Python-100-Days",
+      "stars": 188214,
+      "createdAt": "2026-12-16T07:48:41.006Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "技术面试必备基础知识笔记，涵盖算法、操作系统、计算机网络与系统设计。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/CyC2018/CS-Notes",
+      "repo": "CyC2018/CS-Notes",
+      "stars": 186700,
+      "createdAt": "2026-12-16T07:48:52.113Z"
+    },
+    {
       "category": "涨星最快",
       "description": "用自己的 Claude Code、Codex、Grok 等订阅跑一队机器人，支持桌面、手机与远程运行时。",
       "growth": "本周 +19879",
@@ -577,6 +597,36 @@
       "repo": "stablyai/orca",
       "stars": 186163,
       "createdAt": "2026-12-12T19:50:03.611Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "深入讲解 JavaScript 语言核心机制的书籍系列，已出版两版。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/getify/You-Dont-Know-JS",
+      "repo": "getify/You-Dont-Know-JS",
+      "stars": 184850,
+      "createdAt": "2026-12-16T07:48:52.198Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "Google 的跨平台 UI SDK，用一套代码构建移动、Web 与桌面应用。",
+      "growth": "",
+      "language": "Dart",
+      "link": "https://github.com/flutter/flutter",
+      "repo": "flutter/flutter",
+      "stars": 181630,
+      "createdAt": "2026-12-16T07:48:52.181Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "社区提示词分享与收藏库（原 Awesome ChatGPT Prompts），免费开源可自托管。",
+      "growth": "",
+      "language": "MDX",
+      "link": "https://github.com/f/prompts.chat",
+      "repo": "f/prompts.chat",
+      "stars": 180121,
+      "createdAt": "2026-12-16T07:48:52.162Z"
     },
     {
       "category": "AI项目",

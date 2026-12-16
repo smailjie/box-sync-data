@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-144",
+      "title": "Mozilla Thunderbird 邮件客户端",
+      "category": "软件工具",
+      "detail": "免费开源邮件、日历与联系人客户端，官网下载页提供桌面版及移动版，官方称其为免费开源项目，代码可查看、修改、使用与分享。MPL 2.0 授权：可免费使用含商用，可研究、修改与再分发；分发修改过的源文件须按 MPL 提供对应源码并保留声明，Thunderbird 名称与标识另受商标规则约束。核心应用免费，捐赠与可选付费服务不影响本体使用。认准官网下载，避免第三方改包。",
+      "link": "https://www.thunderbird.net/download/",
+      "createdAt": "2026-12-16T04:53:14.600Z"
+    },
+    {
       "id": "res-139",
       "title": "QGIS 地理信息系统",
       "category": "软件工具",
@@ -673,6 +681,14 @@
       "createdAt": "2026-12-08T04:52:59.377Z"
     },
     {
+      "id": "res-146",
+      "title": "Mutopia Project 免费乐谱",
+      "category": "音乐音效",
+      "detail": "志愿者重新排版的古典及当代乐谱库，官网提供 PDF、MIDI 与可编辑 LilyPond 源文件免费下载，内容基于公有领域版本及作者自愿免费放出的现代编配。全部乐谱可免费下载、打印、复制、分发、修改、演奏与录制；每首单独标注授权：公有领域作品可任意使用含出售，CC BY 须给原作者署名，CC BY-SA 另须以相同授权分发改编版，均可商用。使用前以单曲页面标注为准。",
+      "link": "https://www.mutopiaproject.org/",
+      "createdAt": "2026-12-16T04:53:24.263Z"
+    },
+    {
       "id": "res-130",
       "title": "YouTube Audio Library 音频库",
       "category": "音乐音效",
@@ -775,6 +791,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-148",
+      "title": "Cascadia Code 开源等宽字体",
+      "category": "字体",
+      "detail": "微软为终端与代码编辑器设计的等宽字体，含编程连字及 Mono、Powerline、Nerd Font 等变体，官方 GitHub 仓库 releases 提供 TTF、OTF 与 WOFF2 免费下载。SIL Open Font License 1.1 授权：可免费使用、嵌入、修改与再分发，含商用，无需署名；不得单独出售字体文件本身，修改版不得使用保留字体名，再分发须附带授权文本。",
+      "link": "https://github.com/microsoft/cascadia-code",
+      "createdAt": "2026-12-16T04:53:33.223Z"
     },
     {
       "id": "res-143",
@@ -887,6 +911,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-145",
+      "title": "OpenMoji 开源表情图标",
+      "category": "图标插画",
+      "detail": "开源表情与图标项目，官网 FAQ 说明其图形以 CC BY-SA 4.0 发布，可免费下载并用于应用、网站、书籍、广告、视频等项目。可复制、再分发与改编，含商用；必须给 OpenMoji 适当署名并说明是否修改，且不得暗示其为使用者背书；改编作品须以相同 CC BY-SA 4.0 授权分发。",
+      "link": "https://www.openmoji.org/faq/",
+      "createdAt": "2026-12-16T04:53:19.644Z"
     },
     {
       "id": "res-137",
@@ -1055,6 +1087,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-147",
+      "title": "OpenAlex 开放学术目录",
+      "category": "其他",
+      "detail": "免费开放的全球学术研究目录，涵盖论文、作者、来源、机构等实体，可通过网站、API 与批量快照获取数据。官方称核心数据始终免费并以 CC0 公有领域授权发布：可免费复制、修改、分发与商用，无需署名（学术引用仍建议标注来源）；代码为 MIT 开源。注意 CC0 只覆盖 OpenAlex 数据本身，不改变被索引论文原文的版权；其上层增值服务可能收费，不影响核心数据免费。",
+      "link": "https://openalex.org/about",
+      "createdAt": "2026-12-16T04:53:27.395Z"
     },
     {
       "id": "res-135",

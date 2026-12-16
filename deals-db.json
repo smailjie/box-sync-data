@@ -1471,6 +1471,48 @@
       "createdAt": "2026-11-24T02:46:26.907Z"
     },
     {
+      "id": "deal-506",
+      "title": "Abelssoft RouterGuard 2026 SE 免费终身授权：原价 $19.95，仅 FRITZ!Box",
+      "platform": "WinningPC / Abelssoft",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月 16 日核验，截止时间未注明，先到先得。Abelssoft RouterGuard 2026 SE（v2026.4）免费终身授权，原价 $19.95，限 1 台 Windows 7-11 电脑个人非商业使用，监控路由器可疑活动、未知 Wi-Fi 设备与弱设置，含语音信箱与诈骗来电拦截。领取方式：在 WinningPC 活动页下载压缩包安装，首次启动在 Free Registration 填姓名邮箱点 Get free unlock e-mail now 完成注册。注意：仅支持 AVM FRITZ!Box 路由器（FRITZ!OS 7.29+），其他品牌路由器用不了；不含免费升级与技术支持。来源：WinningPC 2026-12-16 核验页。",
+      "priceNote": "",
+      "link": "https://winningpc.com/abelssoft-routerguard-giveaway-free-download/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T08:45:12.622Z"
+    },
+    {
+      "id": "deal-505",
+      "title": "Wise Program Uninstaller PRO 免费终身授权：原价 $19.99/年，Windows 预激活",
+      "platform": "WinningPC / WiseCleaner",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月 16 日核验，截止时间未注明，先到先得。Wise Program Uninstaller PRO v3.2.9.275 免费终身授权，原价 $19.99/年，Windows 7/10/11 个人非商业使用，预激活免授权码，解锁 PRO 的 Software Health 清理模块，含安全/强制/自定义卸载与浏览器扩展清理。领取方式：在 WinningPC 活动页点 Reveal Free Download 下载签名安装包，安装后自动激活，About 页显示 Giveaway Version。注意：锁定该版本，不含免费升级和技术支持，升级新版会失去 PRO；跳过更新提示。来源：WinningPC 2026-12-16 核验页。",
+      "priceNote": "",
+      "link": "https://winningpc.com/wise-program-uninstaller-pro-giveaway-download/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T08:45:05.206Z"
+    },
+    {
+      "id": "deal-504",
+      "title": "OpenCode 限免 DeepSeek V4.1 Flash 1214：200K 上下文，输入输出 $0",
+      "platform": "OpenCode",
+      "category": "AI订阅",
+      "content": "活动时间：2026 年 12 月 15 日 OpenCode 宣布 DeepSeek V4.1 Flash 1214 版在 OpenCode 内限时免费，截止时间未注明，先到先得。免费权益：模型 ID deepseek-v4.1-flash-free，输入/缓存读取/输出价格均为 $0，上下文 200,000 tokens；官方称服务商零保留、不用于训练。领取方式：安装 OpenCode 客户端，运行 /models 选 DeepSeek V4.1 Flash Free（opencode/deepseek-v4.1-flash-free），不要选付费版。注意：仅限 OpenCode 客户端内使用，外部 API 调用会被拒（403）；每日免费限额未公布；是否需账号未核实。来源：OpenCode 官方文档与模型接口，经 freetokens 2026-12-16 整理核验。",
+      "priceNote": "",
+      "link": "https://freetokens.custats.info/offers/opencode-deepseek-v4-1-flash-free.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-16T08:45:01.489Z"
+    },
+    {
       "id": "deal-501",
       "title": "Hushtype Pro 免费 6 个月：500 个兑换码，离线语音打字，原价 $6.99/月",
       "platform": "WinningPC / Hushtype",
