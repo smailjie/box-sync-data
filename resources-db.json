@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-154",
+      "title": "LocalSend 局域网文件传输",
+      "category": "软件工具",
+      "detail": "免费开源跨平台文件传输应用，官网提供 Windows、macOS、Linux、Android、iOS 版，在同一局域网内直连发送文件与文本，无需账号、云服务器或互联网，官网称 100% 免费、无广告无追踪。Apache License 2.0 授权：可免费使用含商用，可研究、修改与再分发，再分发时须保留授权与版权声明。用它传输的文件归使用者所有。认准官网下载，避免第三方改包。",
+      "link": "https://localsend.org/",
+      "createdAt": "2026-12-16T16:52:09.856Z"
+    },
+    {
       "id": "res-153",
       "title": "draw.io（diagrams.net）流程图工具",
       "category": "软件工具",
@@ -497,6 +505,14 @@
       "createdAt": "2026-12-08T04:52:52.377Z"
     },
     {
+      "id": "res-157",
+      "title": "NOAA Digital Photo Collection 美国海洋大气管理局图片库",
+      "category": "图片素材",
+      "detail": "美国国家海洋和大气管理局（NOAA）官方数字图片收藏，含海洋、海岸、天气、海洋保护区等主题影像，可在线浏览。官网称库内图片为公有领域、不能主张版权，除非单张图片的署名或说明另有标注，无需事先许可即可使用（含商用）；但不得声称是自己拥有版权、不得暗示美国政府背书、不得篡改后冒充官方资料，NOAA 标志不在许可范围内，含可识别人物的图片商用前需注意肖像权。官网请使用者署名 NOAA 及标注的摄影者与其所属机构。注意视频常含第三方版权素材，不在此公有领域说明内。",
+      "link": "https://www.noaa.gov/noaa-collections/photo-library",
+      "createdAt": "2026-12-16T16:52:19.559Z"
+    },
+    {
       "id": "res-142",
       "title": "Gratisography 免费图库",
       "category": "图片素材",
@@ -833,6 +849,14 @@
       "createdAt": "2026-12-08T04:53:01.377Z"
     },
     {
+      "id": "res-158",
+      "title": "Maple Mono 开源等宽字体",
+      "category": "字体",
+      "detail": "免费开源编程等宽字体，圆角字形、带连字与 Nerd Font 图标，中英文宽度 2:1 对齐，官方仓库 Releases 提供字体包下载，也可通过包管理器安装。SIL Open Font License 1.1（OFL-1.1）授权：可免费使用含商用，可嵌入、修改与再分发；不得单独出售字体本身，修改版不得使用保留字体名，再分发须附带授权文本与版权声明。用它排版产出的文档与界面不受限制。",
+      "link": "https://github.com/subframe7536/maple-font",
+      "createdAt": "2026-12-16T16:52:19.591Z"
+    },
+    {
       "id": "res-148",
       "title": "Cascadia Code 开源等宽字体",
       "category": "字体",
@@ -951,6 +975,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-155",
+      "title": "IconPark 字节跳动开源图标库",
+      "category": "图标插画",
+      "detail": "字节跳动开源图标库，官方仓库提供 SVG 图标及 React、Vue 组件包，同一图标可切换线框、填充、双色、多色主题，官网可在线调整颜色、尺寸与线宽后复制 SVG 或下载 PNG/SVG。Apache License 2.0 授权：可免费使用含商用，可修改与再分发，再分发时须保留授权与版权声明；无需在界面上可见署名。注意官方仓库已归档、不再更新，选用前评估维护状态。",
+      "link": "https://github.com/bytedance/IconPark",
+      "createdAt": "2026-12-16T16:52:19.512Z"
     },
     {
       "id": "res-145",
@@ -1127,6 +1159,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-156",
+      "title": "Open-Meteo 开放天气数据 API",
+      "category": "其他",
+      "detail": "开放天气数据 API，提供天气预报等数据，免费 API 无需密钥即可调用。免费范围限非商业用途（个人/非营利网站、家居自动化、公共研究、教育等），官网条款限定调用量（少于每天 10000 次、每小时 5000 次、每分钟 600 次），带订阅或广告的网站、商业产品等属商业用途，需订阅付费计划。数据以 CC BY 4.0 授权：可分享与改编，使用时须署名并链接授权、注明改动；服务端源码为 AGPLv3。链接为官网使用条款页，内含免费与商业边界。",
+      "link": "https://open-meteo.com/en/terms",
+      "createdAt": "2026-12-16T16:52:19.533Z"
     },
     {
       "id": "res-147",

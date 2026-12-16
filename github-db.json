@@ -1429,6 +1429,16 @@
       "createdAt": "2026-12-06T19:50:31.490Z"
     },
     {
+      "category": "最热门",
+      "description": "受 Express 启发的 Go Web 框架，基于 Fasthttp，主打快速开发与高性能。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/gofiber/fiber",
+      "repo": "gofiber/fiber",
+      "stars": 40613,
+      "createdAt": "2026-12-16T19:49:00.223Z"
+    },
+    {
       "category": "新项目",
       "description": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑。",
       "growth": "",
@@ -1929,6 +1939,26 @@
       "createdAt": "2026-11-22T01:48:44.371Z"
     },
     {
+      "category": "涨星最快",
+      "description": "数字生命卡兹克开源的 AI Skills 合集，含多模型协作、目标定义、磁盘清理、AI 资讯与写作等技能，适配 40+ Agent。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/KKKKhazix/khazix-skills",
+      "repo": "KKKKhazix/khazix-skills",
+      "stars": 23952,
+      "createdAt": "2026-12-16T19:49:08.802Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "数字生命卡兹克开源的 AI Skills 合集，含多模型协作、目标定义、磁盘清理、AI 资讯、文档对齐、横纵分析和写作等技能，适配 Claude Code、Codex 等 40+ Agent。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/KKKKhazix/khazix-skills",
+      "repo": "KKKKhazix/khazix-skills",
+      "stars": 23952,
+      "createdAt": "2026-12-11T13:48:18.797Z"
+    },
+    {
       "category": "新项目",
       "description": "把 SteamOS 体验带到安卓上的开源启动器，可在安卓设备上玩 Steam 游戏并使用完整 Linux 桌面。",
       "growth": "",
@@ -1957,16 +1987,6 @@
       "repo": "andrewyng/openworker",
       "stars": 23380,
       "createdAt": "2026-12-04T13:48:23.758Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "数字生命卡兹克开源的 AI Skills 合集，含多模型协作、目标定义、磁盘清理、AI 资讯、文档对齐、横纵分析和写作等技能，适配 Claude Code、Codex 等 40+ Agent。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/KKKKhazix/khazix-skills",
-      "repo": "KKKKhazix/khazix-skills",
-      "stars": 23351,
-      "createdAt": "2026-12-11T13:48:18.797Z"
     },
     {
       "category": "涨星最快",
@@ -2560,6 +2580,16 @@
     },
     {
       "category": "AI项目",
+      "description": "生产级 Agentic RAG 课程，带学员构建 arXiv 论文策展研究助手，覆盖混合检索、LangGraph 与生产监控。",
+      "growth": "今日 +170",
+      "language": "Python",
+      "link": "https://github.com/jamwithai/production-agentic-rag-course",
+      "repo": "jamwithai/production-agentic-rag-course",
+      "stars": 10831,
+      "createdAt": "2026-12-16T13:49:34.435Z"
+    },
+    {
+      "category": "AI项目",
       "description": "11 个免费 Claude 技能，克隆任意应用：逆向分析、重建、测 bug、再修掉用户最讨厌的问题，免费且 MIT 开源。",
       "growth": "",
       "language": "Python",
@@ -2567,16 +2597,6 @@
       "repo": "Jakeschincariol/replica-skill",
       "stars": 10812,
       "createdAt": "2026-11-27T19:55:25.367Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "生产级 Agentic RAG 课程，带学员构建 arXiv 论文策展研究助手，覆盖混合检索、LangGraph 与生产监控。",
-      "growth": "今日 +170",
-      "language": "Python",
-      "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "repo": "jamwithai/production-agentic-rag-course",
-      "stars": 10721,
-      "createdAt": "2026-12-16T13:49:34.435Z"
     },
     {
       "category": "最热门",
@@ -3060,6 +3080,26 @@
     },
     {
       "category": "涨星最快",
+      "description": "可自托管的开源 WhatsApp CRM 模板，共享收件箱、联系人、销售管道、群发与无代码自动化。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/ArnasDon/wacrm",
+      "repo": "ArnasDon/wacrm",
+      "stars": 4908,
+      "createdAt": "2026-12-16T19:49:08.817Z"
+    },
+    {
+      "category": "最热门",
+      "description": "可自托管的开源 WhatsApp CRM 模板，共享收件箱、联系人、销售管道、群发与无代码自动化。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/ArnasDon/wacrm",
+      "repo": "ArnasDon/wacrm",
+      "stars": 4908,
+      "createdAt": "2026-12-05T13:49:28.153Z"
+    },
+    {
+      "category": "涨星最快",
       "description": "主打速度的原生邮件客户端，启动快、空闲内存约 20MB，整合邮件、日历与联系人。",
       "growth": "",
       "language": "Rust",
@@ -3189,6 +3229,26 @@
       "createdAt": "2026-12-11T19:48:57.510Z"
     },
     {
+      "category": "涨星最快",
+      "description": "MiniMax 开源的智能体编程框架与本地运行时，含终端界面、CLI 与多智能体协调。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "repo": "MiniMax-AI/minimax-code",
+      "stars": 3673,
+      "createdAt": "2026-12-16T19:49:08.761Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "MiniMax 开源的智能体编程框架与本地运行时，含终端界面、CLI 与多智能体协调。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "repo": "MiniMax-AI/minimax-code",
+      "stars": 3673,
+      "createdAt": "2026-12-10T13:47:41.683Z"
+    },
+    {
       "category": "AI项目",
       "description": "纯 x86-64 汇编写的大模型三件套：Qwen3-0.6B 推理引擎、可启动的裸机大模型操作系统、从零训练 Mini-GPT 的训练器，零 C 代码、零依赖。",
       "growth": "",
@@ -3260,16 +3320,6 @@
     },
     {
       "category": "最热门",
-      "description": "可自托管的开源 WhatsApp CRM 模板，共享收件箱、联系人、销售管道、群发与无代码自动化。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/ArnasDon/wacrm",
-      "repo": "ArnasDon/wacrm",
-      "stars": 3099,
-      "createdAt": "2026-12-05T13:49:28.153Z"
-    },
-    {
-      "category": "最热门",
       "description": "轻量级类 LXC 容器运行时，在已 root 的安卓手机或 Linux 电脑上原生运行完整 Linux 发行版。",
       "growth": "今日 +135",
       "language": "Kotlin",
@@ -3317,16 +3367,6 @@
       "repo": "HKUDS/Game-Anything",
       "stars": 2944,
       "createdAt": "2026-12-08T07:49:27.713Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "MiniMax 开源的智能体编程框架与本地运行时，含终端界面、CLI 与多智能体协调。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/MiniMax-AI/minimax-code",
-      "repo": "MiniMax-AI/minimax-code",
-      "stars": 2827,
-      "createdAt": "2026-12-10T13:47:41.683Z"
     },
     {
       "category": "涨星最快",
@@ -3419,13 +3459,23 @@
       "createdAt": "2026-12-08T07:49:27.805Z"
     },
     {
+      "category": "最热门",
+      "description": "开源 C# 与 .NET IDE，基于 Avalonia 跨 Windows、macOS、Linux，带调试器、Hot Reload、CPU/内存剖析与 XAML 工具。",
+      "growth": "",
+      "language": "C#",
+      "link": "https://github.com/Zaneris/passenger",
+      "repo": "Zaneris/passenger",
+      "stars": 1817,
+      "createdAt": "2026-12-16T19:49:08.785Z"
+    },
+    {
       "category": "新项目",
       "description": "开源 C# 与 .NET IDE，基于 Avalonia 跨 Windows、macOS、Linux，带调试器、Hot Reload、CPU/内存剖析与 XAML 工具。",
       "growth": "",
       "language": "",
       "link": "https://github.com/Zaneris/passenger",
       "repo": "Zaneris/passenger",
-      "stars": 1711,
+      "stars": 1817,
       "createdAt": "2026-12-16T13:49:34.393Z"
     },
     {
