@@ -2609,6 +2609,26 @@
       "createdAt": "2026-12-09T13:49:05.747Z"
     },
     {
+      "category": "最热门",
+      "description": "生产级 Agentic RAG 课程，带学员构建 arXiv 论文策展研究助手，覆盖混合检索、LangGraph 与生产监控。",
+      "growth": "今日 +173",
+      "language": "Python",
+      "link": "https://github.com/jamwithai/production-agentic-rag-course",
+      "repo": "jamwithai/production-agentic-rag-course",
+      "stars": 11056,
+      "createdAt": "2026-12-17T07:49:36.377Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "生产级 Agentic RAG 课程，带学员构建 arXiv 论文策展研究助手，覆盖混合检索、LangGraph 与生产监控。",
+      "growth": "今日 +173",
+      "language": "Python",
+      "link": "https://github.com/jamwithai/production-agentic-rag-course",
+      "repo": "jamwithai/production-agentic-rag-course",
+      "stars": 11056,
+      "createdAt": "2026-12-16T13:49:34.435Z"
+    },
+    {
       "category": "AI项目",
       "description": "设备端大模型推理框架：145B 模型跑在笔记本上、35B 跑在手机上，基于潜在 MoE 与 SSD 流式加载，支持 Mac、iPhone、安卓和 Windows。",
       "growth": "",
@@ -2627,16 +2647,6 @@
       "repo": "lnkiai/m3e-canvas",
       "stars": 10984,
       "createdAt": "2026-11-30T01:49:18.304Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "生产级 Agentic RAG 课程，带学员构建 arXiv 论文策展研究助手，覆盖混合检索、LangGraph 与生产监控。",
-      "growth": "今日 +173",
-      "language": "Python",
-      "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "repo": "jamwithai/production-agentic-rag-course",
-      "stars": 10919,
-      "createdAt": "2026-12-16T13:49:34.435Z"
     },
     {
       "category": "AI项目",
@@ -2687,6 +2697,36 @@
       "repo": "RoutineMiku/apkstart",
       "stars": 10500,
       "createdAt": "2026-11-30T01:49:18.242Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "OpenAI 官方精选的 Codex 插件示例合集，每个插件含清单文件及可选的技能、应用与 MCP 配置。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/openai/plugins",
+      "repo": "openai/plugins",
+      "stars": 10488,
+      "createdAt": "2026-12-17T07:49:47.647Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "OpenAI 官方精选的 Codex 插件示例合集，每个插件含清单文件及可选的技能、应用与 MCP 配置。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/openai/plugins",
+      "repo": "openai/plugins",
+      "stars": 10488,
+      "createdAt": "2026-12-17T07:49:44.054Z"
+    },
+    {
+      "category": "最热门",
+      "description": "OpenAI 官方精选的 Codex 插件示例合集，每个插件含清单文件及可选的技能、应用与 MCP 配置。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/openai/plugins",
+      "repo": "openai/plugins",
+      "stars": 10488,
+      "createdAt": "2026-12-15T13:48:06.687Z"
     },
     {
       "category": "最热门",
@@ -2837,16 +2877,6 @@
       "repo": "zai-org/ZCode",
       "stars": 9051,
       "createdAt": "2026-12-04T01:52:07.422Z"
-    },
-    {
-      "category": "最热门",
-      "description": "OpenAI 官方精选的 Codex 插件示例合集，每个插件含清单文件及可选的技能、应用与 MCP 配置。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/openai/plugins",
-      "repo": "openai/plugins",
-      "stars": 8922,
-      "createdAt": "2026-12-15T13:48:06.687Z"
     },
     {
       "category": "新项目",
@@ -3329,6 +3359,26 @@
       "createdAt": "2026-12-02T19:48:32.181Z"
     },
     {
+      "category": "最热门",
+      "description": "社区维护的 vLLM 华为昇腾硬件插件，让大模型在昇腾 NPU 上运行推理。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/vllm-project/vllm-ascend",
+      "repo": "vllm-project/vllm-ascend",
+      "stars": 3418,
+      "createdAt": "2026-12-17T07:49:40.850Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "社区维护的 vLLM 华为昇腾硬件插件，让大模型在昇腾 NPU 上运行推理。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/vllm-project/vllm-ascend",
+      "repo": "vllm-project/vllm-ascend",
+      "stars": 3418,
+      "createdAt": "2026-12-16T13:49:34.412Z"
+    },
+    {
       "category": "涨星最快",
       "description": "原生于对象存储的图数据库，支持分支与类型化本体，为 AI Agent 提供可版本化的共享上下文图谱。",
       "growth": "本周 +119",
@@ -3347,16 +3397,6 @@
       "repo": "fxceless/victory-fork",
       "stars": 3366,
       "createdAt": "2026-11-28T07:49:42.405Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "社区维护的 vLLM 华为昇腾硬件插件，让大模型在昇腾 NPU 上运行推理。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/vllm-project/vllm-ascend",
-      "repo": "vllm-project/vllm-ascend",
-      "stars": 3308,
-      "createdAt": "2026-12-16T13:49:34.412Z"
     },
     {
       "category": "新项目",
@@ -3469,6 +3509,26 @@
       "createdAt": "2026-12-04T07:48:59.662Z"
     },
     {
+      "category": "最热门",
+      "description": "开源 C# 与 .NET IDE，基于 Avalonia 跨 Windows、macOS、Linux，带调试器、Hot Reload、CPU/内存剖析与 XAML 工具。",
+      "growth": "",
+      "language": "C#",
+      "link": "https://github.com/Zaneris/passenger",
+      "repo": "Zaneris/passenger",
+      "stars": 1989,
+      "createdAt": "2026-12-16T19:49:08.785Z"
+    },
+    {
+      "category": "新项目",
+      "description": "开源 C# 与 .NET IDE，基于 Avalonia 跨 Windows、macOS、Linux，带调试器、Hot Reload、CPU/内存剖析与 XAML 工具。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/Zaneris/passenger",
+      "repo": "Zaneris/passenger",
+      "stars": 1989,
+      "createdAt": "2026-12-16T13:49:34.393Z"
+    },
+    {
       "category": "新项目",
       "description": "让 GPU/昇腾加速器内核直接读写 NVMe SSD 上 4KB 数据块的存储库，支持 CUDA 与 Ascend 双后端。",
       "growth": "",
@@ -3507,26 +3567,6 @@
       "repo": "luka0x12/Lyra",
       "stars": 1843,
       "createdAt": "2026-12-08T07:49:27.805Z"
-    },
-    {
-      "category": "最热门",
-      "description": "开源 C# 与 .NET IDE，基于 Avalonia 跨 Windows、macOS、Linux，带调试器、Hot Reload、CPU/内存剖析与 XAML 工具。",
-      "growth": "",
-      "language": "C#",
-      "link": "https://github.com/Zaneris/passenger",
-      "repo": "Zaneris/passenger",
-      "stars": 1817,
-      "createdAt": "2026-12-16T19:49:08.785Z"
-    },
-    {
-      "category": "新项目",
-      "description": "开源 C# 与 .NET IDE，基于 Avalonia 跨 Windows、macOS、Linux，带调试器、Hot Reload、CPU/内存剖析与 XAML 工具。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/Zaneris/passenger",
-      "repo": "Zaneris/passenger",
-      "stars": 1817,
-      "createdAt": "2026-12-16T13:49:34.393Z"
     },
     {
       "category": "新项目",

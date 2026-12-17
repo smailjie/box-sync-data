@@ -113,6 +113,20 @@
       "createdAt": "2026-11-30T02:45:55.787Z"
     },
     {
+      "id": "deal-522",
+      "title": "Windows Speed Tuner 免费终身授权：原价 $49.99，1 台 PC，至 12 月 23 日",
+      "platform": "GRTSoft / SharewareOnSale",
+      "category": "软件工具",
+      "content": "活动时间：即日起至 2026 年 12 月 23 日（2026-12-16 核验时活动页显示剩 6 天）。Windows Speed Tuner v1.0 终身授权，原价 $49.99，1 台 PC、非商业使用；启动项/服务/内存清理与一键游戏模式。领取方式：从来源页下载安装包，打开后进 Settings > License 粘贴来源页的赠送授权码激活，须在活动结束前激活。注意：仅 Windows 10/11 64 位；App 内显示名为 Turbo PC Optimizer；激活后试用提示可能仍出现；小厂商 1.0 版，改服务/启动项前先建还原点，不要禁用 UAC。来源：SawaHits 2026-12-16 实测核验，2026-12-17 复核。",
+      "priceNote": "",
+      "link": "https://www.sawahits.com/windows-speed-tuner-giveaway/",
+      "expiresAt": "2026-12-23T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T08:46:16.374Z"
+    },
+    {
       "id": "deal-438",
       "title": "Steam 游戏 Escape Initiative：12 月 24 日转 $7.99 前免费入库保留",
       "platform": "Steam",
@@ -307,6 +321,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-524",
+      "title": "平安借记卡周周抽好礼：每周三抽 1.08-88.88 元微信立减金，至 12 月 31 日",
+      "platform": "平安银行 / 微信支付",
+      "category": "银行活动",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日。平安借记卡客户每周三抽奖：1.08-88.88 元微信立减金、成长值，每周限 1 次。领取方式：打开平安口袋银行 APP，搜索「周周领好礼」进入活动抽奖；立减金到账后用绑定的平安借记卡微信支付时抵扣。注意：抽奖类不保证中大额，立减金门槛与有效期以券面/活动页实际展示为准。来源：线报酷 2026-12-09 银行活动汇总，2026-12-17 核验。",
+      "priceNote": "",
+      "link": "https://new.xianbao.fun/xinzuanba/7705723.html",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T08:46:34.510Z"
+    },
+    {
+      "id": "deal-520",
+      "title": "JetBrains Junie Lite 免费编程 Agent：所有账号可用，免绑卡，至 12 月 31 日",
+      "platform": "JetBrains Junie",
+      "category": "AI订阅",
+      "content": "活动时间：即日起至 2026 年 12 月 31 日（官方原文 Offer is valid until 31 Dec 2026）。Junie Lite 是每个 JetBrains 账号都有的免费 AI 编程 Agent 档，含免费账号，官方称用量 virtually unlimited、不是试用、无倒计时；当前底层模型 Qwen 3.6 27B，官方可能更换。领取方式：在 JetBrains Air（IDE 内）或 Junie CLI 登录 JetBrains 账号，CLI 里运行 /model 选 Junie Lite 即可，免绑卡。注意：额度数字未公开，条款和可用模型可能变更；不适用于 API-key 认证等入口，以官方页为准。来源：JetBrains 官方 Junie Lite 页，2026-12-17 核验。",
+      "priceNote": "",
+      "link": "https://junie.jetbrains.com/blog/junie-lite/",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T08:46:01.556Z"
     },
     {
       "id": "deal-519",
@@ -1427,6 +1469,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-523",
+      "title": "Entrim 新用户免费领 $10 API 额度：需 $1 绑卡预授权，14 天有效",
+      "platform": "Entrim",
+      "category": "AI订阅",
+      "content": "活动时间：截止时间未注明，先到先得（官方页现仍标注 $10 free credits，2026-12-17 核验）。新用户一次性 $10 免费额度，用于 Entrim 无服务器开源模型推理 API（OpenAI 兼容，欧盟数据中心）。领取条件：注册并在邮箱验证后 7 天内领取；需绑卡做 $1 临时预授权验证（随后释放，不是扣费）；额度发放后 14 天过期（付费充值除外）；每人/每组织限一个账号，部分国家/账号不可用。注意：这是要绑卡的，不是免绑卡；不想绑卡的跳过。来源：Entrim 官方页 + Free LLM API Hub 2026-12-01 核对条款。",
+      "priceNote": "",
+      "link": "https://entrim.ai/llm-inference",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T08:46:26.637Z"
+    },
+    {
+      "id": "deal-521",
+      "title": "Ashampoo File Renamer 免费领：原价 $15，圣诞日历 12 月 17 日门",
+      "platform": "COMPUTER BILD / Ashampoo",
+      "category": "软件工具",
+      "content": "活动时间：2026 年 12 月 17 日上线（COMPUTER BILD Download Advent Calendar 2026 第 17 门），截止时间未注明，先到先得，建议当天领。Ashampoo File Renamer 1.1 批量重命名工具，原价 $15，免费副本绑定 Ashampoo 账号，无需输授权码。领取方式：从来源页进 COMPUTER BILD 活动页下载赠送版安装包，运行后登录/注册免费 Ashampoo 账号，在 App 内价格变 $0 后点 Get，再 Install。注意：仅 Windows 10/11（x64/ARM）；需 Ashampoo App 和账号；界面英文/德文；授权到期未注明，通常不含大版本升级。来源：Techno360 2026-12-17 核验页。",
+      "priceNote": "",
+      "link": "https://techno360.in/ashampoo-file-renamer-free-license/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T08:46:08.964Z"
     },
     {
       "id": "deal-518",
