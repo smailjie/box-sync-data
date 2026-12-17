@@ -639,6 +639,56 @@
       "createdAt": "2026-11-24T16:49:49.867Z"
     },
     {
+      "category": "星星最多",
+      "description": "GitHub 官方的 .gitignore 模板合集，覆盖各种语言、框架、编辑器与操作系统，建仓时可直接套用。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/github/gitignore",
+      "repo": "github/gitignore",
+      "stars": 176544,
+      "createdAt": "2026-12-17T01:48:46.416Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "最流行的 HTML、CSS 与 JavaScript 前端框架，用于开发响应式、移动优先的网页项目。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/twbs/bootstrap",
+      "repo": "twbs/bootstrap",
+      "stars": 175203,
+      "createdAt": "2026-12-17T01:48:56.436Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "Hugging Face 的模型定义框架，覆盖文本、视觉、音频与多模态的先进机器学习模型，支持推理与训练。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/huggingface/transformers",
+      "repo": "huggingface/transformers",
+      "stars": 169914,
+      "createdAt": "2026-12-17T01:48:56.483Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "Stable Diffusion 的网页操作界面，基于 Gradio 实现，支持文生图、图生图等 AI 绘图功能。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "repo": "AUTOMATIC1111/stable-diffusion-webui",
+      "stars": 165429,
+      "createdAt": "2026-12-17T01:48:56.512Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "跨平台桌面全能助手，统一管理 Claude Code、Codex、OpenCode 等 AI 编程工具的供应商、MCP、技能与提示词。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/farion1231/cc-switch",
+      "repo": "farion1231/cc-switch",
+      "stars": 161862,
+      "createdAt": "2026-12-17T01:48:56.458Z"
+    },
+    {
       "category": "AI项目",
       "description": "开源大模型应用开发平台，可视化搭建 AI 工作流、RAG 流程与自主 Agent，支持数百种模型，可云端或自托管部署。",
       "growth": "",
@@ -2581,11 +2631,11 @@
     {
       "category": "AI项目",
       "description": "生产级 Agentic RAG 课程，带学员构建 arXiv 论文策展研究助手，覆盖混合检索、LangGraph 与生产监控。",
-      "growth": "今日 +170",
+      "growth": "今日 +173",
       "language": "Python",
       "link": "https://github.com/jamwithai/production-agentic-rag-course",
       "repo": "jamwithai/production-agentic-rag-course",
-      "stars": 10831,
+      "stars": 10919,
       "createdAt": "2026-12-16T13:49:34.435Z"
     },
     {

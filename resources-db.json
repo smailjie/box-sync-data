@@ -233,6 +233,14 @@
       "createdAt": "2026-12-08T04:52:44.377Z"
     },
     {
+      "id": "res-162",
+      "title": "Stanford Engineering Everywhere 斯坦福开放课程",
+      "category": "学习课程",
+      "detail": "斯坦福大学官方开放课程站，免费提供计算机科学入门序列及人工智能、电气工程等课程的完整讲座视频（流媒体/下载）与教学大纲、讲义、作业、考试等材料，无需付费。授权边界：官网链接的 Creative Commons 授权为 CC BY-NC-SA 4.0，可免费复制、再分发与改编，但必须署名并链接授权、注明改动，不得用于商业目的，改编作品须以相同授权分享；课程不提供学分或证书，个别外链材料以其自身条款为准。",
+      "link": "https://see.stanford.edu/",
+      "createdAt": "2026-12-16T22:53:16.005Z"
+    },
+    {
       "id": "res-140",
       "title": "Exercism 编程练习",
       "category": "学习课程",
@@ -375,6 +383,14 @@
       "detail": "完全免费的编程学习平台，项目制互动课程，学完可拿免费证书，全程无付费墙。",
       "link": "https://www.freecodecamp.org",
       "createdAt": "2026-12-08T04:52:47.377Z"
+    },
+    {
+      "id": "res-159",
+      "title": "Global Grey 公版电子书",
+      "category": "电子书",
+      "detail": "免费公有领域电子书库，涵盖文学、历史、哲学、民俗神话、宗教等经典作品，官网分类页标注为 free public domain ebooks；单书页提供 PDF、EPUB、AZW3（Kindle）与在线阅读，免费且无需注册。授权边界：书目为公版作品，在其已进入公有领域的地区可自由阅读、复制与再利用（含商用），无需署名（建议标注来源）；各国版权期限不同，下载或商用前先核对所在地规则及单书页的版权状态，站方新编排版/封面等附加内容不当然等同公版。",
+      "link": "https://www.globalgreyebooks.com/ebook-categories.html",
+      "createdAt": "2026-12-16T22:53:00.919Z"
     },
     {
       "id": "res-141",
@@ -849,6 +865,14 @@
       "createdAt": "2026-12-08T04:53:01.377Z"
     },
     {
+      "id": "res-163",
+      "title": "Fira Code 开源等宽字体",
+      "category": "字体",
+      "detail": "免费开源等宽编程字体，带常见编程符号组合的连字显示（底层文本仍为 ASCII 兼容），官方 GitHub 仓库提供下载与安装说明，适用于代码编辑器与终端。授权边界：SIL Open Font License 1.1（OFL-1.1），可免费用于个人与商业作品（含印刷、网页与应用嵌入），可研究、修改与再分发，无需署名；但字体软件本身不得单独出售，再分发（含修改版）须遵守 OFL 并附带授权文本。认准官方仓库下载。",
+      "link": "https://github.com/tonsky/FiraCode",
+      "createdAt": "2026-12-16T22:53:16.037Z"
+    },
+    {
       "id": "res-158",
       "title": "Maple Mono 开源等宽字体",
       "category": "字体",
@@ -975,6 +999,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-160",
+      "title": "Ionicons 开源图标库",
+      "category": "图标插画",
+      "detail": "Ionic 团队制作的完全开源图标集，官方仓库称含 1,300 个图标，面向网页、iOS、Android 与桌面应用，含 Material Design 与 iOS 两种风格及 filled/outline/sharp 变体，可通过 Web Component 或 SVG 使用。授权边界：MIT 授权，免费用于个人与商业项目，可使用、修改与再分发，再分发时须保留版权与授权声明，无需另行署名；其中品牌图标仍为各自商标权人所有，使用不代表商标权人背书，商标用途须另行合规。",
+      "link": "https://github.com/ionic-team/ionicons",
+      "createdAt": "2026-12-16T22:53:15.953Z"
     },
     {
       "id": "res-155",
@@ -1159,6 +1191,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-161",
+      "title": "MusicBrainz 开放音乐元数据库",
+      "category": "其他",
+      "detail": "社区维护的开放音乐信息百科，由非营利 MetaBrainz Foundation 运营，收录艺人、发行、录音、作品等结构化元数据（不存储音乐录音文件本身），可免费浏览检索，并提供免费文件标签工具 MusicBrainz Picard。授权边界：官网称数据库大部分数据以 CC0 1.0 发布，可下载并任意使用含商用、无需署名；其余数据为 CC BY-NC-SA 3.0，只能非商业使用，须署名且改编须相同授权分享；商业授权另行联系官方，批量/API 使用遵守官方速率与条款。",
+      "link": "https://musicbrainz.org/doc/About",
+      "createdAt": "2026-12-16T22:53:15.977Z"
     },
     {
       "id": "res-156",
