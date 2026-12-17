@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-169",
+      "title": "MuseScore Studio 乐谱制作软件",
+      "category": "软件工具",
+      "detail": "免费开源乐谱制作软件，官网下载页提供 Windows、macOS、Linux 版，可写谱、编曲、播放并导出乐谱与音频，无需账号或订阅、无时间限制。GPL v3 授权：可免费使用含商用，可研究、修改与再分发；公开分发修改版软件须按 GPL 提供对应源码并保留声明。官方称其不对用户作品主张所有权或授权限制，用它创作的乐谱归创作者所有；注意 MuseScore.com 乐谱分享站的付费计划与可选音色库是单独服务，不影响本体免费使用。认准官网下载，避免第三方改包。",
+      "link": "https://musescore.org/en/download",
+      "createdAt": "2026-12-17T10:53:15.376Z"
+    },
+    {
       "id": "res-164",
       "title": "ShareX 截图与录屏工具",
       "category": "软件工具",
@@ -239,6 +247,14 @@
       "detail": "只收免费开源软件的安卓应用商店，全部应用有源码可查，无广告无追踪，免注册；国内访问官网可能需要代理。",
       "link": "https://f-droid.org",
       "createdAt": "2026-12-08T04:52:44.377Z"
+    },
+    {
+      "id": "res-170",
+      "title": "Microsoft Learn 微软官方免费培训",
+      "category": "学习课程",
+      "detail": "微软官方学习平台，提供 Azure、AI、Microsoft 365、Power Platform、开发等方向的文档、学习模块与学习路径。官方 FAQ 明确培训免费、向所有人开放，不建档案也可访问全部内容；登录后可跟踪进度、收藏与拿成就徽章。授权边界：课程内容供个人学习使用，不等于可整站转载或商用再分发，转载需看微软条款；完成模块的徽章/奖杯不是认证，官方认证考试通常需另行付费，部分动手练习需要自备 Azure 订阅。",
+      "link": "https://learn.microsoft.com/en-us/learn/support/faq",
+      "createdAt": "2026-12-17T10:53:27.710Z"
     },
     {
       "id": "res-162",
@@ -535,6 +551,14 @@
       "detail": "最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。",
       "link": "https://www.gutenberg.org",
       "createdAt": "2026-12-08T04:52:52.377Z"
+    },
+    {
+      "id": "res-171",
+      "title": "Wellcome Collection 医学与科学史馆藏图片",
+      "category": "图片素材",
+      "detail": "英国 Wellcome Collection 在线馆藏搜索，可查医学、科学史相关的绘画、版画、照片与档案影像，许多条目可在线查看图片。授权逐条标注、并不统一：标 CC BY 4.0 的可免费用于任何用途含商用，须署名并注明来源与授权；标 CC BY-NC 4.0 的只能非商用并须署名；也有公有领域条目。使用前必须打开具体条目页确认该图的授权与署名要求，不要默认全站可商用。",
+      "link": "https://wellcomecollection.org/search",
+      "createdAt": "2026-12-17T10:53:38.183Z"
     },
     {
       "id": "res-157",
@@ -881,6 +905,14 @@
       "createdAt": "2026-12-08T04:53:01.377Z"
     },
     {
+      "id": "res-172",
+      "title": "Noto Fonts 多语言开源字体",
+      "category": "字体",
+      "detail": "Google Noto 字体家族官方页，含无衬线、衬线、等宽等多种风格，覆盖包括中文在内的众多语言与文字系统，可下载字体或以网页字体方式使用。全部 Noto 字体以 SIL Open Font License（OFL）授权：可免费用于印刷、数字、商业等各类产品与项目，可修改与再分发；限制是不能单独出售字体本身，再分发修改版须遵守 OFL 并保留授权文本。用它排版产出的作品可自由使用。",
+      "link": "https://fonts.google.com/noto",
+      "createdAt": "2026-12-17T10:53:44.561Z"
+    },
+    {
       "id": "res-166",
       "title": "更纱黑体 Sarasa Gothic",
       "category": "字体",
@@ -1023,6 +1055,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-173",
+      "title": "Humaaans 可拼搭人物插画库",
+      "category": "图标插画",
+      "detail": "作者 Pablo Stanley 发布的免费人物插画库，可自由拼搭姿势、服装、发型与配色，提供 Sketch、Figma、InVision Studio、Adobe XD 源文件库及 SVG/PNG 素材。CC0 授权：免费用于商业与个人用途，无需署名、无需另行授权，可修改与再分发。获取时在作者页面价格填 0 即可免费下载，打赏为自愿；注意通过 Blush 等第三方平台使用的扩展功能另有其自身条款，不属于本 CC0 库范围。",
+      "link": "https://pablostanley.gumroad.com/l/humaaans?layout=profile&recommended_by=search",
+      "createdAt": "2026-12-17T10:53:52.455Z"
     },
     {
       "id": "res-167",

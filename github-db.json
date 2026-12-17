@@ -109,13 +109,23 @@
       "createdAt": "2026-11-22T10:47:51.320Z"
     },
     {
+      "category": "AI项目",
+      "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
+      "growth": "",
+      "language": "Shell",
+      "link": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock/skills",
+      "stars": 350362,
+      "createdAt": "2026-12-17T13:50:16.929Z"
+    },
+    {
       "category": "最热门",
       "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
       "growth": "",
       "language": "Shell",
       "link": "https://github.com/mattpocock/skills",
       "repo": "mattpocock/skills",
-      "stars": 347802,
+      "stars": 350362,
       "createdAt": "2026-12-15T13:48:11.199Z"
     },
     {
@@ -125,7 +135,7 @@
       "language": "Shell",
       "link": "https://github.com/mattpocock/skills",
       "repo": "mattpocock/skills",
-      "stars": 347802,
+      "stars": 350362,
       "createdAt": "2026-11-22T22:48:52.842Z"
     },
     {
@@ -1169,13 +1179,23 @@
       "createdAt": "2026-12-09T13:49:05.701Z"
     },
     {
+      "category": "涨星最快",
+      "description": "Claude Code 最佳实践合集，从 vibe coding 到 agentic engineering，涵盖概念、工作流、技能与 Agent 集合。",
+      "growth": "",
+      "language": "HTML",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "stars": 72020,
+      "createdAt": "2026-12-17T13:50:12.553Z"
+    },
+    {
       "category": "最热门",
       "description": "Claude Code 最佳实践合集，从 vibe coding 到 agentic engineering，涵盖子代理、命令、技能与工作流。",
       "growth": "",
       "language": "",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "repo": "shanraisshan/claude-code-best-practice",
-      "stars": 70786,
+      "stars": 72020,
       "createdAt": "2026-12-16T13:49:28.031Z"
     },
     {
@@ -1207,6 +1227,16 @@
       "repo": "prometheus/prometheus",
       "stars": 68328,
       "createdAt": "2026-12-08T13:48:43.416Z"
+    },
+    {
+      "category": "其他",
+      "description": "面向机器人系统的开源操作系统，目前可升级 300+ 款支持车型的驾驶辅助系统。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/commaai/openpilot",
+      "repo": "commaai/openpilot",
+      "stars": 64989,
+      "createdAt": "2026-12-17T13:50:03.394Z"
     },
     {
       "category": "涨星最快",
@@ -1440,13 +1470,13 @@
     },
     {
       "category": "AI项目",
-      "description": "无向量数据库的推理式 RAG 文档索引，用树状结构索引让大模型推理检索长文档。",
+      "description": "免费本地插件，把工具输出挡在编程 Agent 上下文之外，用沙箱与 SQLite FTS5 检索大幅减少上下文占用，适配多款编程 Agent。",
       "growth": "",
-      "language": "Python",
-      "link": "https://github.com/VectifyAI/PageIndex",
-      "repo": "VectifyAI/PageIndex",
-      "stars": 41304,
-      "createdAt": "2026-12-15T01:48:21.747Z"
+      "language": "JavaScript",
+      "link": "https://github.com/mksglu/context-mode",
+      "repo": "mksglu/context-mode",
+      "stars": 41997,
+      "createdAt": "2026-12-17T13:50:08.472Z"
     },
     {
       "category": "涨星最快",
@@ -1455,7 +1485,7 @@
       "language": "JavaScript",
       "link": "https://github.com/mksglu/context-mode",
       "repo": "mksglu/context-mode",
-      "stars": 41218,
+      "stars": 41997,
       "createdAt": "2026-12-14T01:48:14.529Z"
     },
     {
@@ -1465,8 +1495,18 @@
       "language": "JavaScript",
       "link": "https://github.com/mksglu/context-mode",
       "repo": "mksglu/context-mode",
-      "stars": 41218,
+      "stars": 41997,
       "createdAt": "2026-12-09T13:49:05.730Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "无向量数据库的推理式 RAG 文档索引，用树状结构索引让大模型推理检索长文档。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/VectifyAI/PageIndex",
+      "repo": "VectifyAI/PageIndex",
+      "stars": 41304,
+      "createdAt": "2026-12-15T01:48:21.747Z"
     },
     {
       "category": "AI项目",
@@ -3107,6 +3147,16 @@
       "repo": "jiwoochris/artex-global",
       "stars": 5761,
       "createdAt": "2026-12-03T19:48:10.164Z"
+    },
+    {
+      "category": "最热门",
+      "description": "面向 Gemini API、SDK 与模型/Agent 交互的技能库，帮助 Agent 按最佳实践构建 Gemini 应用。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "repo": "google-gemini/gemini-skills",
+      "stars": 5703,
+      "createdAt": "2026-12-17T13:49:57.992Z"
     },
     {
       "category": "涨星最快",
