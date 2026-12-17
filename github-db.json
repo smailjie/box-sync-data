@@ -1139,6 +1139,16 @@
       "createdAt": "2026-12-06T01:49:10.300Z"
     },
     {
+      "category": "其他",
+      "description": "Apache Superset 是数据可视化与数据探索平台。",
+      "growth": "今日 +32",
+      "language": "Python",
+      "link": "https://github.com/apache/superset",
+      "repo": "apache/superset",
+      "stars": 76004,
+      "createdAt": "2026-12-17T19:50:18.476Z"
+    },
+    {
       "category": "AI项目",
       "description": "从零训练 64M 小语言模型的开源教程，2 小时、3 块钱跑通预训练、微调与强化学习全链路。",
       "growth": "今日 +557",
@@ -1229,13 +1239,23 @@
       "createdAt": "2026-12-08T13:48:43.416Z"
     },
     {
-      "category": "其他",
+      "category": "最热门",
       "description": "面向机器人系统的开源操作系统，目前可升级 300+ 款支持车型的驾驶辅助系统。",
-      "growth": "",
+      "growth": "今日 +264",
       "language": "Python",
       "link": "https://github.com/commaai/openpilot",
       "repo": "commaai/openpilot",
-      "stars": 64989,
+      "stars": 65201,
+      "createdAt": "2026-12-17T19:50:07.838Z"
+    },
+    {
+      "category": "其他",
+      "description": "面向机器人系统的开源操作系统，目前可升级 300+ 款支持车型的驾驶辅助系统。",
+      "growth": "今日 +264",
+      "language": "Python",
+      "link": "https://github.com/commaai/openpilot",
+      "repo": "commaai/openpilot",
+      "stars": 65201,
       "createdAt": "2026-12-17T13:50:03.394Z"
     },
     {
@@ -1297,6 +1317,16 @@
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "stars": 61709,
       "createdAt": "2026-11-21T19:48:26.891Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "免费的开源 AI 记忆系统，本地优先、原文存储并用语义搜索检索对话历史。",
+      "growth": "今日 +18",
+      "language": "Python",
+      "link": "https://github.com/MemPalace/mempalace",
+      "repo": "MemPalace/mempalace",
+      "stars": 60983,
+      "createdAt": "2026-12-17T19:50:18.504Z"
     },
     {
       "category": "AI项目",
@@ -1587,6 +1617,16 @@
       "repo": "BaaRai/ARTEX",
       "stars": 38955,
       "createdAt": "2026-11-23T22:50:59.850Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "Anthropic 开源的知识工作者插件合集，主要供 Claude Cowork 使用，也兼容 Claude Code，覆盖销售、法务、财务等岗位。",
+      "growth": "今日 +84",
+      "language": "Python",
+      "link": "https://github.com/anthropics/knowledge-work-plugins",
+      "repo": "anthropics/knowledge-work-plugins",
+      "stars": 38374,
+      "createdAt": "2026-12-17T19:50:18.460Z"
     },
     {
       "category": "涨星最快",
@@ -2209,6 +2249,16 @@
       "createdAt": "2026-11-24T07:50:47.440Z"
     },
     {
+      "category": "最热门",
+      "description": "面向红队的自主黑客 Agent，可自动开展红队攻防行动。",
+      "growth": "今日 +1432",
+      "language": "Python",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 18983,
+      "createdAt": "2026-12-16T01:52:59.608Z"
+    },
+    {
       "category": "新项目",
       "description": "免费开源的 Mac 图片编辑器，按 Photoshop 的使用习惯设计，支持图层、蒙版与 PSD 导入。",
       "growth": "",
@@ -2347,16 +2397,6 @@
       "repo": "backnotprop/plannotator",
       "stars": 16212,
       "createdAt": "2026-11-21T14:27:48.956Z"
-    },
-    {
-      "category": "最热门",
-      "description": "面向红队的自主黑客 Agent，可自动开展红队攻防行动。",
-      "growth": "今日 +1685",
-      "language": "Python",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "repo": "BitterSecurity/Decepticon",
-      "stars": 16148,
-      "createdAt": "2026-12-16T01:52:59.608Z"
     },
     {
       "category": "涨星最快",
@@ -2651,11 +2691,11 @@
     {
       "category": "最热门",
       "description": "生产级 Agentic RAG 课程，带学员构建 arXiv 论文策展研究助手，覆盖混合检索、LangGraph 与生产监控。",
-      "growth": "今日 +173",
+      "growth": "今日 +442",
       "language": "Python",
       "link": "https://github.com/jamwithai/production-agentic-rag-course",
       "repo": "jamwithai/production-agentic-rag-course",
-      "stars": 11056,
+      "stars": 11140,
       "createdAt": "2026-12-17T07:49:36.377Z"
     },
     {
@@ -3139,6 +3179,16 @@
       "createdAt": "2026-12-11T13:48:29.392Z"
     },
     {
+      "category": "最热门",
+      "description": "面向 Gemini API、SDK 与模型/Agent 交互的技能库，帮助 Agent 按最佳实践构建 Gemini 应用。",
+      "growth": "今日 +242",
+      "language": "Python",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "repo": "google-gemini/gemini-skills",
+      "stars": 5866,
+      "createdAt": "2026-12-17T13:49:57.992Z"
+    },
+    {
       "category": "涨星最快",
       "description": "LLM 多智能体自主渗透测试框架全球版，支持英/韩/中/西/日五种语言输出，仅限授权环境与防御研究使用。",
       "growth": "",
@@ -3147,16 +3197,6 @@
       "repo": "jiwoochris/artex-global",
       "stars": 5761,
       "createdAt": "2026-12-03T19:48:10.164Z"
-    },
-    {
-      "category": "最热门",
-      "description": "面向 Gemini API、SDK 与模型/Agent 交互的技能库，帮助 Agent 按最佳实践构建 Gemini 应用。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/google-gemini/gemini-skills",
-      "repo": "google-gemini/gemini-skills",
-      "stars": 5703,
-      "createdAt": "2026-12-17T13:49:57.992Z"
     },
     {
       "category": "涨星最快",
@@ -3507,6 +3547,16 @@
       "repo": "HKUDS/Game-Anything",
       "stars": 2944,
       "createdAt": "2026-12-08T07:49:27.713Z"
+    },
+    {
+      "category": "新项目",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
+      "growth": "今日 +670",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 2894,
+      "createdAt": "2026-12-17T19:50:18.490Z"
     },
     {
       "category": "涨星最快",

@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-530",
+      "title": "Epic 圣诞神秘游戏第2弹《沙石镇时光》：原价$39.99，0元领永久保留，至12月18日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月17日16:00 UTC至12月18日16:00 UTC（北京时间12月19日00:00）。Epic假日特惠神秘游戏第2弹 My Time at Sandrock（沙石镇时光），生活模拟RPG，原价$39.99（Steam美国区），领取入库后永久保留。领取方式：登录Epic Games Store账号，进免费游戏/游戏页面点Get，0元结算即可，无需下载。注意：只领24小时，过期换下一款神秘游戏；仅需免费Epic账号，无需绑卡。来源：GG.deals 2026-12-17报道（引Epic促销信息），2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://gg.deals/freebie/epics-second-mystery-freebie-2026/",
+      "expiresAt": "2026-12-18T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T20:45:57.281Z"
+    },
+    {
       "id": "deal-481",
       "title": "Steam 免费周末：《方舟：生存飞升》免费玩，至 12 月 18 日凌晨",
       "platform": "Steam",
@@ -1511,6 +1525,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-532",
+      "title": "VLM Run 新账号送$10免费余额：免绑卡，视觉模型API",
+      "platform": "VLM Run",
+      "category": "AI订阅",
+      "content": "【优先·免费Token/API】活动时间：常驻新用户额度，截止时间未注明，先到先得（2026-12-18核验官方定价页）。权益：Starter档$0/月，每账号起步$10免费注册余额、无需绑卡（官方FAQ原文），用于Orion 2视觉模型处理文档/图片/音频/视频，限10次请求/分钟；Fast/Auto档输入$0.30/百万Token、输出$2.50/百万Token。领取方式：注册VLM Run账号自动到账，在控制台调用API。坑：赠额有效期官方页未注明，以账户显示为准；余额用完后按量付费，续用需手动充值/绑卡，别开自动付费。来源：VLM Run官方定价页核验。",
+      "priceNote": "",
+      "link": "https://vlm.run/pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T20:46:17.057Z"
+    },
+    {
+      "id": "deal-531",
+      "title": "LandingAI 新用户免费1000文档识别积分：免绑卡，约可处理660页",
+      "platform": "LandingAI",
+      "category": "AI订阅",
+      "content": "【优先·免费Token/API】活动时间：常驻新用户额度，截止时间未注明，先到先得（2026-12-18核验官方定价页）。权益：Explore档新账号起步1000免费积分（官方价$1=100积分，约值$10），用于Agentic文档提取API（DPT-3 Pro/Verity等解析、字段抽取）；典型商务文档约1.5积分/页（Standard档），约可处理660页。领取方式：注册LandingAI账号自动进入Explore档，官网体验台与API共用积分。坑：官方页写明No credit card required，免绑卡；积分有效期官方定价页未注明（聚合站称注册后90天，以账户显示为准）；用完后按量购买，别开自动充值。来源：LandingAI官方定价页核验。",
+      "priceNote": "",
+      "link": "https://landing.ai/pricing-agentic-apis",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T20:46:09.138Z"
+    },
+    {
+      "id": "deal-529",
+      "title": "Fortytwo 免费模型额度：每天300万输入+100万输出Token，零余额可用",
+      "platform": "Fortytwo",
+      "category": "AI订阅",
+      "content": "【优先·免费Token/API】活动时间：常驻免费档，截止时间未注明，先到先得（官方文档2026-12-16更新，2026-12-18核验）。权益：模型ID以:free结尾的免费模型（如deepseek/deepseek-v4.1-flash-1017:free）走Free档，每24小时最多300万未缓存输入Token+100万输出Token，每小时50万输入/10万输出，10次/分钟、250次/小时。领取方式：邮箱开通Fortytwo账号，控制台创建API密钥后调用免费模型。坑：零余额可用、无需绑卡（聚合站口径，官方文档未写绑卡要求）；输入输出可能用于改进服务，勿提交个人或机密内容；超限返回429，免费模型可能下架。来源：Fortytwo官方文档 limits 页核验。",
+      "priceNote": "",
+      "link": "https://docs.fortytwo.network/docs/limits",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T20:45:50.449Z"
     },
     {
       "id": "deal-526",
