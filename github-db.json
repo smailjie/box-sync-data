@@ -709,6 +709,26 @@
       "createdAt": "2026-11-23T07:49:26.160Z"
     },
     {
+      "category": "AI项目",
+      "description": "自托管 AI 界面，支持 Ollama 与 OpenAI API，可离线运行本地模型并接入云端模型。",
+      "growth": "",
+      "language": "Svelte",
+      "link": "https://github.com/open-webui/open-webui",
+      "repo": "open-webui/open-webui",
+      "stars": 161376,
+      "createdAt": "2026-12-18T01:50:37.236Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "终端里的智能编程工具，能理解代码库，用自然语言执行任务、解释代码和处理 Git 流程。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/anthropics/claude-code",
+      "repo": "anthropics/claude-code",
+      "stars": 159533,
+      "createdAt": "2026-12-18T01:50:49.538Z"
+    },
+    {
       "category": "最热门",
       "description": "通过 USB 或 TCP/IP 投屏并用电脑键鼠控制安卓设备，无需 root。",
       "growth": "",
@@ -729,6 +749,16 @@
       "createdAt": "2026-11-29T07:49:02.791Z"
     },
     {
+      "category": "AI项目",
+      "description": "构建 Agent 与大模型应用的框架，串联可互操作的组件和第三方集成，简化 AI 应用开发。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/langchain-ai/langchain",
+      "repo": "langchain-ai/langchain",
+      "stars": 150921,
+      "createdAt": "2026-12-18T01:50:55.136Z"
+    },
+    {
       "category": "最热门",
       "description": "100 多个免费开源的 AI Agent、Agent 技能与 RAG 应用合集，可直接克隆运行。",
       "growth": "",
@@ -737,6 +767,26 @@
       "repo": "Shubhamsaboo/awesome-llm-apps",
       "stars": 148104,
       "createdAt": "2026-12-15T01:48:21.718Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "React 全栈 Web 应用框架，扩展最新 React 特性，并集成 Rust 构建工具提升构建速度。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/vercel/next.js",
+      "repo": "vercel/next.js",
+      "stars": 144077,
+      "createdAt": "2026-12-18T01:50:59.027Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "微软 Windows 效率工具集，含 30 多个自定义与优化 Windows 体验的实用工具。",
+      "growth": "",
+      "language": "C",
+      "link": "https://github.com/microsoft/PowerToys",
+      "repo": "microsoft/PowerToys",
+      "stars": 142486,
+      "createdAt": "2026-12-18T01:51:03.068Z"
     },
     {
       "category": "涨星最快",

@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-179",
+      "title": "digiKam 照片管理与编辑",
+      "category": "软件工具",
+      "detail": "免费开源数字照片资产管理与图片编辑软件（KDE 项目），官网提供各系统版本，可按相册/标签/评分整理照片与视频，支持 RAW 处理、元数据编辑、人脸识别与高级搜索，无需账号或订阅。GPL-2.0-or-later 授权：可免费使用含商用，可研究、修改与再分发；公开分发修改版软件须按 GPL 提供对应源码并保留声明。用它管理与编辑的照片归使用者所有。认准官网下载，避免第三方改包。",
+      "link": "https://www.digikam.org/",
+      "createdAt": "2026-12-17T22:53:39.742Z"
+    },
+    {
       "id": "res-175",
       "title": "Pandoc 通用文档转换工具",
       "category": "软件工具",
@@ -817,6 +825,14 @@
       "createdAt": "2026-12-08T04:52:59.377Z"
     },
     {
+      "id": "res-183",
+      "title": "Purple Planet Music 免费配乐",
+      "category": "音乐音效",
+      "detail": "作曲者 Chris Martyn 与 Geoff Harvey 自营的配乐库，曲目可免费下载 MP3，按情绪/风格分类，适合视频、播客与社交媒体配乐。免费使用条件：必须署名（写明 Music: Purple Planet Music 或其网址；YouTube 须在上传时就写进视频描述，否则可能触发 Content ID 版权主张影响收益）。免费范围含 YouTube、Facebook、Instagram、TikTok 等社交媒体、vlog、播客、网站、课堂教学与自发行影片/电影节；为客户制作的商业项目、出售的游戏/应用/产品、广播电视用途需另购付费授权。不得把音乐本身单独转售或冒充自有作品发行。",
+      "link": "https://www.purple-planet.com/",
+      "createdAt": "2026-12-17T22:54:05.227Z"
+    },
+    {
       "id": "res-146",
       "title": "Mutopia Project 免费乐谱",
       "category": "音乐音效",
@@ -927,6 +943,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-182",
+      "title": "FONTLIBRARY 自由字体库",
+      "category": "字体",
+      "detail": "非营利的自由字体库（原 Open Font Library），收录以自由授权发布的字体，可在线预览、下载字体包并用作网页字体，目录可按授权筛选；站内会员/赞助为可选，不影响免费下载。授权边界：每款字体授权单独标注，常见为 SIL OFL、CC0、Apache、MIT、GPL、CC BY 等，一般可免费用于含商用的设计与文档；但须以该字体页标注为准——OFL 字体不得单独出售字体文件本身，再分发须保留版权与授权声明，CC BY 须署名，GPL 类须注意其传染性条件。商用前先看目标字体的授权页。",
+      "link": "https://fontlibrary.org/",
+      "createdAt": "2026-12-17T22:54:05.207Z"
     },
     {
       "id": "res-177",
@@ -1087,6 +1111,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-180",
+      "title": "ManyPixels 免费插画图库",
+      "category": "图标插画",
+      "detail": "ManyPixels 官网的免费插画画廊（与它的付费定制设计服务分开），提供多种风格的场景插画 SVG，可用于网站、应用、演示与宣传物料。授权：可免费用于个人与商业项目，无需署名、无需付费，可修改使用；限制是不得把插画打包再分发、不得汇编成与 ManyPixels 竞争的素材服务、不得做成集成产品转供他人，也不应把插画本身作为出售或再分发的主体。",
+      "link": "https://www.manypixels.co/gallery",
+      "createdAt": "2026-12-17T22:54:05.149Z"
     },
     {
       "id": "res-178",
@@ -1303,6 +1335,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-181",
+      "title": "UCI Machine Learning Repository 机器学习数据集库",
+      "category": "其他",
+      "detail": "加州大学欧文分校维护的机器学习数据集仓库，可免费浏览与下载各领域数据集用于学习、研究与算法验证，数据集带 DOI 与引用信息。授权：仓库政策规定入库数据集以 CC BY 4.0 发布，可为任何目的（含商用）分享与改编，但必须给出适当署名/引用；个别数据集页面如有不同标注，以该页为准。使用前按页面给出的引用格式注明来源。",
+      "link": "https://archive.ics.uci.edu/",
+      "createdAt": "2026-12-17T22:54:05.170Z"
     },
     {
       "id": "res-168",

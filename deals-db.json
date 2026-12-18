@@ -1,48 +1,6 @@
 {
   "deals": [
     {
-      "id": "deal-530",
-      "title": "Epic 圣诞神秘游戏第2弹《沙石镇时光》：原价$39.99，0元领永久保留，至12月18日",
-      "platform": "Epic Games Store",
-      "category": "免费领取",
-      "content": "活动时间：2026年12月17日16:00 UTC至12月18日16:00 UTC（北京时间12月19日00:00）。Epic假日特惠神秘游戏第2弹 My Time at Sandrock（沙石镇时光），生活模拟RPG，原价$39.99（Steam美国区），领取入库后永久保留。领取方式：登录Epic Games Store账号，进免费游戏/游戏页面点Get，0元结算即可，无需下载。注意：只领24小时，过期换下一款神秘游戏；仅需免费Epic账号，无需绑卡。来源：GG.deals 2026-12-17报道（引Epic促销信息），2026-12-18核验。",
-      "priceNote": "",
-      "link": "https://gg.deals/freebie/epics-second-mystery-freebie-2026/",
-      "expiresAt": "2026-12-18T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-17T20:45:57.281Z"
-    },
-    {
-      "id": "deal-481",
-      "title": "Steam 免费周末：《方舟：生存飞升》免费玩，至 12 月 18 日凌晨",
-      "platform": "Steam",
-      "category": "免费领取",
-      "content": "活动时间：即日起至 2026 年 12 月 18 日凌晨 2 点（台湾/北京时间）。Steam 免费周末，《方舟：生存飞升》（ARK: Survival Ascended，UE5 重制版）限时免费游玩，支持跨平台多人与模组。领取方式：登录 Steam 账号进游戏页安装即可免费玩。注意：这是限时免费游玩，不是永久入库，活动结束后需购买才能继续玩；期间同步有折扣（付费购买不收录）。来源：4Gamers 2026-12-14 更新、NOWnews 2026-12-14 报道，2026-12-15 核验。",
-      "priceNote": "",
-      "link": "https://www.4gamers.com.tw/news/detail/83882/tga-2026-steam-free-weekend-palworld-wizard-with-a-gun-abyssus-ark-survival-and-2-vr-games",
-      "expiresAt": "2026-12-18T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-15T02:44:30.196Z"
-    },
-    {
-      "id": "deal-406",
-      "title": "Epic 圣诞 15 连送首弹《碧海黑帆》豪华版：0 元领永久保留，至 12 月 18 日",
-      "platform": "Epic Games Store",
-      "category": "免费领取",
-      "content": "活动时间：北京时间 2026 年 12 月 11 日 0:00 至 12 月 18 日 0:00。Epic 游戏商城 2026 圣诞假日特惠免费游戏首款为育碧《碧海黑帆》豪华版，美国市场常规售价 39.99 美元，含本体及 Libertine 船长服装套装等内容，领取入库后永久保留。领取方式：登录 Epic Games Store 账号，进活动/游戏页面 0 元领取。注意：中国区除外（Epic 所有育碧游戏都锁国区），国区账号领不了；游戏需持续联网及 Ubisoft 账号，建议预留 65GB SSD。来源：IT之家 2026-12-10 报道核验，2026-12-11 核验。",
-      "priceNote": "",
-      "link": "https://www.ithome.com/1/040/191.htm",
-      "expiresAt": "2026-12-18T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-10T20:44:33.794Z"
-    },
-    {
       "id": "deal-495",
       "title": "Steam 游戏 Brimstone Brawlers：12 月 19 日转付费前免费入库保留",
       "platform": "Steam",
@@ -1149,6 +1107,20 @@
       "createdAt": "2026-12-16T02:44:30.575Z"
     },
     {
+      "id": "deal-537",
+      "title": "WonderFox 圣诞免费送5款软件1年授权：RecoveryFox AI等，至2027年1月4日",
+      "platform": "WonderFox",
+      "category": "软件工具",
+      "content": "活动时间：第一轮2026年12月18日至27日可领RecoveryFox AI、HD Video Converter Factory Pro、Video Watermark Pro；第二轮2026年12月28日至2027年1月4日开放WonderFox DVD Ripper Pro与Photo Watermark（RecoveryFox AI全程可领）。每款免费1年授权、含期内更新，官方称总价值超$200。领取方式：在官方圣诞活动页下载安装，填邮箱点Get License，授权码发邮箱后在软件内注册；须在2027年1月4日前激活。注意：仅Windows，每码限1台PC，无技术支持，1年后授权失效；无需绑卡付款。来源：Techno360 2026-12-17核验官方活动页并实测领取，2026-12-18复核。",
+      "priceNote": "",
+      "link": "https://techno360.in/wonderfox-christmas-giveaway-2026/",
+      "expiresAt": "2027-01-04T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T02:45:43.411Z"
+    },
+    {
       "id": "deal-435",
       "title": "BinaryMark Password Generator 免费 1 年授权：原价 $25.88，至 2027 年 1 月 4 日前安装",
       "platform": "WinningPC / BinaryMark",
@@ -1415,6 +1387,34 @@
       "createdAt": "2026-12-15T14:44:43.158Z"
     },
     {
+      "id": "deal-536",
+      "title": "Google Vids 节日免费额度：至2027年1月31日最多免费生成25条AI视频",
+      "platform": "Google Vids",
+      "category": "AI订阅",
+      "content": "活动时间：2026年12月16日公布，至2027年1月31日。个人Google账号与Google Workspace账号均可在Google Vids免费生成最多25条AI视频（原免费额度为每月4条），使用Omni 2.1 Flash与Lyria 3.5模型。领取方式：打开vids.new登录账号直接创建，无兑换码。注意：官方原文为活动期内最多25条，未明确是每月25条还是全期共25条，以账号内显示为准；到期后恢复常规免费额度。来源：Google官方博客2026-12-16，2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "expiresAt": "2027-01-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T02:45:38.991Z"
+    },
+    {
+      "id": "deal-535",
+      "title": "Openference 免费模型 API：DeepSeek V4.1 Flash Free 至2027年1月31日",
+      "platform": "Openference",
+      "category": "AI订阅",
+      "content": "免费Token/API活动。活动时间：DeepSeek-V4.1-Flash-1017-Free 免费至2027年1月31日（UTC，含当日，1M上下文）；Inkling-2-Mini-Uncensored-Free 与 Qwen4-35B-A3B-Uncensored-Free 免费至2026年12月31日。免费调用不扣套餐额度也不扣余额。领取方式：注册账号建API Key，用OpenAI兼容端点调用，模型ID带-Free。坑：无付费套餐的账号需至少$1信用余额在账才能调用（免费调用不花这$1，但要先充值）；只支持流式请求；共享30 RPM上限，每日免费额度数值官方未公布，超限返回429；到期后模型下线。来源：Openference官方免费API页，2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://openference.com/free-ai-api",
+      "expiresAt": "2027-01-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T02:45:31.899Z"
+    },
+    {
       "id": "deal-489",
       "title": "Sakana Code 上线送 $10 额度：前 5000 名，至 2027 年 1 月 31 日",
       "platform": "Sakana AI",
@@ -1525,6 +1525,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-534",
+      "title": "小红书 Dots 免费 API：dots3-note-prev 512K上下文暂不收费",
+      "platform": "小红书 Dots",
+      "category": "AI订阅",
+      "content": "免费Token/API活动。活动时间：截止时间未注明，先到先得；官方口径为当前免费体验、暂不收费，恢复收费会提前告知。模型 dots3-note-prev，512K上下文，限流60次/分钟、150万Token/分钟（按单个API Key）；兼容OpenAI Chat Completions与Anthropic Messages。领取方式：手机号验证码或小红书App扫码登录dots平台，创建API Key后接入。坑：Preview阶段，能力与配额可能调整；恢复收费后公布价为输入$0.14/输出$0.28每百万Token；绑卡/实名要求来源未注明；Key只显示一次，须存密码管理器。来源：CNESA 2026-12-15免费模型日报引Dots官方开放平台文档，2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://dots.ai/platform/docs",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T02:45:25.222Z"
+    },
+    {
+      "id": "deal-533",
+      "title": "OrcaRouter 免费模型 API：DeepSeek V4.1 Flash 1214 Free 每天500次，免费用",
+      "platform": "OrcaRouter",
+      "category": "AI订阅",
+      "content": "免费Token/API活动。活动时间：官方未注明截止时间，先到先得，免费模型名单会轮换。deepseek/deepseek-v4.1-flash-1214-free 按请求$0，1M上下文；新账号10次/分钟、500次/天，另有 z-ai/glm-5.3-flash-free 在免费名单。领取方式：注册OrcaRouter、建API Key，模型ID必须带-free后缀。坑：工作区需绑定注册有一段时间的GitHub账号，否则免费调用会被拒（或付费豁免）；绑卡要求来源未注明；最低档单次prompt上限未公布，长文档可能超限；漏写-free会走付费版（输入$0.15/输出$0.60每百万Token）且无警告；免费模型不会自动切付费。来源：OrcaRouter官方博客2026-12-16核验口径，2026-12-18复核。",
+      "priceNote": "",
+      "link": "https://www.orcarouter.ai/blog/how-to-use-deepseek-v4-1-flash-1214-free",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T02:45:18.537Z"
     },
     {
       "id": "deal-532",
@@ -5389,6 +5417,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-530",
+      "title": "Epic 圣诞神秘游戏第2弹《沙石镇时光》：原价$39.99，0元领永久保留，至12月18日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月17日16:00 UTC至12月18日16:00 UTC（北京时间12月19日00:00）。Epic假日特惠神秘游戏第2弹 My Time at Sandrock（沙石镇时光），生活模拟RPG，原价$39.99（Steam美国区），领取入库后永久保留。领取方式：登录Epic Games Store账号，进免费游戏/游戏页面点Get，0元结算即可，无需下载。注意：只领24小时，过期换下一款神秘游戏；仅需免费Epic账号，无需绑卡。来源：GG.deals 2026-12-17报道（引Epic促销信息），2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://gg.deals/freebie/epics-second-mystery-freebie-2026/",
+      "expiresAt": "2026-12-18T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-17T20:45:57.281Z"
+    },
+    {
+      "id": "deal-481",
+      "title": "Steam 免费周末：《方舟：生存飞升》免费玩，至 12 月 18 日凌晨",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 18 日凌晨 2 点（台湾/北京时间）。Steam 免费周末，《方舟：生存飞升》（ARK: Survival Ascended，UE5 重制版）限时免费游玩，支持跨平台多人与模组。领取方式：登录 Steam 账号进游戏页安装即可免费玩。注意：这是限时免费游玩，不是永久入库，活动结束后需购买才能继续玩；期间同步有折扣（付费购买不收录）。来源：4Gamers 2026-12-14 更新、NOWnews 2026-12-14 报道，2026-12-15 核验。",
+      "priceNote": "",
+      "link": "https://www.4gamers.com.tw/news/detail/83882/tga-2026-steam-free-weekend-palworld-wizard-with-a-gun-abyssus-ark-survival-and-2-vr-games",
+      "expiresAt": "2026-12-18T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T02:44:30.196Z"
+    },
+    {
+      "id": "deal-406",
+      "title": "Epic 圣诞 15 连送首弹《碧海黑帆》豪华版：0 元领永久保留，至 12 月 18 日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：北京时间 2026 年 12 月 11 日 0:00 至 12 月 18 日 0:00。Epic 游戏商城 2026 圣诞假日特惠免费游戏首款为育碧《碧海黑帆》豪华版，美国市场常规售价 39.99 美元，含本体及 Libertine 船长服装套装等内容，领取入库后永久保留。领取方式：登录 Epic Games Store 账号，进活动/游戏页面 0 元领取。注意：中国区除外（Epic 所有育碧游戏都锁国区），国区账号领不了；游戏需持续联网及 Ubisoft 账号，建议预留 65GB SSD。来源：IT之家 2026-12-10 报道核验，2026-12-11 核验。",
+      "priceNote": "",
+      "link": "https://www.ithome.com/1/040/191.htm",
+      "expiresAt": "2026-12-18T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-10T20:44:33.794Z"
     },
     {
       "id": "deal-494",
