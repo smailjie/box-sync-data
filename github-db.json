@@ -1629,6 +1629,16 @@
       "createdAt": "2026-12-09T13:49:05.730Z"
     },
     {
+      "category": "最热门",
+      "description": "PHP 语言的官方解释器源码，PHP 是尤其适合 Web 开发的通用脚本语言。",
+      "growth": "",
+      "language": "C",
+      "link": "https://github.com/php/php-src",
+      "repo": "php/php-src",
+      "stars": 41944,
+      "createdAt": "2026-12-18T13:48:00.817Z"
+    },
+    {
       "category": "AI项目",
       "description": "无向量数据库的推理式 RAG 文档索引，用树状结构索引让大模型推理检索长文档。",
       "growth": "",
@@ -2089,6 +2099,26 @@
       "createdAt": "2026-12-05T13:49:28.126Z"
     },
     {
+      "category": "涨星最快",
+      "description": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器，含进程、性能与历史回溯等功能。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/Ray-lea/Argus",
+      "repo": "Ray-lea/Argus",
+      "stars": 25553,
+      "createdAt": "2026-12-18T13:48:11.850Z"
+    },
+    {
+      "category": "新项目",
+      "description": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/Ray-lea/Argus",
+      "repo": "Ray-lea/Argus",
+      "stars": 25553,
+      "createdAt": "2026-12-16T01:53:08.814Z"
+    },
+    {
       "category": "新项目",
       "description": "DeepSeek 的自主 Agent 系统研究原型，探索更自主的 Agent 形态。",
       "growth": "",
@@ -2277,16 +2307,6 @@
       "repo": "zhouxiaoka/autoclip",
       "stars": 21598,
       "createdAt": "2026-11-21T22:48:55.366Z"
-    },
-    {
-      "category": "新项目",
-      "description": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/Ray-lea/Argus",
-      "repo": "Ray-lea/Argus",
-      "stars": 21504,
-      "createdAt": "2026-12-16T01:53:08.814Z"
     },
     {
       "category": "最热门",
@@ -2930,6 +2950,16 @@
     },
     {
       "category": "AI项目",
+      "description": "本地优先的开源 AI 会议记事本，不派机器人入会，笔记存本地 SQLite，可自带 API Key。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/fastrepl/anarlog",
+      "repo": "fastrepl/anarlog",
+      "stars": 10297,
+      "createdAt": "2026-12-18T13:48:06.290Z"
+    },
+    {
+      "category": "AI项目",
       "description": "开源 AI 视频 Agent：把任意编程 Agent 变成视频 Agent，带编辑器可手动修改成片。",
       "growth": "",
       "language": "TypeScript",
@@ -3489,6 +3519,26 @@
       "createdAt": "2026-12-13T13:48:15.576Z"
     },
     {
+      "category": "最热门",
+      "description": "面向数据与 AI 的开放多模态目录，用统一界面治理表格、文件、函数与 AI 模型等资产。",
+      "growth": "",
+      "language": "Java",
+      "link": "https://github.com/unitycatalog/unitycatalog",
+      "repo": "unitycatalog/unitycatalog",
+      "stars": 3824,
+      "createdAt": "2026-12-18T13:48:03.039Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "NVIDIA 开源的物理 AI 框架，用于研究、训练与部署前沿 Physics-AI 模型。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "repo": "NVIDIA/physicsnemo",
+      "stars": 3679,
+      "createdAt": "2026-12-18T13:48:08.771Z"
+    },
+    {
       "category": "AI项目",
       "description": "给 Agent 的 Three.js 浏览器游戏开发技能包，涵盖玩法、画面、UI、QA 与可选的 AI 素材生成。",
       "growth": "今日 +41",
@@ -3580,6 +3630,16 @@
     },
     {
       "category": "新项目",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
+      "growth": "今日 +812",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 3409,
+      "createdAt": "2026-12-17T19:50:18.490Z"
+    },
+    {
+      "category": "新项目",
       "description": "VIctory 的开发中分支，让 Xbox Series 游戏在 Windows 上原生运行，现基于 VIctory-NVIDIA 并默认开启光线追踪。",
       "growth": "",
       "language": "Rust",
@@ -3647,16 +3707,6 @@
       "repo": "HKUDS/Game-Anything",
       "stars": 2944,
       "createdAt": "2026-12-08T07:49:27.713Z"
-    },
-    {
-      "category": "新项目",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
-      "growth": "今日 +670",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 2894,
-      "createdAt": "2026-12-17T19:50:18.490Z"
     },
     {
       "category": "涨星最快",
