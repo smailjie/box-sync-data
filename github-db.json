@@ -839,6 +839,36 @@
       "createdAt": "2026-12-18T01:51:03.068Z"
     },
     {
+      "category": "星星最多",
+      "description": "命令行视频下载工具，可从 YouTube 及其他视频站点下载视频。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/ytdl-org/youtube-dl",
+      "repo": "ytdl-org/youtube-dl",
+      "stars": 141797,
+      "createdAt": "2026-12-18T19:48:58.960Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "OpenAI 的终端编程 Agent，可在本地电脑上运行并协助写代码。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/openai/codex",
+      "repo": "openai/codex",
+      "stars": 139060,
+      "createdAt": "2026-12-18T19:49:17.448Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "Go 编程语言官方仓库，开源语言，主打简单、可靠、高效地构建软件。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/golang/go",
+      "repo": "golang/go",
+      "stars": 138371,
+      "createdAt": "2026-12-18T19:49:19.965Z"
+    },
+    {
       "category": "涨星最快",
       "description": "收录各大品牌设计系统的 DESIGN.md 分析文件，交给 AI 编程助手后可生成风格一致的界面。",
       "growth": "",
@@ -849,6 +879,16 @@
       "createdAt": "2026-12-04T19:50:18.642Z"
     },
     {
+      "category": "星星最多",
+      "description": "手绘风格的开源虚拟白板，可协作绘制图表并端到端加密。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/excalidraw/excalidraw",
+      "repo": "excalidraw/excalidraw",
+      "stars": 137641,
+      "createdAt": "2026-12-18T19:49:22.678Z"
+    },
+    {
       "category": "最热门",
       "description": "用 C/C++ 实现的本地大模型推理框架，极简部署、性能强劲，支持多种硬件本地与云端推理。",
       "growth": "",
@@ -857,6 +897,16 @@
       "repo": "ggml-org/llama.cpp",
       "stars": 137437,
       "createdAt": "2026-12-05T13:49:28.104Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "基于 LeetCode 的算法刷题笔记，讲清题型技巧与解题思维框架。",
+      "growth": "",
+      "language": "Markdown",
+      "link": "https://github.com/labuladong/fucking-algorithm",
+      "repo": "labuladong/fucking-algorithm",
+      "stars": 136157,
+      "createdAt": "2026-12-18T19:49:25.915Z"
     },
     {
       "category": "其他",
@@ -3529,6 +3579,16 @@
       "createdAt": "2026-12-18T13:48:03.039Z"
     },
     {
+      "category": "新项目",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
+      "growth": "今日 +768",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 3790,
+      "createdAt": "2026-12-17T19:50:18.490Z"
+    },
+    {
       "category": "AI项目",
       "description": "NVIDIA 开源的物理 AI 框架，用于研究、训练与部署前沿 Physics-AI 模型。",
       "growth": "",
@@ -3627,16 +3687,6 @@
       "repo": "ModernRelay/omnigraph",
       "stars": 3414,
       "createdAt": "2026-12-04T07:48:59.615Z"
-    },
-    {
-      "category": "新项目",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
-      "growth": "今日 +812",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 3409,
-      "createdAt": "2026-12-17T19:50:18.490Z"
     },
     {
       "category": "新项目",

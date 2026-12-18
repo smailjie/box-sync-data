@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-551",
+      "title": "Epic 圣诞神秘游戏第3弹 PlateUp!：0元领永久保留，至12月19日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月18日16:00 UTC至12月19日16:00 UTC（北京时间12月20日00:00）。Epic 圣诞神秘游戏第3弹 PlateUp!（合作餐厅经营 roguelite，欧区原价 €17.99），0元领永久保留。领取方式：登录 Epic Games Store 账号进免费游戏区点 Get，0元结算入库。注意：仅 Windows，需至少 8GB 内存；窗口只有24小时，别拖。来源：ActualApp 2026-12-18 更新核验，2026-12-19 复核。",
+      "priceNote": "",
+      "link": "https://www.actualapp.com/en/games/epic-games-free-games-christmas-2026",
+      "expiresAt": "2026-12-19T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T20:55:09.122Z"
+    },
+    {
       "id": "deal-495",
       "title": "Steam 游戏 Brimstone Brawlers：12 月 19 日转付费前免费入库保留",
       "platform": "Steam",
@@ -1567,6 +1581,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-552",
+      "title": "Northflank 免费 Sandbox：每月最高 $20 资源，2服务+2任务+1数据库，免绑卡",
+      "platform": "Northflank",
+      "category": "免费云",
+      "content": "免费服务器/云托管类。活动时间：来源未注明截止时间，先到先得（Perkstack 2026-12-15 核验）。免费 Sandbox 每月最高 $20 资源额度，可跑 2 个服务、2 个任务和 1 个数据库，免绑卡。领取方式：注册 Northflank 账号开通 Sandbox 部署。坑：是容器托管不是完整 VPS、无独立公网 IP 说明来源未注明；休眠/回收规则与超额后是否自动扣费来源未注明，以控制台显示为准。来源：Perkstack 免费云托管对照 2026-12-15 核验，2026-12-19 复核。",
+      "priceNote": "",
+      "link": "https://perkstack.co/blog/best-free-tier-cloud-hosting",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T20:55:09.344Z"
+    },
+    {
+      "id": "deal-550",
+      "title": "Yunamo 免费子域名：每月16日免费券领100年期子域名，免绑卡",
+      "platform": "Yunamo / NodeLoc",
+      "category": "其他",
+      "content": "免费域名活动（子域名）。活动规则：每月16日经社交媒体与 NodeLoc 社区发放免费券，结账时选 Lifetime（100年期）并用券可 0 元注册，免绑卡；后缀含 .loc.cc、.cmd.page、.abc.sd、.vvpp.cc，支持完整 DNS 记录。2026年12月16日券已发放（作者实测到账至2126年），下一轮等下月16日，券码每轮不同。坑：只是子域名使用权、所有权归运营方，社区运营无 SLA；长期不用或解析/HTTP 不可达会被健康检查暂停（7天）乃至删除（30天），领后须尽快指向在用服务；仅 .loc.cc 可接入 Cloudflare 免费版。截止时间未注明，先到先得。来源：DotSlash 2026-12-17 实测文，2026-12-19 核验。",
+      "priceNote": "",
+      "link": "https://blog.slashcmd.com/en/post/yunamo-subdomain-hands-on/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T20:55:09.106Z"
+    },
+    {
+      "id": "deal-549",
+      "title": "Scaleway 生成式 API 免费档：前 100 万 Token + 60 分钟语音转写免费",
+      "platform": "Scaleway",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：来源未注明截止时间，先到先得（Perq 2026-12-18 核验仍有效）。免费档含前 1,000,000 Token 及 60 分钟音频转写，领取方式：注册 Scaleway 账号后调用 Generative APIs（serverless），免费档自动适用于前 100 万 Token。坑：是否绑卡来源未注明；免费额度用完后按量计费的风险来源未注明，建议先在控制台确认计费与限额再调用。来源：Perq 免费 API 额度对照表 2026-12-18 核验（引 Scaleway 官网原文）。",
+      "priceNote": "",
+      "link": "https://perq.sh/compare/llm-api-free-tiers",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T20:55:09.091Z"
+    },
+    {
+      "id": "deal-548",
+      "title": "EUrouter 新账号免费领 €5 API 额度：注册即得",
+      "platform": "EUrouter",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：来源未注明截止时间，先到先得（Perq 2026-12-18 核验仍有效）。新创建 EUrouter 账号即得 €5 免费额度，领取方式：在 eurouter.ai 注册免费账号并创建 API Key，额度注册时发放。坑：是否绑卡来源未注明；额度有效期、可用模型与到期后是否自动扣费来源未注明，以账号内显示为准，用前先确认。来源：Perq 免费 API 额度对照表 2026-12-18 核验（引 EUrouter 官网原文）。",
+      "priceNote": "",
+      "link": "https://perq.sh/compare/llm-api-free-tiers",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T20:54:35.314Z"
     },
     {
       "id": "deal-547",
