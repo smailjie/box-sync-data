@@ -30,6 +30,16 @@
     },
     {
       "category": "星星最多",
+      "description": "让 AI Agent 逆向分析任意软件的工具，从应用行为到底层二进制都能追踪解释并给出证据。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/morluto/rea",
+      "repo": "morluto/rea",
+      "stars": 503291,
+      "createdAt": "2026-11-22T04:48:52.186Z"
+    },
+    {
+      "category": "星星最多",
       "description": "收录各类免费公开 API 的合集，按动物、金融、天气、音乐等上百个分类整理。",
       "growth": "",
       "language": "Python",
@@ -37,16 +47,6 @@
       "repo": "public-apis/public-apis",
       "stars": 503133,
       "createdAt": "2026-11-22T07:48:43.201Z"
-    },
-    {
-      "category": "星星最多",
-      "description": "让 AI Agent 逆向分析任意软件的工具，从应用行为到底层二进制都能追踪解释并给出证据。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/morluto/rea",
-      "repo": "morluto/rea",
-      "stars": 499583,
-      "createdAt": "2026-11-22T04:48:52.186Z"
     },
     {
       "category": "星星最多",
@@ -770,6 +770,46 @@
     },
     {
       "category": "星星最多",
+      "description": "Airbnb 的 JavaScript 代码风格指南，规范类型、对象、函数等写法，附 ESLint 规则。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/airbnb/javascript",
+      "repo": "airbnb/javascript",
+      "stars": 148016,
+      "createdAt": "2026-12-18T08:07:31.786Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "全球公开 IPTV 频道合集，提供可导入播放器的 M3U 播放列表与电子节目指南。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/iptv-org/iptv",
+      "repo": "iptv-org/iptv",
+      "stars": 147061,
+      "createdAt": "2026-12-18T08:08:00.839Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "面向开发者的免费服务清单，汇总有免费层级的 SaaS、PaaS、IaaS 与云服务。",
+      "growth": "",
+      "language": "HTML",
+      "link": "https://github.com/ripienaar/free-for-dev",
+      "repo": "ripienaar/free-for-dev",
+      "stars": 145874,
+      "createdAt": "2026-12-18T08:08:00.773Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "为 Claude Code 等编程 Agent 提供代码审查、QA 与危险命令拦截的技能框架，让 Agent 写的代码更可信。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/garrytan/gstack",
+      "repo": "garrytan/gstack",
+      "stars": 144731,
+      "createdAt": "2026-12-18T08:08:00.799Z"
+    },
+    {
+      "category": "星星最多",
       "description": "React 全栈 Web 应用框架，扩展最新 React 特性，并集成 Rust 构建工具提升构建速度。",
       "growth": "",
       "language": "JavaScript",
@@ -777,6 +817,16 @@
       "repo": "vercel/next.js",
       "stars": 144077,
       "createdAt": "2026-12-18T01:50:59.027Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "为忙碌的软件工程师精选的编程面试备考资料，含算法题型、系统设计与简历指南。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/yangshun/tech-interview-handbook",
+      "repo": "yangshun/tech-interview-handbook",
+      "stars": 144018,
+      "createdAt": "2026-12-18T08:08:00.822Z"
     },
     {
       "category": "星星最多",

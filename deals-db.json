@@ -29,6 +29,20 @@
       "createdAt": "2026-12-14T02:44:55.393Z"
     },
     {
+      "id": "deal-542",
+      "title": "Qoder 科研支持计划：硕士博士及科研人员免费领 20000 积分，至 12 月 20 日",
+      "platform": "Qoder 国际版",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：申请窗口2026年11月27日至12月20日，名额有限、按提交顺序审核。面向在读硕士生、博士生、博士后及高校教职与科研机构研究人员：用学校/科研机构邮箱注册Qoder国际版（qoder.com）个人账号并通过审核，免费得20000顶级模型积分（与Ultra套餐月含Credits同量，来源称价值约200美元），审核1-3个工作日、积分定向发放不自动续费。坑：须国际版账号，注册中国版积分无法发放；注册邮箱须与申请一致；是否绑卡来源未注明；不符合科研身份领不了。来源：AI工具网12月月报（2026-12-18更新，引Qoder官方公众号双源11月29日核验），2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://www.aihr.wang/18231.html",
+      "expiresAt": "2026-12-20T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T08:52:32.118Z"
+    },
+    {
       "id": "deal-528",
       "title": "TRAE AgentTeam会员免费体验：12月14日至20日窗口",
       "platform": "TRAE",
@@ -307,6 +321,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-541",
+      "title": "Pinecone 免费版嵌入额度翻倍：每模型每月 1000 万 Token，至 12 月 31 日",
+      "platform": "Pinecone",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：2026年底前，至2026年12月31日。Starter免费版与Builder套餐内置嵌入额度翻倍：text-embedding-3-large/small、llama-text-embed-v2、multilingual-e5-large等模型，免费版每模型每月1000万tokens（原500万），Builder每模型每月2000万。领取方式：注册/登录Pinecone免费版直接使用内置嵌入模型。坑：免绑卡、不用升级付费套餐（来源口径）；12月31日后额度是否恢复原数来源未注明，以官方Release Notes/定价页为准。来源：AI工具网12月月报（2026-12-18更新，引官方Release Notes），2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://www.aihr.wang/18231.html",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T08:52:00.962Z"
+    },
+    {
+      "id": "deal-539",
+      "title": "WorkBuddy 国际版 DeepSeek V4.1 Flash 免费延至 12 月 31 日：不扣积分",
+      "platform": "WorkBuddy 国际版",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：原2026年12月1日至12月14日免费期延长至2026年12月31日。DeepSeek-V4.1-Flash-1214在WorkBuddy国际版客户端/Web模型列表选用即可，免费期内对话与跑任务不消耗积分额度。领取方式：登录WorkBuddy国际版客户端或Web，在模型列表选该模型。坑：免绑卡、无需预充值；是客户端内免费调用，不是可导出的API Key；以客户端模型列表实时显示为准，12月31日后是否收费来源未注明。来源：AI工具网12月月报（2026-12-18更新，引12月15日线报双源），2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://www.aihr.wang/18231.html",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T08:50:43.571Z"
     },
     {
       "id": "deal-524",
@@ -1525,6 +1567,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-538",
+      "title": "Railway 免费云：新账号送 $5 试用额度，免费版每月 $5，免绑卡",
+      "platform": "Railway",
+      "category": "免费云",
+      "content": "免费服务器/云活动。活动时间：来源未注明截止时间，先到先得；2026年12月4日起免费版额度由每月$1升至每月$5。新账号30天试用送$5用量额度（每服务最高2 vCPU/1GB内存、2副本、每项目5服务），试用后转免费版：$0/月、每月$5用量额度、1项目3服务、每服务1 vCPU/0.5GB、0.5GB卷。领取方式：railway.com登录注册，连接可验证的GitHub账号得完整试用（完整网络），否则为受限试用；从GitHub仓库或模板部署。坑：免绑卡；免费版服务闲置5-10分钟休眠、唤醒需请求，不适合常开节点/生产；试用结束或$5用完部署停止，试用卷在额度过期30天后删除，提前备份；区域由平台选。来源：DealFinder 2026-12-09（引Railway定价/文档/12月4日更新日志），2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://dealfinder.top/offers/railway-free-trial-5-in-credits-to-deploy-your-first-app",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T08:50:18.939Z"
     },
     {
       "id": "deal-534",
@@ -5417,6 +5473,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-540",
+      "title": "Vercel AI Gateway Arrow 2.5 免费生成 SVG 图标：今日 12 月 18 日收口",
+      "platform": "Vercel AI Gateway / QuiverAI",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：2026年12月15日上线，免费至2026年12月18日（今日收口）。模型quiverai/arrow-2.5输入文字/图片/SVG代码生成可编辑矢量图与图标，131K上下文、单次最多输出约65K Token，支持图片输入与工具调用，免费期内输入输出$0。领取方式：Vercel AI Gateway模型页Playground先试用，或用网关Key调用。坑：API调用需Vercel账号并绑卡（免费用户每30天$5 credits，来源口径）；12月18日后按模型页价格计费；同批Arrow 2.5 Telos为付费版不在免费范围；具体收口时刻来源未注明。来源：AI工具网12月月报（2026-12-18更新，三源确认、官方模型页标Free），2026-12-18核验。",
+      "priceNote": "",
+      "link": "https://www.aihr.wang/18231.html",
+      "expiresAt": "2026-12-18T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T08:51:11.403Z"
     },
     {
       "id": "deal-530",
