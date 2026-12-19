@@ -1,48 +1,6 @@
 {
   "deals": [
     {
-      "id": "deal-551",
-      "title": "Epic 圣诞神秘游戏第3弹 PlateUp!：0元领永久保留，至12月19日",
-      "platform": "Epic Games Store",
-      "category": "免费领取",
-      "content": "活动时间：2026年12月18日16:00 UTC至12月19日16:00 UTC（北京时间12月20日00:00）。Epic 圣诞神秘游戏第3弹 PlateUp!（合作餐厅经营 roguelite，欧区原价 €17.99），0元领永久保留。领取方式：登录 Epic Games Store 账号进免费游戏区点 Get，0元结算入库。注意：仅 Windows，需至少 8GB 内存；窗口只有24小时，别拖。来源：ActualApp 2026-12-18 更新核验，2026-12-19 复核。",
-      "priceNote": "",
-      "link": "https://www.actualapp.com/en/games/epic-games-free-games-christmas-2026",
-      "expiresAt": "2026-12-19T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-18T20:55:09.122Z"
-    },
-    {
-      "id": "deal-495",
-      "title": "Steam 游戏 Brimstone Brawlers：12 月 19 日转付费前免费入库保留",
-      "platform": "Steam",
-      "category": "免费领取",
-      "content": "活动时间：即日起至 2026 年 12 月 19 日 02:00 UTC（北京时间 12 月 19 日 10:00）1.0 正式版上线前。抢先体验期免费的哥特竞技场乱斗游戏，1.0 上线后转为一次性付费（售价未公布）；抢先体验期已入库的玩家上线后继续保留。领取方式：登录 Steam 账号进游戏商店页，点 Add to Library 入库即可，无需绑卡。注意：Founder's Edition 是 $9.99 支持者 DLC，不是本体，不用买；仅 Windows。来源：GG.deals 2026-12-14 报道（引开发者 Steam 公告），2026-12-16 核验。",
-      "priceNote": "",
-      "link": "https://gg.deals/freebie/get-brimstone-brawlers-free-on-steam-ahead-of-its-full-release-later-this-week/",
-      "expiresAt": "2026-12-19T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-15T20:45:35.610Z"
-    },
-    {
-      "id": "deal-463",
-      "title": "DoYourData Super Eraser 免费终身授权：原价$69，Windows数据擦除，至12月19日",
-      "platform": "WinningPC / DoYourData",
-      "category": "软件工具",
-      "content": "活动时间：2026年12月12日起7天，须在2026年12月19日前安装激活。DoYourData Super Eraser v8.3免费终身授权，原价$69，Windows个人非商业使用，永久擦除文件/分区/空闲空间（最高35遍覆写），附磁盘修复、卸载与浏览器清理。领取方式：在WinningPC活动页填邮箱收唯一授权码，安装SuperEraserTrial.exe后点钥匙图标填码激活。注意：仅v8.3终身可用，不含免费升级与技术支持；活动后重装或升级会使促销码失效；仅Windows。来源：WinningPC 2026-12-12核验页，2026-12-14核验。",
-      "priceNote": "",
-      "link": "https://winningpc.com/doyourdata-super-eraser-coupon-code-giveaway/",
-      "expiresAt": "2026-12-19T00:00:00.000Z",
-      "image": null,
-      "pinned": false,
-      "grabbed": 0,
-      "createdAt": "2026-12-14T02:44:55.393Z"
-    },
-    {
       "id": "deal-542",
       "title": "Qoder 科研支持计划：硕士博士及科研人员免费领 20000 积分，至 12 月 20 日",
       "platform": "Qoder 国际版",
@@ -97,6 +55,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T14:45:57.428Z"
+    },
+    {
+      "id": "deal-554",
+      "title": "智谱 ZCode 周末限免1亿 GLM-5.4 Tokens：第二批12月20日零点发放，至12月21日9点",
+      "platform": "智谱 ZCode",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：2026年12月18日23:00至12月21日09:00有效使用；官方周末限量派发1亿 GLM-5.4 Tokens，分两批先到先得，第一批12月18日21:00，第二批12月20日00:00。领取方式：更新至最新版 ZCode，登录后在客户端弹窗领取。坑：限量先到先得、需最新版客户端；额度12月21日09:00后作废；是否绑卡来源未注明。来源：Ping4U 2026-12-19每日汇总核验（引官方周末派发原帖）。",
+      "priceNote": "",
+      "link": "https://ping4u.cc/deals/daily",
+      "expiresAt": "2026-12-21T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-19T02:45:22.830Z"
     },
     {
       "id": "deal-474",
@@ -335,6 +307,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-557",
+      "title": "iOS相册清理「轻轻」Pro终身版通用兑换码 V2EXFEATHER：原价¥68，至12月31日",
+      "platform": "轻轻 / App Store",
+      "category": "软件工具",
+      "content": "活动时间：即日起至2026年12月31日前兑换。开发者放出通用码 V2EXFEATHER，不用抢，兑换原价¥68的 Pro 终身版（买断制不订阅）；纯本机处理、无账号无服务器。领取方式：App Store右上角头像→兑换充值卡或代码，输入 V2EXFEATHER。注意：需 iOS 18或更高；仅对没买过Pro的Apple ID有效，每ID限兑一次。来源：开发者V2EX帖2026-12-18与App Store页面核验。",
+      "priceNote": "",
+      "link": "https://www.v2ex.com/t/1265605",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-19T02:45:41.158Z"
     },
     {
       "id": "deal-541",
@@ -1581,6 +1567,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-556",
+      "title": "Firecrawl MCP 免API Key免费接入：搜索/抓取/解析免费，注册账号每月1000 credits免绑卡",
+      "platform": "Firecrawl",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：长期免费档，截止时间未注明，先到先得。免注册、免绑卡、免API Key 即可通过托管MCP端点 https://mcp.firecrawl.dev/v2/mcp 使用 Search、Scrape、Parse（按IP每日限额）；注册免费账号每月1000 credits（约1000页或500次搜索），无需绑卡。坑：免Key模式仅基础搜索/抓取/解析且限额，高频批量需注册或升级；Crawl/Map/Agent等工具需账号或Key；自动续费不适用（免费档）。来源：Firecrawl官方文档与Ping4U 2026-12-19汇总核验。",
+      "priceNote": "",
+      "link": "https://docs.firecrawl.dev/rate-limits",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-19T02:45:35.294Z"
+    },
+    {
+      "id": "deal-555",
+      "title": "freedns.my 免费域名：kz.ci/pvf.cc/xyz.ci等后缀免费注册续费，新账号可注册3个",
+      "platform": "freedns.my",
+      "category": "其他",
+      "content": "免费域名活动。活动时间：长期开放注册，截止时间未注明，先到先得。官方注册局提供 kz.ci、pvf.cc、xyz.ci、nl0.net、us.ci、cc.cd、new.tg、ccwu.cc、bbroot.com、bot.cd、pc.ci 等后缀域名，注册与续费均免费、无广告插入；2026年12月7日起新创建账号可注册3个域名、每180天续期一次，此前账号保留永久名与不限量。领取方式：注册确认账号后选后缀填名称与记录，即时签发。坑：志愿者运营、无SLA，长期不解析或邮箱不可达可能被回收；仅 pvf.cc/kz.ci/xyz.ci 可委派外部NS（如Cloudflare），其余须用注册局DNS；禁止发卡/卡密、代充、刷量、API/代理中转站，违规封号；是否绑卡/实名官网未注明（免费注册）。来源：freedns.my官网2026-12-19核验。",
+      "priceNote": "",
+      "link": "https://freedns.my/index.php?ui=classic",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-19T02:45:29.366Z"
+    },
+    {
+      "id": "deal-553",
+      "title": "蚂蚁数科 DTMaaS 冬促免费体验包：2000 Credits 通用 GLM/Kimi/MiniMax，限领1次",
+      "platform": "蚂蚁数科 DTMaaS",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：冬促专属，页面未显示具体截止日，截止时间未注明，先到先得。通过支付宝冬促领取免费 2000 Credits，通用 GLM、Kimi、MiniMax 等主流模型（页面估算约4000次对话/96张高清图/20秒视频，共享积分）；面向符合条件的新客，每人限领1次，领取当日生效、开通后1个月有效，到期未用失效不顺延。领取后用对应账号登录 DTMaaS 控制台创建 Token Plan for Agent 类型 API Key。坑：仅限支付宝冬促领取、资格以页面核验为准；是否绑卡/实名来源未注明；不同模型按倍率扣积分。来源：赛博鸡蛋2026-12-19核验，官方入口 maas.antdigital.com。",
+      "priceNote": "",
+      "link": "https://maas.antdigital.com/h5/token-plan-for-agent",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-19T02:45:17.172Z"
     },
     {
       "id": "deal-552",
@@ -5613,6 +5641,48 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-20T14:35:12.250Z"
+    },
+    {
+      "id": "deal-551",
+      "title": "Epic 圣诞神秘游戏第3弹 PlateUp!：0元领永久保留，至12月19日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月18日16:00 UTC至12月19日16:00 UTC（北京时间12月20日00:00）。Epic 圣诞神秘游戏第3弹 PlateUp!（合作餐厅经营 roguelite，欧区原价 €17.99），0元领永久保留。领取方式：登录 Epic Games Store 账号进免费游戏区点 Get，0元结算入库。注意：仅 Windows，需至少 8GB 内存；窗口只有24小时，别拖。来源：ActualApp 2026-12-18 更新核验，2026-12-19 复核。",
+      "priceNote": "",
+      "link": "https://www.actualapp.com/en/games/epic-games-free-games-christmas-2026",
+      "expiresAt": "2026-12-19T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-18T20:55:09.122Z"
+    },
+    {
+      "id": "deal-495",
+      "title": "Steam 游戏 Brimstone Brawlers：12 月 19 日转付费前免费入库保留",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至 2026 年 12 月 19 日 02:00 UTC（北京时间 12 月 19 日 10:00）1.0 正式版上线前。抢先体验期免费的哥特竞技场乱斗游戏，1.0 上线后转为一次性付费（售价未公布）；抢先体验期已入库的玩家上线后继续保留。领取方式：登录 Steam 账号进游戏商店页，点 Add to Library 入库即可，无需绑卡。注意：Founder's Edition 是 $9.99 支持者 DLC，不是本体，不用买；仅 Windows。来源：GG.deals 2026-12-14 报道（引开发者 Steam 公告），2026-12-16 核验。",
+      "priceNote": "",
+      "link": "https://gg.deals/freebie/get-brimstone-brawlers-free-on-steam-ahead-of-its-full-release-later-this-week/",
+      "expiresAt": "2026-12-19T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-15T20:45:35.610Z"
+    },
+    {
+      "id": "deal-463",
+      "title": "DoYourData Super Eraser 免费终身授权：原价$69，Windows数据擦除，至12月19日",
+      "platform": "WinningPC / DoYourData",
+      "category": "软件工具",
+      "content": "活动时间：2026年12月12日起7天，须在2026年12月19日前安装激活。DoYourData Super Eraser v8.3免费终身授权，原价$69，Windows个人非商业使用，永久擦除文件/分区/空闲空间（最高35遍覆写），附磁盘修复、卸载与浏览器清理。领取方式：在WinningPC活动页填邮箱收唯一授权码，安装SuperEraserTrial.exe后点钥匙图标填码激活。注意：仅v8.3终身可用，不含免费升级与技术支持；活动后重装或升级会使促销码失效；仅Windows。来源：WinningPC 2026-12-12核验页，2026-12-14核验。",
+      "priceNote": "",
+      "link": "https://winningpc.com/doyourdata-super-eraser-coupon-code-giveaway/",
+      "expiresAt": "2026-12-19T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-14T02:44:55.393Z"
     },
     {
       "id": "deal-540",

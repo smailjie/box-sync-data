@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-199",
+      "title": "Stirling PDF 自建 PDF 工具平台",
+      "category": "软件工具",
+      "detail": "开源核心（open-core）PDF 编辑平台，官方仓库提供桌面、浏览器与自建服务器部署方式，可编辑、签名、涂黑、合并拆分、转换与 OCR 处理 PDF，文件可留在自己设备或服务器上。授权边界须注意：项目自述为 open-core，并非全仓单一开源授权；核心代码为 MIT 授权（可免费使用含商用、修改与再分发，须保留版权与授权声明），但仓库中专有、SaaS、引擎及部分前端目录另按 Stirling PDF User License 授权，超出免费计划的团队、AI、自动化等功能可能需要付费授权，使用前先看仓库 LICENSE 与计划说明。用它处理产出的文档归使用者所有。认准官方仓库，避免第三方改包。",
+      "link": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "createdAt": "2026-12-18T22:56:39.145Z"
+    },
+    {
       "id": "res-194",
       "title": "Jellyfin 自建媒体服务器",
       "category": "软件工具",
@@ -473,6 +481,14 @@
       "createdAt": "2026-12-08T04:52:47.377Z"
     },
     {
+      "id": "res-200",
+      "title": "The Online Books Page 宾夕法尼亚大学在线图书索引",
+      "category": "电子书",
+      "detail": "宾夕法尼亚大学图书馆托管的免费在线图书索引，可按作者、标题、主题与连续出版物检索并跳转阅读。官网说明所列图书至少应可免费用于个人、非商业用途，许多作品还可更广泛地再利用或再分发；但这不是统一授权，每本书的商用、署名与再分发条件以其原站及具体版本标注为准，公有领域与开放获取作品也需核对所在法域。索引本身的汇编内容另有版权与授权说明，批量转载或镜像前先看官网说明。",
+      "link": "https://onlinebooks.library.upenn.edu:443/lists.html",
+      "createdAt": "2026-12-18T22:57:12.543Z"
+    },
+    {
       "id": "res-165",
       "title": "识典古籍",
       "category": "电子书",
@@ -615,6 +631,14 @@
       "detail": "最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。",
       "link": "https://www.gutenberg.org",
       "createdAt": "2026-12-08T04:52:52.377Z"
+    },
+    {
+      "id": "res-201",
+      "title": "Picjumbo 免费高清图库",
+      "category": "图片素材",
+      "detail": "免费高清照片、背景与壁纸图库，官网称站内已发布照片均可免费下载、无水印，可用于个人与商业项目（如网站、模板、博客、应用与广告牌），署名非强制但欢迎标注作者。限制：站内另有付费 PREMIUM 收藏与打包下载，不在免费范围；不得把照片原文件转售、再分发或重新上传到其他图库/壁纸站冒充自己的图库，涉及人物肖像、商标与品牌时仍需自行核对权利。",
+      "link": "https://picjumbo.com/",
+      "createdAt": "2026-12-18T22:57:12.570Z"
     },
     {
       "id": "res-195",
@@ -1017,6 +1041,14 @@
       "createdAt": "2026-12-08T04:53:01.377Z"
     },
     {
+      "id": "res-203",
+      "title": "Bunny Fonts 开源网页字体服务",
+      "category": "字体",
+      "detail": "免费网页字体托管服务，API 格式与 Google Fonts 兼容，可作为注重隐私的替代加载方式，官网称不存储个人数据与日志、无需账号。官网 FAQ 称收藏内字体均为完全开源，可免费用于任何产品与项目含商用；但各字体授权并不完全相同，部分字体在再分发时要求保留署名/授权信息，须以每个字体家族详情页标注的授权为准。字体文件会随作者修复更新而变化，并非冻结版本。",
+      "link": "https://fonts.bunny.net/faq",
+      "createdAt": "2026-12-18T22:57:12.618Z"
+    },
+    {
       "id": "res-186",
       "title": "The League of Moveable Type 开源字体库",
       "category": "字体",
@@ -1191,6 +1223,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-202",
+      "title": "Carbon Icons IBM 开源图标库",
+      "category": "图标插画",
+      "detail": "IBM Carbon Design System 的官方图标库，提供多尺寸界面图标及框架包，适合网页与应用界面。Carbon 仓库以 Apache License 2.0 授权：可免费使用含商用，可复制、修改与再分发，再分发时须附带授权文本并保留版权与声明；该授权不授予 IBM 名称、商标或品牌标识的使用权，库中 IBM 产品相关图标用于自有产品时须另行留意商标边界。",
+      "link": "https://www.carbondesignsystem.com/building-blocks/foundations/icons/library",
+      "createdAt": "2026-12-18T22:57:12.592Z"
     },
     {
       "id": "res-192",

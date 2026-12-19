@@ -1569,14 +1569,14 @@
       "createdAt": "2026-12-08T19:47:53.875Z"
     },
     {
-      "category": "新项目",
-      "description": "理解任意软件如何运作、并自己动手复刻的工具。",
+      "category": "涨星最快",
+      "description": "面向金融市场 K 线序列的基础模型，用金融数据的“语言”做量化预测。",
       "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/storytold/craft-anything",
-      "repo": "storytold/craft-anything",
-      "stars": 49293,
-      "createdAt": "2026-11-22T16:52:21.475Z"
+      "language": "Python",
+      "link": "https://github.com/shiyu-coder/Kronos",
+      "repo": "shiyu-coder/Kronos",
+      "stars": 50150,
+      "createdAt": "2026-12-19T01:49:10.071Z"
     },
     {
       "category": "最热门",
@@ -1585,7 +1585,7 @@
       "language": "Python",
       "link": "https://github.com/shiyu-coder/Kronos",
       "repo": "shiyu-coder/Kronos",
-      "stars": 49085,
+      "stars": 50150,
       "createdAt": "2026-12-14T01:48:14.493Z"
     },
     {
@@ -1595,8 +1595,18 @@
       "language": "Python",
       "link": "https://github.com/shiyu-coder/Kronos",
       "repo": "shiyu-coder/Kronos",
-      "stars": 49085,
+      "stars": 50150,
       "createdAt": "2026-12-13T13:48:15.509Z"
+    },
+    {
+      "category": "新项目",
+      "description": "理解任意软件如何运作、并自己动手复刻的工具。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/storytold/craft-anything",
+      "repo": "storytold/craft-anything",
+      "stars": 49293,
+      "createdAt": "2026-11-22T16:52:21.475Z"
     },
     {
       "category": "最热门",
@@ -2939,6 +2949,26 @@
       "createdAt": "2026-12-13T13:48:15.528Z"
     },
     {
+      "category": "最热门",
+      "description": "本地优先的开源 AI 会议记事本，不派机器人入会，笔记存本地 SQLite，可自带 API Key。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/fastrepl/anarlog",
+      "repo": "fastrepl/anarlog",
+      "stars": 10587,
+      "createdAt": "2026-12-19T01:49:10.040Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "本地优先的开源 AI 会议记事本，不派机器人入会，笔记存本地 SQLite，可自带 API Key。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/fastrepl/anarlog",
+      "repo": "fastrepl/anarlog",
+      "stars": 10587,
+      "createdAt": "2026-12-18T13:48:06.290Z"
+    },
+    {
       "category": "新项目",
       "description": "Windows 上的安卓应用运行器：双击 APK 即安装，每个应用生成独立桌面图标与窗口，像原生软件一样使用，自带 QEMU 运行时。",
       "growth": "",
@@ -2997,16 +3027,6 @@
       "repo": "MervinPraison/PraisonAI",
       "stars": 10418,
       "createdAt": "2026-12-11T13:48:21.838Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "本地优先的开源 AI 会议记事本，不派机器人入会，笔记存本地 SQLite，可自带 API Key。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/fastrepl/anarlog",
-      "repo": "fastrepl/anarlog",
-      "stars": 10297,
-      "createdAt": "2026-12-18T13:48:06.290Z"
     },
     {
       "category": "AI项目",
@@ -3237,6 +3257,26 @@
       "repo": "ml-explore/mlx-lm",
       "stars": 7864,
       "createdAt": "2026-12-06T19:50:31.504Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "GPU 加速的开源 Rust UI 框架，结合即时模式与保留模式，出自 Zed 团队。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/zed-industries/gpui",
+      "repo": "zed-industries/gpui",
+      "stars": 7772,
+      "createdAt": "2026-12-19T01:49:10.056Z"
+    },
+    {
+      "category": "最热门",
+      "description": "GPU 加速的开源 Rust UI 框架，结合即时模式与保留模式，出自 Zed 团队。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/zed-industries/gpui",
+      "repo": "zed-industries/gpui",
+      "stars": 7772,
+      "createdAt": "2026-12-10T13:47:41.621Z"
     },
     {
       "category": "涨星最快",
@@ -3550,13 +3590,23 @@
     },
     {
       "category": "最热门",
-      "description": "GPU 加速的开源 Rust UI 框架，结合即时模式与保留模式，出自 Zed 团队。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/zed-industries/gpui",
-      "repo": "zed-industries/gpui",
-      "stars": 4120,
-      "createdAt": "2026-12-10T13:47:41.621Z"
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +677",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 4071,
+      "createdAt": "2026-12-19T01:48:55.105Z"
+    },
+    {
+      "category": "新项目",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
+      "growth": "今日 +677",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 4071,
+      "createdAt": "2026-12-17T19:50:18.490Z"
     },
     {
       "category": "最热门",
@@ -3570,23 +3620,13 @@
     },
     {
       "category": "最热门",
-      "description": "面向数据与 AI 的开放多模态目录，用统一界面治理表格、文件、函数与 AI 模型等资产。",
+      "description": "NVIDIA 开源的物理 AI 框架，用于研究、训练与部署前沿 Physics-AI 模型。",
       "growth": "",
-      "language": "Java",
-      "link": "https://github.com/unitycatalog/unitycatalog",
-      "repo": "unitycatalog/unitycatalog",
-      "stars": 3824,
-      "createdAt": "2026-12-18T13:48:03.039Z"
-    },
-    {
-      "category": "新项目",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
-      "growth": "今日 +768",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 3790,
-      "createdAt": "2026-12-17T19:50:18.490Z"
+      "language": "Python",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "repo": "NVIDIA/physicsnemo",
+      "stars": 3836,
+      "createdAt": "2026-12-19T01:49:10.084Z"
     },
     {
       "category": "AI项目",
@@ -3595,8 +3635,18 @@
       "language": "Python",
       "link": "https://github.com/NVIDIA/physicsnemo",
       "repo": "NVIDIA/physicsnemo",
-      "stars": 3679,
+      "stars": 3836,
       "createdAt": "2026-12-18T13:48:08.771Z"
+    },
+    {
+      "category": "最热门",
+      "description": "面向数据与 AI 的开放多模态目录，用统一界面治理表格、文件、函数与 AI 模型等资产。",
+      "growth": "",
+      "language": "Java",
+      "link": "https://github.com/unitycatalog/unitycatalog",
+      "repo": "unitycatalog/unitycatalog",
+      "stars": 3824,
+      "createdAt": "2026-12-18T13:48:03.039Z"
     },
     {
       "category": "AI项目",
