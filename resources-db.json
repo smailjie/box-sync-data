@@ -945,6 +945,30 @@
       "createdAt": "2026-12-08T04:52:56.377Z"
     },
     {
+      "id": "res-230",
+      "title": "Ignite Motion 动态背景视频",
+      "category": "视频素材",
+      "detail": "免费高清动态背景视频站，提供 MP4、MOV 格式的动画背景（粒子、云、火、水、地球与太空、科幻等分类），适合视频片头、演示与标题背景。授权边界：官网首页明确写明动态背景免费供商业或个人使用；官网未在首页要求署名。限制：素材本身的权利归站点所有，使用前建议再看具体下载页的当期条款；不要把原始背景文件打包转售或当作素材库再分发。",
+      "link": "https://www.ignitemotion.com/",
+      "createdAt": "2026-12-20T10:52:51.602Z"
+    },
+    {
+      "id": "res-229",
+      "title": "Free Nature Stock 自然视频素材",
+      "category": "视频素材",
+      "detail": "专注自然题材的免费素材站，视频页提供 HD 与 4K 自然短片（森林、海岸、云层、星空、瀑布等），可直接下载 MP4。授权边界：站内视频页标注免费商用、无需署名；该站素材以 CC0 公有领域方式释出，可复制、修改、再分发并用于商业或非商业项目，无需许可或署名。注意 CC0 只处理版权，画面中若涉及他人商标、肖像等其他权利仍需自行判断。",
+      "link": "https://freenaturestock.com/videos",
+      "createdAt": "2026-12-20T10:52:51.589Z"
+    },
+    {
+      "id": "res-228",
+      "title": "Clipstill 动态照片素材",
+      "category": "视频素材",
+      "detail": "以静态照片局部循环动起来的动态照片（cinemagraph）素材站，官网有免费下载的动态照片，适合网页头图、社交媒体与视频背景。授权边界：官网授权页称其动态照片由 CC0 视频制作衍生，免费或购买下载均按其 Standard License 使用，可用于几乎所有商业、个人、教育与慈善用途，可在全球多次、长期使用并可编辑叠字；但免费下载必须在使用处署名并链接回 Clipstill（如 Cinemagraph by Clipstill）。限制：以该动态照片为主要卖点的大规模分发产品（如模板、贺卡类）需另购 Extended License；禁止用于企业标识/商标、违法诽谤用途，禁止以动态照片形式转售或再分发。",
+      "link": "https://www.clipstill.com/license/",
+      "createdAt": "2026-12-20T10:52:42.770Z"
+    },
+    {
       "id": "res-221",
       "title": "Beachfront B-Roll 免费视频素材",
       "category": "视频素材",
@@ -1031,6 +1055,22 @@
       "detail": "免费视频素材站，Coverr License：免费商用、免署名，免登录可下载，主打网站背景与氛围感片段。",
       "link": "https://coverr.co",
       "createdAt": "2026-12-08T04:52:59.377Z"
+    },
+    {
+      "id": "res-232",
+      "title": "SoundBible 免费音效库",
+      "category": "音乐音效",
+      "detail": "免费音效下载站，提供 WAV 与 MP3 格式的音效片段，面向视频剪辑、配乐与游戏开发。授权边界须逐条看：官网说明称 Royalty Free Sounds 区的素材由 Creative Commons 与公有领域作品构成、可商用；普通免费音效只有标注为 Creative Commons Attribution（署名）或 Public Domain（公有领域）时才可商用，署名类的必须按页面要求标注作者，公有领域的无需署名；标注为非商业或仅个人使用的不可商用，下载前先看该条音效页的授权标签。",
+      "link": "https://soundbible.com/",
+      "createdAt": "2026-12-20T10:52:51.653Z"
+    },
+    {
+      "id": "res-231",
+      "title": "Sonniss GDC 游戏音效包",
+      "category": "音乐音效",
+      "detail": "音效市场 Sonniss 为 GDC 免费放出的专业音效合集，官网下载页称全部免版税、可商用、无需署名，可在不限数量项目中终身使用，适合游戏、影视、视频、播客与互动项目。授权边界：按官网 GDC Bundle 授权，可修改并用于个人与商业项目，无需署名原作者；但禁止把音效本身（无论是否修改）单独出售、打包成音效库/采样包/模板再分发，禁止冒充原录音作者，禁止用于 AI/机器学习训练。团队内共同做项目可共享文件，其他人应自行到官网免费下载。",
+      "link": "https://gdc.sonniss.com/",
+      "createdAt": "2026-12-20T10:52:51.634Z"
     },
     {
       "id": "res-226",

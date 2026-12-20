@@ -919,14 +919,14 @@
       "createdAt": "2026-12-10T07:49:45.373Z"
     },
     {
-      "category": "AI项目",
-      "description": "面向金融研究的开源多智能体框架，多个 AI Agent 协作做交易研究与分析。",
-      "growth": "今日 +215",
-      "language": "TypeScript",
-      "link": "https://github.com/TauricResearch/TradingAgents",
-      "repo": "TauricResearch/TradingAgents",
-      "stars": 125132,
-      "createdAt": "2026-12-04T13:48:23.690Z"
+      "category": "最热门",
+      "description": "完全本地运行的开源 ElevenLabs 替代，支持声音克隆、声音设计、视频配音、听写转录与有声书制作，覆盖 646 种语言。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/debpalash/VoiceStudio",
+      "repo": "debpalash/VoiceStudio",
+      "stars": 130820,
+      "createdAt": "2026-12-20T13:47:56.824Z"
     },
     {
       "category": "AI项目",
@@ -935,8 +935,18 @@
       "language": "",
       "link": "https://github.com/debpalash/VoiceStudio",
       "repo": "debpalash/VoiceStudio",
-      "stars": 123937,
+      "stars": 130820,
       "createdAt": "2026-12-06T13:48:18.595Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "面向金融研究的开源多智能体框架，多个 AI Agent 协作做交易研究与分析。",
+      "growth": "今日 +215",
+      "language": "TypeScript",
+      "link": "https://github.com/TauricResearch/TradingAgents",
+      "repo": "TauricResearch/TradingAgents",
+      "stars": 125132,
+      "createdAt": "2026-12-04T13:48:23.690Z"
     },
     {
       "category": "最热门",
@@ -2419,6 +2429,16 @@
       "createdAt": "2026-12-04T13:48:23.709Z"
     },
     {
+      "category": "AI项目",
+      "description": "用 Rust 写的高性能编程 Agent 运行框架，面向重度多 Agent 开发工作流。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/1jehuang/jcode",
+      "repo": "1jehuang/jcode",
+      "stars": 22872,
+      "createdAt": "2026-12-20T13:47:47.025Z"
+    },
+    {
       "category": "涨星最快",
       "description": "连接 AI Agent 与前端应用的开放协议，用统一事件流让任意 Agent 在网页、手机、终端等前端呈现流式对话、生成式 UI 与共享状态。",
       "growth": "本周 +808",
@@ -2897,6 +2917,16 @@
       "repo": "wrong-nebula/sculta",
       "stars": 13167,
       "createdAt": "2026-12-08T07:49:27.755Z"
+    },
+    {
+      "category": "最热门",
+      "description": "为 Claude 技能系统整理的进攻性安全技能库，每个技能以 SKILL.md 形式覆盖一种攻击面方法论。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/SnailSploit/Claude-Red",
+      "repo": "SnailSploit/Claude-Red",
+      "stars": 12758,
+      "createdAt": "2026-12-20T13:47:48.668Z"
     },
     {
       "category": "涨星最快",
@@ -3529,6 +3559,26 @@
       "createdAt": "2026-11-25T07:49:49.589Z"
     },
     {
+      "category": "最热门",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +1368",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 6137,
+      "createdAt": "2026-12-19T01:48:55.105Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "本周 +3162",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 6135,
+      "createdAt": "2026-12-19T07:48:47.584Z"
+    },
+    {
       "category": "AI项目",
       "description": "把 Blender 5.3 专业工作流做成 Agent 技能，覆盖建模、UV、PBR、烘焙、绑定、动画、导出与质检。",
       "growth": "",
@@ -3579,16 +3629,6 @@
       "createdAt": "2026-12-20T07:48:49.729Z"
     },
     {
-      "category": "最热门",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "今日 +1319",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 5691,
-      "createdAt": "2026-12-19T01:48:55.105Z"
-    },
-    {
       "category": "涨星最快",
       "description": "用 Rust 编写的快速原生 WhatsApp 客户端，基于 egui 界面。",
       "growth": "本周 +441",
@@ -3597,6 +3637,16 @@
       "repo": "crmne/zapfast",
       "stars": 5560,
       "createdAt": "2026-12-03T07:48:18.447Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "单二进制自托管开源客服台，是 Intercom、Zendesk、Chatwoot 的轻量替代。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/abhinavxd/libredesk",
+      "repo": "abhinavxd/libredesk",
+      "stars": 5500,
+      "createdAt": "2026-12-20T13:47:53.537Z"
     },
     {
       "category": "新项目",
@@ -3739,16 +3789,6 @@
       "createdAt": "2026-11-24T16:49:49.853Z"
     },
     {
-      "category": "涨星最快",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "本周 +1599",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 4362,
-      "createdAt": "2026-12-19T07:48:47.584Z"
-    },
-    {
       "category": "新项目",
       "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
       "growth": "今日 +677",
@@ -3859,6 +3899,16 @@
       "createdAt": "2026-12-10T13:47:41.683Z"
     },
     {
+      "category": "最热门",
+      "description": "Google 开源的参数化人体模型与感知技术生态，首个发布为高精度 3D 人头模型 GNM Head，可控制身份、表情与头部姿态。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/google/GNM",
+      "repo": "google/GNM",
+      "stars": 3638,
+      "createdAt": "2026-12-19T19:48:31.946Z"
+    },
+    {
       "category": "AI项目",
       "description": "纯 x86-64 汇编写的大模型三件套：Qwen3-0.6B 推理引擎、可启动的裸机大模型操作系统、从零训练 Mini-GPT 的训练器，零 C 代码、零依赖。",
       "growth": "",
@@ -3939,16 +3989,6 @@
       "createdAt": "2026-12-20T07:48:36.542Z"
     },
     {
-      "category": "最热门",
-      "description": "Google 开源的参数化人体模型与感知技术生态，首个发布为高精度 3D 人头模型 GNM Head，可控制身份、表情与头部姿态。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/google/GNM",
-      "repo": "google/GNM",
-      "stars": 3299,
-      "createdAt": "2026-12-19T19:48:31.946Z"
-    },
-    {
       "category": "新项目",
       "description": "仅 1.2MB 的纯 Rust 重写版无头 Blender，面向 AI Agent 的 3D 建模引擎，带命令行与 MCP 服务。",
       "growth": "",
@@ -4017,6 +4057,16 @@
       "repo": "pookjw/HermesEnabler",
       "stars": 2760,
       "createdAt": "2026-11-22T04:48:52.216Z"
+    },
+    {
+      "category": "最热门",
+      "description": "开源渗透测试框架，本地 AI 安全扫描源码并对已授权的 Web 应用做渗透测试。",
+      "growth": "今日 +512",
+      "language": "TypeScript",
+      "link": "https://github.com/openhackai/OpenHack",
+      "repo": "openhackai/OpenHack",
+      "stars": 2446,
+      "createdAt": "2026-12-20T13:47:50.790Z"
     },
     {
       "category": "最热门",
