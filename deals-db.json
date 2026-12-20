@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-589",
+      "title": "Epic 免费游戏 Graveyard Keeper：12月20日限免24小时，0元领永久保留",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月20日起24小时，12月21日被下一款神秘游戏替换（第三方追踪称领至12月21日16:00 UTC，北京时间12月22日00:00）。Epic假日每日限免：中世纪墓园经营模拟游戏 Graveyard Keeper，领取后永久保留。领取方式：登录Epic Games Store账号，进游戏页面点Get，0元结算。注意：只需免费Epic账号，无需绑卡；窗口仅24小时，尽快领。来源：ComicBook 2026-12-20报道核验。",
+      "priceNote": "",
+      "link": "https://comicbook.com/gaming/news/epic-games-store-free-game-december-20-egs-graveyard-keeper/",
+      "expiresAt": "2026-12-21T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T20:44:53.607Z"
+    },
+    {
       "id": "deal-565",
       "title": "GOG 免费游戏 Circle Empires：原价 $8.99，0元领永久保留，至12月21日",
       "platform": "GOG",
@@ -279,6 +293,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-588",
+      "title": "中国广电存量用户免费领 50GB/月流量包：连送12个月，无合约，至12月底",
+      "platform": "中国广电",
+      "category": "话费流量",
+      "content": "活动时间：即日起至2026年12月底（短信原文「即日起至12月底」）。中国广电存量用户回馈50GB流量包（12个月）：含国内流量50GB，办理一次连续赠送12个月，资费免费、立即生效，主副卡可共享，当月未用完不可结转。领取方式：通过中国广电线上渠道活动链接办理，符合规则即可，详询10099。注意：仅广电存量用户；无合约、无违约责任；退订可登录中国广电APP营业厅或小程序。来源：NodeSeek 2026-12-19用户分享官方短信与订购成功提醒，2026-12-21核验。",
+      "priceNote": "",
+      "link": "https://www.nodeseek.com/post-1140904-1",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T20:44:50.443Z"
     },
     {
       "id": "deal-579",
@@ -1429,6 +1457,20 @@
       "createdAt": "2026-12-15T14:44:43.158Z"
     },
     {
+      "id": "deal-587",
+      "title": "豆包教师专属会员免费领 6 个月：官方标称价值 1000 元，至2027年1月31日",
+      "platform": "豆包教育",
+      "category": "AI订阅",
+      "content": "活动时间：2026年12月8日至2027年1月31日。豆包工作×豆包教育面向全国教师送6个月教师专属会员，官方标称价值1,000元、全程免费：每月含150秒Seedance视频额度+50张Seedream图片额度，高峰期优先通道、定时任务不限量、PPT/AI表格/AI文档额度加倍。领取方式：打开豆包教育页点「领取教师专属权益」，登录豆包或飞书账号，填写姓名、身份证、学校、学段等任教信息并上传教师资质证明，审核通过后自动发放。注意：仅限教师，每认证账号/身份证号/教师资格证号各限领一次；须实名审核。来源：AI工具网12月月报核验（双源+官方页实测，2026-12-21复核）。",
+      "priceNote": "",
+      "link": "https://www.aihr.wang/18231.html",
+      "expiresAt": "2027-01-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T20:44:47.394Z"
+    },
+    {
       "id": "deal-569",
       "title": "Vercel AI Gateway × Parallel Decisions Fast 免费 API：模型单价 $0，延至2027年1月31日",
       "platform": "Vercel AI Gateway / Parallel",
@@ -1581,6 +1623,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-586",
+      "title": "美团妙手首登送 1000 Credits：LongCat 开放平台实名另赠 1000 万 Token",
+      "platform": "美团妙手 CatPaw",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：首登礼进行中，LongCat-2.5限时免费截止未公布，先到先得。登录美团账号首登即得1,000 Credits见面礼（仅限首次），桌面客户端模型列表可选 LongCat-2.5（标限时免费0.00x，不扣积分）；体验版每月另赠200 Credits；LongCat开放平台实名认证另赠1,000万 Token（30天清零）。领取方式：catpaw.meituan.com 下载桌面客户端登录领取。坑：手机App无该模型，限免只在桌面端生效、随时可能撤；开放平台赠额需实名、30天清零；是否绑卡来源未注明。来源：AI工具网12月月报核验（官网横幅+AI技术网互证，2026-12-21复核）。",
+      "priceNote": "",
+      "link": "https://www.aihr.wang/18231.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T20:44:44.300Z"
+    },
+    {
+      "id": "deal-585",
+      "title": "Subquadratic SubQ Savant 新户送 $15 API 额度：限前 1 万名",
+      "platform": "Subquadratic",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：进行中，名额领完即止，截止时间未注明，先到先得。新注册送 $15 API 额度（约1.5亿输入或3000万输出 Tokens），限前10,000名，名额无公开剩余数，注册后控制台无额度即已抢完；可调4M上下文推理模型 subq-savant-1.4（预览版），OpenAI兼容接口。领取方式：到 console.subq.ai 注册，控制台查看额度。坑：限量先到先得；额度有效期以控制台显示为准；是否绑卡来源未注明。来源：AI工具网12月月报核验（引官方来源，2026-12-21复核）。",
+      "priceNote": "",
+      "link": "https://www.aihr.wang/18231.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T20:44:41.093Z"
     },
     {
       "id": "deal-584",

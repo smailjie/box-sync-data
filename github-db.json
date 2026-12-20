@@ -109,13 +109,23 @@
       "createdAt": "2026-11-22T10:47:51.320Z"
     },
     {
+      "category": "涨星最快",
+      "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
+      "growth": "",
+      "language": "Shell",
+      "link": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock/skills",
+      "stars": 353733,
+      "createdAt": "2026-12-20T19:49:11.618Z"
+    },
+    {
       "category": "AI项目",
       "description": "面向真实工程的 Agent 技能合集，涵盖需求对齐、TDD、调试与架构设计等实战方法，适配多款编程助手。",
       "growth": "",
       "language": "Shell",
       "link": "https://github.com/mattpocock/skills",
       "repo": "mattpocock/skills",
-      "stars": 350362,
+      "stars": 353733,
       "createdAt": "2026-12-17T13:50:16.929Z"
     },
     {
@@ -125,7 +135,7 @@
       "language": "Shell",
       "link": "https://github.com/mattpocock/skills",
       "repo": "mattpocock/skills",
-      "stars": 350362,
+      "stars": 353733,
       "createdAt": "2026-12-15T13:48:11.199Z"
     },
     {
@@ -135,7 +145,7 @@
       "language": "Shell",
       "link": "https://github.com/mattpocock/skills",
       "repo": "mattpocock/skills",
-      "stars": 350362,
+      "stars": 353733,
       "createdAt": "2026-11-22T22:48:52.842Z"
     },
     {
@@ -2070,6 +2080,26 @@
     },
     {
       "category": "最热门",
+      "description": "面向开放世界的递归 Agent 框架，在不改模型权重下优化 Agent 的提示、工具与编排。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/google-research/harness2",
+      "repo": "google-research/harness2",
+      "stars": 30782,
+      "createdAt": "2026-12-20T19:49:11.641Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "Google 的递归 Agent 编排框架，通过双层递归自动优化 Agent 的提示词、工具与流程，适配 OpenCode 与 Codex。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/google-research/harness2",
+      "repo": "google-research/harness2",
+      "stars": 30782,
+      "createdAt": "2026-11-24T01:50:01.887Z"
+    },
+    {
+      "category": "最热门",
       "description": "Kubernetes 的包管理工具，像 apt/homebrew 一样打包和管理 K8s 应用。",
       "growth": "",
       "language": "",
@@ -2177,16 +2207,6 @@
       "repo": "heydamir/unslop",
       "stars": 27534,
       "createdAt": "2026-11-24T07:50:47.539Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "Google 的递归 Agent 编排框架，通过双层递归自动优化 Agent 的提示词、工具与流程，适配 OpenCode 与 Codex。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/google-research/harness2",
-      "repo": "google-research/harness2",
-      "stars": 27224,
-      "createdAt": "2026-11-24T01:50:01.887Z"
     },
     {
       "category": "AI项目",
@@ -2409,6 +2429,36 @@
       "createdAt": "2026-12-04T13:48:23.758Z"
     },
     {
+      "category": "最热门",
+      "description": "Agent 与用户界面交互的开放协议，把 AI Agent 接入前端应用。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/ag-ui-protocol/ag-ui",
+      "repo": "ag-ui-protocol/ag-ui",
+      "stars": 23263,
+      "createdAt": "2026-12-20T19:49:11.583Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "连接 AI Agent 与前端应用的开放协议，用统一事件流让任意 Agent 在网页、手机、终端等前端呈现流式对话、生成式 UI 与共享状态。",
+      "growth": "本周 +808",
+      "language": "TypeScript",
+      "link": "https://github.com/ag-ui-protocol/ag-ui",
+      "repo": "ag-ui-protocol/ag-ui",
+      "stars": 23263,
+      "createdAt": "2026-11-21T22:48:55.318Z"
+    },
+    {
+      "category": "最热门",
+      "description": "用 Rust 写的高性能编程 Agent 框架，面向重度多 Agent 开发工作流。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/1jehuang/jcode",
+      "repo": "1jehuang/jcode",
+      "stars": 22982,
+      "createdAt": "2026-12-20T19:49:11.663Z"
+    },
+    {
       "category": "涨星最快",
       "description": "生成式 UI 的开放标准，用紧凑的流式语言让模型生成可跨框架渲染的界面。",
       "growth": "",
@@ -2437,16 +2487,6 @@
       "repo": "1jehuang/jcode",
       "stars": 22872,
       "createdAt": "2026-12-20T13:47:47.025Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "连接 AI Agent 与前端应用的开放协议，用统一事件流让任意 Agent 在网页、手机、终端等前端呈现流式对话、生成式 UI 与共享状态。",
-      "growth": "本周 +808",
-      "language": "TypeScript",
-      "link": "https://github.com/ag-ui-protocol/ag-ui",
-      "repo": "ag-ui-protocol/ag-ui",
-      "stars": 22495,
-      "createdAt": "2026-11-21T22:48:55.318Z"
     },
     {
       "category": "新项目",
@@ -3509,6 +3549,16 @@
       "createdAt": "2026-12-11T13:48:35.429Z"
     },
     {
+      "category": "最热门",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +1368",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 6588,
+      "createdAt": "2026-12-19T01:48:55.105Z"
+    },
+    {
       "category": "新项目",
       "description": "轻量自动化中台，让命令行 Agent 在后台自己接活、跟进到底，拿不准时发卡片请人拍板。",
       "growth": "",
@@ -3557,16 +3607,6 @@
       "repo": "ersinkoc/phonebox",
       "stars": 6143,
       "createdAt": "2026-11-25T07:49:49.589Z"
-    },
-    {
-      "category": "最热门",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "今日 +1368",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 6137,
-      "createdAt": "2026-12-19T01:48:55.105Z"
     },
     {
       "category": "涨星最快",
@@ -4065,7 +4105,7 @@
       "language": "TypeScript",
       "link": "https://github.com/openhackai/OpenHack",
       "repo": "openhackai/OpenHack",
-      "stars": 2446,
+      "stars": 2738,
       "createdAt": "2026-12-20T13:47:50.790Z"
     },
     {
