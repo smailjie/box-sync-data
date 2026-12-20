@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-223",
+      "title": "RawTherapee RAW 照片处理",
+      "category": "软件工具",
+      "detail": "免费开源跨平台 RAW 照片处理软件，官网提供 Linux、macOS、Windows 版，可非破坏性地显影数码相机 RAW 文件。官网称其以 GPLv3 自由软件发布：可免费使用含商用，可下载源码、研究、修改与再分发，公开分发修改版须按 GPLv3 提供对应源码并保留声明。用它处理产出的照片归使用者所有。认准官网下载，避免第三方改包。",
+      "link": "https://rawtherapee.com/",
+      "createdAt": "2026-12-20T04:54:02.173Z"
+    },
+    {
       "id": "res-218",
       "title": "Mozilla Firefox 开源浏览器",
       "category": "软件工具",
@@ -345,6 +353,14 @@
       "createdAt": "2026-12-08T04:52:44.377Z"
     },
     {
+      "id": "res-224",
+      "title": "LearnFree 免费实用技能课程",
+      "category": "学习课程",
+      "detail": "免费自学平台（前身为 GCFGlobal），提供电脑基础、Microsoft Office、Google 工具、求职、阅读、数学等实用技能的教程、视频与互动练习，官方帮助中心称全部免费使用、无需账号即可浏览，免费账号可保存进度与目标，部分内容完成可下载证书。授权边界：免费范围是站内在线学习与链接分享到课程页；课程内容版权归 LearnFree，未见开放授权说明，不可把教程原文搬运再分发或商用售卖，机构使用请先看其 Terms。",
+      "link": "https://www.learnfree.org/help-center",
+      "createdAt": "2026-12-20T04:54:05.967Z"
+    },
+    {
       "id": "res-215",
       "title": "B.C. Open Collection 开放教育资源库",
       "category": "学习课程",
@@ -535,6 +551,14 @@
       "detail": "完全免费的编程学习平台，项目制互动课程，学完可拿免费证书，全程无付费墙。",
       "link": "https://www.freecodecamp.org",
       "createdAt": "2026-12-08T04:52:47.377Z"
+    },
+    {
+      "id": "res-225",
+      "title": "Planet eBook 免费经典文学电子书",
+      "category": "电子书",
+      "detail": "精选经典文学免费电子书站，提供《傲慢与偏见》《弗兰肯斯坦》《战争与和平》等名著的 PDF、EPUB、MOBI 版，无需注册即可下载。授权边界须注意：站方称其在澳大利亚出版的书籍在澳大利亚法律下属公有领域，但各国版权期限不同，奥威尔、菲茨杰拉德等较新作者作品在部分国家可能仍受版权保护，下载、分享或商用前务必先确认所在国家法律及单本书的版权说明，不要默认全球可商用。",
+      "link": "https://www.planetebook.com/",
+      "createdAt": "2026-12-20T04:54:10.378Z"
     },
     {
       "id": "res-222",
@@ -1009,6 +1033,14 @@
       "createdAt": "2026-12-08T04:52:59.377Z"
     },
     {
+      "id": "res-226",
+      "title": "Soundimage 免费配乐与音效",
+      "category": "音乐音效",
+      "detail": "作曲家 Eric Matyas 本人运营的原创配乐、音效与纹理图片库，可免费下载用于游戏、视频、播客等项目，含商业项目。授权边界：必须在作品本身的鸣谢画面中署名（音乐写 Music by Eric Matyas 并附 www.soundimage.org；与其他作者混用时要逐首标明），只写在视频简介页不算数，播客与直播须口头鸣谢；不想署名需另购免署名授权；不可把素材本身转售或冒充自有作品，使用前先看官网 Attribution Info 页。",
+      "link": "https://soundimage.org/attribution-info/",
+      "createdAt": "2026-12-20T04:54:22.179Z"
+    },
+    {
       "id": "res-213",
       "title": "99Sounds 免费音效与采样库",
       "category": "音乐音效",
@@ -1143,6 +1175,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-227",
+      "title": "Collletttivo 开源字体库",
+      "category": "字体",
+      "detail": "意大利独立开源字体厂的字体目录，官网 Licensing 页称全部字体免费以 SIL Open Font License（OFL）分发，每次下载附带 LICENSE.txt。授权边界：可用于个人与商业项目（印刷与数字媒体），可学习、修改源文件并再分发原作或修改版；发表使用其字体的作品时站方要求署名原设计师与字体厂、不得冒领全部功劳；禁止出售字体本身，禁止转授权或更改、扩展原授权，衍生字体须沿用 OFL，具体以随附 LICENSE.txt 为准。",
+      "link": "https://www.collletttivo.it/typefaces/",
+      "createdAt": "2026-12-20T04:54:26.092Z"
     },
     {
       "id": "res-219",

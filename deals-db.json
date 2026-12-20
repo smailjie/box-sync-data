@@ -281,6 +281,20 @@
       "createdAt": "2026-12-06T08:45:43.158Z"
     },
     {
+      "id": "deal-579",
+      "title": "Universal Audio Topline Vocal Tune 免费领：人声修音插件 Native+DSP 双授权，至12月31日",
+      "platform": "Universal Audio",
+      "category": "软件工具",
+      "content": "活动时间：2026年12月18日至12月31日23:59 PT（官方FAQ 2026-12-19更新核验）。免费领 Topline Vocal Tune 授权，含UAD Native（Mac/Windows，无需UA硬件）与UAD DSP（Apollo/UAD-2）双版本，无需购买。领取方式：进产品页点 Download Now，登录/注册免费UA账号并填简短问卷，装UA Connect 1.11安装插件。注意：不可转赠；不含Topline Key Finder；已有Spark订阅也可另领独立授权。",
+      "priceNote": "",
+      "link": "https://help.uaudio.com/hc/en-us/articles/56829508657428-FAQ-Topline-Vocal-Tune-Giveaway",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T08:45:27.254Z"
+    },
+    {
       "id": "deal-568",
       "title": "快手万擎新用户送 ¥20 API 代金券：实名首次开通推理服务即得，至12月31日",
       "platform": "快手万擎 StreamLake",
@@ -1567,6 +1581,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-578",
+      "title": "River Pilot 首发限免：开源多Agent编程工具免费调用 Kimi 3.1 Pro",
+      "platform": "River Pilot",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：首发活动期间（Ping4U 2026-12-20每日汇总核验；截止时间未注明，先到先得）。Apache-2.0开源多智能体编程客户端，覆盖macOS、Windows与Linux；首发期间同意分享模型使用轨迹（traces）即可免费调用 Kimi 3.1 Pro，也可切回自有API Key。坑：免费档要求共享traces且受官方条款和限额约束，商业私有仓库/敏感代码勿开免费档；是否绑卡/实名来源未注明。",
+      "priceNote": "",
+      "link": "https://ping4u.cc/deals/daily",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T08:45:23.174Z"
+    },
+    {
+      "id": "deal-577",
+      "title": "Arena 限时72小时免费体验 GPT-6.3 Astra Medium：免订阅直接聊",
+      "platform": "Arena",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类（免费模型体验）。活动时间：限时72小时（Ping4U 2026-12-20每日汇总，引12月19日原帖；具体结束时刻来源未注明，截止时间未注明，先到先得，以页面实时提示为准）。无需付费订阅，进Arena页面选择模型 gpt-6.3-astra-medium 即可提问测试，72小时窗口后恢复常规计费。坑：仅Medium档；限流以页面为准；勿误点默认充值档；是否绑卡/实名来源未注明。",
+      "priceNote": "",
+      "link": "https://ping4u.cc/deals/daily",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T08:45:19.565Z"
+    },
+    {
+      "id": "deal-576",
+      "title": "阿里云千问办公免费积分：新注册领300积分，每日登录再送100积分",
+      "platform": "阿里云千问办公",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度类。活动时间：官方权益页2026-12-19在架「千问办公 免费体验」卡，未写截止日期，截止时间未注明，先到先得（赛博鸡蛋2026-12-20核验阿里云权益中心）。新注册300积分+每日登录送100积分。领取方式：进阿里云权益中心千问办公免费体验卡领取/登录。坑：需每日登录才有100积分；积分有效期、是否绑卡/实名来源未注明。",
+      "priceNote": "",
+      "link": "https://www.aliyun.com/benefit",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T08:45:16.071Z"
+    },
+    {
+      "id": "deal-575",
+      "title": "Ultralytics 免费 GPU 额度：注册送 $5、工作邮箱验证送 $25，免绑卡永不过期",
+      "platform": "Ultralytics",
+      "category": "云服务",
+      "content": "免费云/API额度类。活动时间：来源未写截止时间，截止时间未注明，先到先得（Ping4U 2026-12-20每日汇总核验，引12月19日原帖）。免费档免绑卡送一次性永不过期训练额度：个人邮箱注册得 $5，验证工作邮箱升级至 $25；可选24种云端GPU（含RTX 5090、H100、H200，最低 $0.24/小时），附赠100GB存储、3个并发训练任务与3个部署端点，VLM自动标注当前限时免费。坑：赠金一次性用完即止；高端卡小时单价较高；是否实名来源未注明；无自动续费说明（免绑卡）。",
+      "priceNote": "",
+      "link": "https://ping4u.cc/deals/daily",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-20T08:45:11.815Z"
     },
     {
       "id": "deal-574",

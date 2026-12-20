@@ -949,13 +949,23 @@
       "createdAt": "2026-12-08T13:48:30.282Z"
     },
     {
+      "category": "其他",
+      "description": "高性能自托管照片与视频管理方案。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/immich-app/immich",
+      "repo": "immich-app/immich",
+      "stars": 122495,
+      "createdAt": "2026-12-20T07:48:44.732Z"
+    },
+    {
       "category": "最热门",
       "description": "高性能自托管照片与视频管理方案。",
       "growth": "",
       "language": "TypeScript",
       "link": "https://github.com/immich-app/immich",
       "repo": "immich-app/immich",
-      "stars": 122004,
+      "stars": 122495,
       "createdAt": "2026-12-19T13:48:20.022Z"
     },
     {
@@ -2670,6 +2680,26 @@
     },
     {
       "category": "AI项目",
+      "description": "AI 渗透测试 MCP 服务器，让 Claude、GPT 等 Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "repo": "0x4m4/hexstrike-ai",
+      "stars": 15900,
+      "createdAt": "2026-12-20T07:48:40.613Z"
+    },
+    {
+      "category": "最热门",
+      "description": "AI 渗透测试 MCP 服务器，让 Claude、GPT 等 Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "repo": "0x4m4/hexstrike-ai",
+      "stars": 15900,
+      "createdAt": "2026-12-19T19:48:42.625Z"
+    },
+    {
+      "category": "AI项目",
       "description": "本地优先的 AI 队友桌面工作台，让 Codex、Claude、Grok 等多个 AI 助手各自拥有独立工作区，支持任务队列、文件传输、内置浏览器和助手间协作。",
       "growth": "",
       "language": "TypeScript",
@@ -2707,16 +2737,6 @@
       "repo": "google-labs-code/stitch-skills",
       "stars": 15741,
       "createdAt": "2026-11-21T19:48:26.933Z"
-    },
-    {
-      "category": "最热门",
-      "description": "AI 渗透测试 MCP 服务器，让 Claude、GPT 等 Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/0x4m4/hexstrike-ai",
-      "repo": "0x4m4/hexstrike-ai",
-      "stars": 15633,
-      "createdAt": "2026-12-19T19:48:42.625Z"
     },
     {
       "category": "最热门",
@@ -3409,14 +3429,14 @@
       "createdAt": "2026-12-03T07:48:18.494Z"
     },
     {
-      "category": "新项目",
-      "description": "追踪 GTA VI 能否在 PC 上运行的实时看板，每日更新社区重编译与模拟移植进展并打分排名。",
+      "category": "涨星最快",
+      "description": "面向 Gemini API、SDK 与模型/Agent 交互的技能库，帮助 Agent 按最佳实践构建 Gemini 应用。",
       "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/4lwayz/portwatch-vi",
-      "repo": "4lwayz/portwatch-vi",
-      "stars": 6899,
-      "createdAt": "2026-11-28T07:49:42.420Z"
+      "language": "Python",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "repo": "google-gemini/gemini-skills",
+      "stars": 7243,
+      "createdAt": "2026-12-20T07:48:32.116Z"
     },
     {
       "category": "AI项目",
@@ -3425,8 +3445,18 @@
       "language": "Python",
       "link": "https://github.com/google-gemini/gemini-skills",
       "repo": "google-gemini/gemini-skills",
-      "stars": 6708,
+      "stars": 7243,
       "createdAt": "2026-12-19T07:48:57.444Z"
+    },
+    {
+      "category": "新项目",
+      "description": "追踪 GTA VI 能否在 PC 上运行的实时看板，每日更新社区重编译与模拟移植进展并打分排名。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/4lwayz/portwatch-vi",
+      "repo": "4lwayz/portwatch-vi",
+      "stars": 6899,
+      "createdAt": "2026-11-28T07:49:42.420Z"
     },
     {
       "category": "最热门",
@@ -3539,6 +3569,26 @@
       "createdAt": "2026-12-03T19:48:10.164Z"
     },
     {
+      "category": "AI项目",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +1319",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 5691,
+      "createdAt": "2026-12-20T07:48:49.729Z"
+    },
+    {
+      "category": "最热门",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +1319",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 5691,
+      "createdAt": "2026-12-19T01:48:55.105Z"
+    },
+    {
       "category": "涨星最快",
       "description": "用 Rust 编写的快速原生 WhatsApp 客户端，基于 egui 界面。",
       "growth": "本周 +441",
@@ -3577,16 +3627,6 @@
       "repo": "mxhm11cr/WSM",
       "stars": 5269,
       "createdAt": "2026-12-03T13:53:04.259Z"
-    },
-    {
-      "category": "最热门",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "今日 +1319",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 5085,
-      "createdAt": "2026-12-19T01:48:55.105Z"
     },
     {
       "category": "最热门",
@@ -3889,6 +3929,26 @@
       "createdAt": "2026-11-28T07:49:42.405Z"
     },
     {
+      "category": "AI项目",
+      "description": "Google 开源的参数化人体模型与感知技术生态，首个发布为高精度 3D 人头模型 GNM Head，可控制身份、表情与头部姿态。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/google/GNM",
+      "repo": "google/GNM",
+      "stars": 3299,
+      "createdAt": "2026-12-20T07:48:36.542Z"
+    },
+    {
+      "category": "最热门",
+      "description": "Google 开源的参数化人体模型与感知技术生态，首个发布为高精度 3D 人头模型 GNM Head，可控制身份、表情与头部姿态。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/google/GNM",
+      "repo": "google/GNM",
+      "stars": 3299,
+      "createdAt": "2026-12-19T19:48:31.946Z"
+    },
+    {
       "category": "新项目",
       "description": "仅 1.2MB 的纯 Rust 重写版无头 Blender，面向 AI Agent 的 3D 建模引擎，带命令行与 MCP 服务。",
       "growth": "",
@@ -3957,16 +4017,6 @@
       "repo": "pookjw/HermesEnabler",
       "stars": 2760,
       "createdAt": "2026-11-22T04:48:52.216Z"
-    },
-    {
-      "category": "最热门",
-      "description": "Google 开源的参数化人体模型与感知技术生态，首个发布为高精度 3D 人头模型 GNM Head，可控制身份、表情与头部姿态。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/google/GNM",
-      "repo": "google/GNM",
-      "stars": 2756,
-      "createdAt": "2026-12-19T19:48:31.946Z"
     },
     {
       "category": "最热门",
