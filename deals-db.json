@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-598",
+      "title": "GiMeSpace Desktop Extender 1D 免费终身授权：原价约 $15，至 12 月 23 日",
+      "platform": "GiMeSpace",
+      "category": "软件工具",
+      "content": "活动时间：即日起至2026年12月23日。Windows 桌面横向扩展工具 Desktop Extender 1D 终身授权免费领，原价 $23 AUD（约 $15 USD），个人非商业使用，免绑卡。领取方式：从来源页下载 908KB 安装包并复制赠送授权码，安装后在 Registration 页点 Enter Activation Code 粘贴激活（建议以管理员运行以覆盖所有 Windows 账号）。注意：仅 Windows（XP 至 11）；只有横向滚动，纵向/超大窗口需付费 2D/3D 版；赠送版无免费更新与技术支持；需关闭 Windows Snap。来源：WinningPC 2026-12-21 实测核验（引 GiMeSpace 官方页）。",
+      "priceNote": "",
+      "link": "https://winningpc.com/gimespace-desktop-extender-1d-giveaway-free-license-key/",
+      "expiresAt": "2026-12-23T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-21T08:47:30.974Z"
+    },
+    {
       "id": "deal-522",
       "title": "Windows Speed Tuner 免费终身授权：原价 $49.99，1 台 PC，至 12 月 23 日",
       "platform": "GRTSoft / SharewareOnSale",
@@ -1065,6 +1079,20 @@
       "createdAt": "2026-11-20T14:35:24.831Z"
     },
     {
+      "id": "deal-594",
+      "title": "LiveTerminal 新年免费云主机 12 个月：2核4G/15G 不限流量，至 2027 年 1 月 1 日",
+      "platform": "LiveTerminal",
+      "category": "免费云",
+      "content": "活动时间：2026年12月20日发布，至2027年1月1日00:00 UTC（新年）结束。免费服务器活动：Mini 档 2 vCPU（Ryzen 9 7950X3D 共享）、4GB DDR5、15GB NVMe，芬兰赫尔辛基 Hetzner 机房，前12个月免费（原价 $4.99/月），之后按 $4.99/月续费。领取方式：在 LiveTerminal.ai 注册，完成 KYC 实名验证，在站内客服/聊天发送 WINTER2026，每日分批放码、按地区排队。注意：需 KYC（证件+自拍，上一轮活动有绑卡验证反馈，本轮是否绑卡以页面为准）；仅限活跃开发/远程工作负载，VPN/代理/网关/闲置实例不符合资格，不能当节点机；期满不续务必提前取消。来源：LiveTerminal 在 LowEndTalk 的官方活动帖 2026-12-20，2026-12-21 核验。",
+      "priceNote": "",
+      "link": "https://lowendtalk.com/discussion/225255",
+      "expiresAt": "2027-01-01T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-21T08:47:09.867Z"
+    },
+    {
       "id": "deal-465",
       "title": "Maxlayer Cloud新客送$100云额度：免绑卡，30天有效，至2027年1月1日",
       "platform": "Maxlayer Cloud",
@@ -1105,6 +1133,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-16T02:44:30.575Z"
+    },
+    {
+      "id": "deal-596",
+      "title": "Steam 免费游戏 The Holiday Express：原价 $6.99，0 元领永久保留，至 1 月 4 日",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "活动时间：即日起至2027年1月4日10:00 PT。圣诞玩具火车模拟游戏 The Holiday Express 在 Steam 100% 折扣免费领，原价 $6.99，领取后永久保留。领取方式：登录 Steam 账号进游戏页点 Add to Account / 加入账户即可。注意：页面虽归类为 Train Simulator Classic 的 DLC，但商店页注明不需要本体即可游玩；过期恢复 $6.99。来源：Polygon 与多家汇总 2026-12-19 核对 Steam 商店页，2026-12-21 复核。",
+      "priceNote": "",
+      "link": "https://freeshelf.net/the-holiday-express-free-on-steam",
+      "expiresAt": "2027-01-04T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-21T08:47:30.940Z"
     },
     {
       "id": "deal-537",
@@ -1553,6 +1595,34 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-597",
+      "title": "AllTick 圣诞免费 API Key 加时：有效 Key 延 3 天，过期试用 Key 重激活 7 天",
+      "platform": "AllTick",
+      "category": "AI订阅",
+      "content": "活动时间：2026年12月21日官方公告发布，即日起参与，截止时间未注明，先到先得。免费 API 额度活动：有效期内的 API Key 免费延长3天；已过期的免费试用 API Key 重新激活7天试用期；付费 Key 有效期内也可加3天，已过期付费 Key 需先续费。领取方式：进 AllTick 官网点首页圣诞袜子图标，登录/注册后自动生成专属礼品码，再到客户中心选一条符合条件的 API Key 输入礼品码兑换，每账号限兑一次，奖励立即生效。注意：礼品码需在有效期内手动兑换；是否绑卡/实名官方公告未注明。来源：AllTick 官方公告 2026-12-21，2026-12-21 核验。",
+      "priceNote": "",
+      "link": "https://alltick.co/zh-CN/announcements/christmas-rewards-are-here-get-a-free-extension-for-your-alltick-api-key",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-21T08:47:30.956Z"
+    },
+    {
+      "id": "deal-595",
+      "title": "EU.org 免费域名：yourname.eu.org 子域名 0 元注册续费，可自管 NS",
+      "platform": "EU.org",
+      "category": "其他",
+      "content": "活动时间：长期开放，截止时间未注明，先到先得。免费域名活动：1996年起的志愿者服务，免费申请 yourname.eu.org 形式的子域名，注册与续费均0元，批准后可指向自己的 nameserver 自管 DNS/网站/邮箱。领取方式：在 nic.eu.org 创建联系人账号，先准备至少两个已为该子域名建好记录的权威 NS（如 Cloudflare 等免费 DNS），再通过 EU.org 门户提交申请，等待人工审核。注意：不是注册商顶级域名、不能转出到其他注册商；审核无时限承诺，可能数天到更久，也可能被拒；违反政策（垃圾邮件/钓鱼/恶意软件等）可被收回；不适合做业务主域名/重要邮箱。是否绑卡：来源未提绑卡要求。来源：Serlist 2026-11-13 核对 EU.org 官方政策，2026-12-21 复核。",
+      "priceNote": "",
+      "link": "https://serlist.tech/blog/eu-org-free-forever-but-not-yours",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-21T08:47:30.918Z"
     },
     {
       "id": "deal-593",

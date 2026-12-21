@@ -769,6 +769,16 @@
       "createdAt": "2026-12-18T01:50:55.136Z"
     },
     {
+      "category": "星星最多",
+      "description": "100 多个免费开源的 AI Agent、Agent 技能与 RAG 应用合集，可直接克隆运行。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "stars": 148733,
+      "createdAt": "2026-12-21T07:48:39.079Z"
+    },
+    {
       "category": "最热门",
       "description": "100 多个免费开源的 AI Agent、Agent 技能与 RAG 应用合集，可直接克隆运行。",
       "growth": "",
@@ -837,6 +847,16 @@
       "repo": "yangshun/tech-interview-handbook",
       "stars": 144018,
       "createdAt": "2026-12-18T08:08:00.822Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "收录各大品牌设计系统的 DESIGN.md 分析文件，交给 AI 编程助手后可生成风格一致的界面。",
+      "growth": "",
+      "language": "Markdown",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "repo": "VoltAgent/awesome-design-md",
+      "stars": 143455,
+      "createdAt": "2026-12-21T07:48:43.500Z"
     },
     {
       "category": "星星最多",
@@ -967,6 +987,16 @@
       "repo": "nodejs/node",
       "stars": 123680,
       "createdAt": "2026-12-08T13:48:30.282Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "让 AI Agent 通过一个 CLI 搜索和阅读 X、Reddit、YouTube、GitHub、B站、小红书等平台内容。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/Panniantong/Agent-Reach",
+      "repo": "Panniantong/Agent-Reach",
+      "stars": 122565,
+      "createdAt": "2026-12-21T07:48:47.130Z"
     },
     {
       "category": "其他",
@@ -1167,6 +1197,26 @@
       "repo": "bitcoin/bitcoin",
       "stars": 92026,
       "createdAt": "2026-12-04T13:48:23.629Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "开源 AI 求职 Agent，按简历给岗位打分、定制简历与求职信、准备面试并跟踪投递。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/career-ops-hq/career-ops",
+      "repo": "career-ops-hq/career-ops",
+      "stars": 89757,
+      "createdAt": "2026-12-21T07:48:50.748Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "AI 把文档或主题转成原生可编辑的 PowerPoint，含原生形状、动画、数据图表与讲稿配音。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/hugohe3/ppt-master",
+      "repo": "hugohe3/ppt-master",
+      "stars": 85937,
+      "createdAt": "2026-12-21T07:48:55.391Z"
     },
     {
       "category": "最热门",
@@ -3509,6 +3559,46 @@
       "createdAt": "2026-12-10T13:47:41.621Z"
     },
     {
+      "category": "AI项目",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +1369",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 7528,
+      "createdAt": "2026-12-20T07:48:49.729Z"
+    },
+    {
+      "category": "最热门",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +1369",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 7528,
+      "createdAt": "2026-12-19T01:48:55.105Z"
+    },
+    {
+      "category": "新项目",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
+      "growth": "今日 +1369",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 7528,
+      "createdAt": "2026-12-17T19:50:18.490Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "本周 +4287",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 7526,
+      "createdAt": "2026-12-19T07:48:47.584Z"
+    },
+    {
       "category": "涨星最快",
       "description": "专为 NVIDIA Blackwell 显卡优化的本地大模型推理引擎，兼容 OpenAI 与 Anthropic API，装不进显存的部分可放系统内存。",
       "growth": "本周 +2937",
@@ -3547,26 +3637,6 @@
       "repo": "google-gemini/gemini-skills",
       "stars": 7243,
       "createdAt": "2026-12-19T07:48:57.444Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "本周 +4287",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 6959,
-      "createdAt": "2026-12-19T07:48:47.584Z"
-    },
-    {
-      "category": "最热门",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "今日 +1369",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 6959,
-      "createdAt": "2026-12-19T01:48:55.105Z"
     },
     {
       "category": "新项目",
@@ -3687,16 +3757,6 @@
       "repo": "jiwoochris/artex-global",
       "stars": 5761,
       "createdAt": "2026-12-03T19:48:10.164Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "今日 +1319",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 5691,
-      "createdAt": "2026-12-20T07:48:49.729Z"
     },
     {
       "category": "其他",
@@ -3867,16 +3927,6 @@
       "repo": "AFK-surf/xnulinux",
       "stars": 4391,
       "createdAt": "2026-11-24T16:49:49.853Z"
-    },
-    {
-      "category": "新项目",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动的动效技能。",
-      "growth": "今日 +677",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 4362,
-      "createdAt": "2026-12-17T19:50:18.490Z"
     },
     {
       "category": "新项目",
@@ -4059,6 +4109,16 @@
       "createdAt": "2026-11-28T07:49:42.405Z"
     },
     {
+      "category": "最热门",
+      "description": "开源渗透测试框架，本地 AI 安全扫描源码并对已授权的 Web 应用做渗透测试。",
+      "growth": "今日 +511",
+      "language": "TypeScript",
+      "link": "https://github.com/openhackai/OpenHack",
+      "repo": "openhackai/OpenHack",
+      "stars": 3305,
+      "createdAt": "2026-12-20T13:47:50.790Z"
+    },
+    {
       "category": "AI项目",
       "description": "Google 开源的参数化人体模型与感知技术生态，首个发布为高精度 3D 人头模型 GNM Head，可控制身份、表情与头部姿态。",
       "growth": "",
@@ -4117,16 +4177,6 @@
       "repo": "ProjectLeonida/mandy",
       "stars": 3019,
       "createdAt": "2026-11-28T07:49:42.457Z"
-    },
-    {
-      "category": "最热门",
-      "description": "开源渗透测试框架，本地 AI 安全扫描源码并对已授权的 Web 应用做渗透测试。",
-      "growth": "今日 +511",
-      "language": "TypeScript",
-      "link": "https://github.com/openhackai/OpenHack",
-      "repo": "openhackai/OpenHack",
-      "stars": 3006,
-      "createdAt": "2026-12-20T13:47:50.790Z"
     },
     {
       "category": "新项目",
