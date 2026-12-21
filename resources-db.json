@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-248",
+      "title": "Signal 开源加密通讯",
+      "category": "软件工具",
+      "detail": "免费开源端到端加密通讯软件，官方提供 Android、iOS 与桌面版下载，支持文字、语音、图片、视频与文件消息及通话。官方支持页称 Signal 免费使用、无广告、无联盟营销与追踪，注册需能接收短信或电话验证码，桌面版需与手机端关联；注意官方桌面版要求 macOS 13 或以上，macOS 12 无法使用，iOS 需 15 或以上。授权边界：客户端与服务器代码以 AGPL-3.0-only 发布，可免费使用含商用，可研究、修改与再分发，分发修改版或以网络服务形式提供修改版时须按 AGPL 提供对应源码；Signal 名称与标识另受商标约束。认准官网下载，避免第三方改包。",
+      "link": "https://signal.org/install/",
+      "createdAt": "2026-12-21T10:52:30.509Z"
+    },
+    {
       "id": "res-245",
       "title": "Xournal++ 开源手写笔记与 PDF 批注",
       "category": "软件工具",
@@ -601,6 +609,14 @@
       "createdAt": "2026-12-08T04:52:47.377Z"
     },
     {
+      "id": "res-252",
+      "title": "Project Gutenberg Australia 澳大利亚古登堡电子书",
+      "category": "电子书",
+      "detail": "澳大利亚版古登堡计划，免费提供在澳大利亚进入公有领域的文学等电子书，可在线阅读与下载，与美国 Project Gutenberg 无正式隶属关系，因两地版权期限不同收录范围有差异。授权边界：官方授权页称多数电子书经核查为澳大利亚公有领域，可免费复制、赠送与再利用，未修改副本可不限量再分发；但澳大利亚公版不等于其他国家公版，下载或再分发前须核对所在地版权法。商用或改编时不得保留其页眉、封面等专有内容，也不得使用 Project Gutenberg 商标；少数经许可收录的版权作品以书首声明的额外限制为准。",
+      "link": "http://gutenberg.net.au",
+      "createdAt": "2026-12-21T10:52:44.649Z"
+    },
+    {
       "id": "res-247",
       "title": "ManyBooks 免费电子书库",
       "category": "电子书",
@@ -783,6 +799,14 @@
       "detail": "最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。",
       "link": "https://www.gutenberg.org",
       "createdAt": "2026-12-08T04:52:52.377Z"
+    },
+    {
+      "id": "res-249",
+      "title": "Getty Open Content 盖蒂开放馆藏图片",
+      "category": "图片素材",
+      "detail": "盖蒂博物馆与盖蒂研究院的开放内容图片库，可免费下载带 Download image 按钮的馆藏艺术品与研究资料高清图片。授权边界：入选图片为美国公有领域作品的数字影像，盖蒂就其拥有的数字影像权利以 CC0 释出，官方称对使用、修改与再利用不设限制，可商用、无需事先许可；官方请在图注后标注 Digital image courtesy of Getty’s Open Content Program，且不得暗示盖蒂背书。注意只有标 CC0 图标或开放内容说明的图片才在此范围内，其他盖蒂图片可能收费或受限；画面中人物/物件可能涉及第三方商标、隐私等权利，使用前自行核查。与商业图库 Getty Images 无关。",
+      "link": "https://www.getty.edu/projects/open-content-program/faqs/",
+      "createdAt": "2026-12-21T10:52:34.580Z"
     },
     {
       "id": "res-246",
@@ -1521,6 +1545,14 @@
       "createdAt": "2026-12-08T04:53:03.377Z"
     },
     {
+      "id": "res-250",
+      "title": "Blush 可定制插画库",
+      "category": "图标插画",
+      "detail": "可在线拼搭、换组件与配色的插画库，汇集多位画师的系列作品，适合网页、应用与演示配图。免费范围：官方计划页称 Doodler 免费计划无需信用卡、无试用期，下载不限量，可保存少量设计复用；全部插画、SVG 矢量与印刷级高清 PNG 为付费 Pro 功能。授权边界：官方称插画可用于个人与商业用途、不限份数，可为自己或客户使用，无需署名 Blush 或画师（署名受欢迎）；但授权页另有限制，不得转售或再分发插画本身、不得以插画为商品主体（如直接印 T 恤售卖）、不得拼成竞品服务或宣称拥有插画所有权，商用前先看官方授权页。",
+      "link": "https://blush.design/plans",
+      "createdAt": "2026-12-21T10:52:38.801Z"
+    },
+    {
       "id": "res-241",
       "title": "Icons8 免费图标库",
       "category": "图标插画",
@@ -1799,6 +1831,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-251",
+      "title": "PubMed Central 生物医学全文档案",
+      "category": "其他",
+      "detail": "美国国立医学图书馆维护的生物医学与生命科学期刊全文免费档案，可在线免费阅读全文（部分文章有 embargo 延迟开放期）。授权边界须逐篇看：免费可读不等于无版权，许多文章仍受版权保护，无版权声明时应按标准版权处理；标为开放获取并进入 PMC Open Access Subset 的文章按 Creative Commons 或类似授权再利用，是否可商用、是否署名以该篇授权声明为准，文中照片插图可能另属第三方。禁止从主站系统性批量下载，批量/文本挖掘只能走官方 PMC Article Datasets 的 OAI-PMH、FTP 或 Cloud Service。",
+      "link": "https://pmc.ncbi.nlm.nih.gov/about/copyright/",
+      "createdAt": "2026-12-21T10:52:41.856Z"
     },
     {
       "id": "res-240",

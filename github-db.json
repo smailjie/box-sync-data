@@ -3069,6 +3069,16 @@
       "createdAt": "2026-11-27T07:50:36.312Z"
     },
     {
+      "category": "AI项目",
+      "description": "面向设计师与开发者的 Agent 技能集，配合 Codex、Claude、Cursor 等 AI 编程助手做应用、游戏与落地页。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/MengTo/Skills",
+      "repo": "MengTo/Skills",
+      "stars": 12015,
+      "createdAt": "2026-12-21T13:47:53.043Z"
+    },
+    {
       "category": "其他",
       "description": "轻量跨平台远程桌面软件，支持 Web 客户端，可从电脑、浏览器、手机和终端远程控制桌面，支持自托管和局域网直连。",
       "growth": "",
@@ -3117,6 +3127,26 @@
       "repo": "KKKKhazix/AIHOT",
       "stars": 11573,
       "createdAt": "2026-11-30T01:49:18.201Z"
+    },
+    {
+      "category": "最热门",
+      "description": "DeepSeek 开源的高性能分布式文件系统，面向 AI 训练与推理负载，利用 SSD 与 RDMA 网络提供共享存储层。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/deepseek-ai/3FS",
+      "repo": "deepseek-ai/3FS",
+      "stars": 11390,
+      "createdAt": "2026-12-21T13:47:53.107Z"
+    },
+    {
+      "category": "最热门",
+      "description": "LLM 漏洞扫描器，用 190 多个探针检测幻觉、数据泄漏、提示注入、越狱等大模型应用弱点。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/NVIDIA/garak",
+      "repo": "NVIDIA/garak",
+      "stars": 11308,
+      "createdAt": "2026-12-21T13:47:53.072Z"
     },
     {
       "category": "AI项目",
@@ -3519,6 +3549,16 @@
       "createdAt": "2026-12-11T19:48:53.180Z"
     },
     {
+      "category": "最热门",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +1919",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 8077,
+      "createdAt": "2026-12-19T01:48:55.105Z"
+    },
+    {
       "category": "AI项目",
       "description": "为 Cursor、Claude Code、Kiro 与 Codex 提供 94 个 Blender 专业技能，经 MCP 驱动从建模到引擎导出的生产流程。",
       "growth": "本月 +4896",
@@ -3567,16 +3607,6 @@
       "repo": "Leonxlnx/cinetic",
       "stars": 7528,
       "createdAt": "2026-12-20T07:48:49.729Z"
-    },
-    {
-      "category": "最热门",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "今日 +1369",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 7528,
-      "createdAt": "2026-12-19T01:48:55.105Z"
     },
     {
       "category": "新项目",
@@ -3787,6 +3817,16 @@
       "repo": "abhinavxd/libredesk",
       "stars": 5500,
       "createdAt": "2026-12-20T13:47:53.537Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "让 AI Agent 生成可直接用于生产的图片、视频、音频和 3D 素材的技能集，经 Scenario MCP 选模型、控成本并保持角色与品牌一致。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/scenario-labs/skills",
+      "repo": "scenario-labs/skills",
+      "stars": 5423,
+      "createdAt": "2026-12-21T13:47:52.994Z"
     },
     {
       "category": "新项目",
@@ -4039,6 +4079,16 @@
       "createdAt": "2026-12-19T19:48:31.946Z"
     },
     {
+      "category": "最热门",
+      "description": "开源渗透测试框架，本地 AI 安全扫描源码并对已授权的 Web 应用做渗透测试。",
+      "growth": "今日 +1189",
+      "language": "TypeScript",
+      "link": "https://github.com/openhackai/OpenHack",
+      "repo": "openhackai/OpenHack",
+      "stars": 3626,
+      "createdAt": "2026-12-20T13:47:50.790Z"
+    },
+    {
       "category": "AI项目",
       "description": "纯 x86-64 汇编写的大模型三件套：Qwen3-0.6B 推理引擎、可启动的裸机大模型操作系统、从零训练 Mini-GPT 的训练器，零 C 代码、零依赖。",
       "growth": "",
@@ -4107,16 +4157,6 @@
       "repo": "fxceless/victory-fork",
       "stars": 3366,
       "createdAt": "2026-11-28T07:49:42.405Z"
-    },
-    {
-      "category": "最热门",
-      "description": "开源渗透测试框架，本地 AI 安全扫描源码并对已授权的 Web 应用做渗透测试。",
-      "growth": "今日 +511",
-      "language": "TypeScript",
-      "link": "https://github.com/openhackai/OpenHack",
-      "repo": "openhackai/OpenHack",
-      "stars": 3305,
-      "createdAt": "2026-12-20T13:47:50.790Z"
     },
     {
       "category": "AI项目",
@@ -4337,6 +4377,16 @@
       "repo": "forcedotcom/sf-skills",
       "stars": 1629,
       "createdAt": "2026-12-10T13:47:41.668Z"
+    },
+    {
+      "category": "其他",
+      "description": "Echo Show 5 的开源固件，用 Alpine Linux 替代 Android、无 Alexa，变成本地 Home Assistant 语音卫星，带触屏与本地唤醒词。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/HuskerMinion/techo5",
+      "repo": "HuskerMinion/techo5",
+      "stars": 1557,
+      "createdAt": "2026-12-21T13:47:53.122Z"
     },
     {
       "category": "涨星最快",
