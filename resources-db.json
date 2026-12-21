@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-239",
+      "title": "FreeTube 开源 YouTube 桌面客户端",
+      "category": "软件工具",
+      "detail": "免费开源桌面 YouTube 播放器，注重隐私：无广告观看、订阅/播放列表/历史保存在本地、无需 Google 账号即可订阅频道，支持 SponsorBlock 等功能。授权边界：GNU AGPL v3 或更高版本，可免费使用含商用，可研究、修改与再分发，分发修改版或以网络服务形式提供修改版时须按 AGPL 提供对应源码。它不使用 YouTube 官方 API，观看的视频内容本身权利归原作者，软件授权不等于视频授权。注意：项目仍为 Beta；官方仅支持 Windows 10 及以上、macOS 13 及以上和 Linux，macOS 12 无法使用官方版。认准官方仓库下载，避免第三方改包。",
+      "link": "https://github.com/FreeTubeApp/FreeTube",
+      "createdAt": "2026-12-20T22:53:57.636Z"
+    },
+    {
       "id": "res-236",
       "title": "mpv 开源媒体播放器",
       "category": "软件工具",
@@ -1089,6 +1097,14 @@
       "createdAt": "2026-12-08T04:52:59.377Z"
     },
     {
+      "id": "res-238",
+      "title": "ENDE.APP 免费配乐（Sascha Ende）",
+      "category": "音乐音效",
+      "detail": "作曲者 Sascha Ende 本人的配乐站（原 Filmmusic.io），可试听并下载用于视频、播客、游戏等。授权边界：官网授权页称全部曲目以 CC BY 4.0 发布，可免费使用含商用与变现，可剪切、循环、加效果混编；作者额外声明署名自愿、不强制（有位置时建议标注 Music by Sascha Ende at ende.app）。限制：音乐须作为作品的一部分使用，不得把原曲冒充自己的歌上传 Spotify 等流媒体，不得把其音乐登记到 YouTube Content ID 等版权识别系统。下载需免费账号且有每日下载额度，试听无需账号。",
+      "link": "https://ende.app/en/standard-license",
+      "createdAt": "2026-12-20T22:53:50.096Z"
+    },
+    {
       "id": "res-237",
       "title": "Uppbeat 免费配乐与音效",
       "category": "音乐音效",
@@ -1255,6 +1271,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-242",
+      "title": "Open Foundry 开源字体精选目录",
+      "category": "字体",
+      "detail": "人工精选的开源字体展示目录，可在线预览字样与字重；本站不托管字体文件，下载要跳到每个字体自己的官方项目页或仓库。授权边界：收录字体均为开源授权（如 SIL Open Font License、MIT 等），多数可免费使用含商用、嵌入与再分发，但每款字体的授权不完全相同，是否需署名、保留版权声明、改版命名限制以字体原项目页的授权文本为准，商用前逐款核对，不要只看目录页标注。",
+      "link": "https://open-foundry.com",
+      "createdAt": "2026-12-20T22:54:21.774Z"
     },
     {
       "id": "res-227",
@@ -1455,6 +1479,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-241",
+      "title": "Icons8 免费图标库",
+      "category": "图标插画",
+      "detail": "图标素材库，免费范围：图标可免费下载 100×100 px 以内的 PNG 版。授权边界：官网授权页称免费使用含商用，但必须在使用处放一个可见、可点击的 icons8.com 链接（网站放页脚、应用放关于页即可，不必逐个图标署名）；不得转售或再分发原始文件；周边商品、付费广告、模板/UI 套件、以其图标为主要内容的付费产品等用途需另行取得书面同意。更大尺寸、SVG 等矢量格式及免链接使用为付费计划。",
+      "link": "https://icons8.com/license",
+      "createdAt": "2026-12-20T22:54:14.427Z"
     },
     {
       "id": "res-220",
@@ -1727,6 +1759,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-240",
+      "title": "CORE 开放获取论文聚合检索",
+      "category": "其他",
+      "detail": "英国开放大学运营的开放获取聚合服务，索引全球机构仓储与开放获取期刊的研究成果，可免费检索、阅读与下载开放获取论文全文，也提供 API 与批量数据集。授权边界：CORE 本身免费供公众使用，但每篇论文的再利用权利以原文标注的授权为准（多为 CC 系列，版本与商用/改编条件各异），引用时须注明作者与出处；不能因为能在 CORE 免费下载就默认可商用转载，使用前看单篇的授权声明。",
+      "link": "https://core.ac.uk/how-core-supports-open-access",
+      "createdAt": "2026-12-20T22:54:05.473Z"
     },
     {
       "id": "res-210",

@@ -1349,6 +1349,36 @@
       "createdAt": "2026-11-21T14:27:48.971Z"
     },
     {
+      "category": "AI项目",
+      "description": "Claude Code 最佳实践合集，从 vibe coding 到 agentic engineering，涵盖概念、工作流、技能与 Agent 集合。",
+      "growth": "",
+      "language": "HTML",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "stars": 74461,
+      "createdAt": "2026-12-21T01:50:13.174Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "Claude Code 最佳实践合集，从 vibe coding 到 agentic engineering，涵盖概念、工作流、技能与 Agent 集合。",
+      "growth": "",
+      "language": "HTML",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "stars": 74461,
+      "createdAt": "2026-12-17T13:50:12.553Z"
+    },
+    {
+      "category": "最热门",
+      "description": "Claude Code 最佳实践合集，从 vibe coding 到 agentic engineering，涵盖子代理、命令、技能与工作流。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "stars": 74461,
+      "createdAt": "2026-12-16T13:49:28.031Z"
+    },
+    {
       "category": "涨星最快",
       "description": "会学习的 Agent 记忆系统，让智能体随使用不断学习而非只回忆对话历史。",
       "growth": "本周 +8856",
@@ -1377,26 +1407,6 @@
       "repo": "hindsightai/hindsight",
       "stars": 72515,
       "createdAt": "2026-12-09T13:49:05.701Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "Claude Code 最佳实践合集，从 vibe coding 到 agentic engineering，涵盖概念、工作流、技能与 Agent 集合。",
-      "growth": "",
-      "language": "HTML",
-      "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "repo": "shanraisshan/claude-code-best-practice",
-      "stars": 72020,
-      "createdAt": "2026-12-17T13:50:12.553Z"
-    },
-    {
-      "category": "最热门",
-      "description": "Claude Code 最佳实践合集，从 vibe coding 到 agentic engineering，涵盖子代理、命令、技能与工作流。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "repo": "shanraisshan/claude-code-best-practice",
-      "stars": 72020,
-      "createdAt": "2026-12-16T13:49:28.031Z"
     },
     {
       "category": "最热门",
@@ -2169,6 +2179,36 @@
       "createdAt": "2026-12-09T01:47:56.825Z"
     },
     {
+      "category": "其他",
+      "description": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器，含进程、性能与历史回溯等功能。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/Ray-lea/Argus",
+      "repo": "Ray-lea/Argus",
+      "stars": 29273,
+      "createdAt": "2026-12-21T01:50:13.216Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器，含进程、性能与历史回溯等功能。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/Ray-lea/Argus",
+      "repo": "Ray-lea/Argus",
+      "stars": 29273,
+      "createdAt": "2026-12-18T13:48:11.850Z"
+    },
+    {
+      "category": "新项目",
+      "description": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/Ray-lea/Argus",
+      "repo": "Ray-lea/Argus",
+      "stars": 29273,
+      "createdAt": "2026-12-16T01:53:08.814Z"
+    },
+    {
       "category": "AI项目",
       "description": "用 AI 设计实体产品的插件，让 Agent 生成可制造的 3D CAD 模型（STEP/STL 等格式）并做制造检查。",
       "growth": "",
@@ -2257,26 +2297,6 @@
       "repo": "jundot/omlx",
       "stars": 25609,
       "createdAt": "2026-12-05T13:49:28.126Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器，含进程、性能与历史回溯等功能。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/Ray-lea/Argus",
-      "repo": "Ray-lea/Argus",
-      "stars": 25553,
-      "createdAt": "2026-12-18T13:48:11.850Z"
-    },
-    {
-      "category": "新项目",
-      "description": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/Ray-lea/Argus",
-      "repo": "Ray-lea/Argus",
-      "stars": 25553,
-      "createdAt": "2026-12-16T01:53:08.814Z"
     },
     {
       "category": "新项目",
@@ -2959,6 +2979,16 @@
       "createdAt": "2026-12-08T07:49:27.755Z"
     },
     {
+      "category": "AI项目",
+      "description": "为 Claude 技能系统整理的进攻性安全技能库，每个技能以 SKILL.md 形式覆盖一种攻击面方法论。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/SnailSploit/Claude-Red",
+      "repo": "SnailSploit/Claude-Red",
+      "stars": 12996,
+      "createdAt": "2026-12-21T01:50:13.190Z"
+    },
+    {
       "category": "最热门",
       "description": "为 Claude 技能系统整理的进攻性安全技能库，每个技能以 SKILL.md 形式覆盖一种攻击面方法论。",
       "growth": "",
@@ -3519,6 +3549,26 @@
       "createdAt": "2026-12-19T07:48:57.444Z"
     },
     {
+      "category": "涨星最快",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "本周 +4287",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 6959,
+      "createdAt": "2026-12-19T07:48:47.584Z"
+    },
+    {
+      "category": "最热门",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +1369",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 6959,
+      "createdAt": "2026-12-19T01:48:55.105Z"
+    },
+    {
       "category": "新项目",
       "description": "追踪 GTA VI 能否在 PC 上运行的实时看板，每日更新社区重编译与模拟移植进展并打分排名。",
       "growth": "",
@@ -3547,16 +3597,6 @@
       "repo": "dmtrKovalenko/fframes",
       "stars": 6691,
       "createdAt": "2026-12-11T13:48:35.429Z"
-    },
-    {
-      "category": "最热门",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "今日 +1368",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 6588,
-      "createdAt": "2026-12-19T01:48:55.105Z"
     },
     {
       "category": "新项目",
@@ -3609,16 +3649,6 @@
       "createdAt": "2026-11-25T07:49:49.589Z"
     },
     {
-      "category": "涨星最快",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "本周 +3162",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 6135,
-      "createdAt": "2026-12-19T07:48:47.584Z"
-    },
-    {
       "category": "AI项目",
       "description": "把 Blender 5.3 专业工作流做成 Agent 技能，覆盖建模、UV、PBR、烘焙、绑定、动画、导出与质检。",
       "growth": "",
@@ -3667,6 +3697,16 @@
       "repo": "Leonxlnx/cinetic",
       "stars": 5691,
       "createdAt": "2026-12-20T07:48:49.729Z"
+    },
+    {
+      "category": "其他",
+      "description": "单二进制自托管开源客服台，是 Intercom、Zendesk、Chatwoot 的轻量替代。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/abhinavxd/libredesk",
+      "repo": "abhinavxd/libredesk",
+      "stars": 5605,
+      "createdAt": "2026-12-21T01:50:13.203Z"
     },
     {
       "category": "涨星最快",
@@ -4079,6 +4119,16 @@
       "createdAt": "2026-11-28T07:49:42.457Z"
     },
     {
+      "category": "最热门",
+      "description": "开源渗透测试框架，本地 AI 安全扫描源码并对已授权的 Web 应用做渗透测试。",
+      "growth": "今日 +511",
+      "language": "TypeScript",
+      "link": "https://github.com/openhackai/OpenHack",
+      "repo": "openhackai/OpenHack",
+      "stars": 3006,
+      "createdAt": "2026-12-20T13:47:50.790Z"
+    },
+    {
       "category": "新项目",
       "description": "边玩游戏边学习：AI 智能体把任意游戏变成学习环境，在游戏中学习知识。",
       "growth": "",
@@ -4097,16 +4147,6 @@
       "repo": "pookjw/HermesEnabler",
       "stars": 2760,
       "createdAt": "2026-11-22T04:48:52.216Z"
-    },
-    {
-      "category": "最热门",
-      "description": "开源渗透测试框架，本地 AI 安全扫描源码并对已授权的 Web 应用做渗透测试。",
-      "growth": "今日 +512",
-      "language": "TypeScript",
-      "link": "https://github.com/openhackai/OpenHack",
-      "repo": "openhackai/OpenHack",
-      "stars": 2738,
-      "createdAt": "2026-12-20T13:47:50.790Z"
     },
     {
       "category": "最热门",
@@ -4257,6 +4297,16 @@
       "repo": "laravel/rust-framework",
       "stars": 1235,
       "createdAt": "2026-12-11T01:48:00.034Z"
+    },
+    {
+      "category": "最热门",
+      "description": "开源 PS5 14.00–14.23 越狱研究，含内核读写成果与可克隆自建的利用链。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "repo": "ZigZagBoi1/V14.00-v14.23-Research",
+      "stars": 952,
+      "createdAt": "2026-12-21T01:50:03.024Z"
     },
     {
       "category": "最热门",
