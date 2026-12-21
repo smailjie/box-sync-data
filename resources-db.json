@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-253",
+      "title": "Logseq 开源知识管理笔记",
+      "category": "软件工具",
+      "detail": "免费开源本地优先知识管理与笔记软件，以大纲和双向链接组织笔记，支持 Markdown、Org-mode、PDF 批注与任务管理，官网提供桌面与移动版下载。授权边界：官方仓库以 GNU AGPL v3.0 授权，可免费使用含商用，可研究、修改与再分发；分发修改版或以网络服务形式提供修改版时，须按 AGPL 向用户提供对应源码并保留声明。用它写的笔记归使用者所有。注意数据库版仍为 Beta、官方提示可能丢数据，重要笔记先备份并优先用稳定版。认准官网与官方仓库下载，避免第三方改包。",
+      "link": "https://logseq.com/",
+      "createdAt": "2026-12-21T16:53:22.487Z"
+    },
+    {
       "id": "res-248",
       "title": "Signal 开源加密通讯",
       "category": "软件工具",
@@ -1041,6 +1049,14 @@
       "createdAt": "2026-12-08T04:52:56.377Z"
     },
     {
+      "id": "res-257",
+      "title": "National Archives Catalog 美国国家档案馆目录",
+      "category": "视频素材",
+      "detail": "美国国家档案馆（NARA）在线目录，可检索并下载已数字化的历史影片、新闻片与政府影像资料。授权边界须逐条核对：官方使用政策称联邦机构制作的材料一般属公有领域、可未经许可复制使用，NARA 自制政府作品以 CC0 1.0 供全球再利用（含商用），使用馆藏图片时官方请标注来源；但并非全部馆藏都是公有领域，捐赠、第三方或受捐赠条款限制的条目可能另有限制，馆方不确认单条版权状态，下载前先看该条记录的使用限制字段，画面中可识别人物的肖像权另计。",
+      "link": "https://www.archives.gov/research/catalog/",
+      "createdAt": "2026-12-21T16:53:40.552Z"
+    },
+    {
       "id": "res-235",
       "title": "ESO 欧洲南方天文台影像库",
       "category": "视频素材",
@@ -1159,6 +1175,14 @@
       "detail": "免费视频素材站，Coverr License：免费商用、免署名，免登录可下载，主打网站背景与氛围感片段。",
       "link": "https://coverr.co",
       "createdAt": "2026-12-08T04:52:59.377Z"
+    },
+    {
+      "id": "res-256",
+      "title": "CPDL 合唱公有领域乐谱库",
+      "category": "音乐音效",
+      "detail": "免费合唱与声乐乐谱库（ChoralWiki），以公有领域作品的现代编订谱为主，也收作曲者主动免费放出的新作，可免费下载乐谱及 MIDI 等文件。授权边界须逐首看：多数乐谱采用基于 GNU GPL 的 CPDL License，可免费复制、分发、演出、录音与改编（含收费分发），但须保留版权与许可声明，改编版须以相同许可发布并注明原编订者；另有部分乐谱为保留全部权利或仅限非商用、宗教用途，商用或公开演出前务必核对该曲页面标注的许可类型。公有领域判定因国家而异，站方以美国法为准。",
+      "link": "https://www.cpdl.org/wiki/index.php?title=Help:Copyright_Issues_FAQ&oldid=871144",
+      "createdAt": "2026-12-21T16:53:32.747Z"
     },
     {
       "id": "res-238",
@@ -1335,6 +1359,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-254",
+      "title": "思源宋体 Source Han Serif",
+      "category": "字体",
+      "detail": "Adobe 官方开源泛 CJK 宋体（明朝体）字体家族，覆盖简体、繁体中文及日韩字形，官方仓库提供 OTF、OTC、子集与可变字体等下载配置。授权边界：以 SIL Open Font License 1.1 授权，可免费使用含商用，可嵌入文档与软件、修改与再分发，无需在成品中署名；限制是字体本身不得单独出售，随软件再分发须附版权声明与许可文本，修改版不得使用保留字体名 Source，字体及衍生版须继续以 OFL 发布（用它排版的文档不受此限）。认准 Adobe 官方仓库下载。",
+      "link": "https://github.com/adobe-fonts/source-han-serif",
+      "createdAt": "2026-12-21T16:53:26.729Z"
     },
     {
       "id": "res-242",
@@ -1543,6 +1575,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-255",
+      "title": "MingCute 开源图标库",
+      "category": "图标插画",
+      "detail": "免费开源界面图标库，官网可检索、预览并下载单个 SVG/PNG，官方仓库另提供 React、Vue 等框架包、独立 SVG 与 WOFF2 图标字体，含线条与填充两种风格。授权边界：公开版以 Apache License 2.0 授权，可免费使用含商用，可修改与再分发，无需在产品界面署名；再分发图标文件或衍生版时须保留版权与许可声明，Apache 2.0 不授予商标使用权。注意更多风格的 Pro 版为付费商业授权，不在免费范围内，下载时认准公开版。",
+      "link": "https://www.mingcute.com/",
+      "createdAt": "2026-12-21T16:53:29.814Z"
     },
     {
       "id": "res-250",
