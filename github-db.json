@@ -699,13 +699,23 @@
       "createdAt": "2026-12-17T01:48:46.416Z"
     },
     {
+      "category": "最热门",
+      "description": "最流行的 HTML、CSS 与 JavaScript 前端框架，用于开发响应式、移动优先的网页项目。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/twbs/bootstrap",
+      "repo": "twbs/bootstrap",
+      "stars": 175492,
+      "createdAt": "2026-12-23T07:49:19.207Z"
+    },
+    {
       "category": "星星最多",
       "description": "最流行的 HTML、CSS 与 JavaScript 前端框架，用于开发响应式、移动优先的网页项目。",
       "growth": "",
       "language": "",
       "link": "https://github.com/twbs/bootstrap",
       "repo": "twbs/bootstrap",
-      "stars": 175203,
+      "stars": 175492,
       "createdAt": "2026-12-17T01:48:56.436Z"
     },
     {
@@ -719,13 +729,23 @@
       "createdAt": "2026-12-17T01:48:56.483Z"
     },
     {
+      "category": "最热门",
+      "description": "为多平台专业 UI/UX 构建提供设计智能的 AI 技能。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 167713,
+      "createdAt": "2026-12-23T07:49:24.587Z"
+    },
+    {
       "category": "AI项目",
       "description": "为多平台专业 UI/UX 构建提供设计智能的 AI 技能。",
       "growth": "",
       "language": "",
       "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 166798,
+      "stars": 167713,
       "createdAt": "2026-12-22T13:48:04.034Z"
     },
     {
@@ -1179,14 +1199,14 @@
       "createdAt": "2026-12-06T19:50:31.442Z"
     },
     {
-      "category": "其他",
-      "description": "实现 Google Material Design 的 React 组件库，免费开源。",
+      "category": "最热门",
+      "description": "只用一张图片就能实时换脸和一键生成视频 deepfake 的工具。",
       "growth": "",
-      "language": "JavaScript",
-      "link": "https://github.com/mui/material-ui",
-      "repo": "mui/material-ui",
-      "stars": 99479,
-      "createdAt": "2026-12-12T01:48:01.747Z"
+      "language": "Python",
+      "link": "https://github.com/hacksider/Deep-Live-Cam",
+      "repo": "hacksider/Deep-Live-Cam",
+      "stars": 100971,
+      "createdAt": "2026-12-23T07:49:29.743Z"
     },
     {
       "category": "AI项目",
@@ -1195,8 +1215,18 @@
       "language": "Python",
       "link": "https://github.com/hacksider/Deep-Live-Cam",
       "repo": "hacksider/Deep-Live-Cam",
-      "stars": 99455,
+      "stars": 100971,
       "createdAt": "2026-12-12T01:48:01.771Z"
+    },
+    {
+      "category": "其他",
+      "description": "实现 Google Material Design 的 React 组件库，免费开源。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/mui/material-ui",
+      "repo": "mui/material-ui",
+      "stars": 99479,
+      "createdAt": "2026-12-12T01:48:01.747Z"
     },
     {
       "category": "AI项目",
@@ -2919,6 +2949,36 @@
       "createdAt": "2026-11-26T13:57:13.285Z"
     },
     {
+      "category": "涨星最快",
+      "description": "AI 渗透测试 MCP 服务器，让 Claude、GPT 等 Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "repo": "0x4m4/hexstrike-ai",
+      "stars": 16480,
+      "createdAt": "2026-12-23T07:49:40.555Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "AI 渗透测试 MCP 服务器，让 Claude、GPT 等 Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "repo": "0x4m4/hexstrike-ai",
+      "stars": 16480,
+      "createdAt": "2026-12-20T07:48:40.613Z"
+    },
+    {
+      "category": "最热门",
+      "description": "AI 渗透测试 MCP 服务器，让 Claude、GPT 等 Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "repo": "0x4m4/hexstrike-ai",
+      "stars": 16480,
+      "createdAt": "2026-12-19T19:48:42.625Z"
+    },
+    {
       "category": "新项目",
       "description": "用纯 Rust 从零编写的开源非破坏性照片编辑器与 RAW 显影工具，支持预设、遮罩与照片库管理。",
       "growth": "",
@@ -2957,26 +3017,6 @@
       "repo": "BitterSecurity/Decepticon",
       "stars": 16148,
       "createdAt": "2026-12-13T01:50:46.029Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "AI 渗透测试 MCP 服务器，让 Claude、GPT 等 Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/0x4m4/hexstrike-ai",
-      "repo": "0x4m4/hexstrike-ai",
-      "stars": 15900,
-      "createdAt": "2026-12-20T07:48:40.613Z"
-    },
-    {
-      "category": "最热门",
-      "description": "AI 渗透测试 MCP 服务器，让 Claude、GPT 等 Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/0x4m4/hexstrike-ai",
-      "repo": "0x4m4/hexstrike-ai",
-      "stars": 15900,
-      "createdAt": "2026-12-19T19:48:42.625Z"
     },
     {
       "category": "AI项目",
@@ -3429,6 +3469,26 @@
       "createdAt": "2026-11-30T01:49:18.304Z"
     },
     {
+      "category": "涨星最快",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "本周 +8028",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 10856,
+      "createdAt": "2026-12-19T07:48:47.584Z"
+    },
+    {
+      "category": "最热门",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "今日 +1949",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 10856,
+      "createdAt": "2026-12-19T01:48:55.105Z"
+    },
+    {
       "category": "AI项目",
       "description": "11 个免费 Claude 技能，克隆任意应用：逆向分析、重建、测 bug、再修掉用户最讨厌的问题，免费且 MIT 开源。",
       "growth": "",
@@ -3527,26 +3587,6 @@
       "repo": "openai/plugins",
       "stars": 10488,
       "createdAt": "2026-12-15T13:48:06.687Z"
-    },
-    {
-      "category": "最热门",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "今日 +1949",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 10486,
-      "createdAt": "2026-12-19T01:48:55.105Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "本周 +8028",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 10484,
-      "createdAt": "2026-12-19T07:48:47.584Z"
     },
     {
       "category": "最热门",
@@ -4139,13 +4179,23 @@
       "createdAt": "2026-12-03T13:53:04.259Z"
     },
     {
+      "category": "AI项目",
+      "description": "开源渗透测试框架，号称第一的开源 Pentest Harness。",
+      "growth": "今日 +1089",
+      "language": "TypeScript",
+      "link": "https://github.com/openhackai/OpenHack",
+      "repo": "openhackai/OpenHack",
+      "stars": 5251,
+      "createdAt": "2026-12-23T07:49:35.752Z"
+    },
+    {
       "category": "最热门",
       "description": "开源渗透测试框架，本地 AI 安全扫描源码并对已授权的 Web 应用做渗透测试。",
       "growth": "今日 +1089",
       "language": "TypeScript",
       "link": "https://github.com/openhackai/OpenHack",
       "repo": "openhackai/OpenHack",
-      "stars": 5039,
+      "stars": 5251,
       "createdAt": "2026-12-20T13:47:50.790Z"
     },
     {

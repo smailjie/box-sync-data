@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-283",
+      "title": "VeraCrypt 开源磁盘加密",
+      "category": "软件工具",
+      "detail": "免费开源磁盘加密软件，官网提供 Windows、macOS 与 Linux 版，可创建加密文件容器并挂载为虚拟磁盘，也可加密整个分区、移动存储设备及 Windows 系统分区。授权边界：项目以 Apache License 2.0 与 TrueCrypt License 3.0 多重授权发布，可免费使用含商用；研究、修改与再分发须同时遵守对应代码的授权条款并保留声明，TrueCrypt License 部分并非 OSI 批准的开源授权，二次分发前应逐项核对。只从官网下载并核对签名/校验和，避免第三方改包。",
+      "link": "https://veracrypt.io/en/Downloads.html",
+      "createdAt": "2026-12-23T04:53:13.760Z"
+    },
+    {
       "id": "res-273",
       "title": "Cryptomator 开源云盘文件加密",
       "category": "软件工具",
@@ -439,6 +447,14 @@
       "detail": "只收免费开源软件的安卓应用商店，全部应用有源码可查，无广告无追踪，免注册；国内访问官网可能需要代理。",
       "link": "https://f-droid.org",
       "createdAt": "2026-12-08T04:52:44.377Z"
+    },
+    {
+      "id": "res-284",
+      "title": "Harvard CS50x 计算机科学入门课程",
+      "category": "学习课程",
+      "detail": "哈佛大学计算机科学入门开放课程，非哈佛学生也可通过 OpenCourseWare 免费学习全部周次材料，内容涵盖计算思维、算法、数据结构，以及 C、Python、SQL、HTML、CSS 与 JavaScript，并以期末项目收尾；提交作业反馈需注册 edX 账号，edX 认证证书与学分课程为付费选项。授权边界：课程材料以 CC BY-NC-SA 4.0 发布，可复制、再分发与改编，但必须署名并链接授权、说明修改，不得用于商业目的，改编作品须以相同授权发布。",
+      "link": "https://cs50.harvard.edu/x/",
+      "createdAt": "2026-12-23T04:53:19.868Z"
     },
     {
       "id": "res-280",
@@ -1729,6 +1745,22 @@
       "createdAt": "2026-12-08T04:53:03.377Z"
     },
     {
+      "id": "res-287",
+      "title": "Open Iconic 开源图标集",
+      "category": "图标插画",
+      "detail": "开源图标集，提供 SVG、SVG Sprite、Webfont 及 PNG/WebP 位图格式，附适用于 Bootstrap、Foundation 与独立使用的样式表，可直接用于网页与应用界面。授权边界：图标代码（含 SVG 标记）以 MIT License 发布，可免费使用含商用、修改与再分发，再分发时须保留版权与授权声明；字体文件以 SIL Open Font License 发布，修改与再分发字体须遵守 OFL 条件。",
+      "link": "https://github.com/iconic/open-iconic",
+      "createdAt": "2026-12-23T04:53:36.927Z"
+    },
+    {
+      "id": "res-286",
+      "title": "CoreUI Icons 开源图标库",
+      "category": "图标插画",
+      "detail": "开源界面图标库，提供 SVG、JavaScript 与 Webfont 形式及面向主流前端框架的组件，官网可免费下载 Free 包，另有付费 Pro 包。授权边界：Free 版图标的 SVG/JS 文件以 CC BY 4.0 发布，可免费使用含商用、修改与再分发，但必须署名；字体文件以 SIL OFL 1.1 发布，代码以 MIT 发布，再分发时须保留相应声明；品牌与旗帜图标涉及商标，商用前另行核对。不要把 Pro 包图标当作免费版使用。",
+      "link": "https://coreui.io/icons/",
+      "createdAt": "2026-12-23T04:53:32.266Z"
+    },
+    {
       "id": "res-267",
       "title": "Eva Icons 开源界面图标库",
       "category": "图标插画",
@@ -2039,6 +2071,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-285",
+      "title": "data.europa.eu 欧洲开放数据门户",
+      "category": "其他",
+      "detail": "欧盟官方欧洲数据门户，汇聚欧盟机构及欧洲各国公共部门开放数据集的目录与链接，可按主题、来源检索并下载多种格式数据，另有免费开放数据学习路径。授权边界：门户本身免费访问，但每个数据集保留发布方的具体授权，多数可免费用于商业与非商业目的并需注明来源，少数数据集有隐私、知识产权或非商业等附加条件；使用前必须查看该数据集页面标注的授权，不能把门户的开放等同于全部数据无条件商用。",
+      "link": "https://data.europa.eu/en",
+      "createdAt": "2026-12-23T04:53:27.345Z"
     },
     {
       "id": "res-282",
