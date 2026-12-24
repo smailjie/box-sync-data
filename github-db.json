@@ -1159,6 +1159,16 @@
       "createdAt": "2026-12-13T19:48:57.736Z"
     },
     {
+      "category": "最热门",
+      "description": "把普通 WiFi 信号变成实时空间感知、生命体征监测与存在检测，无需摄像头视频。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/ruvnet/RuView",
+      "repo": "ruvnet/RuView",
+      "stars": 110079,
+      "createdAt": "2026-12-24T01:50:19.914Z"
+    },
+    {
       "category": "AI项目",
       "description": "让 AI 智能体把想法、计划或代码库变成可交互架构图与一页纸答案的 Agent 技能。",
       "growth": "今日 +712",
@@ -1819,6 +1829,36 @@
       "createdAt": "2026-11-23T04:49:30.647Z"
     },
     {
+      "category": "涨星最快",
+      "description": "3,925+ 可复用 AI Agent 技能合集，适配 Claude Code、Codex、Cursor 与 Gemini CLI，含本地目录发现与计划预览。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "stars": 54707,
+      "createdAt": "2026-12-24T01:50:19.885Z"
+    },
+    {
+      "category": "最热门",
+      "description": "3800多个可复用的AI Agent技能合集，适用于Claude Code、Codex、Cursor和Gemini CLI，含本地目录发现与计划预览。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "stars": 54707,
+      "createdAt": "2026-12-20T01:53:06.381Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "3,823+ 可复用 AI Agent 技能合集，适配 Claude Code、Codex、Cursor 与 Gemini CLI，含本地目录发现与计划预览。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "stars": 54707,
+      "createdAt": "2026-12-19T13:48:16.267Z"
+    },
+    {
       "category": "其他",
       "description": "远程工作资源精选清单，涵盖远程招聘网站、工具、书籍与社区。",
       "growth": "今日 +1780",
@@ -1857,26 +1897,6 @@
       "repo": "prettier/prettier",
       "stars": 52616,
       "createdAt": "2026-12-08T19:47:53.875Z"
-    },
-    {
-      "category": "最热门",
-      "description": "3800多个可复用的AI Agent技能合集，适用于Claude Code、Codex、Cursor和Gemini CLI，含本地目录发现与计划预览。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "repo": "sickn33/agentic-awesome-skills",
-      "stars": 52180,
-      "createdAt": "2026-12-20T01:53:06.381Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "3,823+ 可复用 AI Agent 技能合集，适配 Claude Code、Codex、Cursor 与 Gemini CLI，含本地目录发现与计划预览。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "repo": "sickn33/agentic-awesome-skills",
-      "stars": 52180,
-      "createdAt": "2026-12-19T13:48:16.267Z"
     },
     {
       "category": "AI项目",
@@ -2230,6 +2250,16 @@
     },
     {
       "category": "最热门",
+      "description": "分布式事件流平台，用于高性能数据管道、流式分析与数据集成。",
+      "growth": "",
+      "language": "Java",
+      "link": "https://github.com/apache/kafka",
+      "repo": "apache/kafka",
+      "stars": 34458,
+      "createdAt": "2026-12-24T01:50:19.862Z"
+    },
+    {
+      "category": "最热门",
       "description": "NGINX 官方开源仓库，高性能 Web 服务器、负载均衡、反向代理与 API 网关。",
       "growth": "今日 +130",
       "language": "C",
@@ -2410,6 +2440,16 @@
     },
     {
       "category": "最热门",
+      "description": "用 Python 类型提示做数据校验的库，定义数据结构后即可校验与解析。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/pydantic/pydantic",
+      "repo": "pydantic/pydantic",
+      "stars": 30165,
+      "createdAt": "2026-12-24T01:50:19.845Z"
+    },
+    {
+      "category": "最热门",
       "description": "云原生容器镜像仓库，支持镜像签名、漏洞扫描与权限管理。",
       "growth": "",
       "language": "",
@@ -2447,6 +2487,16 @@
       "repo": "grafana/loki",
       "stars": 29535,
       "createdAt": "2026-12-09T01:47:56.825Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "开源 AI 工程平台，面向 Agent、LLM 与机器学习模型，可调试、评估、监控和优化生产级 AI 应用。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/mlflow/mlflow",
+      "repo": "mlflow/mlflow",
+      "stars": 29515,
+      "createdAt": "2026-12-24T01:50:09.951Z"
     },
     {
       "category": "其他",
@@ -3459,6 +3509,16 @@
       "createdAt": "2026-11-25T01:49:49.596Z"
     },
     {
+      "category": "涨星最快",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "本周 +9219",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 11661,
+      "createdAt": "2026-12-19T07:48:47.584Z"
+    },
+    {
       "category": "新项目",
       "description": "自己找热点、自己写日报的网站框架，换上自己的信源和精选标准就能做成任意行业的热点站，自动出日报、周报和月报。",
       "growth": "",
@@ -3487,16 +3547,6 @@
       "repo": "deepseek-ai/3FS",
       "stars": 11520,
       "createdAt": "2026-12-21T13:47:53.107Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "本周 +8028",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 11427,
-      "createdAt": "2026-12-19T07:48:47.584Z"
     },
     {
       "category": "AI项目",
