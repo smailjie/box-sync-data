@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-303",
+      "title": "OpenShot 开源视频编辑软件",
+      "category": "软件工具",
+      "detail": "免费开源视频编辑软件，官网提供 Windows、macOS 与 Linux 版下载，可剪辑、加转场与动画并导出视频，无订阅、无水印。授权边界：以 GNU GPL v3 或更高版本授权，可免费使用含商用，可研究、修改与再分发，公开分发修改版须按 GPL 提供对应源码并保留声明；用它剪出的视频归创作者所有，导入的第三方素材另有自身授权。微软商店版为可选付费支持渠道，官网免费安装包功能相同。认准官网下载，避免第三方改包。",
+      "link": "https://www.openshot.org/download/",
+      "createdAt": "2026-12-24T04:54:51.908Z"
+    },
+    {
       "id": "res-298",
       "title": "Synfig Studio 开源 2D 动画软件",
       "category": "软件工具",
@@ -473,6 +481,14 @@
       "createdAt": "2026-12-08T04:52:44.377Z"
     },
     {
+      "id": "res-306",
+      "title": "Scratch 免费图形化编程学习平台",
+      "category": "学习课程",
+      "detail": "Scratch Foundation 运营的免费图形化编程学习平台，在浏览器里用积木块做互动故事、游戏与动画并分享，主要面向青少年，成人入门也适用；官网称其为非营利、无广告、免费。授权边界：可免费用于家庭、学校乃至收费课程教学，无需购买许可；编辑器源码以 GNU AGPL v3 发布（Scratch Blocks 为 Apache-2.0），再分发修改版须按对应授权提供源码。注意 Scratch 名称、标志与 Scratch Cat 等角色是商标，未经许可不得用于商业用途；站内他人分享的项目再利用条件以官网现行条款与项目页标注为准，使用前先核对。",
+      "link": "https://scratch.mit.edu",
+      "createdAt": "2026-12-24T04:55:20.378Z"
+    },
+    {
       "id": "res-299",
       "title": "CodeAI（原 Code.org）免费计算机科学课程",
       "category": "学习课程",
@@ -735,6 +751,14 @@
       "detail": "完全免费的编程学习平台，项目制互动课程，学完可拿免费证书，全程无付费墙。",
       "link": "https://www.freecodecamp.org",
       "createdAt": "2026-12-08T04:52:47.377Z"
+    },
+    {
+      "id": "res-305",
+      "title": "OpenEdition Books 开放获取学术图书",
+      "category": "电子书",
+      "detail": "人文与社会科学学术图书平台，官网称过半图书为开放获取，可在线免费阅读；其余图书的补充服务经订阅图书馆提供，并非全站免费。授权边界：每本书的授权由出版社选定并标注在书页上，常见为 CC BY-NC-ND 4.0（须署名、非商用、不得改编）或其他 CC 授权、OpenEdition Books 授权或公有领域，插图与附件可能保留全部权利；能否商用、改编与再分发必须逐本按书页标注判断，不能默认全站可商用。",
+      "link": "https://books.openedition.org",
+      "createdAt": "2026-12-24T04:55:20.363Z"
     },
     {
       "id": "res-297",
@@ -1385,6 +1409,14 @@
       "createdAt": "2026-12-08T04:52:59.377Z"
     },
     {
+      "id": "res-307",
+      "title": "Tabletop Audio 免费氛围配乐",
+      "category": "音乐音效",
+      "detail": "免费无广告的环境氛围与配乐站，提供可在线播放的场景氛围音频，适合桌游、写作与非营利直播/视频配乐；另有站内 SoundPad 音效板。授权边界：官网条款称 10 分钟氛围音频以 CC BY-NC-ND 4.0 授权——须署名、仅限非商用、不得改编后分发；营利性播客/视频使用需另行与作者谈授权（官网称 Patreon 订阅可充当商业授权）。SoundPad 声音不在该 CC 授权内，官网明确不得下载、不得在站外使用。替代版本等为 Patreon 付费权益。",
+      "link": "https://tabletopaudio.com",
+      "createdAt": "2026-12-24T04:55:20.394Z"
+    },
+    {
       "id": "res-296",
       "title": "Chosic 免费配乐库",
       "category": "音乐音效",
@@ -1839,6 +1871,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-304",
+      "title": "Hero Patterns 免费 SVG 背景纹样",
+      "category": "图标插画",
+      "detail": "设计师 Steve Schoger 维护的免费可重复 SVG 背景纹样库，官网可调前景色、背景色与不透明度，复制生成的 CSS 或下载 SVG 用作网页背景；官网称将持续更新并永远免费。授权边界：纹样以 CC BY 4.0 授权，可免费使用含商用、可改编，但必须署名作者、附授权链接并说明是否修改；下载的 SVG 为无样式版，配色保存在复制的 CSS 里。",
+      "link": "https://heropatterns.com",
+      "createdAt": "2026-12-24T04:55:20.342Z"
     },
     {
       "id": "res-301",

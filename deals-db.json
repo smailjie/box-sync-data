@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-728",
+      "title": "iOS《小渔歌本 Tunora》永久会员国区限免¥0：原价¥12，至12月25日",
+      "platform": "App Store（国区）",
+      "category": "软件工具",
+      "content": "活动至2026-12-25。乐谱扫描/五线谱转简谱/人声分离App，永久会员内购国区¥0.00（原价¥12）。需iOS 18+，仅国区，美区仍收费；App内确认¥0.00再确认。来源：WoollyDeals 2026-12-24核验。",
+      "priceNote": "",
+      "link": "https://woollydeals.com/deal/tunora-xiaoyugeben-ios-permanent-membership-free-in-china-app-store-was-12-2f5c39",
+      "expiresAt": "2026-12-25T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-24T03:11:36.825Z"
+    },
+    {
       "id": "deal-291",
       "title": "Steam 免费 DLC：战舰世界入门包石见号，IV 级金币战舰 0 元领，至 12 月 25 日",
       "platform": "Steam",
@@ -279,6 +293,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-06T08:45:43.158Z"
+    },
+    {
+      "id": "deal-726",
+      "title": "x02 Pro 圣诞免费领30天：网盘免绑卡不自动续费，至12月31日",
+      "platform": "x02",
+      "category": "会员订阅",
+      "content": "网盘/文件托管活动。活动时间：2026-12-20 00:00 UTC 至 2026-12-31 23:59 UTC，在 x02.me/gift 领取30天Pro（更高上传/存储上限+自定义域名，Pro具体容量官方未注明；免费Basic为250次上传/天、5GB存储）。新老免费账号均可，需已验证邮箱，每账号/每邮箱限1份，已付费Pro不能领。坑：免绑卡、免PayPal、不自动续费；到期回Basic，超5GB不能再上传，Pro到期60天后最旧文件会被删至5GB以下。实名/邀新/设备要求未注明。来源：x02官方博客，2026-12-24核验。",
+      "priceNote": "",
+      "link": "https://x02.me/blog/free-pro-for-christmas",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-24T03:11:18.441Z"
     },
     {
       "id": "deal-717",
@@ -1931,6 +1959,90 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-730",
+      "title": "Nutrient文档抽取API一次性送$500免费额度：免绑卡，领后3个月有效",
+      "platform": "Nutrient",
+      "category": "AI订阅",
+      "content": "免费API额度活动。云端Data Extraction API一次性$500免费额度，每组织限领1次，免绑卡，领取后3个月有效；另有免费档每月$5额度。领取：注册验证邮箱后在活动页点Claim。坑：额度用完/过期请求暂停、不扣钱；不可转让；仅云端API，文档专用，聊天/写代码用不上；活动总截止日未公布，截止时间未注明，先到先得，建议备好文档再领。来源：Nutrient官方活动页，2026-12-24核验。",
+      "priceNote": "",
+      "link": "https://www.nutrient.io/api/data-extraction-api/credits-promo/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-24T03:11:36.874Z"
+    },
+    {
+      "id": "deal-729",
+      "title": "OxyPages免费子域名yourname.myoxypages.com：免绑卡无到期，带HTTPS托管",
+      "platform": "OxyPages",
+      "category": "其他",
+      "content": "免费域名活动（子域名，非自有顶级域名）。免费档1个网站、25MB存储、5000次浏览/月，自选8-60字符子域名可改名，带托管+自动HTTPS、无广告、无到期日。领取：Google/邮箱免费账号认领。坑：免绑卡；不能自管DNS、不能指向自己服务器，仅限个人非商用；绑自有域名需付费档。实名/邀新未注明。截止时间未注明，先到先得。来源：OxyPages官方页，2026-12-24核验。",
+      "priceNote": "",
+      "link": "https://oxypages.com/free-subdomain",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-24T03:11:36.846Z"
+    },
+    {
+      "id": "deal-727",
+      "title": "iOS《Sitekeep》书签管理终生版内购限免$0：原价US$9.99",
+      "platform": "App Store",
+      "category": "软件工具",
+      "content": "跨iPhone/iPad/Mac同步书签管理，终生版内购限时$0（原价US$9.99）；下载初始化后付费墙选Lifetime，显示$0再确认，非$0勿付费。截止时间未注明，先到先得。来源：NewMobileLife 2026-12-24核验。",
+      "priceNote": "",
+      "link": "https://www.newmobilelife.com/2026/12/24/sitekeep-bookmark-manager-限時免費/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-24T03:11:36.798Z"
+    },
+    {
+      "id": "deal-725",
+      "title": "pCloud网盘免费500GB用3个月：邮箱注册领取",
+      "platform": "pCloud",
+      "category": "会员订阅",
+      "content": "网盘活动。官方活动页写 Get 500GB of Free Cloud Storage for 3 Months，邮箱登录/注册免费领取，含同步、备份、分享。活动起止区间官方页未注明，截止时间未注明，先到先得。坑：是否绑卡、到期后是否自动续费/扣费、实名/邀新/设备要求官方页均未注明，领取时以结算/激活页为准，不要存重要文件在促销空间。来源：pCloud官方活动页，2026-12-24核验。",
+      "priceNote": "",
+      "link": "https://landing.pcloud.com/500GB",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-24T03:11:18.409Z"
+    },
+    {
+      "id": "deal-724",
+      "title": "MegaSeek免费API：DeepSeek V4.1 Flash每天1亿Token，免绑卡",
+      "platform": "MegaSeek",
+      "category": "AI订阅",
+      "content": "免费Token/API额度活动。免费层每账号每天100M（1亿）Token，仅deepseek-v4.1-flash（200K上下文），OpenAI兼容接口；每日00:00 UTC重置、不结转。领取：邮箱+密码注册并过人机验证，控制台取Key。坑：免绑卡；限速10请求/分钟、3并发，第三方实测约38 token/秒，适合批处理；官方明示独立第三方、与DeepSeek无关，敏感内容慎发；截止时间未注明，先到先得，推广期额度可能调整。来源：MegaSeek官方文档，2026-12-24核验。",
+      "priceNote": "",
+      "link": "https://megaseek.dev/docs",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-24T03:11:18.383Z"
+    },
+    {
+      "id": "deal-723",
+      "title": "dl.new免费档：每周1000万DeepSeek V4.1 Flash Token，GitHub登录免绑卡",
+      "platform": "dl.new",
+      "category": "AI订阅",
+      "content": "免费Token/API额度活动。Free档$0免绑卡，GitHub登录；每周1000万DeepSeek V4.1 Flash Token，每周一00:00 UTC重置、不结转，用完暂停到下周、不收超额费。可建API Key，OpenAI/Anthropic兼容端点共用额度。坑：1000万按95.5%缓存命中口径计，官方换算约每周100-130次Agent请求，缓存命中低缩水明显；仅DeepSeek、标准线路60 tok/s起；查GitHub账号年龄，每人限1个免费账户；截止时间未注明，先到先得。来源：dl.new官方免费页，2026-12-24核验。",
+      "priceNote": "",
+      "link": "https://dl.new/free",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-24T03:11:18.349Z"
     },
     {
       "id": "deal-719",
