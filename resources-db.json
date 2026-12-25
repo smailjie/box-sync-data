@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-333",
+      "title": "Wireshark 开源网络协议分析器",
+      "category": "软件工具",
+      "detail": "免费开源网络协议分析软件，可捕获并交互浏览计算机网络流量，支持 Windows、macOS、Linux 与 UNIX，官网下载为完整版、无演示限制。授权边界：官网称以 GNU GPL v2 发布，可免费使用含商用（包括在公司或客户网络中抓包分析），可研究、修改与再分发，公开分发修改版须按 GPL 提供对应源码并保留声明；把 Wireshark 作为商业产品的一部分时须遵守 GPL 的组合要求，官网建议与自有产品保持分离、经套接字或管道通信。只从官网下载，避免第三方改包。",
+      "link": "https://www.wireshark.org/faq.html",
+      "createdAt": "2026-12-25T16:52:37.231Z"
+    },
+    {
       "id": "res-328",
       "title": "FileZilla 开源 FTP 客户端",
       "category": "软件工具",
@@ -1105,6 +1113,14 @@
       "createdAt": "2026-12-08T04:52:52.377Z"
     },
     {
+      "id": "res-336",
+      "title": "Public Domain Pictures 公版图片库",
+      "category": "图片素材",
+      "detail": "公有领域图片库，标准尺寸下载免费。授权边界：官网条款称公版收藏中的图片以图片页标注的授权提供，一般为 CC0 公有领域奉献，可下载、修改并用于个人或商业项目，无需署名；原图分辨率下载与 AI 工具为付费积分范围，付费只改变分辨率、不改变底层授权，也不买断独占权。注意 CC0 只解决版权，可识别的人物、财产、商标、标志等第三方权利仍需自行核对，站内链出的 Adobe Stock、Shutterstock 等专业图库图片按各自授权与价格，不在免费范围内；使用前逐张看图片页授权标注。",
+      "link": "https://www.publicdomainpictures.net/en/terms-of-service.php",
+      "createdAt": "2026-12-25T16:52:44.333Z"
+    },
+    {
       "id": "res-322",
       "title": "Old Book Illustrations 公版古书插画",
       "category": "图片素材",
@@ -1521,6 +1537,14 @@
       "createdAt": "2026-12-08T04:52:59.377Z"
     },
     {
+      "id": "res-335",
+      "title": "Silverman Sound Studios 免费配乐",
+      "category": "音乐音效",
+      "detail": "作曲者 Shane Ivers 本人的配乐库，官网称曲目均由其本人创作，可免费下载 MP3 用于视频、播客、游戏、直播、广告等项目。授权边界：免费版以 Creative Commons CC BY 4.0 授权，可商用含变现视频，但必须署名（官网要求在视频简介中注明曲名、作者与 silvermansound.com，以免触发 Content ID）；可剪辑、循环、变速等改编。不得把音乐作为独立音频再分发上架、不得转授权、不得声称所有权、不得登记到 Content ID 等权利管理系统。免署名与 WAV、分轨为付费 Pro 授权范围。",
+      "link": "https://www.silvermansound.com/licenses",
+      "createdAt": "2026-12-25T16:52:44.307Z"
+    },
+    {
       "id": "res-324",
       "title": "Citizen DJ 美国国会图书馆公版音频采样",
       "category": "音乐音效",
@@ -1767,6 +1791,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-334",
+      "title": "缝合像素字体 Fusion Pixel Font",
+      "category": "字体",
+      "detail": "开源泛拉丁与泛中日韩像素字体，黑体风格，提供 8、10、12 像素以及等宽与比例两种宽度模式，含简体中文、繁体中文、日语、韩语等语言特定字形版本，可在官方仓库下载最新版。授权边界：字体以 SIL Open Font License 1.1（OFL-1.1）授权，可免费使用含商用，可复制、嵌入、修改与再分发；不得单独出售字体本身，修改版须继续以 OFL 发布并保留版权与许可证声明，保留字体名称等条件以 OFL 原文为准；构建程序为 MIT 授权。像素字体宜按整数倍缩放显示。",
+      "link": "https://github.com/TakWolf/fusion-pixel-font",
+      "createdAt": "2026-12-25T16:52:44.271Z"
     },
     {
       "id": "res-330",
@@ -2391,6 +2423,14 @@
       "detail": "聚合 200+ 开源图标集、30 万+ 图标，免费搜索下载 SVG；逐个图标集看其开源协议（多为 MIT/Apache/CC BY）。",
       "link": "https://iconify.design",
       "createdAt": "2026-12-08T04:53:06.377Z"
+    },
+    {
+      "id": "res-337",
+      "title": "Crossref 学术元数据与 API",
+      "category": "其他",
+      "detail": "DOI 注册机构 Crossref 的开放学术元数据，可通过网页检索、REST/XML 等 API 及批量下载免费获取论文、图书等学术成果的书目信息、参考文献与授权链接，无需注册即可匿名调用公开 API。授权边界：官网称绝大多数元数据可无限制再利用，书目元数据（含参考文献）属不受版权保护的事实、Crossref 生成数据以 CC0 发布，可免费使用含商用、无需署名；例外是摘要，版权归出版商或作者，沿用其发表时的授权，再分发前须逐条核对。Metadata Plus 等增强服务为付费范围，免费公开接口不受影响。",
+      "link": "https://www.production.crossref.org/education/retrieve-metadata/",
+      "createdAt": "2026-12-25T16:52:44.353Z"
     },
     {
       "id": "res-332",

@@ -2600,6 +2600,26 @@
     },
     {
       "category": "最热门",
+      "description": "开源 AI 工程平台，面向 Agent、LLM 与机器学习模型，可调试、评估、监控和优化生产级 AI 应用。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/mlflow/mlflow",
+      "repo": "mlflow/mlflow",
+      "stars": 30251,
+      "createdAt": "2026-12-25T19:48:26.791Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "开源 AI 工程平台，面向 Agent、LLM 与机器学习模型，可调试、评估、监控和优化生产级 AI 应用。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/mlflow/mlflow",
+      "repo": "mlflow/mlflow",
+      "stars": 30251,
+      "createdAt": "2026-12-24T01:50:09.951Z"
+    },
+    {
+      "category": "最热门",
       "description": "用 Python 类型提示做数据校验的库，定义数据结构后即可校验与解析。",
       "growth": "",
       "language": "Python",
@@ -2647,16 +2667,6 @@
       "repo": "grafana/loki",
       "stars": 29535,
       "createdAt": "2026-12-09T01:47:56.825Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "开源 AI 工程平台，面向 Agent、LLM 与机器学习模型，可调试、评估、监控和优化生产级 AI 应用。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/mlflow/mlflow",
-      "repo": "mlflow/mlflow",
-      "stars": 29515,
-      "createdAt": "2026-12-24T01:50:09.951Z"
     },
     {
       "category": "其他",
@@ -2917,6 +2927,16 @@
       "repo": "XiaoYouChR/Ghost-Downloader-3",
       "stars": 24299,
       "createdAt": "2026-11-22T01:48:44.371Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "用 Rust 写的高性能编程 Agent 框架，面向重度多 Agent 开发工作流。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/1jehuang/jcode",
+      "repo": "1jehuang/jcode",
+      "stars": 24082,
+      "createdAt": "2026-12-25T19:48:29.369Z"
     },
     {
       "category": "涨星最快",
@@ -3609,6 +3629,16 @@
       "createdAt": "2026-12-24T19:48:34.692Z"
     },
     {
+      "category": "涨星最快",
+      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
+      "growth": "本周 +9476",
+      "language": "TypeScript",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 12812,
+      "createdAt": "2026-12-19T07:48:47.584Z"
+    },
+    {
       "category": "最热门",
       "description": "为 Claude 技能系统整理的进攻性安全技能库，每个技能以 SKILL.md 形式覆盖一种攻击面方法论。",
       "growth": "",
@@ -3617,16 +3647,6 @@
       "repo": "SnailSploit/Claude-Red",
       "stars": 12758,
       "createdAt": "2026-12-20T13:47:48.668Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "用代码制作电影感发布短片与动态设计，由编程 Agent 驱动。",
-      "growth": "本周 +9476",
-      "language": "TypeScript",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 12660,
-      "createdAt": "2026-12-19T07:48:47.584Z"
     },
     {
       "category": "涨星最快",
@@ -3757,6 +3777,26 @@
       "repo": "deepseek-ai/3FS",
       "stars": 11520,
       "createdAt": "2026-12-21T13:47:53.107Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "把任意网站逆向成带类型的 API 客户端，适配 Claude Code、Codex、Cursor 和 OpenCode 等编程助手。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "repo": "kalil0321/reverse-api-engineer",
+      "stars": 11294,
+      "createdAt": "2026-12-25T19:48:32.408Z"
+    },
+    {
+      "category": "最热门",
+      "description": "把任意网站逆向成带类型的 API 客户端，适配 Claude Code、Codex、Cursor 和 OpenCode 等编程助手。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "repo": "kalil0321/reverse-api-engineer",
+      "stars": 11294,
+      "createdAt": "2026-12-22T19:49:13.293Z"
     },
     {
       "category": "AI项目",
@@ -3989,14 +4029,24 @@
       "createdAt": "2026-12-15T07:49:03.619Z"
     },
     {
+      "category": "AI项目",
+      "description": "用于构建和复现 Gemini 模型演示的技能、提示词与脚本合集。",
+      "growth": "今日 +882",
+      "language": "JavaScript",
+      "link": "https://github.com/google-gemini/demolab",
+      "repo": "google-gemini/demolab",
+      "stars": 10070,
+      "createdAt": "2026-12-25T19:48:35.118Z"
+    },
+    {
       "category": "最热门",
-      "description": "把任意网站逆向成带类型的 API 客户端，适配 Claude Code、Codex、Cursor 和 OpenCode 等编程助手。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/kalil0321/reverse-api-engineer",
-      "repo": "kalil0321/reverse-api-engineer",
-      "stars": 10071,
-      "createdAt": "2026-12-22T19:49:13.293Z"
+      "description": "用于构建和复现 Gemini 模型演示的技能、提示词与脚本合集。",
+      "growth": "今日 +882",
+      "language": "JavaScript",
+      "link": "https://github.com/google-gemini/demolab",
+      "repo": "google-gemini/demolab",
+      "stars": 10070,
+      "createdAt": "2026-12-24T13:48:05.851Z"
     },
     {
       "category": "新项目",
@@ -4017,16 +4067,6 @@
       "repo": "pydantic/monty",
       "stars": 9873,
       "createdAt": "2026-12-25T01:49:24.076Z"
-    },
-    {
-      "category": "最热门",
-      "description": "用于构建和复现 Gemini 模型演示的技能、提示词与脚本合集。",
-      "growth": "今日 +882",
-      "language": "JavaScript",
-      "link": "https://github.com/google-gemini/demolab",
-      "repo": "google-gemini/demolab",
-      "stars": 9852,
-      "createdAt": "2026-12-24T13:48:05.851Z"
     },
     {
       "category": "AI项目",
@@ -4245,7 +4285,7 @@
       "language": "HTML",
       "link": "https://github.com/Jakubantalik/transitions.dev",
       "repo": "Jakubantalik/transitions.dev",
-      "stars": 7984,
+      "stars": 8021,
       "createdAt": "2026-12-25T13:47:45.713Z"
     },
     {
@@ -4340,6 +4380,16 @@
     },
     {
       "category": "最热门",
+      "description": "把一句话需求变成 2D 游戏美术的 Agent 技能，可生成角色、动作、地图乃至可在浏览器玩的完整游戏。",
+      "growth": "今日 +127",
+      "language": "Python",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "repo": "0x0funky/agent-sprite-forge",
+      "stars": 7335,
+      "createdAt": "2026-12-25T13:47:45.698Z"
+    },
+    {
+      "category": "最热门",
       "description": "UI 动效 Agent 与 43+ 精选过渡效果库，可作为技能融入工作流。",
       "growth": "",
       "language": "",
@@ -4367,16 +4417,6 @@
       "repo": "google-gemini/gemini-skills",
       "stars": 7243,
       "createdAt": "2026-12-19T07:48:57.444Z"
-    },
-    {
-      "category": "最热门",
-      "description": "把一句话需求变成 2D 游戏美术的 Agent 技能，可生成角色、动作、地图乃至可在浏览器玩的完整游戏。",
-      "growth": "今日 +127",
-      "language": "Python",
-      "link": "https://github.com/0x0funky/agent-sprite-forge",
-      "repo": "0x0funky/agent-sprite-forge",
-      "stars": 7219,
-      "createdAt": "2026-12-25T13:47:45.698Z"
     },
     {
       "category": "新项目",
@@ -5007,6 +5047,16 @@
       "repo": "pookjw/HermesEnabler",
       "stars": 2760,
       "createdAt": "2026-11-22T04:48:52.216Z"
+    },
+    {
+      "category": "最热门",
+      "description": "非官方 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux，用 Mozilla 账号登录使用。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/armanlife/arman-vpn-client",
+      "repo": "armanlife/arman-vpn-client",
+      "stars": 2394,
+      "createdAt": "2026-12-25T19:48:20.556Z"
     },
     {
       "category": "最热门",
