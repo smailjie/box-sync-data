@@ -1099,6 +1099,26 @@
       "createdAt": "2026-12-10T07:49:45.373Z"
     },
     {
+      "category": "AI项目",
+      "description": "给编程 Agent 的设计词汇表，用 polish、bolder 等命令打磨设计，用 critique 和 audit 评审并拦截 AI 味。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/pbakaus/impeccable",
+      "repo": "pbakaus/impeccable",
+      "stars": 132556,
+      "createdAt": "2026-12-29T13:50:38.647Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "给编程 Agent 的设计词汇表：24 条命令打磨、评审页面设计，62 条规则拦截 AI 味设计，支持 CI 与浏览器实时检查。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/pbakaus/impeccable",
+      "repo": "pbakaus/impeccable",
+      "stars": 132556,
+      "createdAt": "2026-11-23T13:48:56.609Z"
+    },
+    {
       "category": "最热门",
       "description": "完全本地运行的开源 ElevenLabs 替代，支持声音克隆、声音设计、视频配音、听写转录与有声书制作，覆盖 646 种语言。",
       "growth": "",
@@ -1117,6 +1137,36 @@
       "repo": "debpalash/VoiceStudio",
       "stars": 130820,
       "createdAt": "2026-12-06T13:48:18.595Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "让 AI Agent 通过一个 CLI 搜索和阅读 X、Reddit、YouTube、GitHub、B站、小红书等平台内容。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/Panniantong/Agent-Reach",
+      "repo": "Panniantong/Agent-Reach",
+      "stars": 129686,
+      "createdAt": "2026-12-29T13:50:42.366Z"
+    },
+    {
+      "category": "最热门",
+      "description": "让 AI Agent 通过一个 CLI 搜索和阅读 X、Reddit、YouTube、GitHub、B站、小红书等平台内容。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/Panniantong/Agent-Reach",
+      "repo": "Panniantong/Agent-Reach",
+      "stars": 129686,
+      "createdAt": "2026-12-28T08:34:03.314Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "让 AI Agent 通过一个 CLI 搜索和阅读 X、Reddit、YouTube、GitHub、B站、小红书等平台内容。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/Panniantong/Agent-Reach",
+      "repo": "Panniantong/Agent-Reach",
+      "stars": 129686,
+      "createdAt": "2026-12-21T07:48:47.130Z"
     },
     {
       "category": "AI项目",
@@ -1147,16 +1197,6 @@
       "repo": "earendil-works/pi",
       "stars": 128323,
       "createdAt": "2026-12-22T13:48:04.083Z"
-    },
-    {
-      "category": "最热门",
-      "description": "让 AI Agent 通过一个 CLI 搜索和阅读 X、Reddit、YouTube、GitHub、B站、小红书等平台内容。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/Panniantong/Agent-Reach",
-      "repo": "Panniantong/Agent-Reach",
-      "stars": 127602,
-      "createdAt": "2026-12-28T08:34:03.314Z"
     },
     {
       "category": "AI项目",
@@ -1209,16 +1249,6 @@
       "createdAt": "2026-12-08T13:48:30.282Z"
     },
     {
-      "category": "AI项目",
-      "description": "让 AI Agent 通过一个 CLI 搜索和阅读 X、Reddit、YouTube、GitHub、B站、小红书等平台内容。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/Panniantong/Agent-Reach",
-      "repo": "Panniantong/Agent-Reach",
-      "stars": 122565,
-      "createdAt": "2026-12-21T07:48:47.130Z"
-    },
-    {
       "category": "其他",
       "description": "高性能自托管照片与视频管理方案。",
       "growth": "",
@@ -1267,16 +1297,6 @@
       "repo": "openai/whisper",
       "stars": 115953,
       "createdAt": "2026-12-27T13:51:22.902Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "给编程 Agent 的设计词汇表：24 条命令打磨、评审页面设计，62 条规则拦截 AI 味设计，支持 CI 与浏览器实时检查。",
-      "growth": "",
-      "language": "",
-      "link": "https://github.com/pbakaus/impeccable",
-      "repo": "pbakaus/impeccable",
-      "stars": 115376,
-      "createdAt": "2026-11-23T13:48:56.609Z"
     },
     {
       "category": "最热门",
@@ -1449,6 +1469,16 @@
       "createdAt": "2026-12-26T07:51:37.785Z"
     },
     {
+      "category": "最热门",
+      "description": "面向 Agent 的开源 RAG 引擎，把检索增强生成做成给大模型的上下文基础设施。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/infiniflow/ragflow",
+      "repo": "infiniflow/ragflow",
+      "stars": 96436,
+      "createdAt": "2026-12-29T13:50:20.945Z"
+    },
+    {
       "category": "新项目",
       "description": "在 dsh 里装上这个插件即可免费不限量使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型，无需登录、注册或填 API Key。",
       "growth": "",
@@ -1509,6 +1539,36 @@
       "createdAt": "2026-12-21T07:48:50.748Z"
     },
     {
+      "category": "涨星最快",
+      "description": "把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON，面向 Agent 工作流。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/opendatalab/MinerU",
+      "repo": "opendatalab/MinerU",
+      "stars": 88917,
+      "createdAt": "2026-12-29T13:50:52.248Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON，面向 Agent 工作流。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/opendatalab/MinerU",
+      "repo": "opendatalab/MinerU",
+      "stars": 88917,
+      "createdAt": "2026-12-27T01:47:52.586Z"
+    },
+    {
+      "category": "最热门",
+      "description": "把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON，面向 Agent 工作流。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/opendatalab/MinerU",
+      "repo": "opendatalab/MinerU",
+      "stars": 88917,
+      "createdAt": "2026-12-26T13:47:58.019Z"
+    },
+    {
       "category": "最热门",
       "description": "AI Agent 社交搜索技能，跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 来源调研任意话题。",
       "growth": "",
@@ -1540,16 +1600,6 @@
     },
     {
       "category": "AI项目",
-      "description": "把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON，面向 Agent 工作流。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/opendatalab/MinerU",
-      "repo": "opendatalab/MinerU",
-      "stars": 86362,
-      "createdAt": "2026-12-27T01:47:52.586Z"
-    },
-    {
-      "category": "AI项目",
       "description": "AI 把文档或主题转成原生可编辑的 PowerPoint，含原生形状、动画、数据图表与讲稿配音。",
       "growth": "",
       "language": "Python",
@@ -1557,16 +1607,6 @@
       "repo": "hugohe3/ppt-master",
       "stars": 85937,
       "createdAt": "2026-12-21T07:48:55.391Z"
-    },
-    {
-      "category": "最热门",
-      "description": "把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON，面向 Agent 工作流。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/opendatalab/MinerU",
-      "repo": "opendatalab/MinerU",
-      "stars": 85889,
-      "createdAt": "2026-12-26T13:47:58.019Z"
     },
     {
       "category": "最热门",
@@ -4900,6 +4940,26 @@
     },
     {
       "category": "最热门",
+      "description": "告诉 AI 想做什么，它用 React 和 TypeScript 写出视频、动效、3D 与游戏，在本机 GPU 上渲染。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/shinyobjectz/raea",
+      "repo": "shinyobjectz/raea",
+      "stars": 7174,
+      "createdAt": "2026-12-29T13:50:30.144Z"
+    },
+    {
+      "category": "新项目",
+      "description": "渲染引擎+桌面应用，跟 AI 聊天就能生成视频、动效、3D 与游戏，用 React/TypeScript 编写、本机 GPU 渲染。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/shinyobjectz/raea",
+      "repo": "shinyobjectz/raea",
+      "stars": 7174,
+      "createdAt": "2026-11-23T22:51:02.929Z"
+    },
+    {
+      "category": "最热门",
       "description": "12 个 Claude Code/Codex 技能，在终端里写 LinkedIn 帖子、评论并规划发布节奏。",
       "growth": "",
       "language": "",
@@ -5257,16 +5317,6 @@
       "repo": "flectar/mail",
       "stars": 4750,
       "createdAt": "2026-12-07T13:48:53.144Z"
-    },
-    {
-      "category": "新项目",
-      "description": "渲染引擎+桌面应用，跟 AI 聊天就能生成视频、动效、3D 与游戏，用 React/TypeScript 编写、本机 GPU 渲染。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/shinyobjectz/raea",
-      "repo": "shinyobjectz/raea",
-      "stars": 4689,
-      "createdAt": "2026-11-23T22:51:02.929Z"
     },
     {
       "category": "新项目",

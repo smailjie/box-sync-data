@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-408",
+      "title": "Duplicati 开源加密备份工具",
+      "category": "软件工具",
+      "detail": "免费开源备份客户端，支持 Windows、macOS 与 Linux，可把加密、增量、压缩的备份存到本地、NAS 或 S3、WebDAV、SFTP 等自选存储，数据在离开本机前加密。授权边界：备份引擎/客户端核心以 MIT 许可证发布，可免费使用含商用，可复制、修改与再分发，再分发时须保留版权声明与许可证文本，软件按“原样”提供、无担保；官网的 Console 托管管理与内置存储为另行收费服务（免费档有机器数等限制），仓库中 proprietary/ 专有模块不在 MIT 免费范围内，生产使用前逐项核对。只从官网 duplicati.com 或官方仓库下载，避免第三方改包；云存储本身费用不在免费范围内。",
+      "link": "https://duplicati.com/",
+      "createdAt": "2026-12-29T10:53:20.184Z"
+    },
+    {
       "id": "res-405",
       "title": "Zettlr 开源 Markdown 写作与出版工具",
       "category": "软件工具",
@@ -1041,6 +1049,22 @@
       "createdAt": "2026-12-08T04:52:47.377Z"
     },
     {
+      "id": "res-412",
+      "title": "《法书要录》唐张彦远编影印PDF合集（网盘）",
+      "category": "电子书",
+      "detail": "百度网盘分享，提取码 nhmy（公开标注）；另有夸克网盘同内容分享（提取码 payw，见分享者原帖）。内容为唐代张彦远《法书要录》十卷影印 PDF 共 4 份：明崇祯汲古阁《津逮秘书》本（天津图书馆藏）及《丛书集成初编》排印本等。合法免费依据：所收为唐代原著辑本、明刻本影印及民国丛书排印本影印，原书与旧刻旧印均已进入公有领域，不含现代点校或新撰释文。授权边界：公版古籍影印可免费学习研究；分享者原帖标注仅供个人学习交流、请勿商用或二次分发。来源原帖：https://gk13.help/p/fashu-yaolu-zhang-yanyuan/",
+      "link": "https://pan.baidu.com/s/1wVrfmnXoFUMZKc6EbFRWQA?pwd=nhmy",
+      "createdAt": "2026-12-29T10:53:45.961Z"
+    },
+    {
+      "id": "res-411",
+      "title": "《孙子算经》唐李淳风等注释影印PDF合集（网盘）",
+      "category": "电子书",
+      "detail": "百度网盘分享，提取码 7ayn（公开标注）；另有夸克网盘同内容分享（提取码 uu2t，见分享者原帖）。内容为《孙子算经》影印 PDF 共 4 份：唐李淳风等注释本、知不足斋丛书本（合刊《五曹算经》）、《丛书集成初编》本与分卷本。合法免费依据：原书及唐人注释属古代典籍，所收为旧刊本与民国丛书影印，已进入公有领域，不含现代白话译注或新编习题。授权边界：公版古籍影印可免费学习研究，引用时注明所用底本；分享者原帖标注仅供个人学习交流、请勿商用或二次分发，现代整理成果另有版权。来源原帖：https://gk13.help/p/sunzi-suanjing-tang-li-chunfeng/",
+      "link": "https://pan.baidu.com/s/1gilAOLL_fQCodBc1sAVanw?pwd=7ayn",
+      "createdAt": "2026-12-29T10:53:40.876Z"
+    },
+    {
       "id": "res-403",
       "title": "《古今合璧事类备要前集》宋代类书影印PDF合集（网盘）",
       "category": "电子书",
@@ -1367,6 +1391,14 @@
       "detail": "最老牌的公版书数字图书馆，7.9 万+ 本公有领域图书免费下载，EPUB/Kindle/HTML/纯文本，免注册、无广告；版权按美国公版线（1930 年前）。",
       "link": "https://www.gutenberg.org",
       "createdAt": "2026-12-08T04:52:52.377Z"
+    },
+    {
+      "id": "res-410",
+      "title": "WordPress Photo Directory CC0 社区照片库",
+      "category": "图片素材",
+      "detail": "WordPress 社区提交并经志愿者审核的免费照片目录，照片可用于 WordPress 站点及其他场合，官方授权页为本链接。授权边界：投稿者以 CC0 许可证提交原创照片，任何人可在任何地方、为任何目的（含商用）使用，无需许可、署名或付费；但不得宣称自己是照片的作者或权利人，版权仍归原摄影师/权利人。官方提醒审核未必能发现全部问题，重要商用前建议再检索核实单张照片确属 CC0，并遵守当地法律（如肖像、商标相关限制）。",
+      "link": "https://wordpress.org/photos/license/",
+      "createdAt": "2026-12-29T10:53:34.050Z"
     },
     {
       "id": "res-401",
@@ -2527,6 +2559,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-409",
+      "title": "Pixelarticons 像素风 SVG 图标库",
+      "category": "图标插画",
+      "detail": "免费像素风图标集，官方仓库提供免费图标包，可作原始 SVG、React 组件、CDN 或网页字体使用，图标按严格像素网格绘制。授权边界：免费包以 MIT 许可证发布，可免费使用含商用，可复制、修改与再分发，再分发源码时须保留版权声明与许可证文本，无需在产品界面署名；官网另有付费 Pro 完整集，付费图标不在免费范围内，未购买授权不要使用 Pro 图标。品牌类图标的商标权归各品牌方，MIT 授权不等于商标授权。认准官方仓库或 pixelarticons.com 获取。",
+      "link": "https://github.com/halfmage/pixelarticons",
+      "createdAt": "2026-12-29T10:53:27.225Z"
     },
     {
       "id": "res-407",

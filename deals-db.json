@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-933",
+      "title": "KFC JP 抽日本 T1 VPS 1台：NodeSeek评论点赞，12月30日开奖",
+      "platform": "KFC JP / NodeSeek",
+      "category": "免费云",
+      "content": "免费服务器抽奖活动。活动时间：2026年12月29日发布，2026年12月30日20:30开奖。奖品日本 VPS T1 一台，使用时长原帖未公布。领取：打开 NodeSeek 原帖按规则评论+点赞参与。坑：抽奖非必得，仅1台；免绑卡、免实名（聚合核验口径）；到期续费未注明。来源：羊毛雷达2026-12-29直读原帖核验。",
+      "priceNote": "",
+      "link": "https://yangmaoradar.loc.cc/deals/kfc-jp-t1-vps-giveaway-dec30/",
+      "expiresAt": "2026-12-30T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-29T11:10:18.316Z"
+    },
+    {
       "id": "deal-881",
       "title": "奶昔论坛抽美国NAT小鸡：1核128MB免费用半年，12月30日开奖",
       "platform": "奶昔论坛",
@@ -2351,6 +2365,76 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-936",
+      "title": "Macrorit Disk Scanner Pro 终身授权免费领：8.x版，Windows",
+      "platform": "Macrorit",
+      "category": "软件工具",
+      "content": "活动时间：2026年12月29日更新的赠送页，名额有限先到先得。Macrorit Disk Scanner Pro 8.x 终身授权，硬盘坏道检测，Windows XP-11/Server。领取：经赠送页领授权码，安装后在线激活。注意：一码一机、不可转移、不含大版本升级、含8.x小更新；截止时间未注明，先到先得。来源：TopWareOnSale 2026-12-29核验。",
+      "priceNote": "",
+      "link": "https://topwareonsale.com/macrorit-disk-scanner-pro-giveaway-license-key/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-29T11:10:30.202Z"
+    },
+    {
+      "id": "deal-935",
+      "title": "饥荒 Klei 点数免费领：450线轴+5300点数，含冬季盛宴限时",
+      "platform": "Klei",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月29日 LINUX DO 福利帖汇总。常驻奖励：450线轴、850点数、1700点数；冬季盛宴限时：1000+1000+750点数；另有两份1013点数有效期不明。领取：登录 Klei Account 后逐个打开原帖链接领取，需有饥荒联机版账号体系。注意：限时项截止时间原帖未注明，先到先得；绑卡/实名未注明。来源：LINUX DO原帖2026-12-29核验。",
+      "priceNote": "",
+      "link": "https://linux.do/t/topic/3450375",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-29T11:10:27.279Z"
+    },
+    {
+      "id": "deal-934",
+      "title": "Steel Launch 送 $30 API额度：云浏览器，免绑卡，90天有效",
+      "platform": "Steel",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度活动。官方定价文档：Launch 计划 $0/月，一次性送 $30 credits，免绑卡，credits 到账后90天失效；10个并发会话、单会话最长1小时、最多3席位；浏览器时长 $0.10/小时等按量扣 credits。领取：steel.dev 注册 Launch 后在后台创建 API Key。坑：Steel代理/CAPTCHA/Stealth Browser 需另充至少 $10 付费额度验证账号（免费额度不算）；实名要求未注明；不自动续费（预付制）。截止时间未注明，先到先得。来源：Steel 官方定价文档2026-12-29核验。",
+      "priceNote": "",
+      "link": "https://steel.dev/docs/platform/pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-29T11:10:22.497Z"
+    },
+    {
+      "id": "deal-932",
+      "title": "Cloady 永久免费容器：0.5核/1GB/5GB，免绑卡",
+      "platform": "Cloady",
+      "category": "免费云",
+      "content": "免费服务器/容器活动。官方文档：每账号1个免费 workspace，应用合计在 0.5 vCPU/1GB RAM/5GB DISK 内免费，无结束日期，每月10GB出向流量（文档口径），部分地区提供。领取：注册建 workspace 并部署首个应用。坑：免绑卡启动；任一资源超限整个 workspace 全额计费（不是只收超出部分），超限需绑卡；免费档每月另有 4 CPU-hours、360 GB-hours 等上限，月底UTC重置；实名要求未注明。截止时间未注明，先到先得。来源：Cloady 官方文档 2026-12-29 核验。",
+      "priceNote": "",
+      "link": "https://cloady.com/docs/free-tier",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-29T11:10:14.575Z"
+    },
+    {
+      "id": "deal-931",
+      "title": "Devsky 巴黎免费 VPS：每账号1台4核/8GB/30GB，闲置30分钟回收",
+      "platform": "Devsky",
+      "category": "免费云",
+      "content": "免费服务器活动。官方定价页：每账号每IP 1台 small 免费机，巴黎 4 vCPU/8GB RAM/30GB SSD，Debian 13，root/SSH/web终端，git与Docker预装，上传下载免费；第二台 $0.01/小时。领取：devsky.cloud 注册（可GitHub登录）后创建 small 并确认显示免费。坑：闲置30分钟（CPU中位数<0.2%）自动删除（付费订阅/Priority pass除外），不是24/7服务器，重要数据别只放这里；不能从VPN/代理/机房IP启动免费机；绑卡要求官方未注明，实名未注明；付费订阅月付自动续费、未用额度月底清零。截止时间未注明，先到先得。来源：官方定价页经 Ximilo 2026-12-28 核验，2026-12-29 复核。",
+      "priceNote": "",
+      "link": "https://ximilo.com/en/d/devsky-free-paris-vm-4cpu-8gb/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-29T11:10:10.472Z"
     },
     {
       "id": "deal-929",
