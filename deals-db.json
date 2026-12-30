@@ -1,6 +1,34 @@
 {
   "deals": [
     {
+      "id": "deal-983",
+      "title": "Epic免费游戏《Another Crab's Treasure》：0元领永久保留，至12月31日",
+      "platform": "Epic Games Store",
+      "category": "免费领取",
+      "content": "活动时间：2026年12月30日16:00 UTC至12月31日16:00 UTC（北京时间12月31日00:00至2027年1月1日00:00）。Epic年末神秘游戏第15款，水下类魂游戏Another Crab's Treasure（原价$29.99）免费领取，入库永久保留。领取：登录Epic账号在商店页获取，确认总价0元。注意：仅24小时窗口，错过恢复原价。来源：GamerQuant 2026-12-30核验Epic商店。",
+      "priceNote": "",
+      "link": "https://gamerquant.com/news/epic-games-store-makes-another-crabs-treasure-free-until-dec-31/",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T19:11:26.894Z"
+    },
+    {
+      "id": "deal-980",
+      "title": "IPRoyal网页抓取API免费领500 credits：12月31日前领，14天有效",
+      "platform": "IPRoyal",
+      "category": "AI订阅",
+      "content": "免费 API 额度活动。活动时间：2026年12月31日前领取，领取后14天有效。权益：500免费credits，约500次成功请求（1次成功=1 credit，失败不扣），返回HTML/JSON/Markdown，代理与渲染由平台处理。领取：注册IPRoyal账号后在后台左侧Scraping products选Web Scraping API领取，无需审核/候补。坑：绑卡/实名官方页未注明；仅公开页面，不支持需登录页面，部分类目受限；到期后按量付费（2027年起$1.25/1000次），不领不扣费。来源：IPRoyal官方产品页2026-12-31核验。",
+      "priceNote": "",
+      "link": "https://iproyal.com/web-scraping-api/",
+      "expiresAt": "2026-12-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T19:11:26.833Z"
+    },
+    {
       "id": "deal-973",
       "title": "建行惠省钱/建融家园：抽1元微信立减金，回归老客领5元，至12月31日",
       "platform": "建设银行",
@@ -2353,6 +2381,20 @@
       "createdAt": "2026-12-22T11:10:02.104Z"
     },
     {
+      "id": "deal-979",
+      "title": "杭州银行信用卡新户激活礼：25元微信立减金券包×6次，2027年1月1日起",
+      "platform": "杭州银行",
+      "category": "银行活动",
+      "content": "活动时间：2027年1月1日至2027年3月31日；激活礼需在核卡90天内领取。对象：杭州银行信用卡新客户（从未持有或注销满12个月），同一用户限1次。权益：完成激活+绑定「杭州银行」微信公众号后，领25元微信立减金券包共6次，首次一次性领到微信卡包，后五次每30天自动发放。领取：杭州银行手机银行App「信用卡-新户礼」。注意：需新办指定卡种信用卡并核卡，券包使用门槛/有效期以微信卡包券面为准。来源：羊毛助手2026-12-28核验杭州银行官网产品权益页，2026-12-30复核。",
+      "priceNote": "",
+      "link": "https://bank.vooqqqm.com/activities/4666.html",
+      "expiresAt": "2027-03-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T15:11:17.867Z"
+    },
+    {
       "id": "deal-804",
       "title": "中行万事达借记卡开卡领10元支付宝立减金：满20可用，至2027年3月31日",
       "platform": "中国银行",
@@ -2435,6 +2477,62 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-982",
+      "title": "DAEX免费云电脑：每月500 credits开2台云机，免绑卡",
+      "platform": "DAEX",
+      "category": "免费云",
+      "content": "免费服务器/云电脑活动。活动时间：截止时间未注明，先到先得（长期免费档，官方定价页2026-12-31核验）。权益：Free档$0/月，每月500 credits，可开2台云电脑；Small Linux（2核4G）5 credits/小时约100小时/月，Medium（4核8G）约50小时，Cloud Mac/iPhone模拟器约100分钟。领取：注册DAEX账号即可开始，无需GitHub或绑卡。坑：需自带AI订阅/模型Key才好用；Free Models仅限美/加/英/澳且完整日限需满30天GitHub账号或加卡验证（不扣费）；云机3天不用会被清理，不是常开VPS；额度用完暂停到下月重置，不自动扣费。来源：DAEX官方定价页2026-12-31核验。",
+      "priceNote": "",
+      "link": "https://daex.dev/pricing",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T19:11:26.879Z"
+    },
+    {
+      "id": "deal-981",
+      "title": "Enhanced Radar API新账号送$1000免费额度：航空数据/MCP可用",
+      "platform": "Enhanced Radar",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度活动。活动时间：截止时间未注明，先到先得（官方llms.txt 2026-12-31核验仍在）。新账号得$1,000免费API credits，可调北美空域ATC转录/音频、事件、航班状态等接口，也可接MCP server（OAuth登录）。领取：在api.enhancedradar.com注册账号，额度自动到账口径以账号内为准。坑：绑卡/实名官方未注明，注册时确认；额度用完转按量付费、无订阅费；新账号provisional档终身最多500个音频片段；用途偏航空数据，通用聊天模型用不上。来源：Enhanced Radar官方llms.txt及Perq 2026-12-30核验。",
+      "priceNote": "",
+      "link": "https://enhancedradar.com/llms.txt",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T19:11:26.863Z"
+    },
+    {
+      "id": "deal-978",
+      "title": "Blockworks MCP/API 送$100额度：10000 credits，领后30天有效",
+      "platform": "Blockworks",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度活动。活动时间：官方未注明领取截止时间，先到先得（官方公告2026-12-08更新，2026-12-30复核仍在）。权益：认领账号得10000 credits（值$100），用于 Blockworks 加密数据 MCP/API，可接 Claude/ChatGPT/Cursor 或用 API Key。领取：app.blockworks.com 注册/登录（支持 Google），新用户在认领页领取。坑：免绑卡、无自动续费（领取页口径）；credits 领后30天过期，别提前领；用完后需联系销售开通全量访问，不是长期免费档；实名要求官方未注明。来源：Blockworks 官方公告2026-12-30核验。",
+      "priceNote": "",
+      "link": "https://blockworks.com/insights/we-re-opening-up-blockworks-mcp-to-everyone",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T15:11:08.376Z"
+    },
+    {
+      "id": "deal-977",
+      "title": "Hive 编程 Agent 免费额度：首领$5+做15个任务再得$15，最高$20永不过期",
+      "platform": "Hive",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度活动。活动时间：官方文档未注明截止时间，先到先得（2026-12-30核验官方文档）。权益：每人先领$5 starter credits，完成前15个 guided missions 每个再加$1，最高$20，额度永不过期；每天最多花$5，每周5个免费 worker 会话。领取：hive.codes 用 Google/GitHub 登录，在设置/用量计费里领取，任务在 Help 菜单。坑：免绑卡（第三方核验口径，官方文档未提绑卡）；额度只能用于 Hive 托管模型跑编程 Agent，不是通用 API 余额；早期预览期后 Hive 本体拟$20/月，会提前通知，是否自动扣费官方未注明。来源：Hive 官方文档2026-12-30核验。",
+      "priceNote": "",
+      "link": "https://hive.codes/docs/reference/limits",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T15:11:01.710Z"
     },
     {
       "id": "deal-976",

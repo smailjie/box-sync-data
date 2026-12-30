@@ -1979,13 +1979,23 @@
       "createdAt": "2026-11-21T16:50:37.325Z"
     },
     {
+      "category": "AI项目",
+      "description": "面向 Claude Code 与 AI Agent 的营销技能合集，涵盖转化优化、文案、SEO、数据分析与增长工程。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/coreyhaines31/marketingskills",
+      "repo": "coreyhaines31/marketingskills",
+      "stars": 69817,
+      "createdAt": "2026-12-30T19:49:00.703Z"
+    },
+    {
       "category": "最热门",
       "description": "面向 Claude Code 与 AI Agent 的营销技能合集，涵盖转化优化、文案、SEO、数据分析与增长工程。",
       "growth": "",
       "language": "JavaScript",
       "link": "https://github.com/coreyhaines31/marketingskills",
       "repo": "coreyhaines31/marketingskills",
-      "stars": 69643,
+      "stars": 69817,
       "createdAt": "2026-12-30T13:48:44.022Z"
     },
     {
@@ -2947,6 +2957,16 @@
       "repo": "ProjectLeonida/Leonida",
       "stars": 33290,
       "createdAt": "2026-11-23T22:50:51.537Z"
+    },
+    {
+      "category": "最热门",
+      "description": "汇集多家模型系统提示词、人格设定与 Agent 工作区策略的合集，仓库标注仅供研究与教育用途。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/togg53192-cmd/jailbreaks",
+      "repo": "togg53192-cmd/jailbreaks",
+      "stars": 32776,
+      "createdAt": "2026-12-30T19:48:52.804Z"
     },
     {
       "category": "涨星最快",
@@ -4149,14 +4169,14 @@
       "createdAt": "2026-11-25T01:49:49.577Z"
     },
     {
-      "category": "新项目",
-      "description": "从零重建并开源各类常用软件的单仓库项目，涵盖办公、协作、创意、工程等专有软件的免费替代品。",
+      "category": "AI项目",
+      "description": "开源 AI 角色参考工作台与 ComfyUI 插件，含原创角色卡、姿势、服装与人像图库，支持中文界面。",
       "growth": "",
-      "language": "",
-      "link": "https://github.com/HeyPuter/everything",
-      "repo": "HeyPuter/everything",
-      "stars": 13289,
-      "createdAt": "2026-12-27T13:51:22.931Z"
+      "language": "TypeScript",
+      "link": "https://github.com/anhao/ai-pose-gallery-zh",
+      "repo": "anhao/ai-pose-gallery-zh",
+      "stars": 13337,
+      "createdAt": "2026-12-30T19:49:00.718Z"
     },
     {
       "category": "涨星最快",
@@ -4165,8 +4185,18 @@
       "language": "TypeScript",
       "link": "https://github.com/anhao/ai-pose-gallery-zh",
       "repo": "anhao/ai-pose-gallery-zh",
-      "stars": 13282,
+      "stars": 13337,
       "createdAt": "2026-12-30T13:48:54.594Z"
+    },
+    {
+      "category": "新项目",
+      "description": "从零重建并开源各类常用软件的单仓库项目，涵盖办公、协作、创意、工程等专有软件的免费替代品。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/HeyPuter/everything",
+      "repo": "HeyPuter/everything",
+      "stars": 13289,
+      "createdAt": "2026-12-27T13:51:22.931Z"
     },
     {
       "category": "AI项目",
@@ -5329,6 +5359,26 @@
       "createdAt": "2026-12-23T07:49:35.752Z"
     },
     {
+      "category": "新项目",
+      "description": "UEFI 预驱动的 NVIDIA 显卡解锁工具，支持 GTX 16 与 RTX 20/30/40 系列，无需刷写 VBIOS、断电即恢复。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "stars": 5646,
+      "createdAt": "2026-12-30T19:49:00.676Z"
+    },
+    {
+      "category": "最热门",
+      "description": "UEFI 预驱动的 NVIDIA 显卡解锁工具，支持 GTX 16 与 RTX 20/30/40 系列，无需刷写 VBIOS、断电即恢复。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "stars": 5646,
+      "createdAt": "2026-12-30T13:48:48.379Z"
+    },
+    {
       "category": "其他",
       "description": "单二进制自托管开源客服台，是 Intercom、Zendesk、Chatwoot 的轻量替代。",
       "growth": "",
@@ -5417,16 +5467,6 @@
       "repo": "mxhm11cr/WSM",
       "stars": 5269,
       "createdAt": "2026-12-03T13:53:04.259Z"
-    },
-    {
-      "category": "最热门",
-      "description": "UEFI 预驱动的 NVIDIA 显卡解锁工具，支持 GTX 16 与 RTX 20/30/40 系列，无需刷写 VBIOS、断电即恢复。",
-      "growth": "",
-      "language": "Rust",
-      "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "repo": "physicsdolphin/nv-uefi-unlocker",
-      "stars": 5219,
-      "createdAt": "2026-12-30T13:48:48.379Z"
     },
     {
       "category": "AI项目",
