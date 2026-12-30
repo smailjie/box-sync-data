@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-428",
+      "title": "Pitivi 开源非线性视频编辑器",
+      "category": "软件工具",
+      "detail": "免费开源非线性视频编辑器，面向 Linux/GNOME 桌面，基于 GStreamer，官网提供下载与手册。授权边界：官网手册授权页称 Pitivi 本身以 GNU LGPL（GNU 宽通用公共许可证）发布，可免费使用含商用，可研究、修改与再分发；分发修改版须按 LGPL 提供对应源码并保留声明。手册文档为 CC BY-SA 3.0，复用文档须署名且相同方式共享。用它剪出的作品归创作者所有，素材本身权利由使用者确认。认准官网 pitivi.org 下载。",
+      "link": "https://www.pitivi.org/manual/license.html",
+      "createdAt": "2026-12-30T10:53:37.801Z"
+    },
+    {
       "id": "res-426",
       "title": "Hugin 开源全景照片拼接软件",
       "category": "软件工具",
@@ -1481,6 +1489,14 @@
       "createdAt": "2026-12-08T04:52:52.377Z"
     },
     {
+      "id": "res-429",
+      "title": "British Museum 大英博物馆馆藏图片",
+      "category": "图片素材",
+      "detail": "大英博物馆 Collection online 馆藏文物图片，可在线检索下载。授权边界：官网称大多数 © The Trustees of the British Museum 的图片以 CC BY-NC-SA 4.0 提供非商业免费使用：须署名、不得商用、改编作品须以相同许可证共享；直接下载限 750 像素宽，更大尺寸（至 2500 像素）可通过免费图片服务索取。商业用途（即使非营利也可能被认定为商业）须另向 British Museum Images 取得付费许可，不在免费范围内。每张图使用前核对该图页面的授权标注。",
+      "link": "https://www.britishmuseum.org/terms-use/copyright-and-permissions/images-and-photography",
+      "createdAt": "2026-12-30T10:53:48.607Z"
+    },
+    {
       "id": "res-410",
       "title": "WordPress Photo Directory CC0 社区照片库",
       "category": "图片素材",
@@ -2025,6 +2041,14 @@
       "createdAt": "2026-12-08T04:52:59.377Z"
     },
     {
+      "id": "res-431",
+      "title": "Free Stock Music 免费配乐库",
+      "category": "音乐音效",
+      "detail": "独立音乐人创作的免费配乐库，曲目以 Creative Commons 许可证发布，可免费下载用于视频、社交媒体、网站等项目。授权边界：多数曲目为 CC BY，可商用及用于变现内容，但必须按曲目页要求署名艺术家；部分曲目为 CC BY-NC，不得商用或变现。逐曲授权类型在曲目页明确标注，使用前必须核对，艺术家另有附加条款的以其条款为准。不想署名或需扩展权利的，须向艺术家购买付费许可，不在免费范围内。不得把曲目冒充自己作品上传到流媒体平台。",
+      "link": "https://www.Free-stock-music.com/",
+      "createdAt": "2026-12-30T10:53:48.643Z"
+    },
+    {
       "id": "res-424",
       "title": "mobygratis 免费非商业配乐库",
       "category": "音乐音效",
@@ -2343,6 +2367,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-430",
+      "title": "Archivo Narrow 开源窄体无衬线字体",
+      "category": "字体",
+      "detail": "Omnibus-Type 出品的窄体无衬线字体家族，含 Regular、Medium、Semibold、Bold 及对应斜体，官方 GitHub 仓库提供字体文件与源码，适合标题与印刷/数字排版。授权边界：以 SIL Open Font License 1.1 发布，可免费使用含商用，可复制、嵌入、修改与再分发；不得单独出售字体本身，再分发须保留版权声明与许可证，修改版不得使用保留字体名（若有）且须继续以 OFL 发布。用它排版的文档与设计作品不受此限。认准官方仓库下载。",
+      "link": "https://github.com/Omnibus-Type/ArchivoNarrow",
+      "createdAt": "2026-12-30T10:53:48.627Z"
     },
     {
       "id": "res-427",

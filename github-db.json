@@ -389,6 +389,36 @@
       "createdAt": "2026-11-24T10:49:13.640Z"
     },
     {
+      "category": "最热门",
+      "description": "让 AI Agent 更聪明的知识基础设施，连接网页搜索、抓取与数据来源，可本地运行或自托管。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/firecrawl/firecrawl",
+      "repo": "firecrawl/firecrawl",
+      "stars": 225887,
+      "createdAt": "2026-12-30T13:49:03.724Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "让 AI Agent 更聪明的知识基础设施，连接网页搜索、抓取与数据来源，可本地运行或自托管。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/firecrawl/firecrawl",
+      "repo": "firecrawl/firecrawl",
+      "stars": 225887,
+      "createdAt": "2026-12-23T01:49:25.313Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "让 AI Agent 更聪明的知识基础设施，一个 API 搞定搜索、抓取与 550+ 数据源访问，支持本地自托管。",
+      "growth": "今日 +966",
+      "language": "TypeScript",
+      "link": "https://github.com/firecrawl/firecrawl",
+      "repo": "firecrawl/firecrawl",
+      "stars": 225887,
+      "createdAt": "2026-11-21T14:27:48.911Z"
+    },
+    {
       "category": "星星最多",
       "description": "用自己的 Claude Code、Codex 等订阅运行一支 bot 舰队，支持桌面、移动与远程运行。",
       "growth": "",
@@ -427,26 +457,6 @@
       "repo": "stablyai/orca",
       "stars": 224204,
       "createdAt": "2026-11-24T16:49:49.867Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "让 AI Agent 更聪明的知识基础设施，连接网页搜索、抓取与数据来源，可本地运行或自托管。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/firecrawl/firecrawl",
-      "repo": "firecrawl/firecrawl",
-      "stars": 223139,
-      "createdAt": "2026-12-23T01:49:25.313Z"
-    },
-    {
-      "category": "星星最多",
-      "description": "让 AI Agent 更聪明的知识基础设施，一个 API 搞定搜索、抓取与 550+ 数据源访问，支持本地自托管。",
-      "growth": "今日 +966",
-      "language": "TypeScript",
-      "link": "https://github.com/firecrawl/firecrawl",
-      "repo": "firecrawl/firecrawl",
-      "stars": 223139,
-      "createdAt": "2026-11-21T14:27:48.911Z"
     },
     {
       "category": "AI项目",
@@ -1970,6 +1980,16 @@
     },
     {
       "category": "最热门",
+      "description": "面向 Claude Code 与 AI Agent 的营销技能合集，涵盖转化优化、文案、SEO、数据分析与增长工程。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/coreyhaines31/marketingskills",
+      "repo": "coreyhaines31/marketingskills",
+      "stars": 69643,
+      "createdAt": "2026-12-30T13:48:44.022Z"
+    },
+    {
+      "category": "最热门",
       "description": "开源系统与服务监控系统，采集指标、支持 PromQL 查询与告警。",
       "growth": "",
       "language": "Go",
@@ -2399,6 +2419,26 @@
       "createdAt": "2026-12-04T19:50:18.663Z"
     },
     {
+      "category": "最热门",
+      "description": "无分词器的多语言文本转语音系统，支持声音设计与可控声音克隆，输出 48kHz 音频。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/OpenBMB/VoxCPM",
+      "repo": "OpenBMB/VoxCPM",
+      "stars": 46399,
+      "createdAt": "2026-12-30T13:48:58.862Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "无分词器的多语言文本转语音系统，支持声音设计与可控声音克隆，输出 48kHz 音频。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/OpenBMB/VoxCPM",
+      "repo": "OpenBMB/VoxCPM",
+      "stars": 46399,
+      "createdAt": "2026-12-29T07:55:31.404Z"
+    },
+    {
       "category": "AI项目",
       "description": "macOS 语音加屏幕 Agent，说出需求就能在屏幕上点击操作，可搭配任意模型使用。",
       "growth": "",
@@ -2417,16 +2457,6 @@
       "repo": "yetone/magpie",
       "stars": 46059,
       "createdAt": "2026-11-22T16:52:21.389Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "无分词器的多语言文本转语音系统，支持声音设计与可控声音克隆，输出 48kHz 音频。",
-      "growth": "",
-      "language": "Python",
-      "link": "https://github.com/OpenBMB/VoxCPM",
-      "repo": "OpenBMB/VoxCPM",
-      "stars": 45725,
-      "createdAt": "2026-12-29T07:55:31.404Z"
     },
     {
       "category": "新项目",
@@ -4129,6 +4159,16 @@
       "createdAt": "2026-12-27T13:51:22.931Z"
     },
     {
+      "category": "涨星最快",
+      "description": "开源 AI 角色参考工作台与 ComfyUI 插件，含原创角色卡、姿势、服装与人像图库，支持中文界面。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/anhao/ai-pose-gallery-zh",
+      "repo": "anhao/ai-pose-gallery-zh",
+      "stars": 13282,
+      "createdAt": "2026-12-30T13:48:54.594Z"
+    },
+    {
       "category": "AI项目",
       "description": "为 Claude 技能系统整理的进攻性安全技能库，每个技能以 SKILL.md 形式覆盖一种攻击面方法论。",
       "growth": "",
@@ -5377,6 +5417,16 @@
       "repo": "mxhm11cr/WSM",
       "stars": 5269,
       "createdAt": "2026-12-03T13:53:04.259Z"
+    },
+    {
+      "category": "最热门",
+      "description": "UEFI 预驱动的 NVIDIA 显卡解锁工具，支持 GTX 16 与 RTX 20/30/40 系列，无需刷写 VBIOS、断电即恢复。",
+      "growth": "",
+      "language": "Rust",
+      "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "stars": 5219,
+      "createdAt": "2026-12-30T13:48:48.379Z"
     },
     {
       "category": "AI项目",

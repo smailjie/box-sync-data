@@ -2437,6 +2437,48 @@
       "createdAt": "2026-11-24T02:46:26.907Z"
     },
     {
+      "id": "deal-976",
+      "title": "KlearData.ai每月送1000免费credits：24个数据源API/MCP，免绑卡",
+      "platform": "KlearData.ai",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度活动。活动时间：2026年12月29日在Product Hunt上线，截止时间未注明，先到先得。权益：每月1000免费credits，一个余额通吃24个数据源（TikTok/小红书/京东/天猫等电商社媒数据），支持MCP、REST API、CLI。领取：注册账号后在后台领/用credits，超额可充值。坑：免绑卡（Product Hunt页面口径）；credits单次调用扣多少、是否过期页面未注明，以官网后台为准；新产品，稳定性未验证。来源：Product Hunt官方发布页2026-12-30核验。",
+      "priceNote": "",
+      "link": "https://www.producthunt.com/products/kleardata-ai/launches/kleardata-ai",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T11:10:27.767Z"
+    },
+    {
+      "id": "deal-975",
+      "title": "Numes免费API：DeepSeek V4.1 Flash带:free后缀$0调用，1M上下文",
+      "platform": "Numes",
+      "category": "AI订阅",
+      "content": "免费 Token/API 额度活动。活动时间：2026年12月29日收录核实，截止时间未注明，先到先得。权益：模型ID deepseek/deepseek-v4.1-flash:free 输入输出均为Free，1048576 token上下文、最大输出65536，OpenAI兼容（https://api.numes.ai/api/v1）。领取：注册Numes并验证邮箱，建inference key后用带:free后缀的模型ID调用。坑：不带:free的同名模型需付费余额，别填错；免费请求单独限速（429看Retry-After），官方未公布具体速率，多开key不提限额；无免费端点时请求直接失败不扣费；免绑卡；模型以后可能下线。来源：freetokens 2026-12-29引Numes官方模型页核实，2026-12-30复核。",
+      "priceNote": "",
+      "link": "https://freetokens.custats.info/offers/numes-deepseek-v4-1-flash-free.html",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T11:10:22.739Z"
+    },
+    {
+      "id": "deal-974",
+      "title": "NameOcean免费VPS一年：1核1G/root/SSH/20T流量，须绑卡0刀验证",
+      "platform": "NameOcean",
+      "category": "免费云",
+      "content": "免费服务器活动。活动时间：2026年12月30日LINUX DO发帖，截止时间未注明，先到先得。权益：免费VPS 12个月，1核1G、root、SSH、20T流量（帖标题口径），地区据回帖仅芬兰。领取：官网注册后绑信用卡做0刀验证开通。坑：必须绑信用卡，免费满12个月后自动转$5/月，不想续费须提前取消；免费版仅放行SSH和443端口；开机7天仍挂默认欢迎页会被停机、再过10天删库，须放静态页/小项目；ToS禁止用作VPN/代理，回帖有人装代理不到半小时被删；部分卡头0刀验证被拒。来源：LINUX DO原帖2026-12-30核验（楼主未亲自领取，真实性以官网为准）。",
+      "priceNote": "",
+      "link": "https://linux.do/t/topic/3454452",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2026-12-30T11:10:17.401Z"
+    },
+    {
       "id": "deal-972",
       "title": "Vengetic免费API：每天100次请求Token不限，双协议兼容",
       "platform": "Vengetic",
