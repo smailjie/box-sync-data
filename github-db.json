@@ -199,13 +199,23 @@
       "createdAt": "2026-11-21T14:27:48.935Z"
     },
     {
+      "category": "AI项目",
+      "description": "Agent harness 性能优化系统，为 Claude Code、Codex、Cursor 等提供技能、记忆、安全与研究优先的开发流程。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/affaan-m/ECC",
+      "repo": "affaan-m/ECC",
+      "stars": 331879,
+      "createdAt": "2026-12-30T07:51:04.118Z"
+    },
+    {
       "category": "最热门",
       "description": "Agent harness 性能优化系统，提供技能、记忆、安全与研究优先的开发流程，支持 Claude Code、Codex、Cursor 等编程助手。",
       "growth": "",
       "language": "",
       "link": "https://github.com/affaan-m/ECC",
       "repo": "affaan-m/ECC",
-      "stars": 326206,
+      "stars": 331879,
       "createdAt": "2026-12-21T19:50:07.722Z"
     },
     {
@@ -215,8 +225,18 @@
       "language": "JavaScript",
       "link": "https://github.com/affaan-m/ECC",
       "repo": "affaan-m/ECC",
-      "stars": 326206,
+      "stars": 331879,
       "createdAt": "2026-11-22T22:48:52.925Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "DeepSeek 开源 Agent harness，采用一切皆插件的架构。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/deepseek-ai/deepseek-harness",
+      "repo": "deepseek-ai/deepseek-harness",
+      "stars": 302616,
+      "createdAt": "2026-12-30T07:51:13.875Z"
     },
     {
       "category": "星星最多",
@@ -225,7 +245,7 @@
       "language": "TypeScript",
       "link": "https://github.com/deepseek-ai/deepseek-harness",
       "repo": "deepseek-ai/deepseek-harness",
-      "stars": 291367,
+      "stars": 302616,
       "createdAt": "2026-11-22T22:48:52.898Z"
     },
     {
@@ -369,6 +389,46 @@
       "createdAt": "2026-11-24T10:49:13.640Z"
     },
     {
+      "category": "星星最多",
+      "description": "用自己的 Claude Code、Codex 等订阅运行一支 bot 舰队，支持桌面、移动与远程运行。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/stablyai/orca",
+      "repo": "stablyai/orca",
+      "stars": 224204,
+      "createdAt": "2026-12-30T07:51:32.197Z"
+    },
+    {
+      "category": "最热门",
+      "description": "用自己的 Claude Code、Grok、Codex 等订阅运行一队机器人，支持桌面、手机与远程运行时。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/stablyai/orca",
+      "repo": "stablyai/orca",
+      "stars": 224204,
+      "createdAt": "2026-12-25T01:49:11.571Z"
+    },
+    {
+      "category": "涨星最快",
+      "description": "用自己的 Claude Code、Codex、Grok 等订阅跑一队机器人，支持桌面、手机与远程运行时。",
+      "growth": "本周 +19879",
+      "language": "TypeScript",
+      "link": "https://github.com/stablyai/orca",
+      "repo": "stablyai/orca",
+      "stars": 224204,
+      "createdAt": "2026-12-12T19:50:03.611Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "开源 Agent IDE：用自己的 Claude Code、Codex 等订阅跑一队机器人，支持并行工作区、手机远程操控与 Slack/GitHub 集成。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/stablyai/orca",
+      "repo": "stablyai/orca",
+      "stars": 224204,
+      "createdAt": "2026-11-24T16:49:49.867Z"
+    },
+    {
       "category": "AI项目",
       "description": "让 AI Agent 更聪明的知识基础设施，连接网页搜索、抓取与数据来源，可本地运行或自托管。",
       "growth": "",
@@ -387,6 +447,26 @@
       "repo": "firecrawl/firecrawl",
       "stars": 223139,
       "createdAt": "2026-11-21T14:27:48.911Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "带原生 AI 能力的 fair-code 工作流自动化平台，可视化搭建结合自定义代码，可自托管或上云。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/n8n-io/n8n",
+      "repo": "n8n-io/n8n",
+      "stars": 216012,
+      "createdAt": "2026-12-30T07:51:38.064Z"
+    },
+    {
+      "category": "星星最多",
+      "description": "可视化搭建 AI 工作流与自动化的开源平台，可自托管，支持 400+ 集成。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/n8n-io/n8n",
+      "repo": "n8n-io/n8n",
+      "stars": 216012,
+      "createdAt": "2026-11-24T10:49:13.615Z"
     },
     {
       "category": "涨星最快",
@@ -449,16 +529,6 @@
       "createdAt": "2026-11-29T01:49:24.193Z"
     },
     {
-      "category": "星星最多",
-      "description": "可视化搭建 AI 工作流与自动化的开源平台，可自托管，支持 400+ 集成。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/n8n-io/n8n",
-      "repo": "n8n-io/n8n",
-      "stars": 211933,
-      "createdAt": "2026-11-24T10:49:13.615Z"
-    },
-    {
       "category": "最热门",
       "description": "Anthropic 官方 Agent Skills 公开仓库，含技能示例、规范与模板。",
       "growth": "",
@@ -497,36 +567,6 @@
       "repo": "ossu/computer-science",
       "stars": 211483,
       "createdAt": "2026-11-24T10:49:13.652Z"
-    },
-    {
-      "category": "最热门",
-      "description": "用自己的 Claude Code、Grok、Codex 等订阅运行一队机器人，支持桌面、手机与远程运行时。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/stablyai/orca",
-      "repo": "stablyai/orca",
-      "stars": 210937,
-      "createdAt": "2026-12-25T01:49:11.571Z"
-    },
-    {
-      "category": "涨星最快",
-      "description": "用自己的 Claude Code、Codex、Grok 等订阅跑一队机器人，支持桌面、手机与远程运行时。",
-      "growth": "本周 +19879",
-      "language": "TypeScript",
-      "link": "https://github.com/stablyai/orca",
-      "repo": "stablyai/orca",
-      "stars": 210937,
-      "createdAt": "2026-12-12T19:50:03.611Z"
-    },
-    {
-      "category": "AI项目",
-      "description": "开源 Agent IDE：用自己的 Claude Code、Codex 等订阅跑一队机器人，支持并行工作区、手机远程操控与 Slack/GitHub 集成。",
-      "growth": "",
-      "language": "TypeScript",
-      "link": "https://github.com/stablyai/orca",
-      "repo": "stablyai/orca",
-      "stars": 210937,
-      "createdAt": "2026-11-24T16:49:49.867Z"
     },
     {
       "category": "星星最多",

@@ -1,6 +1,30 @@
 {
   "resources": [
     {
+      "id": "res-426",
+      "title": "Hugin 开源全景照片拼接软件",
+      "category": "软件工具",
+      "detail": "免费开源全景拼接工具，可把多张重叠照片拼成完整沉浸式全景，官方 SourceForge 项目提供下载。授权边界：项目页标注 GNU GPL v2，可免费使用含商用，可研究、修改与再分发；公开分发修改版须按 GPL 提供对应源码并保留声明。用它拼出的全景图归创作者所有，照片本身的权利由使用者自行确认。认准官方 SourceForge 项目下载，避免第三方改包。",
+      "link": "https://sourceforge.net/projects/hugin/",
+      "createdAt": "2026-12-30T04:56:28.417Z"
+    },
+    {
+      "id": "res-425",
+      "title": "Natron 开源节点式视频合成软件",
+      "category": "软件工具",
+      "detail": "免费开源节点式视频合成/视觉特效软件，支持 GNU/Linux、macOS 与 Windows，官方仓库提供二进制包与源码。授权边界：源码以 GNU GPL 2.0 或更高版本授权，可免费使用含商用，可研究、修改与再分发，公开分发修改版须按 GPL 提供对应源码并保留声明；官方二进制包还含 GPL 3.0、LGPL 3.0 与 Apache 2.0 组件，整包按 GPL 3.0 分发。商业 OpenFX 插件不在免费范围内。用它产出的作品归创作者所有。认准官方站或官方 GitHub 仓库下载。",
+      "link": "https://github.com/NatronGitHub/Natron",
+      "createdAt": "2026-12-30T04:56:28.391Z"
+    },
+    {
+      "id": "res-423",
+      "title": "OpenToonz 开源 2D 动画制作软件",
+      "category": "软件工具",
+      "detail": "免费开源全功能 2D 动画制作软件，官方提供安装包与源码。授权边界：官方仓库称 thirdparty 与 MyPaint 笔刷目录之外的文件基于 Modified BSD 许可证，可免费用于商业或个人用途，可自由使用与修改；再分发时须保留版权声明、条件与免责声明，且不得借版权持有人或贡献者名义为衍生产品背书。thirdparty 目录与 MyPaint 笔刷各有自身授权，复用前逐项核对。只从官方站 opentoonz.github.io 或官方 GitHub 仓库下载，官方明确无其他镜像。",
+      "link": "https://github.com/opentoonz/opentoonz",
+      "createdAt": "2026-12-30T04:56:07.332Z"
+    },
+    {
       "id": "res-422",
       "title": "KLayout 开源集成电路版图查看编辑器",
       "category": "软件工具",
@@ -2001,6 +2025,14 @@
       "createdAt": "2026-12-08T04:52:59.377Z"
     },
     {
+      "id": "res-424",
+      "title": "mobygratis 免费非商业配乐库",
+      "category": "音乐音效",
+      "detail": "音乐人 Moby 官方免费配乐平台，供影视、学生、剪辑、混音等创作者免费使用站内曲目。授权边界：仅限非商业/非营利创作，任何商业使用（含在社交平台变现）须事先另行申请商业授权；非 Restricted 曲目可加人声或乐器做协作改编，Restricted 曲目不可改编协作。署名只能写 mobygratis，不得提 Moby 本名或艺名；不得用于右翼政治宣传或肉、奶等动物产品推广，授权可被随时终止。极小规模使用另有 de minimis 条款，超限须申请商业授权，使用前以官网授权协议为准。",
+      "link": "https://mobygratis.com/license-agreement",
+      "createdAt": "2026-12-30T04:56:28.370Z"
+    },
+    {
       "id": "res-406",
       "title": "CLR Music 开源音频库",
       "category": "音乐音效",
@@ -2311,6 +2343,14 @@
       "detail": "Pixabay 的音乐音效库，免费商用、免署名；带盾牌图标的曲目已注册 YouTube Content ID，用在视频里可能被 claim，可凭授权申诉。",
       "link": "https://pixabay.com/music",
       "createdAt": "2026-12-08T04:53:01.377Z"
+    },
+    {
+      "id": "res-427",
+      "title": "Public Sans 开源无衬线字体",
+      "category": "字体",
+      "detail": "免费开源无衬线字体（仅拉丁字符），官方仓库提供 Webfont、OTF、可变字体与源文件。授权边界：以 SIL Open Font License 1.1 发布，可免费用于个人与商业用途，可使用、研究、复制、嵌入、修改与再分发；再分发时须保留版权声明与许可证文本，字体本身不得单独出售，修改版须继续以 OFL 发布。用它制作的文档不受 OFL 分发条件约束。官方说明该字体目前未在积极维护，认准官方 GitHub 仓库获取。",
+      "link": "https://github.com/uswds/public-sans",
+      "createdAt": "2026-12-30T04:56:28.436Z"
     },
     {
       "id": "res-404",
