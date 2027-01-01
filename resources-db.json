@@ -1,6 +1,14 @@
 {
   "resources": [
     {
+      "id": "res-467",
+      "title": "DBeaver Community 开源数据库管理工具",
+      "category": "软件工具",
+      "detail": "免费开源的通用数据库工具与 SQL 客户端，支持多平台，可连接支持 JDBC/ODBC 驱动的数据库，含 SQL 编辑器、数据编辑、ER 图、数据导入导出与 SSH 隧道等功能，官方仓库提供源码与发布版下载。授权边界：社区版以 Apache License 2.0 发布，可免费使用含商用，可复制、修改与再分发，再分发时须保留许可证与声明；商业 PRO 版、单独授权的 CData 驱动与官方支持不在免费范围内。认准官方仓库 dbeaver/dbeaver 下载。",
+      "link": "https://github.com/dbeaver/dbeaver",
+      "createdAt": "2027-01-01T10:52:26.909Z"
+    },
+    {
       "id": "res-466",
       "title": "Piwigo 开源自建照片图库软件",
       "category": "软件工具",
@@ -855,6 +863,14 @@
       "detail": "只收免费开源软件的安卓应用商店，全部应用有源码可查，无广告无追踪，免注册；国内访问官网可能需要代理。",
       "link": "https://f-droid.org",
       "createdAt": "2026-12-08T04:52:44.377Z"
+    },
+    {
+      "id": "res-468",
+      "title": "Cognitive Class IBM 免费技术课程",
+      "category": "学习课程",
+      "detail": "IBM 支持的在线学习平台，提供自定进度的免费课程与引导项目，涵盖数据科学、人工智能、云计算等方向，完成课程可获得完成徽章，多数课程可在浏览器中学习。授权边界：免费范围为平台标注的免费课程与引导项目，可免费注册学习；Premium 会员、实操项目与 IBM Professional Certificates 为付费内容，不在免费范围内。课程材料版权归平台/IBM 所有，仅供个人学习，不得擅自复制、再分发或商用转售。",
+      "link": "https://cognitiveclass.ai/learn-more",
+      "createdAt": "2027-01-01T10:52:31.682Z"
     },
     {
       "id": "res-462",
@@ -2609,6 +2625,14 @@
       "createdAt": "2026-12-08T04:53:01.377Z"
     },
     {
+      "id": "res-469",
+      "title": "Space Grotesk 开源无衬线字体",
+      "category": "字体",
+      "detail": "开源比例无衬线字体，由等宽字体 Space Mono 演变而来，支持拉丁、越南语、拼音及欧洲多语言，含 OpenType 特性，官方仓库提供字体文件与源码。授权边界：以 SIL Open Font License 1.1 发布，可免费使用含商用，可嵌入网站、应用与印刷品，可修改与再分发字体文件，但再分发须附带许可证与版权声明，字体本身不得单独出售。认准官方仓库 floriankarsten/space-grotesk 下载。",
+      "link": "https://github.com/floriankarsten/space-grotesk",
+      "createdAt": "2027-01-01T10:52:34.752Z"
+    },
+    {
       "id": "res-458",
       "title": "WD-XL 滑油字 开源中文字体",
       "category": "字体",
@@ -2959,6 +2983,14 @@
       "detail": "免费开源字体库，含思源黑体/宋体（Noto Sans SC / Noto Serif SC）等多国语言字体，SIL OFL 协议可免费商用、可嵌入网页。",
       "link": "https://fonts.google.com",
       "createdAt": "2026-12-08T04:53:03.377Z"
+    },
+    {
+      "id": "res-470",
+      "title": "Myna UI Icons 开源 SVG 图标库",
+      "category": "图标插画",
+      "detail": "开源界面图标库，24 像素网格，含线条与实心两种风格的 SVG 图标，可通过 Iconify 预览与获取，也可从作者官方仓库获取源码。授权边界：以 MIT 许可证发布，可免费使用含商用，可复制、修改与再分发，无需可见署名；再分发图标源文件时须保留版权声明与许可证文本，软件按原样提供、无担保。",
+      "link": "https://github.com/praveenjuge/mynaui-icons",
+      "createdAt": "2027-01-01T10:52:38.867Z"
     },
     {
       "id": "res-446",

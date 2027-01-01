@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "deal-1059",
+      "title": "GOG免费游戏《Anna's Quest》：0元领永久保留，至1月2日",
+      "platform": "GOG",
+      "category": "免费领取",
+      "content": "活动至2027年1月2日23:00:59（日本时间）。点按式冒险游戏Anna's Quest在GOG首页配布框0元领取，领到永久入库。领取：登录GOG在首页配布框领取，勿走商品页90%折扣的付费销售。坑：需GOG账号；原价来源未注明。来源：DigLog 2027-01-01核验（日本区商店确认）。",
+      "priceNote": "",
+      "link": "https://diglog.website/2027/01/01/free-games-20270101/",
+      "expiresAt": "2027-01-02T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2027-01-01T11:10:16.400Z"
+    },
+    {
       "id": "deal-1009",
       "title": "iOS PhotoWoven个人终身版免费领：码XMAS2026，原价$14.99至1月2日",
       "platform": "PhotoWoven / App Store",
@@ -799,6 +813,20 @@
       "createdAt": "2026-11-29T14:48:25.973Z"
     },
     {
+      "id": "deal-1056",
+      "title": "Steam《Deep Drift Signal Below》：1月15日转$2.99前免费入库",
+      "platform": "Steam",
+      "category": "免费领取",
+      "content": "现免费游玩，开发者宣布2027年1月15日改为$2.99；转付费前在Steam取得免费许可证可保留不重买。领取：登录Steam搜索该游戏加入库/开始游玩确认入库。坑：转价准确时刻与地区价未注明，尽早入库；需Steam账号。来源：DigLog 2027-01-01核验（引开发者告知）。",
+      "priceNote": "",
+      "link": "https://diglog.website/2027/01/01/free-games-20270101/",
+      "expiresAt": "2027-01-15T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2027-01-01T11:10:16.349Z"
+    },
+    {
       "id": "deal-809",
       "title": "LeakCheck 1.002 免费无限授权：查邮箱密码是否泄露，至2027年1月15日激活",
       "platform": "ASCOMP LeakCheck",
@@ -909,6 +937,20 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-12-15T14:44:43.158Z"
+    },
+    {
+      "id": "deal-1057",
+      "title": "中国银行江西商超立减：借记卡满20随机减1至10元，至1月31日",
+      "platform": "中国银行江西省分行",
+      "category": "银行活动",
+      "content": "银行立减金活动。活动时间2027年1月1日至1月31日。对象：中国银行江西省分行借记卡持卡客户。内容：在指定商超消费，微信支付选该借记卡，单笔实付满20元有机会随机立减1至10元；同一客户限享1次，名额不低于1万份先到先得。坑：仅江西分行借记卡+指定商超；退款视为已用；以微信收银台展示为准。来源：羊毛助手引中行江西官方公众号，2026-12-31核验，2027-01-01复核。",
+      "priceNote": "",
+      "link": "https://bank.vooqqqm.com/activities/4795.html",
+      "expiresAt": "2027-01-31T00:00:00.000Z",
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2027-01-01T11:10:16.370Z"
     },
     {
       "id": "deal-1013",
@@ -1273,6 +1315,76 @@
       "pinned": false,
       "grabbed": 0,
       "createdAt": "2026-11-24T02:46:26.907Z"
+    },
+    {
+      "id": "deal-1058",
+      "title": "ACLClouds免费二级域名：name.aclclouds.online免绑卡含DNS",
+      "platform": "ACLClouds",
+      "category": "其他",
+      "content": "免费域名活动（二级域名）。name.aclclouds.online免费、免绑卡、每账号1个，含DNS记录，账号存续期间有效、无到期日，免费托管可发布站点并自动HTTPS无广告。领取：注册ACLClouds免费档取该地址。坑：是二级域名非自有域名，aclclouds.online归平台所有；实名/邀新未注明；官网同页.com等首年免费须买€29.40/年起年付托管，不在免费口径勿误选。截止时间未注明，先到先得。来源：ACLClouds官方页2027-01-01核验。",
+      "priceNote": "",
+      "link": "https://aclclouds.com/en/free-domain",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2027-01-01T11:10:16.386Z"
+    },
+    {
+      "id": "deal-1055",
+      "title": "Public AI新账号送$2 API额度：免绑卡，5个开源模型",
+      "platform": "Public AI",
+      "category": "AI订阅",
+      "content": "免费Token/API额度活动。新账号一次性送$2 starter credit，按各模型token价扣；含Apertus v1.5 70B、Qwen SEA-LION v5 27B等5个公共机构开源模型，OpenAI兼容API（需带User-Agent头）。领取：注册后在Account/API Keys建Key调用。坑：免绑卡；实名未注明；无长期免费档、额度用完即停，免费档限速未公布；额度有效期未注明。截止时间未注明，先到先得。来源：free-llm.com 2027-01-01核查页核验。",
+      "priceNote": "",
+      "link": "https://free-llm.com/provider/public-ai",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2027-01-01T11:10:08.070Z"
+    },
+    {
+      "id": "deal-1054",
+      "title": "Crawl4AI Cloud免费档：每月1000 API credits，免绑卡",
+      "platform": "Crawl4AI Cloud / Context4AI",
+      "category": "AI订阅",
+      "content": "免费Token/API额度活动（网页数据API）。免费档$0/月含1000 credits/月（1 credit=$0.001口径），10 RPM、2并发；普通页约0.1 credit、浏览器页约0.8 credit，失败调用不扣费。领取：注册Crawl4AI Cloud拿API Key调用。坑：免绑卡；实名/邀新未注明；条款称soft launch期间价格与免费额度可能调整；须遵守目标站条款/robots。截止时间未注明，先到先得。来源：Claypier 2027-01-01报道（引官方定价页）核验。",
+      "priceNote": "",
+      "link": "https://claypier.com/en/crawl4ai-cloud-ai-agent-web-data-tools/",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2027-01-01T11:10:08.051Z"
+    },
+    {
+      "id": "deal-1053",
+      "title": "Pointer FIRST50：前50名免费托管1年，免绑卡不自动续费",
+      "platform": "Pointer",
+      "category": "云服务",
+      "content": "免费服务器/云托管活动。前50个完成领取的账号享Pointer首年$0（页面核验时49/50名额尚在），含1个公开网站+1个自有域名连接，10GiB流量+25万请求/月。领取：粘贴已发布网站链接、连接自有域名、在billing激活免费年。坑：免绑卡、无自动续费，免费年后可选$12/年不续不扣；域名注册费与建站费另算、不含在内；注册不占位，以完成激活先后为准；实名未注明。截止时间未注明，先到先得（50名满即止）。来源：Pointer官方活动页2027-01-01核验。",
+      "priceNote": "",
+      "link": "https://pointer.ojieame.design/first50",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2027-01-01T11:10:08.036Z"
+    },
+    {
+      "id": "deal-1052",
+      "title": "Discloud网盘再送200个兑换码：30天无限存储，免费档100GB永久空间",
+      "platform": "Discloud",
+      "category": "会员订阅",
+      "content": "网盘活动。2027年1月1日LINUX DO原帖：站长再送200个兑换码，可享30天无限存储容量；平台免费用户有100GB永久免费存储，免费/VIP上传下载均不限速，支持WebDAV。领取：在原帖取兑换码后到 discloud.cc/membership 使用。坑：仅200个先到先得，兑换码在原帖内（未登录可能看不到）；绑卡/实名/手机号原帖未注明；30天后无限容量到期、回落免费档口径未注明，重要文件别只存一份。截止时间未注明，先到先得。来源：LINUX DO原帖2027-01-01核验。",
+      "priceNote": "",
+      "link": "https://linux.do/t/topic/3463681/1",
+      "expiresAt": null,
+      "image": null,
+      "pinned": false,
+      "grabbed": 0,
+      "createdAt": "2027-01-01T11:10:08.009Z"
     },
     {
       "id": "deal-1051",

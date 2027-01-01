@@ -1649,13 +1649,23 @@
       "createdAt": "2026-12-26T13:47:58.019Z"
     },
     {
+      "category": "涨星最快",
+      "description": "字节跳动开源的长时程 SuperAgent 框架，可借助沙箱、记忆、工具、技能和子 Agent 完成研究、编码与创作任务。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/bytedance/deer-flow",
+      "repo": "bytedance/deer-flow",
+      "stars": 88509,
+      "createdAt": "2027-01-01T13:49:57.683Z"
+    },
+    {
       "category": "最热门",
       "description": "开源长程 SuperAgent 框架，借助沙箱、记忆、工具、技能和子 Agent 完成研究、编码与创作任务。",
       "growth": "",
       "language": "Python",
       "link": "https://github.com/bytedance/deer-flow",
       "repo": "bytedance/deer-flow",
-      "stars": 88191,
+      "stars": 88509,
       "createdAt": "2026-12-31T19:50:00.902Z"
     },
     {
@@ -1665,7 +1675,7 @@
       "language": "Python",
       "link": "https://github.com/bytedance/deer-flow",
       "repo": "bytedance/deer-flow",
-      "stars": 88191,
+      "stars": 88509,
       "createdAt": "2026-12-31T13:48:43.358Z"
     },
     {
@@ -2317,6 +2327,16 @@
       "repo": "storytold/craft-anything",
       "stars": 56600,
       "createdAt": "2026-11-22T16:52:21.475Z"
+    },
+    {
+      "category": "最热门",
+      "description": "开源动画与交互式 React、Next.js 组件库，提供可定制的动效组件与背景。",
+      "growth": "",
+      "language": "JavaScript",
+      "link": "https://github.com/DavidHDev/react-bits",
+      "repo": "DavidHDev/react-bits",
+      "stars": 56214,
+      "createdAt": "2027-01-01T13:49:57.653Z"
     },
     {
       "category": "涨星最快",
@@ -4369,6 +4389,16 @@
       "createdAt": "2026-12-20T13:47:48.668Z"
     },
     {
+      "category": "最热门",
+      "description": "Google 开源的漏洞扫描器，基于 OSV.dev 数据查找项目依赖中已知的漏洞。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/google/osv-scanner",
+      "repo": "google/osv-scanner",
+      "stars": 12423,
+      "createdAt": "2027-01-01T13:49:57.668Z"
+    },
+    {
       "category": "涨星最快",
       "description": "把 262 项最新 Web 平台最佳实践和浏览器兼容数据做成 Agent 技能，让编程助手按现代标准写代码，少用过时写法。",
       "growth": "本周 +1420",
@@ -5379,6 +5409,16 @@
       "createdAt": "2026-12-11T13:48:35.429Z"
     },
     {
+      "category": "最热门",
+      "description": "把 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 集成在一个原生窗口的桌面客户端，也可通过 Docker 在浏览器运行。",
+      "growth": "",
+      "language": "Go",
+      "link": "https://github.com/t8y2/motty",
+      "repo": "t8y2/motty",
+      "stars": 6616,
+      "createdAt": "2027-01-01T13:49:43.047Z"
+    },
+    {
       "category": "新项目",
       "description": "轻量自动化中台，让命令行 Agent 在后台自己接活、跟进到底，拿不准时发卡片请人拍板。",
       "growth": "",
@@ -5587,6 +5627,16 @@
       "repo": "abhinavxd/libredesk",
       "stars": 5500,
       "createdAt": "2026-12-20T13:47:53.537Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "NVIDIA 的多层评估框架，用于检查 AI Agent 技能与插件的质量、安全、兼容性和实际效果，并提供可复用 CI 模板。",
+      "growth": "",
+      "language": "Python",
+      "link": "https://github.com/NVIDIA/SkillEvaluator",
+      "repo": "NVIDIA/SkillEvaluator",
+      "stars": 5483,
+      "createdAt": "2027-01-01T13:49:57.703Z"
     },
     {
       "category": "最热门",
