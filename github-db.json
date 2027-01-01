@@ -3589,6 +3589,16 @@
       "createdAt": "2026-12-20T13:47:47.025Z"
     },
     {
+      "category": "AI项目",
+      "description": "开源的 Claude Motion 与 CapCut 替代工具，可把参考视频改造成带自有品牌的可编辑动态图形并导出 MP4。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/nexu-io/openmotion",
+      "repo": "nexu-io/openmotion",
+      "stars": 21893,
+      "createdAt": "2027-01-01T07:48:45.332Z"
+    },
+    {
       "category": "新项目",
       "description": "纯 Rust 从零编写的开源 PDF 阅读器与编辑器，支持阅读、整理、合并拆分与加密文档，跨平台离线使用。",
       "growth": "",
@@ -5700,6 +5710,16 @@
     },
     {
       "category": "AI项目",
+      "description": "16 个 Claude Code 动画技能，无需素材即可按 PS2、Minecraft 等风格生成竖屏短视频动画。",
+      "growth": "",
+      "language": "",
+      "link": "https://github.com/artemnovitckii/claude-animation-skills",
+      "repo": "artemnovitckii/claude-animation-skills",
+      "stars": 4831,
+      "createdAt": "2027-01-01T07:48:55.781Z"
+    },
+    {
+      "category": "AI项目",
       "description": "NVIDIA 开源的运动扩散模型 Kimodo 官方实现，用文本与关键帧约束生成高质量人体与人形机器人动作。",
       "growth": "",
       "language": "Python",
@@ -5817,6 +5837,16 @@
       "repo": "Gamer92000/echo-dot-assist",
       "stars": 4287,
       "createdAt": "2026-12-25T13:47:45.682Z"
+    },
+    {
+      "category": "AI项目",
+      "description": "免费开源 AI 小说写作软件书童，用章节蓝图、人物时间线和伏笔追踪推进长篇连载，作品存在本机。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/EthanYoQ/Pagekin",
+      "repo": "EthanYoQ/Pagekin",
+      "stars": 4150,
+      "createdAt": "2027-01-01T07:48:55.824Z"
     },
     {
       "category": "AI项目",
@@ -5979,6 +6009,16 @@
       "createdAt": "2026-12-04T07:48:59.615Z"
     },
     {
+      "category": "其他",
+      "description": "Cloudflare 的实验性浏览器引擎，运行在 Cloudflare Workers 上，可解析 HTML/CSS、运行页面 JS 并截图。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/cloudflare/kitesurf",
+      "repo": "cloudflare/kitesurf",
+      "stars": 3389,
+      "createdAt": "2027-01-01T07:48:55.760Z"
+    },
+    {
       "category": "新项目",
       "description": "VIctory 的开发中分支，让 Xbox Series 游戏在 Windows 上原生运行，现基于 VIctory-NVIDIA 并默认开启光线追踪。",
       "growth": "",
@@ -5987,6 +6027,16 @@
       "repo": "fxceless/victory-fork",
       "stars": 3366,
       "createdAt": "2026-11-28T07:49:42.405Z"
+    },
+    {
+      "category": "最热门",
+      "description": "开源一人公司经营指挥中心，在一个实时看板里以 AI 辅助部门方式管理沟通、财务、智能体等业务。",
+      "growth": "",
+      "language": "TypeScript",
+      "link": "https://github.com/Bennettxai/FounderOS",
+      "repo": "Bennettxai/FounderOS",
+      "stars": 3322,
+      "createdAt": "2027-01-01T07:48:55.806Z"
     },
     {
       "category": "新项目",
